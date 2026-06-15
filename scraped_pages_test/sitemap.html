@@ -1,0 +1,497 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scraper Sitemap Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0a0c10;
+      --panel-dark: #121620;
+      --border-color: #232a3d;
+      --text-main: #f0f4f8;
+      --text-muted: #8b9bb4;
+      --primary: #4f46e5;
+      --primary-hover: #6366f1;
+      --accent: #0ea5e9;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+      
+      --gradient-brand: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+      --gradient-queued: linear-gradient(135deg, rgba(245, 158, 11, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.6;
+      padding: 2rem;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+    }
+
+    .brand h1 {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 2.2rem;
+      background: var(--gradient-brand);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.25rem;
+    }
+
+    .brand p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .meta-info {
+      text-align: right;
+    }
+
+    .meta-info .time {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .meta-info a.seed {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .meta-info a.seed:hover {
+      text-decoration: underline;
+    }
+
+    /* Metrics Cards */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .card {
+      background-color: var(--panel-dark);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--border-color);
+    }
+
+    .card.crawled::before { background: var(--success); }
+    .card.queued::before { background: var(--warning); }
+    .card.pending::before { background: var(--accent); }
+    .card.total::before { background: var(--primary); }
+
+    .card-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .card-value {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    /* Queue Instruction Bar */
+    .approval-banner {
+      background: var(--gradient-queued);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .approval-text h3 {
+      color: var(--warning);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
+      font-size: 1.15rem;
+      margin-bottom: 0.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .approval-text p {
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .approval-text .muted {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    /* Dashboard Panel */
+    .panel {
+      background-color: var(--panel-dark);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .panel-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .search-container {
+      position: relative;
+      width: 320px;
+    }
+
+    .search-input {
+      width: 100%;
+      background-color: var(--bg-dark);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+
+    /* Table styles */
+    .table-container {
+      overflow-x: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background-color: rgba(35, 42, 61, 0.5);
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    td {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border-color);
+      vertical-align: middle;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr.row-highlight {
+      background-color: rgba(245, 158, 11, 0.04);
+    }
+
+    tr.row-highlight td {
+      border-top: 1px solid rgba(245, 158, 11, 0.1);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.1);
+    }
+
+    .url-cell {
+      max-width: 400px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    a.web-link {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a.web-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    a.local-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    a.local-link:hover {
+      color: var(--primary-hover);
+      text-decoration: underline;
+    }
+
+    .muted {
+      color: var(--text-muted);
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem 0.6rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .status-discovered {
+      background-color: rgba(139, 155, 180, 0.1);
+      color: var(--text-muted);
+    }
+
+    .status-queued {
+      background-color: rgba(245, 158, 11, 0.15);
+      color: var(--warning);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.1);
+    }
+
+    .status-crawled {
+      background-color: rgba(16, 185, 129, 0.15);
+      color: var(--success);
+    }
+
+    .status-pending {
+      background-color: rgba(14, 165, 233, 0.15);
+      color: var(--accent);
+    }
+
+    .status-failed {
+      background-color: rgba(239, 108, 108, 0.15);
+      color: var(--danger);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <h1>Website Crawler SSOT Dashboard</h1>
+      <p>Local sitemap index & live status center</p>
+    </div>
+    <div class="meta-info">
+      <div>Seed Site: <a href="http://localhost:8080/docs/intro" class="seed" target="_blank">http://localhost:8080/docs/intro</a></div>
+      <div class="time">Last Synced: 5/31/2026, 12:58:29 PM</div>
+    </div>
+  </header>
+
+  <!-- Metrics Grid -->
+  <div class="metrics-grid">
+    <div class="card total">
+      <span class="card-title">Discovered Pages</span>
+      <span class="card-value">4</span>
+    </div>
+    <div class="card queued">
+      <span class="card-title">Queued for Scrape</span>
+      <span class="card-value">3</span>
+    </div>
+    <div class="card crawled">
+      <span class="card-title">Successfully Crawled</span>
+      <span class="card-value">0</span>
+    </div>
+    <div class="card pending">
+      <span class="card-title">Pending Check</span>
+      <span class="card-value">0</span>
+    </div>
+  </div>
+
+  
+  <!-- Approval Highlight Banner -->
+  <div class="approval-banner">
+    <div class="approval-text">
+      <h3>⚠️ Budget Approval Pending</h3>
+      <p>First <strong>3</strong> pages have been marked as <strong>ready to scrape</strong> and are highlighted below.</p>
+      <p class="muted">Please review the URLs. Hit [Enter] in the CLI terminal to approve and execute, or edit cookies.json / config.json before executing.</p>
+    </div>
+  </div>
+  
+
+  <!-- Data Panel -->
+  <div class="panel">
+    <div class="panel-header">
+      <span class="panel-title">Sitemap Link Registry</span>
+      <div class="search-container">
+        <input type="text" id="searchInput" class="search-input" placeholder="Filter by URL or Path..." onkeyup="filterTable()">
+      </div>
+    </div>
+
+    <div class="table-container">
+      <table id="sitemapTable">
+        <thead>
+          <tr>
+            <th>Target URL</th>
+            <th>Local Output File</th>
+            <th>Scrape Status</th>
+            <th>Last Scraped</th>
+            <th>Local Images</th>
+            <th>Outbound Links</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+        <tr class="row-highlight">
+          <td>
+            <div class="url-cell">
+              <a href="http://localhost:8080/docs/intro" class="web-link" target="_blank">http://localhost:8080/docs/intro</a>
+            </div>
+          </td>
+          <td><span class="muted">intro.md (Not Scraped)</span></td>
+          <td><span class="badge status-queued">Queued to Scrape</span></td>
+          <td>Never</td>
+          <td>0</td>
+          <td>2</td>
+        </tr>
+      
+
+        <tr class="row-highlight">
+          <td>
+            <div class="url-cell">
+              <a href="http://localhost:8080/docs/getting-started" class="web-link" target="_blank">http://localhost:8080/docs/getting-started</a>
+            </div>
+          </td>
+          <td><span class="muted">getting-started.md (Not Scraped)</span></td>
+          <td><span class="badge status-queued">Queued to Scrape</span></td>
+          <td>Never</td>
+          <td>0</td>
+          <td>2</td>
+        </tr>
+      
+
+        <tr class="row-highlight">
+          <td>
+            <div class="url-cell">
+              <a href="http://localhost:8080/docs/about" class="web-link" target="_blank">http://localhost:8080/docs/about</a>
+            </div>
+          </td>
+          <td><span class="muted">about.md (Not Scraped)</span></td>
+          <td><span class="badge status-queued">Queued to Scrape</span></td>
+          <td>Never</td>
+          <td>0</td>
+          <td>1</td>
+        </tr>
+      
+
+        <tr class="">
+          <td>
+            <div class="url-cell">
+              <a href="http://localhost:8080/docs/features/auth" class="web-link" target="_blank">http://localhost:8080/docs/features/auth</a>
+            </div>
+          </td>
+          <td><span class="muted">auth.md (Not Scraped)</span></td>
+          <td><span class="badge status-discovered">Discovered</span></td>
+          <td>Never</td>
+          <td>0</td>
+          <td>1</td>
+        </tr>
+      
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    function filterTable() {
+      const input = document.getElementById('searchInput');
+      const filter = input.value.toLowerCase();
+      const table = document.getElementById('sitemapTable');
+      const tr = table.getElementsByTagName('tr');
+
+      // Loop through all table rows (excluding header)
+      for (let i = 1; i < tr.length; i++) {
+        let matchFound = false;
+        const tds = tr[i].getElementsByTagName('td');
+        
+        // Search in URL (col 0) and Local File (col 1)
+        for (let j = 0; j < 3; j++) {
+          if (tds[j]) {
+            const txtValue = tds[j].textContent || tds[j].innerText;
+            if (txtValue.toLowerCase().indexOf(filter) > -1) {
+              matchFound = true;
+              break;
+            }
+          }
+        }
+        
+        if (matchFound) {
+          tr[i].style.display = '';
+        } else {
+          tr[i].style.display = 'none';
+        }
+      }
+    }
+  </script>
+</body>
+</html>
+    

@@ -1,0 +1,56 @@
+{
+  "seedUrl": "http://localhost:8080/docs/intro",
+  "lastUpdated": "2026-05-31T07:28:29.389Z",
+  "pages": {
+    "http://localhost:8080/docs/intro": {
+      "url": "http://localhost:8080/docs/intro",
+      "localPath": "scraped_pages_test\\docs\\intro.md",
+      "status": "queued_for_scrape",
+      "lastScraped": null,
+      "lastModifiedHeader": "2026-05-31T12:00:00.000Z",
+      "etagHeader": null,
+      "images": [],
+      "links": [
+        "http://localhost:8080/docs/getting-started",
+        "http://localhost:8080/docs/about"
+      ]
+    },
+    "http://localhost:8080/docs/getting-started": {
+      "url": "http://localhost:8080/docs/getting-started",
+      "localPath": "scraped_pages_test\\docs\\getting-started.md",
+      "status": "queued_for_scrape",
+      "lastScraped": null,
+      "lastModifiedHeader": "2026-05-31T12:00:00.000Z",
+      "etagHeader": null,
+      "images": [],
+      "links": [
+        "http://localhost:8080/docs/intro",
+        "http://localhost:8080/docs/features/auth"
+      ]
+    },
+    "http://localhost:8080/docs/about": {
+      "url": "http://localhost:8080/docs/about",
+      "localPath": "scraped_pages_test\\docs\\about.md",
+      "status": "queued_for_scrape",
+      "lastScraped": null,
+      "lastModifiedHeader": "2026-05-31T12:00:00.000Z",
+      "etagHeader": null,
+      "images": [],
+      "links": [
+        "http://localhost:8080/docs/intro"
+      ]
+    },
+    "http://localhost:8080/docs/features/auth": {
+      "url": "http://localhost:8080/docs/features/auth",
+      "localPath": "scraped_pages_test\\docs\\features\\auth.md",
+      "status": "discovered",
+      "lastScraped": null,
+      "lastModifiedHeader": "2026-05-31T12:00:00.000Z",
+      "etagHeader": null,
+      "images": [],
+      "links": [
+        "http://localhost:8080/docs/getting-started"
+      ]
+    }
+  }
+}
