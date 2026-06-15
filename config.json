@@ -1,0 +1,18 @@
+{
+  "seedUrl": "https://shelf.definedgesecurities.com/",
+  "maxDepth": 1000000,
+  "maxPagesToScrape": 650,
+  "discoveryMethod": "static",
+  "concurrencyLimit": 2,
+  "requestDelayMs": 1000,
+  "excludeWords": [
+    "/sign-out",
+    "/logout",
+    "/settings",
+    "action=",
+    "hindi",
+    "gujarati"
+  ],
+  "outputDir": "./Definedge Shelf",
+  "maxAgeDays": 7
+}

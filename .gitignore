@@ -1,0 +1,5 @@
+node_modules/
+.env
+cookies.json
+*.zip
+scraped_pages_test/

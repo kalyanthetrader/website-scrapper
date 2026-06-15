@@ -1,0 +1,28 @@
+{
+  "name": "website-scrapper",
+  "version": "1.0.0",
+  "description": "Authenticated Website Scraper using Firecrawl and Node.js with a two-phase budget-safe workflow and local asset isolation.",
+  "main": "src/scraper.js",
+  "scripts": {
+    "start": "node src/scraper.js",
+    "crawl": "node src/scraper.js",
+    "force": "node src/scraper.js --force"
+  },
+  "keywords": [
+    "scraper",
+    "firecrawl",
+    "crawler",
+    "markdown",
+    "authenticated",
+    "offline"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@mendable/firecrawl-js": "^1.11.1",
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.4.5",
+    "mime-types": "^2.1.35"
+  }
+}
