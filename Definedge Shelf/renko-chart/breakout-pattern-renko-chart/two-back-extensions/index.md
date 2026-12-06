@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Two-Back Patterns
@@ -26,7 +26,7 @@ Two-Back Pattern
 
 When a trend resumes after a small correction, it indicates that the underlying trend is strong and thus provides an opportunity to initiate a trade with an affordable risk. Two-back is a pattern where a swing breakout occurs after a correction of just two bricks. Below chart illustrates a bullish two-back pattern.
 
-![](./images/image-358.png)
+![](images/image-358.png)
 
 As highlighted in the above chart, a bullish two-back pattern requires:
 
@@ -40,15 +40,15 @@ It is a pattern that suggests the resumption of the uptrend post a two-brick cor
 
 Bullish two-back pattern in the 0.50% brick value daily Renko chart of Reliance.
 
-![](./images/image-359.png)
+![](images/image-359.png)
 
 A bearish two-back pattern, on the other hand, shows the resumption of a downtrend after a correction of two bricks ( _see_ below chart).
 
-![](./images/image-360.png)
+![](images/image-360.png)
 
 Below chart of Escorts shows bearish two-back patterns
 
-![](./images/image-361.png)
+![](images/image-361.png)
 
 As highlighted in the above chart, a bearish two-back pattern requires:
 
@@ -69,7 +69,7 @@ Rules for Trading Two-Back Patterns
 
 Renko charts give us the opportunity to trade these continuation patterns with an affordable risk. Below image illustrates the rules of trading the two-back pattern.
 
-![](./images/image-362.png)
+![](images/image-362.png)
 
 One can enter a trade in a bullish two-back pattern at Point 1 placing the stop loss at one brick below the bearish brick i.e. at Point 2 ( _see_ the left hand chart). Correspondingly, one can short the scrip in a bearish two-back pattern at Point 1, and put a stop loss at one brick level above the bullish brick, i.e. at Point 2 ( _see_ the right hand chart).
 
@@ -77,13 +77,13 @@ It is important to note that a two-back pattern doesn’t fail if the stop loss 
 
 Below chart shows the breakout and failure levels in a bullish two-back pattern.
 
-![](./images/image-363.png)
+![](images/image-363.png)
 
 Breakout and failure levels of bullish two-back pattern in the 0.50% brick value daily Renko chart of Bata India. The chart shows the price levels at which the two-back pattern was completed (Rs. 684.50) and where the stop loss might be placed (Rs. 667.64). A series of bullish bricks in the chart shows the strength behind the uptrend — and the bullish two-back formation gives an opportunity to board the trend train.
 
 Below is a chart of BEML showing the price levels in a bearish two-back pattern.
 
-![](./images/image-364.png)
+![](images/image-364.png)
 
 Above chart shows Breakout and failure levels of a bearish two-back pattern in the 0.50% brick value daily Renko chart of BEML
 
@@ -93,7 +93,7 @@ Readers would realise that a two-back patter is also a swing breakout pattern. H
 
 Below is a chart that explains it.
 
-![](./images/image-391.png)
+![](images/image-391.png)
 
 Calculation of extension from two-back patterns. When a two-back gets triggered at point C, extensions should be plotted from point B. While the formula for extending the bricks remains the same, but instead of plotting the extension from the breakout level, it should be plotted from Point B in the case of two-back patterns.
 
@@ -131,11 +131,11 @@ Consider the swing extensions plotted from bullish two-back patterns in below ch
 
 Bullish two-back pattern extensions in the 0.50% brick value daily Renko chart of Bharat Forge
 
-![](./images/image-392.png)
+![](images/image-392.png)
 
 Bearish two-back pattern extensions in the 1% brick value daily Renko chart of Kajaria Ceramics
 
-![](./images/image-393.png)
+![](images/image-393.png)
 
 Extensions can be considered as projections from a two-back pattern. Trading the price setups in direction of extensions is advisable. Also, pay attention to the extension clusters from different swings or setups.
 
@@ -149,13 +149,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_3r1pav.jpg)
+![Meenalochani .](images/img_3r1pav.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -197,7 +197,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

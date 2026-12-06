@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Weak Breakout Patterns
@@ -24,7 +24,7 @@ by **PRASHANT SHAH** -
 
 Bullish weak breakout (left) and bearish weak breakout (right).
 
-![](./images/image-1162.png)
+![](images/image-1162.png)
 
 When the price forms a bearish swing breakout (A), but fails to record more than two bearish bricks thereafter (B), and instead again turns back above the swing breakout brick (C) , it is a bullish weak breakout pattern.
 
@@ -46,7 +46,7 @@ Readers would have realised that the concept of a false breakout is converted in
 
 Let’s consider below chart, which shows a 0.50% brick chart of Amara Raja Batteries Ltd.
 
-![](./images/image-418.png)
+![](images/image-418.png)
 
 Pattern A is bullish weak breakout pattern. Notice that there was a double-bottom formation which was breached at Point A. But the down move did not last more than a single brick and it turned bullish thereafter, signifying a bullish weak breakout pattern. This resulted in a bullish swing engulfing breakout pattern at Point B and follow through to it which is also a bullish two-back at Point C.
 
@@ -54,7 +54,7 @@ This formation also gives us an opportunity to position size [\*](index.md) the 
 
 Let us consider Figure 4.23, which is a 1% brick chart of DHFL.
 
-![](./images/image-419.png)
+![](images/image-419.png)
 
 A bullish weak breakout pattern occurred at Point A. The price then reversed and tested the weak breakout level multiple times. Eventually, a bullish swing breakout, which is a also a multi-brick breakout occurred at Point B. Continuation bullish one-back patterns occurred at Point C and Point D, providing confirmation of the swing breakout.
 
@@ -64,19 +64,19 @@ There is a phase in every instrument or market when breakouts fail. This typical
 
 Let’s now have a look at the chart of Equitas capturing almost a year’s price action.
 
-![](./images/image-420.png)
+![](images/image-420.png)
 
 Weak breakout patterns in a 1% brick value daily Renko chart of Equitas. Patterns A, C, D and E are bearish weak breakouts. Patterns B and F are bullish weak breakouts. You may notice a few one-backs and two-backs that worked during the same period.
 
 Let’s now have a look at below chart.
 
-![](./images/image-421.png)
+![](images/image-421.png)
 
 Renko chart patterns in a 1% brick value daily Renko chart of Allahabad Bank. The price completed a Renko double bottom pattern at Point A, followed by bullish one-back patterns. The price corrected and took support around the same levels at Point B, which was a bearish one-back formation but resulted in a bullish weak breakout.
 
 Below is a chart of REC Limited showing reversals triggered by a weak breakout and zigzag patterns.
 
-![](./images/image-422.png)
+![](images/image-422.png)
 
 Weak breakout reversal patterns and one-back, two-back extensions in a 1% brick value daily chart of REC Ltd.
 
@@ -94,13 +94,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_4hvwki.jpg)
+![Meenalochani .](images/img_4hvwki.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -116,7 +116,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Swing Failure: BMR Setup \| Definedge Securities Shelf
 
@@ -128,7 +128,7 @@ Swing Failure: BMR Setup \| Definedge Securities Shelf
 
 Reply
 
-![VARINDER SINGH ROOPRA](./images/img_epobur.jpg)
+![VARINDER SINGH ROOPRA](images/img_epobur.jpg)
 
 Member
 
@@ -142,7 +142,7 @@ sir, please explain, thr entry criteria, like volume/ market profile is used for
 
 Reply
 
-![PRASHANT SHAH](./images/img_ochajo.jpg)
+![PRASHANT SHAH](images/img_ochajo.jpg)
 
 Author
 
@@ -189,7 +189,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

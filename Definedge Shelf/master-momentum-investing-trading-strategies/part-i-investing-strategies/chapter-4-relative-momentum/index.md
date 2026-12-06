@@ -40,7 +40,7 @@ This way, we can calculate the ratio of the two instruments using the closing pr
 
 Have a look at below ratio chart of Bajaj financial services divided by the Nifty 500 index.
 
-![](./images/Image-4_1-BAJAJFINS-NIFTY-500-daily-ratio-chart.jpg)
+![](images/Image-4_1-BAJAJFINS-NIFTY-500-daily-ratio-chart.jpg)
 
 Image 4.1: BAJAJFINS / NIFTY 500 daily ratio chart.
 
@@ -92,7 +92,7 @@ Moving averages also acts as an objective trend filtration tool. If the ratio li
 
 Take a look at the image 4.2.
 
-![](./images/Image-4_2-CDSL-vs-Nifty-500-Ratio-chart-with-200-period-moving-average.jpg)
+![](images/Image-4_2-CDSL-vs-Nifty-500-Ratio-chart-with-200-period-moving-average.jpg)
 
 Image 4.2: CDSL v/s Nifty 500 Ratio chart with 200-period moving average.
 
@@ -137,7 +137,7 @@ Strategy Details:
 - Number of stocks: 20
 - Exit Rank: 40
 
-Table 4.1: Month- and Year-wise Total P&L Data for Strategy MIP-2, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024. ![](./images/Table-4_1-Month-and-Year-wise-Total-PL-Data-for-Strategy-MIP-2.jpg)
+Table 4.1: Month- and Year-wise Total P&L Data for Strategy MIP-2, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024. ![](images/Table-4_1-Month-and-Year-wise-Total-PL-Data-for-Strategy-MIP-2.jpg)
 
 Here is the performance statistics of the strategy:
 
@@ -192,13 +192,13 @@ Based on the discussion of the Momentum Strategy Engine thus far, the momentum s
 
 You can easily create the above strategy in the Definedge’s RZone platform and find the qualifying stocks in just a single click. All the above fields are available in the Momentum Investing Strategy Scanner of RZone. The desired conditions can be selected, and the parameters can be changed according to your preference.
 
-![](./images/Image-4_3-Momentum-Investing-Scanner-in-RZone.png)
+![](images/Image-4_3-Momentum-Investing-Scanner-in-RZone.png)
 
 Image 4.3: Momentum Investing Scanner in RZone
 
 RZone platform also has a feature for Momentum Investing Simulator. You can create your own strategy with few simple clicks and run simulator on that strategy.
 
-![](./images/Image-4_4-Simulator-and-Backtesting-of-Momentum-Investing-Strategy-in-RZone.jpg)![](./images/Image-4_4_1-Simulator-and-Backtesting-of-Momentum-Investing-Strategy-in-RZone.jpg)
+![](images/Image-4_4-Simulator-and-Backtesting-of-Momentum-Investing-Strategy-in-RZone.jpg)![](images/Image-4_4_1-Simulator-and-Backtesting-of-Momentum-Investing-Strategy-in-RZone.jpg)
 
 Image 4.4: Simulator and Backtesting of Momentum Investing Strategy in RZone
 
@@ -208,7 +208,7 @@ Absolute and relative momentum strategies complement each other. When there is a
 
 However, let us explore a few more possibilities to address the relatively high drawdown.
 
-![](./images/image-5.png)
+![](images/image-5.png)
 
 Me: Is it possible to generate positive returns every month with this strategy? I mean, I get that there will be some losing months, but overall, can I expect monthly gains?
 
@@ -230,13 +230,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_4pe7ka.jpg)
+![Meenalochani .](images/img_4pe7ka.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -278,7 +278,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

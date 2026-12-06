@@ -23,17 +23,17 @@ Category: Reversal, Type: Strong
 
 Abandoned baby bottom is a three-candle formation. It is similar to the three morning star pattern we discussed earlier.
 
-![](./images/image-95.png)
+![](images/image-95.png)
 
 A bearish candle in the downtrend is followed by a small body candle that opens below the body of the previous candle with a body gap (gap between bodies).
 
-![](./images/image-96.png)
+![](images/image-96.png)
 
 The second gapping down candle is a doji. That makes it a bullish doji star.
 
 After the bullish doji star pattern, the third candle appears above the middle candle and closes higher.
 
-![](./images/image-97.png)
+![](images/image-97.png)
 
 This formation is known as a bullish abandoned baby bottom pattern. It is a strong bullish reversal pattern.
 
@@ -41,7 +41,7 @@ The larger the body and size of the third candle, the stronger it is. The bullis
 
 Below is an example of an abandoned baby bottom pattern on Nifty.
 
-![](./images/image-98.png)
+![](images/image-98.png)
 
 Abandoned baby bottom is a rare but effective multi-candlestick price pattern. It is an extension or confirmation of the bullish doji star pattern and a variation of the three morning star pattern.
 
@@ -59,13 +59,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_fw7hqv.jpg)
+![Meenalochani .](images/img_fw7hqv.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -107,7 +107,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

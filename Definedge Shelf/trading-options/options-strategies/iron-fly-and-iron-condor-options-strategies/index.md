@@ -26,7 +26,7 @@ In the butterfly, we discussed a strategy involving three strike price options. 
 
 Iron fly is also a non-directional strategy that should be executed if your market view is neutral.
 
-![Iron Fly Strategy](./images/image-37.png)
+![Iron Fly Strategy](images/image-37.png)
 
 The iron fly is a multi-leg strategy with below action.
 
@@ -59,11 +59,11 @@ It is a net credit strategy, hence the maximum profit received is the premium re
 
 Below is a payoff graph.
 
-![Payoff Graph](./images/image-38.png)
+![Payoff Graph](images/image-38.png)
 
 See below table that shows the P&L of above strategy at various expiry levels.
 
-![](./images/image-5-1024x563.png)
+![](images/image-5-1024x563.png)
 
 Column A shows the imagined expiry level. The P&L on expiry of each option leg is shown for your observation. Column K is the final P&L amount on expiry day for the given expiry level.
 
@@ -94,7 +94,7 @@ The payoff tent of the Iron fly strategy is sharp. There is a way to increase th
 
 We can also do a variation on the Iron Fly strategy by selling OTM options strangle instead of straddle. It will increase the width of the tent. It becomes the Iron Condor strategy.
 
-![Iron Condor Strategy](./images/image-40.png)
+![Iron Condor Strategy](images/image-40.png)
 
 Iron Condor is a multi-leg strategy involving below action.
 
@@ -119,7 +119,7 @@ Total premium amount received = 7670 (153.40 x 50).
 
 Hence, the maximum profit received is the premium received of 7670.
 
-![Increased Width Tent Image](./images/image-41.png)
+![Increased Width Tent Image](images/image-41.png)
 
 Since we compromised on the net credit received, we have increased the width of the tent.
 
@@ -137,7 +137,7 @@ Thus, Iron fly and Iron condor address the limitations of short straddle and sho
 
 See the below image.
 
-![Iron Fly & Condor limitations](./images/image-42.png)
+![Iron Fly & Condor limitations](images/image-42.png)
 
 Short straddle payoff tent is sharp, the protection added to deal with that becomes iron fly strategy. Short strangle payoff tent has a wide width, the protection added to deal with that becomes Iron condor.
 
@@ -159,13 +159,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_g3wbvh.jpg)
+![Meenalochani .](images/img_g3wbvh.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -181,7 +181,7 @@ Inline Feedbacks
 
 View all comments
 
-![ABDULLA SUHAIR](./images/img_0bs9rm.jpg)
+![ABDULLA SUHAIR](images/img_0bs9rm.jpg)
 
 Member
 
@@ -221,7 +221,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

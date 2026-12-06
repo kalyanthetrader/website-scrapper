@@ -29,7 +29,7 @@
 
 by **PRASHANT SHAH** \-
 
-The biggest advantage of Point and Figure patterns is that they are objective in nature. Hence, they can be easily back-tested to analyse past performance, but the task is not very easy, given the multiple parameters to plot in P&F charts. This chapter deals with these difficulties and we test the P&F patterns from different ... [Read more](../../../point-figure-chart/backtesting/intro-methodolgy/%20%22Intro%20&%20Methodolgy%22.md)
+The biggest advantage of Point and Figure patterns is that they are objective in nature. Hence, they can be easily back-tested to analyse past performance, but the task is not very easy, given the multiple parameters to plot in P&F charts. This chapter deals with these difficulties and we test the P&F patterns from different ... [Read more](../../../point-figure-chart/backtesting/intro-methodolgy/%20%22Intro%20%26%20Methodolgy%22.md)
 
 ## [Close-Only Method Testing](../../../point-figure-chart/backtesting/close-only-method-testing/index.md)
 
@@ -47,7 +47,7 @@ High–Low Technique of plotting and analyzing High–Low charts were discussed 
 
 by **PRASHANT SHAH** \-
 
-The biggest advantage of Point and Figure patterns is that they are objective in nature. Hence, they can be easily back-tested to analyse past performance, but the task is not very easy, given the multiple parameters to plot in P&F charts. This chapter deals with these difficulties and we test the P&F patterns from different ... [Read more](../../../point-figure-chart/backtesting/intro-methodolgy/%20%22Intro%20&%20Methodolgy%22.md)
+The biggest advantage of Point and Figure patterns is that they are objective in nature. Hence, they can be easily back-tested to analyse past performance, but the task is not very easy, given the multiple parameters to plot in P&F charts. This chapter deals with these difficulties and we test the P&F patterns from different ... [Read more](../../../point-figure-chart/backtesting/intro-methodolgy/%20%22Intro%20%26%20Methodolgy%22.md)
 
 ## [Close-Only Method Testing](../../../point-figure-chart/backtesting/close-only-method-testing/index.md)
 
@@ -85,7 +85,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

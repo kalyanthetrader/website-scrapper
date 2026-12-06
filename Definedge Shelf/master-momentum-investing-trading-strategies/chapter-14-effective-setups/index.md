@@ -55,7 +55,7 @@ The settings for momentum indicators for momentum trading typically follow stand
 
 Refer to Image 14.1.
 
-![](./images/Image-14_1-JUBLFOOD-Daily-candlestick-chart-with-252-day-high-line.jpg)**Image 14.1: JUBLFOOD Daily candlestick chart with 252-day high line, 20% retracement line, 200-EMA line and the RSI (14) indicator.**
+![](images/Image-14_1-JUBLFOOD-Daily-candlestick-chart-with-252-day-high-line.jpg)**Image 14.1: JUBLFOOD Daily candlestick chart with 252-day high line, 20% retracement line, 200-EMA line and the RSI (14) indicator.**
 
 In Chart 14.1, the 252-day high (52-week high) line and the 20% retracement line are shown because they form part of the conditions outlined in the momentum trading plan. Additional conditions, such as relative strength, short-term moving averages, and market trend filters, further refine the stock universe.
 
@@ -65,7 +65,7 @@ While this example uses the RSI indicator and its mid-line crossover condition, 
 
 Refer to Chart 14.2 for further illustration.
 
-![](./images/Image-14_2-LT-Daily-candlestick-chart-with-252-day-high-line.jpg)**Image 14.2: LT Daily candlestick chart with 252-day high line, 20% retracement line, 200-EMA line and the TSI (25,13,7) indicator.**
+![](images/Image-14_2-LT-Daily-candlestick-chart-with-252-day-high-line.jpg)**Image 14.2: LT Daily candlestick chart with 252-day high line, 20% retracement line, 200-EMA line and the TSI (25,13,7) indicator.**
 
 In Image 14.2, the price demonstrates strong bullish momentum, trading near its 252-day high and well above the long-term moving average. At the point marked by a circle and arrow on the TSI indicator, the TSI line crosses above its average line, indicating a potential entry condition for the momentum trading plan.
 
@@ -77,7 +77,7 @@ Momentum indicators can also facilitate pullback strategies within a momentum tr
 
 **See Image 14.3.**
 
-![](./images/Image-14_3-MM-Daily-candlestick-chart-with-252-day-high-line.jpg)**Image 14.3: M&M Daily candlestick chart with 252-day high line, 20% retracement line, 200-EMA line and the King Oscillator (14,9) indicator.**
+![](images/Image-14_3-MM-Daily-candlestick-chart-with-252-day-high-line.jpg)**Image 14.3: M&M Daily candlestick chart with 252-day high line, 20% retracement line, 200-EMA line and the King Oscillator (14,9) indicator.**
 
 In Chart 14.3, the stock is trading within 20% of its 52-week high and above the 200-EMA. The stock experienced a correction, during which the King oscillator moved out of the oversold zone, as indicated by the arrow on the chart.
 
@@ -87,7 +87,7 @@ Recall our discussion on RSI indicator. A 5-period RSI enters the oversold zone 
 
 Refer to Image 14.4.
 
-![](./images/Image-14_4-JSL-Daily-candlestick-chart-with-252-day-high-line.jpg)**Image 14.4: JSL Daily candlestick chart with 252-day high line, 20% retracement line, 200-EMA line and the 5-period RSI (5) indicator.**
+![](images/Image-14_4-JSL-Daily-candlestick-chart-with-252-day-high-line.jpg)**Image 14.4: JSL Daily candlestick chart with 252-day high line, 20% retracement line, 200-EMA line and the 5-period RSI (5) indicator.**
 
 In Image 14.4, the stock exhibits bullish momentum, trading well above the 20% retracement from its 52-week high. Notice the 5-period RSI at the points marked by circles on the chart. The RSI moved out of the oversold zone, indicating a bullish reversal. These movements provided opportunities to enter the stock following short-term corrections.
 
@@ -101,7 +101,7 @@ An elegant and logical method to reduce noise in data is to plot momentum indica
 
 Refer to Image 14.5 for an example of this technique.
 
-![](./images/Image-14_5-MCX-0_25-x-3-Point-Figure-chart-with-D-Smart-line.jpg)**Image 14.5: MCX 0.25% x 3 Point & Figure chart with D Smart line (6) and RSI (14,9).**
+![](images/Image-14_5-MCX-0_25-x-3-Point-Figure-chart-with-D-Smart-line.jpg)**Image 14.5: MCX 0.25% x 3 Point & Figure chart with D Smart line (6) and RSI (14,9).**
 
 In Image 14.5, observe the behaviour of the RSI indicator plotted on a noiseless chart. The noise in the RSI is significantly reduced, resulting in a smoother trend of the indicator.
 
@@ -121,7 +121,7 @@ A 10-period or 20-period moving average are effective options for managing the t
 
 Refer to Image 14.6 for an illustration.
 
-![](./images/Image-14_6-PFC-Daily-Candlestick-chart-with-20-EMA-and-MACD.jpg)**Image 14.6: PFC Daily Candlestick chart with 20-EMA and MACD (12,26,9) indicator.**
+![](images/Image-14_6-PFC-Daily-Candlestick-chart-with-20-EMA-and-MACD.jpg)**Image 14.6: PFC Daily Candlestick chart with 20-EMA and MACD (12,26,9) indicator.**
 
 In the above Image 14.6, the price is within 20% retracement from its 52-week high and above the 200-EMA. These indicators are not displayed on the chart to reduce clutter. Observe the arrow marks on the chart: the MACD indicator turns bullish, and the price is above the 20-EMA line, which can serve as an entry setup. The 20-EMA can also act as a stop-loss level, with an exit triggered if the price falls below it.
 
@@ -138,7 +138,7 @@ Moving averages can also be used to design pullback trading strategies. For exam
 
 Refer to Image 14.7 for further insights.
 
-![](./images/Image-14_7-PERSISTENT-Daily-Candlestick-chart-with-20-EMA.jpg)**Image 14.7: PERSISTENT Daily Candlestick chart with 20-EMA, 50-EMA, 200-EMA and MFI (14) indicator.**
+![](images/Image-14_7-PERSISTENT-Daily-Candlestick-chart-with-20-EMA.jpg)**Image 14.7: PERSISTENT Daily Candlestick chart with 20-EMA, 50-EMA, 200-EMA and MFI (14) indicator.**
 
 In the Image 14.7 featured above, the price is well above the 200-EMA, indicating a long-term bullish trend. Additionally, it remains within 20% retracement from its 52-week high during the move shown (this is not displayed on the chart for clarity).
 
@@ -160,7 +160,7 @@ Key Applications of D Adaptive RSI:
 
 Image 14.8 is an example chart demonstrating the D Adaptive RSI in action, showcasing its ability to adapt and provide actionable insights in varying market conditions.
 
-![](./images/Image-14_8-ABCAPITAL-Daily-Candlestick-chart.jpg)
+![](images/Image-14_8-ABCAPITAL-Daily-Candlestick-chart.jpg)
 
 **Image 14.8: ABCAPITAL Daily Candlestick chart with D Adaptive RSI (14,9) and RSI (14,9) indicator.**
 
@@ -172,7 +172,7 @@ Use the crossover of the RSI line and the signal line on the D Adaptive RSI for 
 
 Table 14.1 presents the backtesting results for the RSI and average line crossover signals, comparing the traditional RSI indicator and the D Adaptive RSI indicator on the Nifty index from 1st January 2001 to 30th September 2024.
 
-Table 14.1: Backtesting Results of RSI and D-Adaptive RSI Crossover Signals on the Nifty Index from 1st January 2001 to 30th September 2024.![](./images/Table-14_1-Backtesting-Results-of-RSI-and-D-Adaptive-RSI-Crossover-Signals.png)
+Table 14.1: Backtesting Results of RSI and D-Adaptive RSI Crossover Signals on the Nifty Index from 1st January 2001 to 30th September 2024.![](images/Table-14_1-Backtesting-Results-of-RSI-and-D-Adaptive-RSI-Crossover-Signals.png)
 
 Key observations include a significant reduction in the total occurrences of crossover signals when using the D Adaptive RSI, along with notable improvements in other performance metrics.
 
@@ -182,7 +182,7 @@ When backtesting the D Adaptive RSI, you'll notice that crossover signals are re
 
 You can also incorporate the D Smart indicator into candlestick charts for additional analysis. Refer to the Image 14.9 featured below.
 
-![](./images/Image-14_9-PERSISTENT-Daily-Candlestick-chart-with-D-Smart-10-indicator.jpg)
+![](images/Image-14_9-PERSISTENT-Daily-Candlestick-chart-with-D-Smart-10-indicator.jpg)
 
 Image 14.9: PERSISTENT Daily Candlestick chart with D Smart (10) indicator.
 
@@ -214,7 +214,7 @@ When you plot the Donchian Channel on a chart, you will see three lines: the upp
 
 So, if today’s high forms a new 20-day high, the upper band will rise. If today’s low forms a new 20-day low, the lower band will fall.
 
-![RD](./images/Image-14_10-Upper-band-rising.jpg)
+![RD](images/Image-14_10-Upper-band-rising.jpg)
 
 **Image 14.10: Upper band rising (new high marked) and lower band falling (new low marked).**
 
@@ -226,13 +226,13 @@ Similarly, when the upper band falls, it means the highest high from the previou
 
 The possibilities illustrated in Image 14.11 can occur for both bands on any given bar:
 
-![MACD](./images/Image-14_11-Donchian-channel-band-patterns.png)
+![MACD](images/Image-14_11-Donchian-channel-band-patterns.png)
 
 **Image 14.11: Donchian channel band patterns.**
 
 The upper band will rise when the price makes a new high. In a strong bullish trend, the price tends to stay near the upper band. In a strong bearish trend, the price tends to stay near the lower band.
 
-![RD](./images/Image-14_12-Chart-showing-various-Donchian.png)
+![RD](images/Image-14_12-Chart-showing-various-Donchian.png)
 
 **Image 14.12: Chart showing various Donchian channel patterns.**
 
@@ -242,7 +242,7 @@ If you were to combine all 20 candles into one, the high of that candle would re
 
 When the middle band rises, it indicates that the average price of the last 20 days is increasing, and when it falls, it reflects a declining average price.
 
-![RD](./images/Image-14_13-Middle-band-calculations.jpg)
+![RD](images/Image-14_13-Middle-band-calculations.jpg)
 
 **Image 14.13: Middle band calculations.**
 
@@ -251,11 +251,11 @@ The middle band is a logical indicator, representing the mid-range of price move
 - If the price is above the middle band, it indicates a bullish zone.
 - If the price is below the middle band, it indicates a bearish zone.
 
-![RD](./images/Image-14_14-Donchian-channel-bullish-and-bearish-zone.png)**Image 14.14: Donchian channel bullish and bearish zone.**
+![RD](images/Image-14_14-Donchian-channel-bullish-and-bearish-zone.png)**Image 14.14: Donchian channel bullish and bearish zone.**
 
 The distance between the upper and lower Donchian bands captures the volatility. A wider distance suggests high volatility, while a narrower distance indicates the market is in a tight range.
 
-![RD](./images/Image-14_15-Donchian-channel-band-distance-showing-volatility.png)
+![RD](images/Image-14_15-Donchian-channel-band-distance-showing-volatility.png)
 
 **Image 14.15: Donchian channel band distance showing volatility.**
 
@@ -297,7 +297,7 @@ ATP is the Average Typical Price, which Keltner used to calculate the channel ba
 
 Typical price = (High + Low + Close) / 3
 
-![RD](./images/Image-14_16-Typical-price.jpg)
+![RD](images/Image-14_16-Typical-price.jpg)
 
 **Image 14.16: Typical price.**
 
@@ -307,7 +307,7 @@ The Average Typical Price (ATP) is the average of the Typical Price over the las
 
 The range of any candle is the difference between its high and low prices.
 
-![BB](./images/Image-14_17-Range.jpg)
+![BB](images/Image-14_17-Range.jpg)
 
 **Image 14.17: Range.**
 
@@ -322,7 +322,7 @@ Suppose the 10-bar ATP for Nifty is 21,000 and the 10-bar average range is 100 p
 - The Upper Band = ATP + Average Range = 21,000 + 100 = 21,100.
 - The Lower Band = ATP - Average Range = 21,000 - 100 = 20,900.
 
-![BB](./images/Image-14_18-Nifty-50-daily-candlestick-chart-with-10-period-Keltner-channel.jpg)
+![BB](images/Image-14_18-Nifty-50-daily-candlestick-chart-with-10-period-Keltner-channel.jpg)
 
 **Image 14.18: Nifty 50 daily candlestick chart with 10-period Keltner channel.**
 
@@ -364,7 +364,7 @@ The bands are calculated as follows:
 
 This calculation ensures that the bands adapt to both price changes (via EMA) and volatility (via ATR).
 
-![BB](./images/Image-14_19-Chart-showing-Keltner-Channel-ATR-version.jpg)
+![BB](images/Image-14_19-Chart-showing-Keltner-Channel-ATR-version.jpg)
 
 **Image 14.19: Chart showing Keltner Channel ATR version.**
 
@@ -402,13 +402,13 @@ Key observations:
 
 A price closing above the upper band is bullish, signalling a breakout from the volatility range. This strategy works well in trending markets but can be avoided during narrow-range conditions indicated by the bands.
 
-![BB](./images/Image-14_20-Bullish-and-Bearish-Keltner-channel-bands.jpg)
+![BB](images/Image-14_20-Bullish-and-Bearish-Keltner-channel-bands.jpg)
 
 **Image 14.20: Bullish and Bearish Keltner channel bands.**
 
 The behaviour of the band changes depending on the ATR multiplier used. The middle band (the EMA) can also serve as a stop-loss level. For example, if you plot a 20-period Keltner Channel with an ATR multiplier of 2, the middle band can act as a stop-loss line. It would be same as 20-EMA stop-loss rule we discussed earlier.
 
-![](./images/Image-14_21-Keltner-channel-bullish-breakout-and-middle-band-strategy.jpg)
+![](images/Image-14_21-Keltner-channel-bullish-breakout-and-middle-band-strategy.jpg)
 
 **Image 14.21: Keltner channel bullish breakout and middle band strategy.**
 
@@ -430,7 +430,7 @@ Imagine a group of 10 people in a room.
 
 For instance, their average height is 165 cm. While this is the average, some individuals will be taller or shorter than the average height. Standard deviation helps quantify how much variation exists from this average.
 
-![BB](./images/Image-14_22-Average-height.jpg)
+![BB](images/Image-14_22-Average-height.jpg)
 
 **Image 14.22: Average height.**
 
@@ -438,7 +438,7 @@ If I say that most people (roughly 70%) in the group fall within a 10 cm range a
 
 This range is an example of standard deviation, and in this case, 10 cm represents 1 standard deviation.
 
-![BB](./images/Image-14_23-Standard-Deviation.jpg)
+![BB](images/Image-14_23-Standard-Deviation.jpg)
 
 **Image 14.23: Standard Deviation.**
 
@@ -458,7 +458,7 @@ Bollinger bands are calculated using standard deviation. To calculate the upper 
 
 Bollinger Bands are, therefore, a dynamic range that adjusts to the variability of price, making them a powerful tool for analysing market trends and volatility.
 
-![BB](./images/Image-14_24-Bollinger-Band-calculation.png)
+![BB](images/Image-14_24-Bollinger-Band-calculation.png)
 
 **Image 14.24: Bollinger Band calculation.**
 
@@ -475,7 +475,7 @@ Simplified Interpretation:
 - When volatility contracts significantly compared to the trend, the bands will converge.
 - When volatility significantly increases compared to the trend, the bands will expand.
 
-![BB](./images/Image-14_25-Bollinger-band-patterns.jpg)
+![BB](images/Image-14_25-Bollinger-band-patterns.jpg)
 
 **Image 14.25: Bollinger band patterns.**
 
@@ -483,7 +483,7 @@ When the volatility is high, the gap between the upper and lower bands will wide
 
 If the bands are in a very tight range due to significantly low volatility, this is referred to as a squeeze. According to Bollinger, when the gap between the bands reaches a six-month low, it indicates a squeeze.
 
-![](./images/image-5.jpg)
+![](images/image-5.jpg)
 
 **Image 14.26: Bollinger band wide, narrow and squeeze patterns.**
 
@@ -493,7 +493,7 @@ Narrow range is expected to be followed by high volatility or trend (Volatility 
 
 It would be a mistake to simply call upper band as resistance and lower band as a support. According to Bollinger, price closing above the upper band or below the lower band often signals continuation rather than reversal. This phenomenon is referred to as walking the bands.
 
-![](./images/Image-14_27-Nifty-50-daily-candlestick-chart-showing-Walking-the-bands-pattern.jpg)
+![](images/Image-14_27-Nifty-50-daily-candlestick-chart-showing-Walking-the-bands-pattern.jpg)
 
 **Image 14.27:** **Nifty 50 daily candlestick chart showing Walking the bands pattern.**
 
@@ -541,7 +541,7 @@ This strategy is inherently period-based or time-based, meaning the breakout tim
 
 Take a look at Image 14.28 for a visual representation.
 
-![](./images/Image-14_28-Breakout.jpg)**Image 14.28: Breakout.**
+![](images/Image-14_28-Breakout.jpg)**Image 14.28: Breakout.**
 
 Image 14.28 illustrates a price breakout above multiple previous highs. This is an example of a time-based breakout pattern, which can represent an all-time high, 52-week high, 90-day high, or 20-day high. Essentially, it is a resistance breakout pattern over a defined lookback period.
 
@@ -587,7 +587,7 @@ The Turtle Traders had the option to allocate capital between two trading system
 
 Execution Rule: Trades were executed as soon as the price met the criteria; there was no waiting for the closing price.
 
-![](./images/Image-14_29-Chart-showing-Turtle-method-System-1.jpg)
+![](images/Image-14_29-Chart-showing-Turtle-method-System-1.jpg)
 
 **Image 14.29: Chart showing Turtle method System 1.**
 
@@ -602,7 +602,7 @@ There was an additional rule in the system 1: Ignore the breakout (irrespective 
 
 All breakouts should be traded in System 2, regardless of whether the previous trade was a winner or not.
 
-![](./images/Image-14_30-Chart-showing-Turtle-method-System-2.jpg)
+![](images/Image-14_30-Chart-showing-Turtle-method-System-2.jpg)
 
 **Image 14.30: Chart showing Turtle method System 2.**
 
@@ -710,7 +710,7 @@ New Highs: Start by identifying stocks making a 52-week high (adjusted to 252 tr
 
 Volume Confirmation: Ensure the stock reports higher-than-average volumes alongside the price movement.
 
-![](./images/Image-14_31-252-day-breakout.jpg)
+![](images/Image-14_31-252-day-breakout.jpg)
 
 **Image 14.31: 252-day breakout.**
 
@@ -720,7 +720,7 @@ Steps to Define a Darvas Box and Trading the Breakouts
    - After identifying a new high, observe the price action for the next three candles.
    - If none of these candles break the new high, mark the unbroken high as C (Ceiling). Refer to Image 14.32 for clarification.
 
-![](./images/image-7.jpg)
+![](images/image-7.jpg)
 
 **Image 14.32: Formation of Ceiling.**
 
@@ -729,7 +729,7 @@ Steps to Define a Darvas Box and Trading the Breakouts
 2. Once candle C is identified, look for the lowest price (low of a candle) that remains unbroken for the next three sessions.
 3. If the low holds, mark it as F (Floor). Refer to Image 14.33 for details.
 
-![darvas](./images/Image-14_33-Formation-of-Floor.jpg)
+![darvas](images/Image-14_33-Formation-of-Floor.jpg)
 
 **Image 14.33: Formation of Floor.**
 
@@ -739,17 +739,17 @@ Steps to Define a Darvas Box and Trading the Breakouts
 2. A breakout occurs if the price closes above C. This is considered a buy signal.
 3. Place a stop-loss below F. Refer to Image 14.34 for an example.
 
-![](./images/image-8.jpg)
+![](images/image-8.jpg)
 
 **Image 14.34: Ceiling Breakout.**
 
-![darvas](./images/Image-14_35-Darvas-Box-Breakout-and-Stop-loss.jpg)
+![darvas](images/Image-14_35-Darvas-Box-Breakout-and-Stop-loss.jpg)
 
 **Image 14.35: Darvas Box Breakout and Stop-loss.**
 
 Darvas believed in pyramiding, which means adding more to your position after each breakout. After the price breaks out of the box and moves higher, if it forms another box, move the stop-loss to the Floor of the new box. Keep trailing the stop-loss to each new Floor as long as the price keeps moving higher. Exit the trade if the price falls below the Floor of the most recent box. See Image 14.36.
 
-![](./images/image-6.jpg)
+![](images/image-6.jpg)
 
 **Image 14.36: Darvas Box Breakout and Pyramiding.**
 
@@ -761,7 +761,7 @@ That said, the method is flexible and can be applied to weekly or any other time
 
 The stop-loss would be far from the entry point if the distance between the Ceiling (C) and the Floor (F) is large.
 
-![darvas](./images/Image-14_37-Darvas-Box-height-and-width.jpg)
+![darvas](images/Image-14_37-Darvas-Box-height-and-width.jpg)
 
 **Image 14.37: Darvas Box height and width.**
 
@@ -773,11 +773,11 @@ He relied on strict stop-loss orders to minimise losses if the stock moved again
 
 See image 14.38.
 
-![](./images/Image-14_38-Siemens-daily-candlestick-chart-showing-Darvas-box-breakout.jpg)**Image 14.38: Siemens daily candlestick chart showing Darvas box breakout.**
+![](images/Image-14_38-Siemens-daily-candlestick-chart-showing-Darvas-box-breakout.jpg)**Image 14.38: Siemens daily candlestick chart showing Darvas box breakout.**
 
 In Image 14.38 featured above, the price broke above the 252-day high, leading to the Darvas Box breakout pattern. Notice how the Ceiling (C) and Floor (F) of the box are established.
 
-![](./images/Image-14_39-PRAJIND-daily-candlestick-chart-showing-Darvas-box-breakout.jpg)**Image 14.39: PRAJIND daily candlestick chart showing Darvas box breakout.**
+![](images/Image-14_39-PRAJIND-daily-candlestick-chart-showing-Darvas-box-breakout.jpg)**Image 14.39: PRAJIND daily candlestick chart showing Darvas box breakout.**
 
 In Image 14.39, observe the continuation of Darvas Boxes and breakouts as the stock continues to make new 252-day highs.
 
@@ -837,7 +837,7 @@ The Darvas Box Method is ideal for trading strong momentum stocks. While the met
 
 The heart of Darvas’ system is the MCF pattern—see Image 14.40.
 
-![](./images/Image-14_40-MCF-Pattern.jpg)**Image 14.40: MCF Pattern**
+![](images/Image-14_40-MCF-Pattern.jpg)**Image 14.40: MCF Pattern**
 
 **Momentum à Consolidation or Correction à Follow-through Breakout**
 
@@ -869,7 +869,7 @@ Stocks trading within a 20% retracement from their 52-week high are considered m
 
 See Image 14.41.
 
-![](./images/Image-14_41-TVSMOTOR-Daily-Candlestick-chart-showing-20-day-breakout.jpg)**Image 14.41: TVSMOTOR Daily Candlestick chart showing 20-day breakout as a continuation pattern.**
+![](images/Image-14_41-TVSMOTOR-Daily-Candlestick-chart-showing-20-day-breakout.jpg)**Image 14.41: TVSMOTOR Daily Candlestick chart showing 20-day breakout as a continuation pattern.**
 
 The chart in Image 14.41 illustrates the use of a 20-day breakout as a continuation pattern after the stock has crossed a significant high. The other rules in the momentum trading plan will help filter stocks with strong momentum, making the 20-day continuation breakout a seamless fit within the overall strategy framework.
 
@@ -879,7 +879,7 @@ A 20-day breakout is identified using the upper band of the 20-day Donchian chan
 
 Momentum indicators can also be added to this strategy template to enhance its effectiveness. Refer to Image 14.42.
 
-![](./images/Image-14_42-TVSMOTOR-Daily-Candlestick-chart-with-20-day-Donchian-channel.jpg)**Image 14.42: TVSMOTOR Daily Candlestick chart with 20-day Donchian channel, 20-EMA and 14-period ADX.**
+![](images/Image-14_42-TVSMOTOR-Daily-Candlestick-chart-with-20-day-Donchian-channel.jpg)**Image 14.42: TVSMOTOR Daily Candlestick chart with 20-day Donchian channel, 20-EMA and 14-period ADX.**
 
 In Image 14.42, the price reaches a new 252-day high at point A, signalling momentum. At point B, the rising upper band of the Donchian channel indicates a new 20-day high. The price is above the 20-EMA, the ADX is above 25, and the DMI+ is greater than DMI-, forming a bullish DMI setup, which creates a bullish trade opportunity. **Price fell below 20-EMA at point C.**
 
@@ -889,7 +889,7 @@ This chart demonstrates how momentum indicators and follow-through breakouts can
 
 In addition to the Donchian channel, the volatility channel indicator can also be used to identify breakouts. Refer to Image 14.43.
 
-![](./images/Image-14_43-TVSMOTOR-Daily-Candlestick-chart-with-20-day-upper-Bollinger-Band.jpg)**Image 14.43: TVSMOTOR Daily Candlestick chart with 20-day upper Bollinger Band, 20-EMA and 14-ADX.**
+![](images/Image-14_43-TVSMOTOR-Daily-Candlestick-chart-with-20-day-upper-Bollinger-Band.jpg)**Image 14.43: TVSMOTOR Daily Candlestick chart with 20-day upper Bollinger Band, 20-EMA and 14-ADX.**
 
 In Image 14.43, only the upper Bollinger Band is displayed because the focus is on bullish momentum trading strategies. The middle band represents the 20-period moving average, and the chart also includes the 20-EMA and ADX indicator.
 
@@ -969,7 +969,7 @@ You can also adopt a weekly review process instead of monitoring daily, dependin
 
 These components are easy to integrate into a Momentum Trading Strategy on Definedge platforms, allowing you to build a system tailored to your goals.
 
-![](./images/Image-14_44-Definedge-RZone-Momentum-Trading-Strategy-Scanner.jpg)
+![](images/Image-14_44-Definedge-RZone-Momentum-Trading-Strategy-Scanner.jpg)
 
 **Image 14.44: Definedge RZone Momentum Trading Strategy Scanner.**
 
@@ -983,7 +983,7 @@ This momentum trading engine was built by studying popular trading methods and s
 
 While you can always analyse charts to make entry and exit decisions, my focus has been on achieving objectivity. Rather than emphasising chart analysis, this chapter centres on creating structured and systematic trading strategies. The next chapter introduces my favourite and time-tested momentum strategies.
 
-![](./images/image-24.png)
+![](images/image-24.png)
 
 Me: So, that means we should trade the MCF pattern using our preferred tools and indicators, right?
 
@@ -1015,13 +1015,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_o2ibnc.jpg)
+![Meenalochani .](images/img_o2ibnc.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -1063,7 +1063,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

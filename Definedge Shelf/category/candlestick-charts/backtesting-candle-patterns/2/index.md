@@ -40,7 +40,7 @@ I backtested the patterns on the Nifty daily candlestick chart to analyse the pe
 
 by **PRASHANT SHAH** \-
 
-In order to gain an understanding of the performance of candlestick patterns on stocks and Nifty, performance data of patterns was discussed. It is true that some patterns have a better performance ratio, but they are not very common. Some of them are very rare. There are some patterns that have a higher expectancy but ... [Read more](../../../../candlestick-charts/top-patterns/%20%22Top%20Bullish%20&%20Bearish%20Patterns%22.md)
+In order to gain an understanding of the performance of candlestick patterns on stocks and Nifty, performance data of patterns was discussed. It is true that some patterns have a better performance ratio, but they are not very common. Some of them are very rare. There are some patterns that have a higher expectancy but ... [Read more](../../../../candlestick-charts/top-patterns/%20%22Top%20Bullish%20%26%20Bearish%20Patterns%22.md)
 
 [Facebook](../../../../index.md) [LinkedIn](../../../../index.md) [WhatsApp](../../../../index.md) [Twitter](../../../../index.md)
 
@@ -66,7 +66,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

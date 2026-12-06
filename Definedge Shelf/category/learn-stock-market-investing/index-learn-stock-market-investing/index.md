@@ -2,7 +2,7 @@
 
 [Back to Home](../../../index.md)
 
-![](./images/Learm-srock-market-investing.png)
+![](images/Learm-srock-market-investing.png)
 
 - Categories :    (6)
 - Language :    English
@@ -86,7 +86,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

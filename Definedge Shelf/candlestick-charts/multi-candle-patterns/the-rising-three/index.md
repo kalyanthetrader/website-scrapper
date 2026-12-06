@@ -29,35 +29,35 @@ The Rising Three is a multi-candle strong bullish continuation pattern.
 
 Imagine a strong bullish candle that appears in the uptrend.
 
-![](./images/image-133.png)
+![](images/image-133.png)
 
 The body of the next candle remains within the range of the previous bullish candle. Body of the second candle remains between the high and low price of previous candle. It indicates the possibility of the price consolidation trend. The color of second candle is not very important.
 
-![](./images/image-134.png)
+![](images/image-134.png)
 
 There is another candle having body within the range of the first bullish candlestick pattern. Body of both candles within the range of the first bullish candles indicates that consolidation in the uptrend has begun. Some bulls might start worrying and exiting the long positions.
 
-![](./images/image-135.png)
+![](images/image-135.png)
 
 Next candle turns out to be strong bullish candlestick pattern that triggers the bullish continuation consolidation breakout pattern. It opens above the closing price of previous session and closes above the closing price of first bullish candle stick pattern. It tells us that the bulls are back in action. This formation is known as a The Rising Three pattern.
 
-![](./images/image-136.png)
+![](images/image-136.png)
 
 The Rising three pattern is a small consolidation breakout pattern that offers a very affordable risk-reward bullish trade opportunity. It shows that the consolidation is over and there is a more fuel added for the bulls to continue to take price up.
 
-![](./images/image-137.png)![](./images/image-138.png)
+![](images/image-137.png)![](images/image-138.png)
 
 The candles of consolidation can be 2, 3 or even multiple candles but remember, they must be withing the range of the first bullish candlestick pattern to qualify for the Rising three formation. Hence, it can be a four or five candle pattern.
 
-![](./images/image-139.png)
+![](images/image-139.png)
 
 The lowest price of the Rising three pattern can be treated as a stop-loss for the bullish continuation pattern trades.
 
-![](./images/image-140.png)
+![](images/image-140.png)
 
 Below is an example of the Rising three pattern.
 
-![](./images/Rising-three-1024x476.png)![](./images/image-157.png)![](./images/image-158.png)
+![](images/Rising-three-1024x476.png)![](images/image-157.png)![](images/image-158.png)
 
 [Previous](../upside-gap-two-crows/index.md)
 
@@ -69,13 +69,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_1t3so1.jpg)
+![Meenalochani .](images/img_1t3so1.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -91,7 +91,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Top Bullish & Bearish Patterns - Definedge Shelf
 
@@ -129,7 +129,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

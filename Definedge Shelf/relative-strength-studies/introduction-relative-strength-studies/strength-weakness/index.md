@@ -35,13 +35,13 @@ Take a look at the picture below. It represents a physically strong man.
 
 Person A
 
-![](./images/image-560.png)
+![](images/image-560.png)
 
 Now, take a look at the man below. He seems weak.
 
 Person B
 
-![](./images/image-561.png)
+![](images/image-561.png)
 
 We can simply state that these men are strong and weak without comparing them with anyone else.
 
@@ -51,7 +51,7 @@ Take a look at the picture below. The man in Picture A is part of the group.
 
 Group of strong men
 
-![](./images/image-562.png)
+![](images/image-562.png)
 
 Person C in the above picture is the strongest. A is also strong, but C is relatively stronger.
 
@@ -59,7 +59,7 @@ Take a look at the picture given below.
 
 Group of weak men
 
-![](./images/image-563.png)
+![](images/image-563.png)
 
 Person D is weaker than the others in the group including Mr B. He is relatively weak.
 
@@ -85,7 +85,7 @@ The goal of every investor would be to invest in stocks that can outperform the 
 
 Take a look at the historical price chart of the Nifty Index from 2003 to 2020.
 
-![](./images/image-564.png)
+![](images/image-564.png)
 
 The Nifty appreciated 6x between April 2003 to January 2008. Subsequently, there was a strong correction of about 65% in the Nifty 50 index during the 2008 global subprime correction. After forming a low in October 2008, the Nifty 50 index appreciated by about 181% by November 2010.
 
@@ -101,7 +101,7 @@ Take a look at the table given below.
 
 Nifty Trend and Leaders
 
-![](./images/image-565.png)
+![](images/image-565.png)
 
 Above Table shows the leaders of each leg. Mid-cap, small-cap, Reliance group stocks, Banks and IT index did well during the 2003–2008 rally. Banks and IT fared relatively better in the fall of 2008. Banks, IT and mid-caps were the top performers during the bounce from 2008 lows to 2010 high. It was the turn of FMCG, Pharma, Auto and IT sectors to do well in the fall and consolidation between 2010–2011. Pharma, Auto, Bank, IT, FMCG and Media stocks lead the bull market that lasted between 2011 to 2015.
 
@@ -197,7 +197,7 @@ Featured below is a table capturing year-wise data from 2005 to 2020 of NSE stoc
 
 NSE equity segment year-wise data showing the percentage of outperforming stocks.
 
-![](./images/image-566.png)
+![](images/image-566.png)
 
 The above table captures the total number of stocks that outperformed the benchmark index. It also captures the number and percentage of current year outperforming stocks that outperformed in the previous year and the next year as well.
 
@@ -211,7 +211,7 @@ Let us check the data if we consider the top 100 stocks that outperformed the Ni
 
 NSE equity segment year-wise data showing the percentage of outperformers from top 100 stocks.
 
-![](./images/image-567.png)
+![](images/image-567.png)
 
 On an average about 32% of stocks of current year outperformers were previous year outperformers and outperformed in the subsequent year as well.
 
@@ -219,7 +219,7 @@ Before we take this discussion forward, let us consider other data points too. L
 
 NSE equity segment year-wise data showing the percentage of outperformers from the bottom 100 underperforming stocks.
 
-![](./images/image-568.png)
+![](images/image-568.png)
 
 On an average, about 23% of underperforming stocks were outperformers the previous year and outperformed in the next year too. 63% of stocks that were in the bottom 100 in 2008 outperformed next year.
 
@@ -271,13 +271,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_oiuk04.jpg)
+![Meenalochani .](images/img_oiuk04.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -293,7 +293,7 @@ Inline Feedbacks
 
 View all comments
 
-![PRANABH PRAVIN SAWANT](./images/img_jrvts2.jpg)
+![PRANABH PRAVIN SAWANT](images/img_jrvts2.jpg)
 
 Member
 
@@ -309,7 +309,7 @@ In case of AAVAS Financiers the stock appreciated by 131% in 2020 but was down 1
 
 Reply
 
-![PRASHANT SHAH](./images/img_uob2e3.jpg)
+![PRASHANT SHAH](images/img_uob2e3.jpg)
 
 Author
 
@@ -356,7 +356,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

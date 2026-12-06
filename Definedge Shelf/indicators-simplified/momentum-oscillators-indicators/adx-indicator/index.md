@@ -18,17 +18,17 @@ by **PRASHANT SHAH** -
 
 You will see three lines, that forms part of the ADX indicator, appearing in the lower pane in the chart below. Let us understand them.
 
-![ADX](./images/0_ADX.png)
+![ADX](images/0_ADX.png)
 
 Before we understand the ADX & its components, it is important to sort out a few concepts.
 
 Let us start with the Range. Range of any candle is a difference between the High and Low price.
 
-![ADX](./images/1_ADX.png)
+![ADX](images/1_ADX.png)
 
 J. Welles Wilder introduced a concept called True Range. Formula of True Range: Maximum of (Current High – Current Low, Current Low – Prev Close, Current High – Prev Close)
 
-![ADX](./images/2_ADX.png)
+![ADX](images/2_ADX.png)
 
 The average price of true range over last several candles is known as Average True Range. 14-day period suggested by Wilder is popular and widely used parameter for ATR. J. Welles Wilder has also developed popular indicators such as RSI and ADX.
 
@@ -46,11 +46,11 @@ Difference between low of current candle with previous candle is B.
 
 If there is a new high in current candle it is bullish, if there is a new low, it is bearish.
 
-![ADX](./images/3_ADX.png)
+![ADX](images/3_ADX.png)
 
 So, there are four possibilities for defining direction in every candle. See the image.
 
-![](./images/image-74-1024x300.png)
+![](images/image-74-1024x300.png)
 
 This way, we can define Direction on every bar. We will only take bullish and bearish direction bars into account.
 
@@ -60,11 +60,11 @@ If we divide Bullish direction by ATR (Volatility) we get Bullish Directional Mo
 
 Directional movement indicator = Direction / Volatility.
 
-![](./images/image-75-1024x475.png)
+![](images/image-75-1024x475.png)
 
 Green line in below chart is Bullish DMI+ line and Red line is DMI- line as explained above.
 
-![ADX](./images/4B_ADX.png)
+![ADX](images/4B_ADX.png)
 
 When bullish is above bearish, more bars are in a positive direction hence trend is bullish. When bearish line is above bullish line the trend is bearish.
 
@@ -74,7 +74,7 @@ If I have 5 green balls and 10 red balls in a basket.
 
 Who has majority? Red balls? What’s their strength?
 
-![ADX](./images/5_ADX.png)
+![ADX](images/5_ADX.png)
 
 They have 5 balls more than green. Total balls in the basket are 15. So, their strength is 33%.
 
@@ -88,7 +88,7 @@ If the DMI+ > DMI- line and ADX is rising = Trend is bullish and strong
 
 If the DMI+ < DMI- line and ADX is rising = Trend is bearish and strong
 
-![ADX](./images/6_ADX.png)
+![ADX](images/6_ADX.png)
 
 What is the best strategy using ADX? You will find thousands of blogs, videos etc on this. But you will never be able to implement that unless time is spent in understanding the logic behind construction.
 
@@ -96,7 +96,7 @@ ADX above 25 shows strength of the trend. Next question should be how? If it mak
 
 Their interpretation on noiseless charts such as P&F, Renko & Line-break is even more interesting. I will write about that as well in a future thread.
 
-![ADX](./images/7_ADX.png)
+![ADX](images/7_ADX.png)
 
 [Previous](../decoding-2-period-rsi/index.md)
 
@@ -108,13 +108,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_aievpv.jpg)
+![Meenalochani .](images/img_aievpv.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -130,7 +130,7 @@ Inline Feedbacks
 
 View all comments
 
-![RAHULSINH GOVINDSINGH THAKORE](./images/img_zrlvz4.jpg)
+![RAHULSINH GOVINDSINGH THAKORE](images/img_zrlvz4.jpg)
 
 Member
 
@@ -196,7 +196,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

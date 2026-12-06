@@ -53,13 +53,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_n5gmw1.jpg)
+![Meenalochani .](images/img_n5gmw1.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -75,7 +75,7 @@ Inline Feedbacks
 
 View all comments
 
-![MAMTA DHEPTE](./images/img_2if4rs.jpg)
+![MAMTA DHEPTE](images/img_2if4rs.jpg)
 
 Member
 
@@ -89,7 +89,7 @@ Thanks For sharing Deep knowledge.
 
 Reply
 
-![PRASHANT SHAH](./images/img_i3kyh7.jpg)
+![PRASHANT SHAH](images/img_i3kyh7.jpg)
 
 Author
 
@@ -110,7 +110,7 @@ Prashant
 
 Reply
 
-![SATISH KUMAR](./images/img_mw7gyp.jpg)
+![SATISH KUMAR](images/img_mw7gyp.jpg)
 
 Member
 
@@ -150,7 +150,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

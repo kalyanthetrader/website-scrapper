@@ -90,7 +90,7 @@ Additionally, there are three types of options strategies: bullish, bearish, and
 
 There is either a defined risk or an undefined risk for each of these strategies.
 
-![](./images/image-160.png)
+![](images/image-160.png)
 
 **So, there are 6 types of strategies**
 
@@ -153,7 +153,7 @@ The good part is that you can scan for these strategies in Opstra.
 
 You will see the below page if you go to Options -> Options Algorithm in Opstra.
 
-![](./images/image-161.png)
+![](images/image-161.png)
 
 You can select bias and risk and scan for strategies. It will also sort the strategies based on a proprietary ranking system.
 
@@ -161,7 +161,7 @@ For example, if you are running it on Nifty. Identify your risk preference based
 
 It will check the payoff, margin requirement, maximum ROC and POP for different strategies and show you the most promising possibilities based on the ranking system.
 
-![](./images/image-162.png)
+![](images/image-162.png)
 
 **Notes:**
 
@@ -185,13 +185,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_82tywl.jpg)
+![Meenalochani .](images/img_82tywl.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -233,7 +233,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

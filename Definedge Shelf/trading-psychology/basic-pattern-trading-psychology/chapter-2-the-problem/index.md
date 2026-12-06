@@ -233,7 +233,7 @@ But what if I ask you to ignore those distractions and realise that your focus o
 
 **You:** By understanding that the biggest problem in making money is seeing a trade as a means to make money. The goal you are talking about here is monetary. You wish to achieve some target in terms of money. When you have that in mind, you often get distracted. Take a look at this.
 
-![](./images/image-57.png)
+![](images/image-57.png)
 
 **Me:** You are saying we shouldn’t have money in mind while trading. That is not easy.
 
@@ -405,13 +405,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_19dj2y.jpg)
+![Meenalochani .](images/img_19dj2y.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -427,7 +427,7 @@ Inline Feedbacks
 
 View all comments
 
-![KUMAR GAURAV GOEL](./images/img_hjv3xu.jpg)
+![KUMAR GAURAV GOEL](images/img_hjv3xu.jpg)
 
 Member
 
@@ -441,7 +441,7 @@ Good learning points for trading and real life as well..
 
 Reply
 
-![PRASHANT SHAH](./images/img_5vpgxk.jpg)
+![PRASHANT SHAH](images/img_5vpgxk.jpg)
 
 Author
 
@@ -462,7 +462,7 @@ Prashant
 
 Reply
 
-![TARUN BHARDWAJ](./images/img_co7qh2.jpg)
+![TARUN BHARDWAJ](images/img_co7qh2.jpg)
 
 Member
 
@@ -478,7 +478,7 @@ Remind me of this:
 
 Reply
 
-![SANAKA BRAHMAM](./images/img_qzjbok.jpg)
+![SANAKA BRAHMAM](images/img_qzjbok.jpg)
 
 Member
 
@@ -492,7 +492,7 @@ useful information. Nicely presented.
 
 Reply
 
-![Nileshkumar MoreshwarPawar](./images/img_s35kgk.jpg)
+![Nileshkumar MoreshwarPawar](images/img_s35kgk.jpg)
 
 Member
 
@@ -532,7 +532,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -22,11 +22,11 @@ Before we discuss the indicator, let us understand an important concept.
 
 Below is a chart showing 10 day moving average at bar A.  Price of the stock is 100, Moving average price is 90.
 
-![](./images/AL_0.png)
+![](images/AL_0.png)
 
 What if we shift this moving average to 5 bars further? See the chart below.
 
-![01042021](./images/AL_1_png.jpg)
+![01042021](images/AL_1_png.jpg)
 
 Moving average at bar B is moving average price of bar A (5 candles behind). This is shifting of moving average price. What does it mean?
 
@@ -46,7 +46,7 @@ Next step is to shift all these moving averages to future bars.
 
 So, default parameters of Alligator indicator are 13,8,5 and 8,5,3.
 
-![01042021](./images/AL_2.png)
+![01042021](images/AL_2.png)
 
 Williams called it Alligator. He used the following terminology to describe these averages:
 
@@ -56,7 +56,7 @@ The 13-period MA to 8 (13,8) is called as Alligator’s Jaws.
 
 5-period MA to 3, the Lips
 
-![01042021](./images/AL_3.png)
+![01042021](images/AL_3.png)
 
 **Behaviour of the indicator:**
 
@@ -64,7 +64,7 @@ The 13-period MA to 8 (13,8) is called as Alligator’s Jaws.
 - If the Lips crosses the Teeth and Jaws upward or downward, the Alligator is waking up.
 - If Price crosses above or below the three lines, the Alligator is eating.
 
-![01042021](./images/AL_4.png)
+![01042021](images/AL_4.png)
 
 Basically, it means:
 
@@ -91,13 +91,13 @@ There are two important observations on this indicator which I found useful:
 
 These readings are also possible using other indicators. Idea was to talk about the concept.
 
-![01042021](./images/AL_5.png)
+![01042021](images/AL_5.png)
 
 It can be compared with triple moving average, Alligator shifts the moving averages. My best take from the indicator is concept of shifting the moving average, and that we can divide price in to bullish, bearish, and neutral phase using averages.
 
-![](./images/AL_6.png)
+![](images/AL_6.png)
 
-![](./images/AL_7.png)
+![](images/AL_7.png)
 
 Understanding of the concept and principles behind the techniques helps a lot in the long run. We cannot use all the indicators, but we can learn the logic behind those methods that can give us more ideas or improving on what we are doing currently.
 
@@ -111,13 +111,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_amxz84.jpg)
+![Meenalochani .](images/img_amxz84.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -159,7 +159,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -24,7 +24,7 @@ We discussed that the initial investment is less when we buy option contract. We
 
 Check the below image of Nifty Option price.
 
-![Nifty Option Price Image](./images/image-284.png)
+![Nifty Option Price Image](images/image-284.png)
 
 A = Spot price of Nifty (cash segment).
 
@@ -74,7 +74,7 @@ We can plot payoff graph of this trade that will show us maximum risk and how we
 
 See the below payoff graph of the above position.
 
-![Break Even Image](./images/image-285.png)
+![Break Even Image](images/image-285.png)
 
 Investment in this trade is Rs.10,565.
 
@@ -96,15 +96,15 @@ This graph is an easy visual presentation that shows us that how much will be ou
 
 See below table that shows numbers for easy reference:
 
-![Strategy Position Image](./images/image-286.png)
+![Strategy Position Image](images/image-286.png)
 
 In the Opstra platform, you can see the table and pay-off-graph together.
 
-![Payoff Chart Image](./images/image-287.png)
+![Payoff Chart Image](images/image-287.png)
 
 So, the pay-off-graph for buying the call-option will always be like the image shown below.
 
-![Call Buy Payoff Image](./images/image-288.png)
+![Call Buy Payoff Image](images/image-288.png)
 
 Since the maximum risk is limited (up to the amount invested) and maximum profit is unlimited, the pay-off-graph of buying the call option looks like shown in above image.
 
@@ -112,13 +112,13 @@ Can you imagine, how will Put buy payoff chart look like?
 
 See, below image.
 
-![Put Buy Payoff Image](./images/image-289.png)
+![Put Buy Payoff Image](images/image-289.png)
 
 If price starts falling, the profit for buying the put option starts increasing.
 
 See below example
 
-![OTM Position Image](./images/image-290.png)
+![OTM Position Image](images/image-290.png)
 
 It is a Put option of 16000 strike price that is traded at 132. Nifty price is higher than that hence it is an OTM option.
 
@@ -136,7 +136,7 @@ We will make money if price falls below the break-even price of 15868.
 
 Below is a payoff graph of above position.
 
-![Strike Price Image](./images/image-291.png)
+![Strike Price Image](images/image-291.png)
 
 So far, we have discussed buying Calls and Puts and their payoff graphs.
 
@@ -176,7 +176,7 @@ But you must understand another key aspect here.
 
 Any premium that we pay for strike price above 100 is purely a time element, isn’t it? Have a look at the table below.
 
-![](./images/call-put.png)
+![](images/call-put.png)
 
 The extrinsic value is more of an expectation. It could be based on some expected news or analysis or simply a guess work. But the premium-value that ATM and OTM options get is based on the possibility of them expiring as ITM. This is known as the extrinsic value of the option premium.
 
@@ -186,7 +186,7 @@ While dealing with options, avoid buying deep OTM options. Look for ITM, ATM or 
 
 You must have understood by now that Option premium reduces as we are approaching expiry. That means every passing day or minute is impacting the Option premium.
 
-![Option Premium Image](./images/image-293.png)
+![Option Premium Image](images/image-293.png)
 
 In other words, the extrinsic value is constantly reducing. The premium can increase only because of the price moving in underlying.
 
@@ -208,7 +208,7 @@ When you buy Option, your investment and the risk is the premium you paid. When 
 
 Let’s assume we are selling 16800 Call Option of Nifty when it is trading at 16368.20.
 
-![Nifty Call Option Image](./images/image-294.png)
+![Nifty Call Option Image](images/image-294.png)
 
 The premium we received is 144.75. The lot size is 50.
 
@@ -216,7 +216,7 @@ Therefore, the total premium received is 7237.50/- , or roughly 7238/-.
 
 The payoff graph looks like below.
 
-![Payoff Graph Profit](./images/image-295.png)
+![Payoff Graph Profit](images/image-295.png)
 
 Maximum profit you make in this position is capped at the premium received. In the above example, the premium received is 7238. The total investment for writing this Option is 91819/-. It is the margin applicable to trade Nifty futures. Hence the max profit potential is 7.88%.
 
@@ -234,7 +234,7 @@ If the price closes at 16900 on expiry day, the premium price of the call Option
 
 Have a look at the below table.
 
-![Call Premium at Expiry](./images/image-24.png)
+![Call Premium at Expiry](images/image-24.png)
 
 The position would make profit if price expired at or below the strike price. In other words, the options writing position would be profitable if the strike price at expiry end up as an OTM strike.
 
@@ -264,7 +264,7 @@ Let’s say we write Put Option of 16000 strike price trading at ₹180.25 premi
 
 It is an OTM strike price Put.
 
-![Put Option Image](./images/image-297.png)
+![Put Option Image](images/image-297.png)
 
 Total premium received is 9012.50 (180.25 x 50). It is a maximum profit that we can earn in this position. Margin to be paid is 75,625 hence the return potential is 11.92% (9012.50 / 75625 x 100).
 
@@ -276,7 +276,7 @@ Therefore, it is 15820 (16000 – 180) will be the breakeven value in this case.
 
 This is how the payoff graph will look like.
 
-![Writing Put Option Graph](./images/image-298.png)
+![Writing Put Option Graph](images/image-298.png)
 
 The payoff graph of writing Put option will be the exact opposite of buying a Put Option. The max profit is 9012 and the maximum loss is unlimited. The position will start losing if the price falls below the breakeven level of 15820.
 
@@ -308,7 +308,7 @@ You have two options when your market view is bearish:
 
 Try to internalise the payoff graphs of buying and writing Call and Put Options before proceeding further.
 
-![Buying & writing call & put option](./images/image-299.png)
+![Buying & writing call & put option](images/image-299.png)
 
 The Payoff graphs is a visual representation of the investment and reward in the Options positions.
 
@@ -329,7 +329,7 @@ Imagine a few examples and practice each of the above statement. Understanding t
 
 [Previous](../../oi-pcr/option-chain-analysis/index.md)
 
-[Next](../../option-greeks/delta-%e2%88%86/index.md)
+[Next](../../option-greeks/delta-%E2%88%86/index.md)
 
 Subscribe
 
@@ -337,13 +337,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ad60jv.jpg)
+![Meenalochani .](images/img_ad60jv.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -359,7 +359,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Butterfly Options Strategy \| Definedge Securities Shelf
 
@@ -371,7 +371,7 @@ Butterfly Options Strategy \| Definedge Securities Shelf
 
 Reply
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Options Payoff Analysis \| Definedge Securities Shelf
 
@@ -383,7 +383,7 @@ Options Payoff Analysis \| Definedge Securities Shelf
 
 Reply
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Straddle & Strangle Options Strategies \| Definedge Securities
 
@@ -395,7 +395,7 @@ Straddle & Strangle Options Strategies \| Definedge Securities
 
 Reply
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Vertical Spreads - Debit \| Options Strategy \| Definedge Securities Shelf
 
@@ -407,7 +407,7 @@ Vertical Spreads - Debit \| Options Strategy \| Definedge Securities Shelf
 
 Reply
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Synthetic Options Strategy \| Definedge Securities Shelf
 
@@ -445,7 +445,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

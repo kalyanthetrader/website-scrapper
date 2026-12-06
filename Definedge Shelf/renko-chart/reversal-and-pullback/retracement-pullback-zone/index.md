@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Retracement Pullback Zone
@@ -24,7 +24,7 @@ by **PRASHANT SHAH** -
 
 Fibonacci is a popular theory for retracements. We discussed Fibonacci ratios in Chapter 1. There are multiple theories to calculate retracement. Retracement ratio varies from 25% to 66%. We can refer to retracements between 25% and 66% as a retracement zone. It’s important to remember that there has to be a significant trend to start with, in order to infer retracement. A strong trend is defined as anchor bricks; recall that a series of bullish or bearish bricks are known as anchor bricks. Hence, after  an anchor brick move which indicates the presence of a strong trend, if the corrective bricks enter the retracement zone, we can then trade that retracement when a brick reverses from that zone.
 
-![](./images/image-428.png)
+![](images/image-428.png)
 
 Bullish retracement pattern (left) and bearish retracement pattern (right).
 
@@ -32,7 +32,7 @@ Bullish retracement pattern (left) and bearish retracement pattern (right).
 
 A word of caution here: never initiate a trade unless there is a brick reversal pattern after a retracement. This is an important ingredient of the pattern, and one which indicates the completion of the retracement and gives an opportunity to find affordable trades.
 
-![](./images/image-429.png)
+![](images/image-429.png)
 
 I am keeping it very simple here. Once we identify a brick reversal in a retracement zone, we can expect the price to move back to the previous high or low.
 
@@ -42,11 +42,11 @@ Retracement zone reversals in the same direction as trends in the higher brick v
 
 Below is a chart of Grasim showing bullish retracements. Bullish retracement pattern and extension in a 1% brick value daily Renko chart of Grasim
 
-![](./images/image-430.png)
+![](images/image-430.png)
 
 Bearish retracement pattern and extension in a 1% brick value daily Renko chart of Hindalco
 
-![](./images/image-431.png)
+![](images/image-431.png)
 
 [Previous](../principle-of-polarity/index.md)
 
@@ -58,13 +58,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_j6x7rd.jpg)
+![Meenalochani .](images/img_j6x7rd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -80,7 +80,7 @@ Inline Feedbacks
 
 View all comments
 
-![PADMANABAN MURALI](./images/img_2ktwxv.jpg)
+![PADMANABAN MURALI](images/img_2ktwxv.jpg)
 
 Member
 
@@ -96,7 +96,7 @@ THANKS TO PRASHANT SIR.
 
 Reply
 
-![PRASHANT SHAH](./images/img_f4l6mn.jpg)
+![PRASHANT SHAH](images/img_f4l6mn.jpg)
 
 Author
 
@@ -143,7 +143,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

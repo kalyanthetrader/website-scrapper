@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Extensions to Renko patterns
@@ -52,7 +52,7 @@ Let us have a look at some charts with different extensions.
 
 Renko price pattern extensions in a 1% brick value daily Renko chart of Jain Irrigation.
 
-![](./images/image-455.png)
+![](images/image-455.png)
 
 Points A, B and C are bearish continuation patterns that opened up lower extensions. The price the formed a higher bottom, and a W formation, at Point D, followed by a bullish continuation pattern at Point E. Note that extensions plotted from Points A, B and D are achieved extensions. The extension plotted from Point C got negated, white the extension from Point E is still open.
 
@@ -62,7 +62,7 @@ Below is a chart of Larsen and Toubro showing a swing breakout, and one-back and
 
 Renko price pattern extensions in a 1% brick value daily Renko chart of L&T.
 
-![](./images/image-1166.png)
+![](images/image-1166.png)
 
 The bearish extensions of Rs. 801.61 was negated at Point A, where a bullish one-back pattern also got formed.
 
@@ -76,7 +76,7 @@ Non-achievement and negation of extensions are equally important events for iden
 
 Renko price pattern extensions in a 0.50% brick value daily Renko chart of McDowell-N.
 
-![](./images/image-456.png)
+![](images/image-456.png)
 
 Swing breakouts have been plotted from one-backs and two-backs. The invalidation of the one-back pattern and extension at Point A indicated important reversal. The same swing eventually resulted in an invalidation of another bullish extension and pattern at Point B. This series of bearish bricks or anchor bricks sets the bearish tone. The price witnesses some pullback; the invalidation at Point C of a bullish one-back and extension indicates the strong reversal that was followed by bearish continuation patterns.
 
@@ -84,7 +84,7 @@ Below is a one year chart of Bharat Finance showing extensions from different pa
 
 Renko price pattern extensions in a 1% daily brick value Renko chart of Bharat Finance.
 
-![](./images/image-457.png)
+![](images/image-457.png)
 
 Swing breakout retracement extensions are not plotted on this chart. You can observe the one-back, two-back and multi-swing extensions which are plotted. You would notice that bullish extensions got activated at points B and C. The extension plotted from Point C is valid so long as the low at Point A is maintained. Price corrected during the February-May 2017 period and tested the bottom of Brick A at Point E. There was a bearish extension that was open at Rs. 656.96 but which was achieved and instead the price formed a higher bottom at Point F. The price did not produce any bearish swing breakout post that, and the horizontal formation at Point G indicated that the price retracement till the earlier uptrend was over and that the price had created the base for a further up move.
 
@@ -96,7 +96,7 @@ Price reversal setups post non-achievement, or along with negation of count, is 
 
 Renko price pattern extensions in a 1% brick value daily Renko chart of Ceat Ltd. All extensions are fairly self explanatory.
 
-![](./images/image-458.png)
+![](images/image-458.png)
 
 Point A is a bottom of the swing breakout triggered at Point B. Point C is a W pattern which ended up being a bearish ABCD and a bearish weak breakout pattern. This was followed by an M formation and a bearish swing engulfing. Price took support at the bottom of brick A, i.e. at Point D. This became the bottom of a bullish swing engulfing pattern, which got broken at Point E; a major negative event. The price again tested that level at Point F and Point G (polarity principle) but was unable to breach it.
 
@@ -112,13 +112,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_li32bf.jpg)
+![Meenalochani .](images/img_li32bf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -160,7 +160,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

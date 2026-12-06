@@ -32,19 +32,19 @@ Price retesting of previous pivotal levels are traditionally considered as impor
 
 Double Bottom and Double Top patterns I am referring to here are the traditional formations that are popular reversal patterns. Double Bottom formation is a bullish pattern that forms when price takes support at previous trough and bounces back to breach the neckline of the pattern. Similarly, Double Top is a bearish pattern that is formed when two peaks occur at the same level and price falls below neckline of the pattern. The height of the pattern is extended from neckline to derive the target that price can travel.
 
-![](./images/image-159.png)
+![](images/image-159.png)
 
 ###### **2)  Rising Bottom and Falling Top**
 
 Another bullish pattern is Rising Bottom, which is formed when price marks a bottom higher than the previous bottom. It indicates the rising demand; hence, it is a bullish pattern that marks higher low. If price falls short of previous top, it is called Falling Top formation, which forms lower high and indicates falling demand and hence is a bearish formation.
 
-![](./images/image-160.png)
+![](images/image-160.png)
 
 ###### **3)  Swing Failure**
 
 Swing failure is one of my favorite patterns and it is a very significant one too. It is a bullish swing failure pattern when previous bottom is broken but price quickly recovers from the lower levels and moves above the broken bottom. Hence, it is a kind of a trap formation also known as false breakout or spring bottom. Bearish swing failure is formed when price breaches the previous peak but is unable to sustain and falls back below the top. It is also known as up-thrust formation that traps traders who bought on the breakout above the swing high.
 
-![](./images/image-161.png)
+![](images/image-161.png)
 
 ###### It's about Pattern Retest
 
@@ -52,15 +52,15 @@ Patterns discussed above are formed when price retests the previous swing high o
 
 With P&F, we trade patterns. When I analyse all the above scenarios on different charts, I can simply call them a ‘pattern testing a previous pattern’. See below Image.
 
-![](./images/image-162.png)
+![](images/image-162.png)
 
 If there is a bullish P&F pattern at point 1 and price comes to retest the same price zone and forms another bullish pattern at point 2, it is a bullish pattern retest setup. Point 2 can be at same level or little higher or little lower than the previous bottom but it should be near point 1 pattern area. This way, it considers all the scenarios discussed above and confirms the trading opportunity upon occurrence of bullish P&F pattern at point 2. It is not necessary that both patterns are the same; they could be different in nature. While trying to find bottom is like catching the falling knife, the odds are definitely better while using the pattern retest concept. Similarly, a bearish pattern being formed at previous bearish pattern area is bearish pattern retest. (See Image).
 
-![](./images/image-163.png)
+![](images/image-163.png)
 
 The major patterns that we have discussed are important reference point when revisited. Below is a 1% x 3 P&F chart of Tata Steel. There is a bullish 100% Pole pattern at point 1 and bullish 100% Pole pattern at point 2. The recurrence of bullish pattern at Point 2 confirms that buyers are still active and confirms the underlying bullishness.
 
-![](./images/image-164.png)
+![](images/image-164.png)
 
 It is about looking for a pattern in the same area of the previous pattern. It is only logical to expect buying interest to resurface at price levels where the buyers were active earlier. We look for another bullish pattern as a confirmatory tool to ensure that buyers are indeed present at the same price zone. Looking for a pattern at the prior demand or supply zone removes the element of subjectivity and guesswork that is normally is associated while trading at prior support or resistance zones. Patterns come with predefined entry and exit levels that are traded and not the assumptions. If we trade patterns, then we know when it will get negated. The entry may have some lag but will have better chances of success. Patience is required and one must wait for the pattern to be completed before taking trades.
 
@@ -68,7 +68,7 @@ There are two types of pattern retests: double pattern and triple pattern. When 
 
 Below a is 0.25% x 3 P&F chart of LT.
 
-![](./images/image-165.png)
+![](images/image-165.png)
 
 Both are instances if a bearish double pattern, wherein two bearish P&F patterns occurred at the same price zone, confirming the presence of sellers.
 
@@ -78,7 +78,7 @@ Remember, second pattern of double pattern formation should fall within the area
 
 Below is a 0.25% x 3 P&F chart of Maruti.
 
-![](./images/image-166.png)
+![](images/image-166.png)
 
 Pattern at point 1 is Triple Top Buy formation and that at point 2 is Double Top Buy formation. It is a swing failure formation where price edged below previous bottom and bounced back again to trap the bears.
 
@@ -88,7 +88,7 @@ There are chances of price retesting the same zone for a third time, which will 
 
 Below is 0.25% x 3 P&F chart of daily prices of Infy.
 
-![](./images/image-167.png)
+![](images/image-167.png)
 
 Three bullish formations occurred at same price zone, which makes it a bullish Triple pattern. Pattern 3 is a 100% Pole at the same zone where two bullish patterns occurred earlier, which shows the strength of demand at that price zone. Pattern retest, especially in large cap stocks, could prove to be very rewarding trade setups.
 
@@ -116,13 +116,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_cr7e89.jpg)
+![Meenalochani .](images/img_cr7e89.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -138,7 +138,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Swing Failure: BMR Setup \| Definedge Securities Shelf
 
@@ -176,7 +176,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

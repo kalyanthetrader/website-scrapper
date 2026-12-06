@@ -31,7 +31,7 @@ Below is Nifty Metal Index to Nifty 50 daily ratio chart plotted with a 200-day 
 
 Figure 11.16: Nifty Metal Index to Nifty 50 Daily Ratio chart plotted with 200-day moving average.
 
-![](./images/image-841.png)
+![](images/image-841.png)
 
 The metal index ratio chart crossed above its 200-day moving average at point A during November 2020. The ratio completed a breakout at B and retested the breakout level at C. The pattern and the indicator were bullish suggesting that the metal index is a strong outperformer against Nifty. There were continuation breakout patterns at D and E when the sector was in a strong outperforming zone.
 
@@ -39,7 +39,7 @@ Featured below is the Tata Steel to Nifty Metal index daily ratio chart plotted 
 
 Figure 11.17: Tata Steel to Nifty metal index daily ratio chart plotted with a 200-day moving average.
 
-![](./images/image-842.png)
+![](images/image-842.png)
 
 Tata Steel to Nifty metal index chart moved above the 200-day average line at A indicating that Tata Steel is outperforming the space in that leg. A bullish inverted head and shoulders pattern breakout was completed at B while the price was above the average line. There were continuation trend lines and pattern breakouts at points C and D while the price was holding above the average line.
 
@@ -59,13 +59,13 @@ With this approach, we have designed the top-down process to select the stocks.�
 
 Image 11.3: Top-down approach
 
-![](./images/image-843.png)
+![](images/image-843.png)
 
 Let us articulate the process in greater detail. Here is a flow chart of the process.
 
 Image 11.4: Top-down approach flow chart.
 
-![](./images/image-844.png)
+![](images/image-844.png)
 
 If the equity asset class is outperforming, then we need to identify if the large-cap, or mid-caps or small-caps are participating and outperforming. Within these categories, we should identify which sectors are leaders are more favoured. The price analysis of stocks in that sector would tell us how and when to trade those stocks. If Equity as an asset class is not performing, we need to trade price breakouts of the other outperforming assets. And the equity allocation must be reduced during such times. We have already seen examples of asset classes delivering better returns even during equity bear markets.
 
@@ -73,7 +73,7 @@ With this approach, the idea is to identify outperforming stock of the outperfor
 
 Image 11.5: Outperformer of outperformer.
 
-![](./images/image-845.png)
+![](images/image-845.png)
 
 Bullish patterns in the relative strength chart indicate outperformance while bearish patterns indicate underperformance. A top-down approach begins with the study of the relative strength chart of the sectors vis-à-vis the broader market index. The patterns on the sector ratio charts would provide information about the performance of the sector versus the benchmark. This helps you identify strong sectors.
 
@@ -108,7 +108,7 @@ Below is an example of swing breakout on the candlestick chart and how you can f
 
 Image 11.6: Swing breakout pattern and stop-loss at swing low.
 
-![](./images/image-846.png)
+![](images/image-846.png)
 
 You can calculate the distance between entry price and stop-loss and consider taking trades only if the risk is affordable. That way, you improve the risk-reward ratio of your overall trades.
 
@@ -118,13 +118,13 @@ Below is a P&F chart that can make this job easier.
 
 Image 11.7: Stop-loss calculation for double top buy pattern.
 
-![](./images/image-847.png)
+![](images/image-847.png)
 
 You know the price at which the double-bottom sell will be triggered. This sell trigger level would be the logical stop loss level. What is more interesting in the P&F chart is that you can calculate the number of boxes for stop-loss. For example, in the above case, the stop-loss will be six boxes away from the current price. See the image shown below.
 
 Image 11.8: Stop-loss of double top buy gets triggered.
 
-![](./images/image-848.png)
+![](images/image-848.png)
 
 If it is a 0.25% chart, your stop-loss would be roughly 1.5% away from the entry price. If this risk is within your tolerable limits, you can build this condition in the scanner to identify candidates that offer opportunities with a predefined risk. You can focus on the stocks offering entry with a maximum risk of six boxes, or any other parameter that you deem fit. This way, you can filter out the stocks with an affordable stop-loss while scanning itself.
 
@@ -194,7 +194,7 @@ Below is a daily 0.25% x 3 P&F RS chart of Nifty IT index to Nifty 50 index alon
 
 Figure 11.18: Daily 0.25% x 3 P&F RS chart of Nifty IT index to Nifty 50 index along with 10-column moving average and 10,3 PMOX indicator.
 
-![](./images/image-849.png)
+![](images/image-849.png)
 
 In the above chart, the IT index slipped below moving average at A in January 2017 and underperformed Nifty during the period M. This index recovered and moved above the moving average at B in November 2017 and outperformed the Nifty during period N.
 
@@ -214,13 +214,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_0xz1af.jpg)
+![Meenalochani .](images/img_0xz1af.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -236,13 +236,13 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Weekly Topdown Approach Analysis – 25.11.2023 – The Noiseless Trader
 
 2 years ago
 
-\[…\] [https://shelf.definedgesecurities.com/relative-strength-studies/asset-sector-stock-selection-relativ&#8230](../../asset-sector-stock-selection-relativ&.md); \[…\]
+\[…\] [https://shelf.definedgesecurities.com/relative-strength-studies/asset-sector-stock-selection-relativ&#8230](../../asset-sector-stock-selection-relativ%26.md); \[…\]
 
 0
 
@@ -274,7 +274,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

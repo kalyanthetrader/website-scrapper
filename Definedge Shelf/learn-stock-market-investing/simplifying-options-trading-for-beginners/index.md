@@ -17,7 +17,7 @@
 
 by **PRASHANT SHAH** -
 
-![](./images/Things-to-know-before-opening-a-demat-account.png)
+![](images/Things-to-know-before-opening-a-demat-account.png)
 
 Options are a form of [derivative](https://www.investopedia.com/terms/d/derivative.asp) contract that gives buyers of the contracts (the option holders) the right (but not the obligation) to buy or sell a security at a chosen price at some point in the future. Option buyers are charged an amount called a [_Premium_](https://www.investopedia.com/terms/o/option-premium.asp) by the sellers for such a right. Should market prices be unfavorable for option holders, they will let the option expire worthless and not exercise this right, ensuring that potential losses are not higher than the premium. On the other hand, if the market moves in the direction that makes this right more valuable, it makes use of it.
 
@@ -194,13 +194,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_4pw4pd.jpg)
+![Meenalochani .](images/img_4pw4pd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -242,7 +242,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

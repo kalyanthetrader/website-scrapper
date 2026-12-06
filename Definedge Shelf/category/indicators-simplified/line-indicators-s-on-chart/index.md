@@ -31,7 +31,7 @@ Ichimoku is a very popular Japanese indicator. Let’s discuss how it is calcula
 
 by **PRASHANT SHAH** \-
 
-An indicator devised by Perry Kaufman explained in his book Trading System and Methods by Perry Kaufman. It is also known as Kaufman’s Adaptive Moving Average (KAMA).Rate of change (ROC) is a study that measures how much price moved up or down from previous bar. The daily rate of change captures the trend. When we ... [Read more](../../../indicators-simplified/line-indicators-s-on-chart/adaptive-moving-average-ama/%20%22Adaptive%20Moving%20Average%20(AMA.md)")
+An indicator devised by Perry Kaufman explained in his book Trading System and Methods by Perry Kaufman. It is also known as Kaufman’s Adaptive Moving Average (KAMA).Rate of change (ROC) is a study that measures how much price moved up or down from previous bar. The daily rate of change captures the trend. When we ... [Read more](../../../indicators-simplified/line-indicators-s-on-chart/adaptive-moving-average-ama/%20%22Adaptive%20Moving%20Average%20%28AMA.md)")
 
 ## [Super Trend Indicator](../../../indicators-simplified/line-indicators-s-on-chart/super-trend-indicator/index.md)
 
@@ -49,7 +49,7 @@ Ichimoku is a very popular Japanese indicator. Let’s discuss how it is calcula
 
 by **PRASHANT SHAH** \-
 
-An indicator devised by Perry Kaufman explained in his book Trading System and Methods by Perry Kaufman. It is also known as Kaufman’s Adaptive Moving Average (KAMA).Rate of change (ROC) is a study that measures how much price moved up or down from previous bar. The daily rate of change captures the trend. When we ... [Read more](../../../indicators-simplified/line-indicators-s-on-chart/adaptive-moving-average-ama/%20%22Adaptive%20Moving%20Average%20(AMA.md)")
+An indicator devised by Perry Kaufman explained in his book Trading System and Methods by Perry Kaufman. It is also known as Kaufman’s Adaptive Moving Average (KAMA).Rate of change (ROC) is a study that measures how much price moved up or down from previous bar. The daily rate of change captures the trend. When we ... [Read more](../../../indicators-simplified/line-indicators-s-on-chart/adaptive-moving-average-ama/%20%22Adaptive%20Moving%20Average%20%28AMA.md)")
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -75,7 +75,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

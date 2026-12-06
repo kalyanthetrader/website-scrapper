@@ -2,7 +2,7 @@
 
 [Back to Home](../../../index.md)
 
-![](./images/Point-and-Figure-Chart.png)
+![](images/Point-and-Figure-Chart.png)
 
 - Categories :    (15)
 - Language :    English
@@ -266,7 +266,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

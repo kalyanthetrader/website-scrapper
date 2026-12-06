@@ -39,13 +39,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8zu2di.jpg)
+![Meenalochani .](images/img_8zu2di.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -61,7 +61,7 @@ Inline Feedbacks
 
 View all comments
 
-![SIVA SANKARA BOKAM](./images/img_r6nl6w.jpg)
+![SIVA SANKARA BOKAM](images/img_r6nl6w.jpg)
 
 Member
 
@@ -75,7 +75,7 @@ great book sir thanks for sharing ur experience
 
 Reply
 
-![PRASHANT SHAH](./images/img_0raiou.jpg)
+![PRASHANT SHAH](images/img_0raiou.jpg)
 
 Author
 
@@ -96,7 +96,7 @@ Prashant
 
 Reply
 
-![Sonu Acharya](./images/img_8si9n6.jpg)
+![Sonu Acharya](images/img_8si9n6.jpg)
 
 Member
 
@@ -136,7 +136,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

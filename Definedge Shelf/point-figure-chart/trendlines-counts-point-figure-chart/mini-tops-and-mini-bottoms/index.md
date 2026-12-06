@@ -32,7 +32,7 @@ We discussed about various Point & Figure patterns in the earlier chapters. Trad
 
 Tops and Bottoms are very easy to identify on any given chart because they are the past events. They can be spotted using P&F charts also, as shown in chart in below Image.
 
-![](./images/image-198.png)
+![](images/image-198.png)
 
 Tops at pattern A and C and bottom at point B are marked in the above chart, which are undisputable. These are called major Tops and Bottoms because they are followed by serious price reversals. We can spot and perform various analyses on them. They can become significant reference points for future as well. People also use various mathematical calculations to the important tops and bottom price levels to arrive at targets / projections.
 
@@ -42,11 +42,11 @@ If you notice the chart, within these major Tops and Bottoms, there are many tha
 
 Before we discuss Mini Bottom and Mini Top, let's understand definition of bottom and top. Have a look at below Image. Is it a Bottom?
 
-![](./images/image-199.png)
+![](images/image-199.png)
 
 It is a lowest point of three columns but it can't be called a bottom because price is still falling. We can mark a bottom there only if price turns up and generates a Buy signal. (See below Image)
 
-![](./images/image-200.png)
+![](images/image-200.png)
 
 Similarly, Sell signal occurring after Buy signal marks the Top at high price of 'X'. It is not necessary that Buy or Sell signal should occur in immediate column; they can come later also but Top or Bottom is marked only upon their occurrence.
 
@@ -62,13 +62,13 @@ Remember, a Bottom is marked when Sell pattern turns to Buy pattern and a Top is
 
 A Mini Bottom is marked once Mini Top gets broken and a Mini Top is marked once Mini Bottom gets broken. Hence, at any given point, either Mini Top or Mini Bottom will be active on a chart. If you have understood the definition, it is an objective technique of marking higher lows and lower highs. Let me explain it stepwise with examples.
 
-![](./images/image-201.png)
+![](images/image-201.png)
 
 Above Image is a P&F chart showing rising prices. Assume that this is a beginning of a chart. There is a bottom at column 2 and price has marked Fresh Double Top Buy at column 3. There are Continuation Double Top Buy signals at column 5 and 7 but without any Sell signal in between. A Double Bottom Sell signal is triggered in column 8, which is a Sell signal in an uptrend. After this sell signal, there was a buy signal in column no. 11. This sequence of a Double Bottom Sell, followed by a Double Top buy is the first requirement or condition for identifying Mini Bottom. Notice that when the sell signal was triggered, price did not fall below the prior bottom, which is the low of column no.
 
 2\. This takes care of the second condition mentioned earlier for identifying Mini Bottom. Now that the twin conditions mentioned above is validated, the low at column 8 qualifies as a valid Mini Bottom. Once the Mini Bottom is formed, it will remain relevant until broken. Column 13 and 15 are Continuation Double Top Buy patterns. Notice that a Mini Bottom got marked when Buy signal was formed at column 11 and not before that.
 
-![](./images/image-202.png)
+![](images/image-202.png)
 
 Above Image is the continuation of the previous chart. Continuation Buy signal is marked at column
 
@@ -78,7 +78,7 @@ Above Image is the continuation of the previous chart. Continuation Buy signal i
 
 28\. It turned to 'X' at column 29 but did not generate the Buy signal; hence, bottom of column 28 is not a Mini Bottom, though it is above previous Mini Bottom. A Sell signal is generated in column 30 and price went below Mini Bottom at column 24; hence, the Mini Bottom stands broken now. Mini Top is marked the moment Mini Bottom gets broken. Mini Top is marked in the chart at the top of column 27, being the highest box-price between breakout column and previous Mini Bottom. The trend turns bearish as the Mini Bottom is breached. The bearish trend will be in force until the price moves above a prior Mini Top.
 
-![](./images/image-203.png)
+![](images/image-203.png)
 
 Above Image continues the chart further. Double Top Buy signal is marked at column 18. But price did not go above high of column 27 and reversed to Sell signal at column 21. Hence, top of column 18 is Mini Top. There are Continuation Sell signals at columns 21 and 23, followed by consecutive Double Top Buy signals at columns 26 and 28 that indicate price attempted to rise but failed to go above Mini Top at column 18. It turned to column of 'O' and formed Double Bottom Sell signal at column 29; hence, top of column 28 qualifies as Mini Top. Price turns to 'X' at 30 and forms Double Top Buy, which is also above the top of previous Mini Top at column 28. A Mini Top is broken; hence, bottom of column 29 qualifies as Mini Bottom.
 
@@ -88,27 +88,27 @@ Mini Bottoms and Mini Tops are often a Trap pattern or a variation of it. A Mini
 
 When you come across any P&F chart, mark Major Top or Bottom visible on it and start marking Mini Tops or Bottoms. Below Figure is a chart of Arvind between July and December 2015 plotted with 1-point box-value of hourly closing prices. The markings of Tops and Bottoms are shown in the chart as per the method discussed above.
 
-![](./images/image-204.png)
+![](images/image-204.png)
 
 Downtrend that begins at point A, trails down with Mini Tops till Point E, which was breached and marked Mini Bottom at point F. Mini Top at point I is marked when Mini Bottom at point H is broken.
 
 Below Figure is a 1% x 3 P&F chart of daily prices of Aban. Uptrend that commenced after forming Bottom at point A is trailed up till point F, which is the last Mini Bottom of the trend. It got broken, which resulted in a reversal of the Uptrend and in a Mini Top at point G. The Downtrend is trailed with Mini Tops shown in the chart till point L.
 
-![](./images/image-205.png)
+![](images/image-205.png)
 
 The method can be applied on all box-values and time frames. It is also useful during Sideways market where some frequent Tops–Bottoms are marked around the same zone, but it reduces noise to a larger extent. Below Figure is a daily 0.50% x 3 P&F chart of Reliance Industries between August 2012 and April 2014. Mini Tops and Mini Bottoms are marked in the extended period of horizontal trend.
 
-![](./images/image-206.png)
+![](images/image-206.png)
 
 Markings in the chart above are relatively more because trend is flat but confusion over trend is removed to a large extent.
 
 After forming the Mini Bottom in Uptrend, it may happen that two consecutive columns of ‘O’ are at the same level and a Sell signal is therefore not generated. The price can then turn around and trigger a Buy signal. Mini Bottom should be marked at such instances too even though a sell signal was not generated. The logic here is that the prior low box-price was tested is a valid reason to mark the low as Mini Bottom. Similarly, Mini Top should be marked even if price comes at previous 'X' and fails to generate Buy signal. The latter column should be treated as Top or Bottom. (See below Image)
 
-![](./images/image-207.png)
+![](images/image-207.png)
 
 Below Figure is a 1% x 3 daily chart of Arvind.
 
-![](./images/image-208.png)
+![](images/image-208.png)
 
 Even though a Double Bottom Sell pattern was not triggered at Point A, it should still be considered as a valid Mini Bottom because the low of the two columns of ‘O’ were at the same level.
 
@@ -116,7 +116,7 @@ Identifying Mini Tops and Mini Bottoms is a very useful method of riding the tre
 
 The technique of marking Mini Tops and Mini Bottoms is simple but it needs a little practice to get better at identifying it. The chart to mark Mini Tops and Mini Bottoms is given below. Understanding this method is essential before reading the next sections. Below is the daily closing price chart of Bajaj Auto plotted using 0.25% x 3 parameters. Mark Mini Tops and Mini Bottoms in the chart as per method discussed above. We will discuss the chart during our next discussion on trend line.
 
-![](./images/image-209.png)
+![](images/image-209.png)
 
 ###### **Summary**
 
@@ -134,13 +134,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_prq4q3.jpg)
+![Meenalochani .](images/img_prq4q3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -182,7 +182,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

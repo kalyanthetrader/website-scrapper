@@ -22,7 +22,7 @@ by **PRASHANT SHAH** -
 
 ###### **Pullback Price pattern**    Pullback pattern can be defined as a pattern of retracement after prior breakout. If I draw a bullish pullback pattern on a piece of paper, it will look like below image.
 
-![](./images/PPP_0.png)
+![](images/PPP_0.png)
 
 So, there are three aspects:
 
@@ -38,7 +38,7 @@ Let’s define it on Renko chart first. I call it 123 pullback pattern.
 
 Below image shows bullish 123 pullback pattern.
 
-![](./images/PPP_1.png)
+![](images/PPP_1.png)
 
 1 – Bullish swing breakout (At least 3 bricks after breakout to ensure that breakout has strength)
 
@@ -50,7 +50,7 @@ Why brick reversal? – It is a confirmation that price has completed the pullba
 
 Below image shows bearish 123 Pullback breakout
 
-![](./images/PPP_2.png)
+![](images/PPP_2.png)
 
 1 – Bearish swing breakout (At least 3 bricks after breakout to ensure that breakout has strength)
 
@@ -62,7 +62,7 @@ Below image shows bearish 123 Pullback breakout
 
 Go to Renko EOD scanner and Run 123 bearish pullback on 1% brick-value Renko chart. MINDTREE is appearing.
 
-![](./images/PPP_3.png)
+![](images/PPP_3.png)
 
 Above image explains why MINDTREE appeared in the bearish 123 pullback list.
 
@@ -70,7 +70,7 @@ Above image explains why MINDTREE appeared in the bearish 123 pullback list.
 
 Chart analysis can help in deciding whether this pattern is to be traded. See same chart in below image.
 
-![](./images/PPP_4.png)
+![](images/PPP_4.png)
 
 MAST and Brick Zone indicators are applied on the above chart.
 
@@ -92,7 +92,7 @@ Analysis suggests that overall trend is bearish and this pullback pattern can pr
 
 _The Risk-reward ratio of 123 pullback setup is attractive because initial stop-loss is affordable._
 
-![](./images/PPP_5.png)
+![](images/PPP_5.png)
 
 Chart analysis can improve the probability of trade coming in favor.
 
@@ -100,7 +100,7 @@ Below images explain 123 Pullback formations on Point & Figure chart.
 
 **_Bullish 123 Pullback_**
 
-![](./images/PPP_6.png)
+![](images/PPP_6.png)
 
 1. Bullish breakout
 2. Retracement in the pattern (Below previous Double-top buy level)
@@ -110,7 +110,7 @@ Stop-loss should be one box below point 2.
 
 _Bearish 123 Pullback_
 
-_![](./images/PPP_7.png)_
+_![](images/PPP_7.png)_
 
 1. Bearish breakout
 2. Retracement in the pattern (Above previous Double-bottom sell level)
@@ -129,13 +129,13 @@ Same way, you can create scanner for bearish 123 pullback.
 
 TVSMOTOR appears when we run bullish 123 pullback pattern on scanner
 
-![](./images/PPP_8.jpg)
+![](images/PPP_8.jpg)
 
 The pattern got triggered upon column reversal, but it is in the same column.
 
 **_Chart analysis_**
 
-![](./images/PPP_9.jpg)
+![](images/PPP_9.jpg)
 
 A - Bearish 123 pullback pattern appeared but stop-loss got triggered
 
@@ -155,7 +155,7 @@ G – If double-top buy pattern gets formed, it will be a diagonal triple top bu
 
 Below is a current candlestick chart of INDIGO.
 
-![](./images/PPP_10.png)
+![](images/PPP_10.png)
 
 Above 1070, it will ensure bullish trend line breakout from the top in the price gap area. This is an example. Trades can be planned by combining different charting methods as well.
 
@@ -163,7 +163,7 @@ I hope you have understood the concept of 123 pullback. Noiseless chart objectiv
 
 I am picking BHARTIARTL chart from this week’s picks to explain a technical story on the chart that objective price patterns tell us.
 
-![](./images/PPP_10.jpg)
+![](images/PPP_10.jpg)
 
 A – Bullish Anchor column (Strong trend)
 
@@ -209,13 +209,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_2ng8et.jpg)
+![Meenalochani .](images/img_2ng8et.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -257,7 +257,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

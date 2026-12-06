@@ -32,7 +32,7 @@ These patterns indicate a trend reversal. A Buy signal formed after a bearish tr
 
 Similarly, a Double Bottom Sell pattern immediately coming after two consecutive Double Top Buy patterns, is called a bullish pattern that reversed.
 
-![](./images/image-138.png)
+![](images/image-138.png)
 
 It is a six-column reversal formation where a trend gets reversed in the sixth column. Note that there shouldn't be a Buy signal before the sixth column, meaning that column of 'X' in second and fourth column shouldn't have produced Double Top Buy pattern to qualify for bearish pattern reversed. Similarly, there shouldn't be a Double Bottom Sell pattern before sixth column to qualify for the bullish pattern reversed formation.
 
@@ -40,25 +40,25 @@ In other words, column 3 or 5 shouldn't be a Bull Trap in case of bearish patter
 
 As you can see in images, it is a reversal pattern in an established trend. The formation has a distinct importance when found in Uptrend or Downtrend. Bearish pattern reversed is a bullish flag-like formation when appearing in the Uptrend. It shows that the correction to the prior trend is over and becomes an effective pullback setup. Similarly, bullish pattern that reversed in Downtrend resembles bearish flag. Below charts are P&F charts of LIC Housing.
 
-![](./images/image-139.png)![](./images/image-140.png)
+![](images/image-139.png)![](images/image-140.png)
 
 Bearish pattern reversed in first chart looks like bullish flag formation because prior trend was up, and bullish pattern reversed in the second chart looks like bearish flag formation because prior trend was down. The pattern is more effective and should be traded when occurring in the direction of the trend.
 
 Bearish pattern reversed in Downtrend and bullish pattern reversed in Uptrend are patterns against the trend and look like wedge formations many of the times. Below is a P&F chart of Dish TV; both formations shown in the chart are against the trend.
 
-![](./images/image-141.png)
+![](images/image-141.png)
 
 Pattern against the trend can be referred to and provides opportunity when there is confirmation from other tools or indicators. It should be avoided when the instrument is trading in the new zone; meaning that a bullish pattern reversed should be ignored when an instrument is trading at new high.
 
 Bearish pattern reversed will be negated when bottom of the pattern gets broken and bullish pattern that reversed is negated when top of the pattern gets broken, as shown in below Image.
 
-![](./images/image-142.png)
+![](images/image-142.png)
 
 It would be interesting to note that the last four columns of this pattern form a trap pattern. The last four columns of bearish pattern reversed is a Bear Trap and that of bullish pattern reversed is a Bull Trap. Conditions prior to the occurrence of trap distinguish it from this formation. If it fails in the immediately following column, then it would become a Broadening formation.
 
 Below is a 10% x 3 P&F chart of TVS Motors plotted with daily closing prices. Bearish pattern reversed was marked in the bottom during May 2009. Same pattern is seen in the chart during October 2013, which is a Continuation formation and a bookish setup that looks like a flag. It is interesting to observe that the number of boxes in the column of 'X' in both the cases is 24.
 
-![](./images/image-143.png)
+![](images/image-143.png)
 
 A 10% box-value! We will discuss more about it in the chapter on box-values.
 
@@ -72,13 +72,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_a94m9b.jpg)
+![Meenalochani .](images/img_a94m9b.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -120,7 +120,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

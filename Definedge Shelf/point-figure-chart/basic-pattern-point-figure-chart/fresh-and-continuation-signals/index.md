@@ -30,7 +30,7 @@ Not all P&F columns are Buy-Sell columns, and not all Buy-Sell columns are Fresh
 
 Below is the ABB chart that shows the Fresh and Continuation signals.
 
-![](./images/image-50.png)
+![](images/image-50.png)
 
 If these basic signals are traded on the above chart, buy trade taken at Fresh Double Top signal at point A remains open until point B. Four Double Top Buy signals shown in between are Continuation bullish signals.
 
@@ -40,11 +40,11 @@ In simple words, one can trade long based on Double Top Buy and exit when Double
 
 We discussed that it is possible to know beforehand the price at which these Buy and Sell signals will be generated. In the method discussed above, when an instrument is bought upon Double Top Buy formation, the exit pattern is Double Bottom Sell pattern. While placing the buy trade, it will be possible to determine the price at which exit or Sell signal will get triggered. See below Image. Double Top Buy is generated when box-price of 100 is marked. The stop can be placed at 50, simply because Double Bottom Sell pattern will be triggered if price falls below 50.
 
-![](./images/image-51.png)
+![](images/image-51.png)
 
 See below Image, in continuation of the above chart. Price recovered again after forming the column of 'O'. For long trade initiated at 100, exit price becomes 90 because that is the level at which Double Bottom Sell signal will be formed now. So stop-loss is trailed from 50 to 90 as price has moved up in the favor.
 
-![](./images/image-52.png)
+![](images/image-52.png)
 
 So, exit price can be known in advance at every point in time. Vice versa is applicable to short signals.
 
@@ -54,13 +54,13 @@ So, with this method, initial stop-loss is always known while placing the trade 
 
 So, can a Double Top Buy signal and Double Bottom Sell signal be traded alone? Yes. This is known as an asymmetric approach and defines the basic method of trading P&F charts. It is an objective trading system that becomes a SAR (Stop and Reverse) method of trading, meaning that an instrument is bought when a Double Top Buy signal is formed and sold when a Double Bottom Sell signal is triggered. While exiting bullish trade, Fresh short should also be initiated, which will be covered when Double Top Buy signal has been generated and Fresh long is also initiated. A trading position always remains open when SAR method of trading is implemented. Below is a P&F chart of Reliance.
 
-![](./images/image-53.png)
+![](images/image-53.png)
 
 SAR trading method discussed above is marked on the chart. Point A is Double Top Buy formation, which is a Buy signal. The Buy trade remains active until a Double Bottom Sell signal is formed, which happened at Point B, and which is a first Sell signal after Double Top Buy pattern triggered at point A. Long positions should be liquidated, and Fresh shorts may be initiated if SAR method is followed. Point C is the first Double Top Buy since point B, hence short trades should be covered, and Fresh long trades should be created. Long trades should be kept open until point D, where a first Sell signal since point C forms. So, longs should be exited and Fresh shorts should be created at point D. Hence, there are a total four trades in this chart: two long trades and two short trades.
 
 Below is a P&F chart of ABB. Signals based on the same trading method are marked on the chart.
 
-![](./images/image-54.png)
+![](images/image-54.png)
 
 Point A is a Double Top Buy formation where a long trade or Fresh Buy should be initiated. Buy trade remains active until point B, where a first sell signal is formed after buy signal. So, what is bought at Point A should be sold and Fresh short positions should be created here. Point C is Double Top Buy formation, hence short positions should be covered, and Fresh Buy signal is generated. Point D is where longs should be exited and Fresh short can be initiated. Point E is where short trades should be liquidated and Fresh longs should be initiated, being the first buy signal since point D. So, there are a total 5 trades in this chart: 3 long and 2 short.
 
@@ -78,7 +78,7 @@ What has been the past performance of this method? What box-value is more suitab
 
 We discussed, that we always know initial risk while placing the trade itself. Due to this, affordable and non-affordable trades can be determined easily. Number of boxes in a column of 'O' prior to Buy signal and number of boxes in a column of 'X' prior to Sell signal help determine the risk when trading.
 
-![](./images/image-55.png)
+![](images/image-55.png)
 
 The first figure in above Image has a long column of 'O' before the Buy signal. There are seven 'O's in the column, but it will take nine boxes for a Double Bottom Sell signal to be generated. A trade with three boxes as reversal, shown in the second figure column will take five boxes to generate the Sell signal. Two boxes get added to the number of boxes prior to the signal while calculating the risk.
 
@@ -94,13 +94,13 @@ I have ensured that more time is spent on the basic formations and every aspect 
 
 There is an exercise to ensure that you are completely comfortable with these basic formations. Mark every Double Top Buy and Double Bottom Sell signal on charts shown below, and count the number of long and short Fresh signals in each of them. Read this section again if you are still not clear on the formation of the basic patterns.
 
-![](./images/image-56.png)![](./images/image-57.png)![](./images/image-58.png)
+![](images/image-56.png)![](images/image-57.png)![](images/image-58.png)
 
 Markings of Fresh signals on these charts are shown at the beginning of the next discussion. If you could locate them easily and are clear with what we have discussed so far, then we are on for the fascinating journey of understanding price structures. Open some P&F charts and observe these basic Buy-Sell signals. Having observed these patterns on practical charts before moving on to the next section will improve your understanding further. Please note that practice should be limited to observations only. Next Chapter on patterns will slowly lead you on the path to unveil exciting formations that are the outcome of different market actions.
 
 If you wish to open a P&F chart, then the first question arises with regard to box-value. A 1% box- value P&F chart will generate a box at every continuation move of 1% and a column reversal will get formed at a 3% move in the opposite direction. Double Top Buy or Double Bottom Sell will form later, depending on the length of the column. Similarly, 0.25% chart will generate reversal at a 0.75% move, but the basic Buy signal depends on the length. See below image.
 
-![](./images/image-59.png)
+![](images/image-59.png)
 
 Price generated Buy signal at box number 8. If it reverses immediately from this box and begins marking 'O's in the next column, then it will have to fall till box number 1 to generate Sell signal. If this chart is 1% x 3, then the initial risk of the trade is 7%; if this is a 2% x 3 chart, then risk is 14% and if it is a 0.25% x 3 chart, then risk the is 1.75%. Start with 0.25% or 1% box-value of daily prices for observation of the basic signals. I know I have initiated a thought; we will discuss the concept of box- value in detail.
 
@@ -126,13 +126,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8b5wyo.jpg)
+![Meenalochani .](images/img_8b5wyo.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -148,7 +148,7 @@ Inline Feedbacks
 
 View all comments
 
-![SAMEER MANOHAR WAKDE](./images/img_r8i3io.jpg)
+![SAMEER MANOHAR WAKDE](images/img_r8i3io.jpg)
 
 Member
 
@@ -162,7 +162,7 @@ Well explainted
 
 Reply
 
-![PRASHANT SHAH](./images/img_3igofj.jpg)
+![PRASHANT SHAH](images/img_3igofj.jpg)
 
 Author
 
@@ -183,7 +183,7 @@ Prashant
 
 Reply
 
-![GIRISH EASWARAN](./images/img_bg6dea.jpg)
+![GIRISH EASWARAN](images/img_bg6dea.jpg)
 
 Member
 
@@ -197,7 +197,7 @@ Sir, with respect to affordability, when you have a long column of DTB with long
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -222,7 +222,7 @@ Prashant
 
 Reply
 
-![RONAK PRADEEP JADHAV](./images/img_pofj2e.jpg)
+![RONAK PRADEEP JADHAV](images/img_pofj2e.jpg)
 
 Member
 
@@ -236,7 +236,7 @@ Superb sir, very very simple way of explaining
 
 Reply
 
-![Anbarasi ThamizhazhaganKabilan](./images/img_eux3f1.png)
+![Anbarasi ThamizhazhaganKabilan](images/img_eux3f1.png)
 
 Member
 
@@ -278,7 +278,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

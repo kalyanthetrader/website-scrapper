@@ -23,7 +23,7 @@
 - [Renko Chart - Hindi](../topic-assessment/index.md)
 - [Renko Chart - Gujarati](../topic-assessment/index.md)
 
-![](./images/MicrosoftTeams-image-8-300x77.png)
+![](images/MicrosoftTeams-image-8-300x77.png)
 
 ## Have you completed any book in Definedge Shelf?
 
@@ -33,7 +33,7 @@ Click on the book name to begin the test.
 
 [Start Now](../topic-assessment/index.md)
 
-![](./images/MicrosoftTeams-image-8-300x77.png)
+![](images/MicrosoftTeams-image-8-300x77.png)
 
 ## This quiz is for   logged in user only
 
@@ -65,7 +65,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

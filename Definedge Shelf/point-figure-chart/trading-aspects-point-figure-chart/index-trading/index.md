@@ -30,7 +30,7 @@ Nifty as per simple setup rules can be traded on lower time-frame charts. In oth
 
 **Figure 12.3.12: Nifty-I futures 1 min interval 5 x 3 cl Point & Figure chart**
 
-![](./images/image-1076.png)
+![](images/image-1076.png)
 
 Same method can be followed on Bank Nifty with absolute box-value 10. Roughly, round number around 0.05% can be opted for plotting them. Vertical lines are day-separating lines in the above chart. Observe the noise that is reduced and fewer numbers of trades even on such a lower time interval chart. Trades using above box-values are momentum trades; box-value can be reduced for more number of trades.
 
@@ -70,13 +70,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_p0bhya.jpg)
+![Meenalochani .](images/img_p0bhya.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -118,7 +118,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Multiple Time Frame Analysis
@@ -50,7 +50,7 @@ In above Table, Infy is bullish and Wipro is bearish across all time frames. Bel
 
 Daily chart of Infosys corresponding of above Table.
 
-![](./images/image-1167.png)
+![](images/image-1167.png)
 
 The Renko price matrix table gives us an idea about the performance of all the stocks in a sector or a group at a glance. So, if the IT index is performing well, and if one wishes to identify the stocks that are doing well within that sector, it is easily accomplished by just looking at the table to shortlist the candidates. Wipro, for example, has a bearish brick on multiple time frames. Accordingly, I would tend to ignore Wipro as it is bearish even though the IT index itself is bullish.
 
@@ -60,7 +60,7 @@ What does it indicate If the score In Table 3.1 is positive on higher time frame
 
 Daily 0.50% brick value chart of TCS correspondingly to above Table.
 
-![](./images/image-1168.png)
+![](images/image-1168.png)
 
 Now you can analyse this chart and decipher the trade setup. It is interesting to notice that if we get two bullish bricks from here, it would trigger a bullish one-back pattern. The price has already broken a prior resistance, and a bullish continuation formation will add strength to the up trend. This is how you can trade the continuation pattern in a leading stock from an outperforming index!
 
@@ -114,13 +114,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_p3cyfs.jpg)
+![Meenalochani .](images/img_p3cyfs.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -162,7 +162,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

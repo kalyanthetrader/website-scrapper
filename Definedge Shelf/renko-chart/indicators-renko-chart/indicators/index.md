@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Brick Indicator
@@ -28,7 +28,7 @@ Below is a chart of PEL with a 40-period brick indicator line and 40-period movi
 
 40, 40-brick indicator on a 1% brick value daily Renko chart of PEL.
 
-![](./images/image-493.png)
+![](images/image-493.png)
 
 There was a bearish crossover at Point A (lower panel) indicating weakness, though the price (upper panel) was rising during that period. A multi-brick bearish breakout was triggered at Point B (upper panel).
 
@@ -38,7 +38,7 @@ Below is a chart of Arvind Ltd.
 
 40, 40 brick indicator in a 1% brick value daily Renko chart of Arvind Ltd.
 
-![](./images/image-494.png)
+![](images/image-494.png)
 
 There was a bullish crossover at Point A (lower panel) and a bullish Renko support pattern at Point 1 followed by a breakout. There was a bearish crossover at Point B but there was no confirmation from a Renko pattern. There was a bearish crossover again at Point C (lower panel), but the price continued to move up. There was a sharp reversal that produced bearish swing engulfing at Point 4 (upper, i.e. price panel).
 
@@ -54,13 +54,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8neyub.jpg)
+![Meenalochani .](images/img_8neyub.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -102,7 +102,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -24,17 +24,17 @@ by **PRASHANT SHAH** -
 
 Observe below chart of Nifty along with IV.
 
-![](./images/image-163.png)
+![](images/image-163.png)
 
 During January 2021, the IV percentile was around 35 and IV started rising during second week of January expiry. IV was low and started increasing. The bearish candle at previous resistance (bearish swing failure pattern) indicates short-term downside. IV rising is usually bearish, so buying puts could be a strategy.
 
 ATM strike price of 14750 Put bought since expiry was not too far off.
 
-![](./images/image-164.png)
+![](images/image-164.png)
 
 The breakeven price is 14620. Below are the Greek values in rupees for the strategy:
 
-![](./images/image-165.png)
+![](images/image-165.png)
 
 Delta is negative showing bearish exposure. Since it is ATM, there was 50% exposure (delta) to the underlying. Theta is negative since we have bought the option. Strategy will lose Rs. 580/- each day, if other things remain the same. Vega is positive for the strategy.
 
@@ -50,7 +50,7 @@ Just to make a point here, under similar conditions, put option buying gives bet
 
 Below is a chart of Nifty along with IV.
 
-![](./images/image-166.png)
+![](images/image-166.png)
 
 During October 2020, the IV percentile was around 37. The IV started rising during the last week of expiry. See the series of narrow range candles. There was a large period of range-bound consolidation. Despite the uptrend, candles were getting narrower prior to consolidation. There was a possibility of price coming out of this zone and witnessing volatility expansion. IV started moving up.
 
@@ -60,11 +60,11 @@ Since it was last week of expiry buying ATM straddles of next month would be a d
 
 Nifty was trading near 11900. Below is a payoff graph for the 11900 ATM strike price long straddle strategy.
 
-![](./images/image-167.png)
+![](images/image-167.png)
 
 Below are the Greek values in rupee terms for the above strategy:
 
-![](./images/image-168.png)
+![](images/image-168.png)
 
 Delta is neutral because we have bought ATM Call (50 Delta) and Put (-50 Delta). Hence, this is a delta neutral strategy. Theta is negative. Strategy will lose Rs. 711/- per day if other things remain the same. Gamma is positive since we have bought both options. Vega is positive. Strategy will gain Rs. 2088/- for every 1% increase in volatility.
 
@@ -80,11 +80,11 @@ It was the beginning of the next expiry. -20 Delta put strike price was 11300 an
 
 The following is a payoff graph for a 11300 PE and 12500 CE long strangle.
 
-![](./images/image-169.png)
+![](images/image-169.png)
 
 The width of the tent increased. Margin requirement is low. Breakeven levels reduced compared to long straddle. Below is a positional Greek table.
 
-![](./images/image-170.png)
+![](images/image-170.png)
 
 Delta is neutral. Theta is negative. Strategy will lose Rs. 520/- each passing day if other things remain the same. Gamma is positive since we have bought both options. Vega is positive. Strategy will gain Rs. 1515/- for every 1% increase in volatility.
 
@@ -102,11 +102,11 @@ Below is an example of a Call debit spread.
 
 Nifty trading near 15800 in July 2022. We buy 15800 strike price ATM Call at 50% delta. We sell 16700 OTM Call at 10% delta.
 
-![](./images/image-171.png)
+![](images/image-171.png)
 
 Check the profit width. It is because of difference in delta. Risk-reward is almost 1:2. There should be at least 30% difference in delta of both strike prices.
 
-![](./images/image-172.png)
+![](images/image-172.png)
 
 Delta is positive, so the strategy has some bullish exposure. Theta is negative because we have bought ATM call having higher extrinsic value. Gamma is neutral. Vega is positive which shows the strategy will benefit if volatility increases.
 
@@ -114,11 +114,11 @@ Below is an example of a Put debit spread.
 
 Nifty traded near 15800 in July 2022. We buy 15800 strike price ATM Put at 50% delta. We sell 15200 OTM Put at 24% delta.
 
-![](./images/image-173.png)
+![](images/image-173.png)
 
 Below is a positional Greek table for the strategy.
 
-![](./images/image-174.png)
+![](images/image-174.png)
 
 Delta is negative, so the strategy has some bearish exposure. Theta is slightly negative. Gamma is neutral. Vega is positive which shows the strategy will benefit if volatility increases.
 
@@ -142,11 +142,11 @@ For example, Nifty is trading near 15750 in the month of July 2022.
 
 We sold 15750 strike price call option for July expiry (front-month) and bought 15750 call option for August expiry (back-month).
 
-![](./images/image-175.png)
+![](images/image-175.png)
 
 Below are positional Greeks for the strategy shown in rupees.
 
-![](./images/image-176.png)
+![](images/image-176.png)
 
 Delta is neutral (near zero). Theta is positive because we have sold the front-month option and taken the benefit of high theta (the leg having high theta among both). Gamma is zero since we have bought as well as sold the option. Vega is positive since we have bought the back-month option (the leg having high Vega among both).
 
@@ -154,13 +154,13 @@ Below is an example of a put spread.
 
 Sold 15750 strike price put option for July expiry (front-month) and bought 15750 put option for August expiry (back-month).
 
-![](./images/image-177.png)
+![](images/image-177.png)
 
 You can see positional Greeks below the payoff graph as well.
 
 Below is a break-up of Greeks.
 
-![](./images/image-178.png)
+![](images/image-178.png)
 
 Delta is neutral. Theta is positive because we have sold the front-month option. Gamma is zero since we have bought as well as sold the option. Vega is positive since we bought back-month options.
 
@@ -197,7 +197,7 @@ We sell July month 16000 CE (front-month OTM) and buy August month 15750 CE (bac
 
 Below is a table showing the positional Greeks of the strategy.
 
-![](./images/image-179.png)
+![](images/image-179.png)
 
 Delta is slightly positive owing to some bullish exposure since we have bought the ATM option. Theta is positive since we have sold the front month option with high theta. Gamma is neutral since we have an equal amount of long and short options. Vega is positive because we have bought back-month option having high Vega.
 
@@ -205,11 +205,11 @@ Below is a Put diagonal spread.
 
 Nifty is trading near 15860 in the month of July. We shorted front-month (July) 15500 OTM PE and buy back-month (August) 16200 ITM Put.
 
-![](./images/image-180.png)
+![](images/image-180.png)
 
 Below is a table showing positional Greeks of the strategy.
 
-![](./images/image-181.png)
+![](images/image-181.png)
 
 Delta is negative showing bearish exposure. Theta is positive because we have shorted the front-month option. Gamma is neutral. Vega is positive because we have bought a back-month option.
 
@@ -239,11 +239,11 @@ I sold front-month (July) OTM 16400 Call Options and bought back-month (August) 
 
 Below is the payoff.
 
-![](./images/image-182.png)
+![](images/image-182.png)
 
 Below are positional Greeks.
 
-![](./images/image-183.png)
+![](images/image-183.png)
 
 It is a delta-neutral strategy. There is no directional exposure. The strategy suits range-bound markets. It’s a positive theta because we have sold front-month options. Gamma is neutral. Vega is very positive because we have bought back-month options.
 
@@ -261,13 +261,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_hzn7dd.jpg)
+![Meenalochani .](images/img_hzn7dd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -309,7 +309,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

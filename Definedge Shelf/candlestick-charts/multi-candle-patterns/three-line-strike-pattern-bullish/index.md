@@ -29,11 +29,11 @@ Bullish Three Line strike is a four-candle bullish trend reversal candlestick pa
 
 Imagine there is a series of three bearish candlestick patterns in a row. It shows a strong downtrend and a bearish scenario.
 
-![](./images/image-286.png)
+![](images/image-286.png)
 
 In the fourth candle, price opens within the body of its previous bearish candle and closes above the closing price of first bearish candle in the series of three bearish candles. It turns out to be a strong bullish candle that covers all the loses of three candles in a single session. This formation is known as a Bullish Three Line Strike pattern.
 
-![](./images/image-287.png)
+![](images/image-287.png)
 
 It is a strong bullish trend reversal pattern. The bulls gain the tremendous strength in a single session and the bears are in shock. As the name suggests, it’s a solid strike by bears.
 
@@ -41,11 +41,11 @@ The volume in the bullish candle of this pattern should not be low. Bullish Thre
 
 The price trend has turned bullish unless it falls below the bottom of the fourth (bullish) candle of the pattern. The price going above the high of the fourth candle in the subsequent sessions would a bullish pattern breakout. But the consolidation or the correction after forming this pattern that protects the bottom of the fourth candle would be bullish pullback trade opportunity.
 
-![](./images/image-288.png)
+![](images/image-288.png)
 
 Below is an example of thee line strike pattern.
 
-![](./images/Three-line-strike-bullish-1024x480.png)![](./images/image-169.png)![](./images/image-170.png)
+![](images/Three-line-strike-bullish-1024x480.png)![](images/image-169.png)![](images/image-170.png)
 
 [Previous](../three-black-crows/index.md)
 
@@ -57,13 +57,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_dinkgw.jpg)
+![Meenalochani .](images/img_dinkgw.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -105,7 +105,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

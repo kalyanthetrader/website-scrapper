@@ -18,7 +18,7 @@ by **PRASHANT SHAH** -
 
 Have you ever thought about this - Are good traders born that way or can someone be trained to become one?
 
-![Turtle](./images/0_Turtle.png)
+![Turtle](images/0_Turtle.png)
 
 During 1983, Richard Dennis - a successful and popular trader had an argument with his friend William Eckhardt about this subject - whether great traders are born or made.
 
@@ -41,7 +41,7 @@ There were two systems. Turtle Traders had option to decide allocation to these 
 - Short: When price falls below 20-day low
 - Short Exit: If price goes above 10-day high
 
-![Turtle](./images/1_Turtle.png)
+![Turtle](images/1_Turtle.png)
 
 Buy as soon as price qualifies for above criteria. Do not wait for the closing.
 
@@ -58,11 +58,11 @@ If breakout was missed because of this rule, then entry should be made on System
 
 _For system 2, all breakout should be taken whether previous trade was a winner or not_
 
-![Turtle](./images/2_Turtle.png)
+![Turtle](images/2_Turtle.png)
 
 Besides this exit rules, there was a rule for stop-loss for both systems. Stop-loss was twice of 20-day ATR price. So, stop-loss is 2-ATR below price for Long, 2-ATR above price for Short.  I have explained ATR [here](https://www.definedge.com/average-true-range-atr-per/).
 
-![Turtle](./images/2_Turtle_ATR.png)
+![Turtle](images/2_Turtle_ATR.png)
 
 There was a rule for position sizing as well: Maximum stop-loss should be 2% of total account size and quantity for the position will be decided accordingly. Upon breakout, they would by 1 unit. What is 1 unit?
 
@@ -98,7 +98,7 @@ But execution is easier said than done. I feel it is true even for fundamental i
 
 You will see the scanner for Turtle breakout in TradePoint which looks like below.
 
-![Turtle](./images/3_Turtle.png)
+![Turtle](images/3_Turtle.png)
 
 **P&F Turtle**
 
@@ -112,7 +112,7 @@ P&F chart does not get plotted during sideways period, that can help in reducing
 
 I recommend 5-X Turtle breakout for bullish trades. See below image to understand the same.
 
-![Turtle](./images/4_Turtle.png)
+![Turtle](images/4_Turtle.png)
 
 If current column of X goes above highest ‘X’ in last 5 columns (including current column), then it is a 5-X Turtle breakout.
 
@@ -132,17 +132,17 @@ Let’s create a pattern that can help you pick short-term trades?
 
 P&F Turtle breakout shows us a consolidation breakout or range breakout. It can also be a continuation breakout which tells us that price is in a strong uptrend. In any case, price trading above last 5-Xs is an important information.
 
-![Turtle](./images/5_Turtle.png)
+![Turtle](images/5_Turtle.png)
 
 P&F Follow-through is a master key to solve many problems. How about follow-through to 5-X turtle breakout?
 
 Sell below image.
 
-![Turtle](./images/6_Turtle.png)
+![Turtle](images/6_Turtle.png)
 
 We can define the initial risk and scan for the probable follow-through breakout.
 
-![Turtle](./images/7_Turtle.png)
+![Turtle](images/7_Turtle.png)
 
 **How to define a scanner?**
 
@@ -154,13 +154,13 @@ Put below mentioned conditions:
 2. Less than 8 boxes at 1
 3. Not double top buy at 0
 
-![Turtle](./images/8_Turtle.png)
+![Turtle](images/8_Turtle.png)
 
 Normally, bearish strategies are opposite of bullish strategies. But with this case, I recommend a parameter of 3-Os instead of 5.
 
 Below are conditions for Turtle FT – Bearish Probable
 
-![Turtle](./images/9_Turtle.png)
+![Turtle](images/9_Turtle.png)
 
 **Important:**
 
@@ -168,7 +168,7 @@ This strategy is more useful on lower box-value such as 0.25% on EOD chart and 0
 
 Below is a candidate that appears in EOD scanner of Bullish Turtle – FT probable.
 
-![Turtle](./images/10_Turtle.png)
+![Turtle](images/10_Turtle.png)
 
 Like Turtles, what if I want to run a turtle breakout method based on High or low prices?
 
@@ -190,13 +190,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_l58k0v.jpg)
+![Meenalochani .](images/img_l58k0v.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -238,7 +238,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

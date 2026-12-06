@@ -29,7 +29,7 @@ Introduction As a trader or investor, how would you decide whether to buy or sel
 
 by **PRASHANT SHAH** \-
 
-Trend Broadly, there are two types of trends: Bullish (teji) or Bearish (mandi). Teji and Mandi are the popular words used by the market participants in India. When majority of market participants are keen to buy even at the higher price, the price will keep rising and we call it Teji or bullish trend. When ... [Read more](../../../multi-chart-studies/technical-analysis-multi-chart-studies/trend-phase-analysis/%20%22Trend%20&%20Phase%20analysis%22.md)
+Trend Broadly, there are two types of trends: Bullish (teji) or Bearish (mandi). Teji and Mandi are the popular words used by the market participants in India. When majority of market participants are keen to buy even at the higher price, the price will keep rising and we call it Teji or bullish trend. When ... [Read more](../../../multi-chart-studies/technical-analysis-multi-chart-studies/trend-phase-analysis/%20%22Trend%20%26%20Phase%20analysis%22.md)
 
 ## [Market Technical Analysis](../../../multi-chart-studies/technical-analysis-multi-chart-studies/market-technical-analysis/index.md)
 
@@ -41,7 +41,7 @@ Introduction As a trader or investor, how would you decide whether to buy or sel
 
 by **PRASHANT SHAH** \-
 
-Trend Broadly, there are two types of trends: Bullish (teji) or Bearish (mandi). Teji and Mandi are the popular words used by the market participants in India. When majority of market participants are keen to buy even at the higher price, the price will keep rising and we call it Teji or bullish trend. When ... [Read more](../../../multi-chart-studies/technical-analysis-multi-chart-studies/trend-phase-analysis/%20%22Trend%20&%20Phase%20analysis%22.md)
+Trend Broadly, there are two types of trends: Bullish (teji) or Bearish (mandi). Teji and Mandi are the popular words used by the market participants in India. When majority of market participants are keen to buy even at the higher price, the price will keep rising and we call it Teji or bullish trend. When ... [Read more](../../../multi-chart-studies/technical-analysis-multi-chart-studies/trend-phase-analysis/%20%22Trend%20%26%20Phase%20analysis%22.md)
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -67,7 +67,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

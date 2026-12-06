@@ -27,23 +27,23 @@ Type: Strong
 
 A bullish belt-hold line is strong bullish candlestick pattern which opens at the low of the session and closes at high of the session. So, there is only body in this candle, no shadow.
 
-![](./images/image-127.png)
+![](images/image-127.png)
 
 It shows the strong trend. Practically, there can be small shadows at lower level or upper level which can be ignored. Principle of the concept is still valid and they show strong bullish session.
 
-![](./images/iPiccy-img-1.jpg)
+![](images/iPiccy-img-1.jpg)
 
 **Psychology of Pattern :** The pattern suggest that during the day buyers were willing to buy at every higher price so much so that the price closed at the highest point of the day. We assume that the effect of this pattern will continue in future. It is a good practice to look for prior 4-5 candles if Marubozo candle is higher than previous 4-5 candles the pattern is much stronger.
 
 Similarly, this is a bearish belt hold line, which is a strong bearish candle stick pattern which opens at the high and closes at the low of the session. It shows that bears were in complete control during that session.
 
-![](./images/image-130.png)
+![](images/image-130.png)
 
 **Psychology of Pattern :** The pattern suggest that during the day buyers were willing to sell at every lower price so much so that the price closed at the highest point of the day. We assume that the effect of this pattern will continue in future. It is a good practice to look for prior 4-5 candles if Marubozu candle is higher then previous 4-5 candles the pattern is much stronger.
 
 There can be some small shadows in the pattern from the practical perspective, but these are very important patterns that tells us that the trend is strong.
 
-![](./images/iPiccy-img-4.jpg)
+![](images/iPiccy-img-4.jpg)
 
 Longer the height of the belt-hold line patterns, more significant they become. This name has come from Japanese sumo wrestling term. They are also known as Marubuzo lines.
 
@@ -67,11 +67,11 @@ The stop loss for bullish trade should be some point below the Belt-Hold candle,
 
 Below is an example of Bullish belt-hold line.
 
-![](./images/Bullish-belt-hold-line-1024x514.png)
+![](images/Bullish-belt-hold-line-1024x514.png)
 
 Below is an example of bearish belt-hold line.
 
-![](./images/Bearish-belt-hold-1024x519.png)
+![](images/Bearish-belt-hold-1024x519.png)
 
 The bearish-belt hold line in above chart is also a part of two-candle Bearish engulfing pattern. Let's discuss double candle patterns in the next chapter.
 
@@ -85,13 +85,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_3qz62n.jpg)
+![Meenalochani .](images/img_3qz62n.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -133,7 +133,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

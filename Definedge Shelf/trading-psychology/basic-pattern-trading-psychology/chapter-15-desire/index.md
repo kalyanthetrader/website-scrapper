@@ -37,7 +37,7 @@ We have hope, desire, ambition and expectations from the trading. Achieving what
 
 But when desire is money, your focus and action are based on it. The focus on shadow profit and loss will make you suffer. Your tendencies of strong desire and willingness results in short-term approach and emotion-based decisions, and you learn wrong lessons. Non-fulfilment of hopes and desires leads to anger. Anger leads to revenge and emotional trading.
 
-![](./images/image-40.png)
+![](images/image-40.png)
 
 Wrong desire leads to wrong outcome. Wrong desires are non-fulfilling. They are like a mirage.
 
@@ -45,7 +45,7 @@ Let’s change the direction of the desire. Let’s make it a right desire.
 
 If you look at the bigger picture and have the desire for growth, then the things will change. Growth in every aspect, not only monetary. Your focus and action will be on the process and your approach will be long-term. You’ll consistently see the improvement and make money as well.
 
-![](./images/image-39.png)
+![](images/image-39.png)
 
 Have a strong desire to become a good trader. You can convert your weakness into strength by doing this. This desire will not distract, rather it will help you to remain focused. When your desire is right, your actions will be right. Then the focus on execution of the process will be your only concern.
 
@@ -111,13 +111,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_i0lubd.jpg)
+![Meenalochani .](images/img_i0lubd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -159,7 +159,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

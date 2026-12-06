@@ -35,7 +35,7 @@ Multi-chart scanner is a very useful feature under smart scanner section in Trad
 - P&F RS
 - Ratio chart
 
-![](./images/image-198.png)
+![](images/image-198.png)
 
 We discussed earlier that each charting method has some unique properties to offer. Taking advantage of those properties and create setup using different charting methods would be an interesting study.
 
@@ -45,7 +45,7 @@ For example, we discussed above usefulness of Doji or Hanging man getting failed
 
 See the image below.
 
-![](./images/image-199.png)
+![](images/image-199.png)
 
 You can also select timeframe and settings for each charting method.
 
@@ -59,13 +59,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_uucx79.jpg)
+![Meenalochani .](images/img_uucx79.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -107,7 +107,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

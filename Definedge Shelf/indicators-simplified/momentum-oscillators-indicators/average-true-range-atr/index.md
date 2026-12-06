@@ -18,13 +18,13 @@ by **PRASHANT SHAH** -
 
 Range of any candle is a difference between its High and Low price.
 
-![ATR%](./images/2_ATR.png)
+![ATR%](images/2_ATR.png)
 
 J. Welles Wilder introduced a concept called True Range. Formula of True Range:
 
 Maximum of (Current High – Current Low, Current Low – Prev Close, Current High – Prev Close)
 
-![ATR%](./images/3_ATR.png)
+![ATR%](images/3_ATR.png)
 
 The average price of true range over last several candles is known as Average True Range. 14-day period suggested by Wilder is popular and widely used parameter for ATR.
 
@@ -36,17 +36,17 @@ What is more logical then?
 
 Percentage of ATR in relation to the prevailing price would make comparison across time periods meaningful. So, current 14-day ATR% reading of Nifty is 8.43%. Now, this can be compared with past data for meaningful comparison.
 
-![ATR%](./images/4_ATR.png)
+![ATR%](images/4_ATR.png)
 
 Prior to the recent crash, the ATR% for Nifty went above 5% way back in 2008. It peaked around 9.41% in Oct 2008. Hence, Nifty is close to its all-time-high volatility levels. Current ATR% reading of Nifty 500 is around 8.08%. It was also around same levels in Oct 2008.
 
 If we check ATR% reading of stocks, more than 95% of stocks of Nifty 500 universe are above the 5% range. And all stocks of Nifty 50 universe are above that range.
 
-![ATR%](./images/5_ATR.png)
+![ATR%](images/5_ATR.png)
 
 This has happened for the first time. The usual ATR% range for stocks is between 2% -5%.
 
-![ATR%](./images/6_ATR.png)
+![ATR%](images/6_ATR.png)
 
 Like everything else, volatility too is cyclical. After current expansion, a range contraction is the likely outcome, but we don’t know when this would happen. Current situation is so unprecedented that we might see further spike in volatility before it subsides.
 
@@ -68,13 +68,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_mmecpv.jpg)
+![Meenalochani .](images/img_mmecpv.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -116,7 +116,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

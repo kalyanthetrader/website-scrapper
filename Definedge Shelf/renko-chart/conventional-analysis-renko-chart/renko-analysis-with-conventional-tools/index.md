@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Renko analysis with Conventional tools
@@ -40,7 +40,7 @@ Previous peaks and bottoms are treated as significant support and resistance pri
 
 Let’s consider the Ajanta Pharma Renko chart in Figure 2.1, showing some support and resistance levels.
 
-![](./images/image-318.png)
+![](images/image-318.png)
 
 Due to the clarity with which a Renko chart captures trends, it is a visual treat to analyse them. In the chart shown in the above chart, horizontal lines are drawn for major tops and bottoms that acted as support and resistance.
 
@@ -50,13 +50,13 @@ The concept underlying the polarity principle, wherein a previous support, when 
 
 Double tops and double bottoms are popular chart formations used in traditional chart analysis. A double top is a bearish reversal pattern that is completed when two tops are formed at a similar level and the price falls below the neckline — the lowest point between the two. Conversely, when price forms two lows in the same zone and goes above the neckline — the highest point between the two lows of the pattern — it's a bullish reversal pattern termed as a double bottom pattern.
 
-![](./images/image-319.png)
+![](images/image-319.png)
 
 Double bottom and double top patterns with neckline indicated on a line chart
 
 The double top and double bottom patterns shown above can be identified on Renko charts as well. Have a look at the examples featured in the Renko chart below.
 
-![](./images/image-320.png)
+![](images/image-320.png)
 
 A double bottom pattern in a Renko chart is characterised by two bearish bricks appearing at a similar level, and a breakout above the neckline of the pattern.
 
@@ -67,13 +67,13 @@ A double bottom is a bullish pattern which shows that the price has taken suppor
 - A Renko double bottom support pattern is confirmed when a bullish brick appears after two bricks have formed at a similar level, indicating support. The pattern gets negated if the price then goes below the support brick.
 - A Renko double top resistance pattern is confirmed when a bearish brick appears after two bullish bricks have formed at a similar level. This bearish pattern fails if a bullish brick is formed above the resistance brick.
 
-![](./images/image-322.png)![](./images/image-321.png)
+![](images/image-322.png)![](images/image-321.png)
 
 A reversal brick provides confirmation of the support and resistance levels concerned and makes for an effective trade setup.
 
 One can also choose to wait for the neckline break as confirmation, but I recommend using a lower brick value chart in that case. A brick reversal filters out frequently appearing formations, and other methods of analysis help in identifying high probability trading opportunities.
 
-![](./images/image-323.png)
+![](images/image-323.png)
 
 Multiple top or bottom patterns such as triple top and triple bottom formations can also be identified in a similar manner. Have a look at above chart.
 
@@ -83,13 +83,13 @@ There remains the question about targets and exit rules. Here we are restricting
 
 Below is a Renko chart of Reliance Capital showing triple tops and triple bottoms.
 
-![](./images/image-324.png)
+![](images/image-324.png)
 
 Triple tops and triple bottoms in a 1% brick daily Renko chart of Reliance Capital. Pattern A is a triple top confirmed by a bearish brick reversal. Pattern B is not a triple bottom because the brick did not reverse immediately, though it did so eventually. Pattern C is where the brick did not turn bearish and hence it is not a triple top formation; in fact, it is a resistance breakout pattern.
 
 Below is a Renko chart of SBI showing support and resistance levels.
 
-![](./images/image-325.png)
+![](images/image-325.png)
 
 SBI’s round trip from Rs. 150 to Rs. 150 had a few Renko support and resistance levels in between which you can observe on this daily 1% brick value chart
 
@@ -99,7 +99,7 @@ A horizontal trend line is another popular technique where a line is drawn conne
 
 Below is a chart of Axis Bank showing horizontal support / resistance lines on a Renko chart.
 
-![](./images/image-326.png)
+![](images/image-326.png)
 
 Renko double bottom setup at a support line in a 1% brick daily chart of Axis Bank. Arrow shows where  price took support at a previous resistance line is. Trade can be identified by using these conceptstogether.Higher Low, Lower High
 
@@ -107,7 +107,7 @@ When the price forms a low which is higher than the previous low, it is known as
 
 Correspondingly, a lower high is marked when the price forms a high point lower than the previous high. This is considered an early signal of a potential top and a trend reversal to down. Brick reversal formations help in identifying these patterns. Let’s see how in the chart featured below.
 
-![](./images/image-327.png)
+![](images/image-327.png)
 
 The triple top formation shown in the above chart was followed by a significant downtrend. Later, at the right hand edge of the chart, the price formed a higher low at the bottom, signaling an impending reversal of the prior downtrend to up.
 
@@ -151,11 +151,11 @@ All ratios are calculated in a similar manner. For a bearish retracement, the di
 
 Below chart illustrates a retracement in a bullish price move from Point A to Point B (Retracement in uptrend).
 
-![](./images/image-333.png)
+![](images/image-333.png)
 
 Below chart illustrates a retracement in a bearish price move from Point A to Point B (Retracement in downtrend).
 
-![](./images/image-334.png)
+![](images/image-334.png)
 
 Price correction in a strong move is the logical setup for entering a trade. The risk is usually low and there is a sense of psychological comfort of not buying at the high price point — or selling at the low price point, as the case may be .
 
@@ -163,11 +163,11 @@ We can apply Fibonacci retracement to Renko charts as well — by connecting the
 
 Let’s consider the Renko chart of Grasim shown in Figure 2.13.
 
-![](./images/image-328.png)
+![](images/image-328.png)
 
 1% brick daily Renko chart of Grasim with 23.60%, 38.20%, 50% and 61.80% Fibonacci retracements applied on it. In this case, the price did not take support at 23.6% retracement but reversed from the 38.2% ratio level. Trading it with a brick reversal becomes a more logical decision.
 
-![](./images/image-329.png)
+![](images/image-329.png)
 
 The price of Grasim retraced from 50% retracement level of the earlier down swing move and formed a Renko resistance setup in this 1% brick daily chart.
 
@@ -183,11 +183,11 @@ The trend line is another basic and popular tool used in technical analysis. As 
 
 Trend lines can be drawn in a similar manner on Renko charts, too. We connect the lows of two bricks to draw a rising bullish line; and connect the price tops of two bricks to draw a falling bearish line.
 
-![](./images/image-330.png)![](./images/image-331.png)
+![](images/image-330.png)![](images/image-331.png)
 
 Renko chart of AIA Engineering with trend lines. The trend line labelled A is a bullish rising line that connects the lows of bearish bricks. Trend Line B is a bearish falling line connecting the top of bullish bricks. Trend Line C is a horizontal line drawn by connecting the highs. It shows a resistance that the price cleared eventually, resulting in a bullish breakout. Trend Line D is relatively steep bullish line drawn by connecting price lows.
 
-![](./images/image-332.png)
+![](images/image-332.png)
 
 Trend line breakouts on a Renko chart of Reliance Infra. Point A and Point B show a breach of bullish trend lines. Point C is a resistance trend line breakout after a double bottom formation.~
 
@@ -195,11 +195,11 @@ Trend line breakouts on a Renko chart of Reliance Infra. Point A and Point B sho
 
 A channel line is created by drawing a line parallel to the trend line on a chart.
 
-![](./images/image-335.png)
+![](images/image-335.png)
 
 A line drawn parallel to a bullish trend line is a rising channel line. Correspondingly, a falling channel line is drawn by plotting a line parallel to the bearish trend line.
 
-![](./images/image-336.png)
+![](images/image-336.png)
 
 **Patterns with Trend Lines**
 
@@ -207,43 +207,43 @@ Traditional chart patterns, such as head and shoulders, cup and handle, rounding
 
 Take a look at the Renko chart of Tata Steel shown below.
 
-![](./images/image-337.png)
+![](images/image-337.png)
 
 Renko chart of Tata Steel. Swing Move B is contained within Swing Move A, and Swing Move C within Swing Move B. Move D finally breaks out. It is a triangular converging formation where trend lines helped in identifying the breakout.
 
 Below is a chart of Adani Enterprises that shows price patterns along with trend lines.
 
-![](./images/image-338.png)
+![](images/image-338.png)
 
 Renko chart of Adani enterprises. Cup and handle formations at points A and B were effective on this chart. Apart from these, support, resistance and trend line breach formations are also seen on the chart.
 
 Below is a Renko chart of TCS with trend lines and support and resistance patterns
 
-![](./images/image-339.png)
+![](images/image-339.png)
 
 Below chart of Aurobindo Pharma is another example of support, resistance and trend line breakout patterns on a Renko chart.
 
-![](./images/image-340.png)
+![](images/image-340.png)
 
 Below is a Renko chart of Tata Motors capturing the concepts discussed in this chapter.
 
-![](./images/image-341.png)
+![](images/image-341.png)
 
 Below is a Renko chart of Dr Reddy for your observation.
 
-![](./images/image-342.png)
+![](images/image-342.png)
 
 Above Renko chart of Dr. Reddy Labs. Pattern A is an inverted head and shoulders while Pattern B is a head and shoulders formation. A larger head and shoulders formation is also at play but is not shown in the chart to avoid confusion. As observed earlier, traditional price patterns of technical analysis are easier to identify on Renko charts.
 
 Below is a chart of Hero Motocorp showing Renko support and resistance formations. Rising bottom formation followed by horizontal trend line break is shown in the chart.
 
-![](./images/image-343.png)
+![](images/image-343.png)
 
 Above chart of Hero Motocorp shows Renko support and resistance formations. A rising bottoms formation, followed by a horizontal trend line break is also seen in the chart.
 
 Below Renko chart of BEML showing trend lines and converging formation.
 
-![](./images/image-344.png)
+![](images/image-344.png)
 
 **Higher Brick-value charts for assessing long-term trends**
 
@@ -251,17 +251,17 @@ As observed earlier, the bigger time frame picture can be analysed by using high
 
 See below is a Renko chart of Jswsteel plotted with 5% brick-value.
 
-![](./images/image-345.png)
+![](images/image-345.png)
 
 Below is a chart of Jublfood plotted with 5% brick value.
 
-![](./images/image-346.png)
+![](images/image-346.png)
 
 In above charts, you will notice smaller sized bricks at lower price levels and bigger ones at relatively higher prices level due to the inherent nature of calculating logarithmic brick levels. As explained earlier, it is very important to use log bricks while analysing long term charts.
 
 Below is A daily chart of Reliance Industries with 5% brick value.
 
-![](./images/image-347.png)
+![](images/image-347.png)
 
 Above chart illustrates a difficult phase to trade. The price was in a long convergence formation for about 9 years. Renko support and resistance patterns during this period are shown on the chart.
 
@@ -273,7 +273,7 @@ Truly speaking, however, Renko analysis begins thereafter.
 
 Before we go any further about Renko charts, it is very important for you to spend some time on the construction of these charts. Have a look at below image.
 
-![](./images/image-348.png)
+![](images/image-348.png)
 
 Above chart shows the formation of bricks; it is basically a line chart converted into bricks. Doing so has the follow major advantages:
 
@@ -287,11 +287,11 @@ Above chart shows the formation of bricks; it is basically a line chart converte
 
 5.  Size of the bricks can be changed. So if you want to seek more information, you simply reduce the brick value. If you want to see a very large picture, increase the brick value. Below chart brings out this point clearly by way of a line chart.
 
-![](./images/image-349.png)
+![](images/image-349.png)
 
 The three images displayed below are Renko charts, with different brick values, of the line chart shown above.
 
-![](./images/image-350.png)
+![](images/image-350.png)
 
 The chart with 0.50% brick value has more information, and we can filter the noise _via_ higher brick values to look at the larger picture. We will discuss how we can make the best use of this knowledge in the forthcoming chapters.
 
@@ -299,7 +299,7 @@ I believe in breakouts on closing basis in line charts. The above comparative im
 
 Now, consider the Bajaj Financial Services chart shown in Figure 2.34, which bring out how Renko charts show us the trend in the best possible manner.
 
-![](./images/image-351.png)
+![](images/image-351.png)
 
 Observe the strong trending moves in this 1% brick daily chart of Bajaj Financial Services, wherein there are very few corrective bricks in between. Riding a profitable position is arguably the most difficult thing to do. But, remember too, the ability to ride trends is essential to earn significant returns in trading.
 
@@ -309,13 +309,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_s71wpf.jpg)
+![Meenalochani .](images/img_s71wpf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -331,7 +331,7 @@ Inline Feedbacks
 
 View all comments
 
-![BABUJI VIDHYASAGAR](./images/img_vnk5yf.jpg)
+![BABUJI VIDHYASAGAR](images/img_vnk5yf.jpg)
 
 Member
 
@@ -345,7 +345,7 @@ Thanks & Grateful Prashanth Ji
 
 Reply
 
-![PRASHANT SHAH](./images/img_mxbf3i.jpg)
+![PRASHANT SHAH](images/img_mxbf3i.jpg)
 
 Author
 
@@ -366,7 +366,7 @@ Prashant
 
 Reply
 
-![NIKHIL SHARADCHANDRA RANADE](./images/img_a6sy6c.jpg)
+![NIKHIL SHARADCHANDRA RANADE](images/img_a6sy6c.jpg)
 
 Member
 
@@ -380,7 +380,7 @@ VERY WELL EXPLAINED IN A MOST SIMPLIFIED WAY. THANK YOU SIR ..!
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -401,7 +401,7 @@ Prashant
 
 Reply
 
-![Anuradha AvinashJoshi .](./images/img_lrkngl.jpg)
+![Anuradha AvinashJoshi .](images/img_lrkngl.jpg)
 
 Member
 
@@ -415,7 +415,7 @@ very well explained Prashant ji.thank you sooo much
 
 Reply
 
-![VED PRAKASH MISHRA](./images/img_v8q4gb.jpg)
+![VED PRAKASH MISHRA](images/img_v8q4gb.jpg)
 
 Member
 
@@ -455,7 +455,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

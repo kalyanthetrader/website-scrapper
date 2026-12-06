@@ -38,19 +38,19 @@ If there is a Double Top Buy and column is also 'X', it is a strong formation; h
 
 **Image 7.1.1: Matrix score**
 
-![](./images/image-975.png)
+![](images/image-975.png)
 
 If there is Double Bottom Sell signal and column is also of 'O', it is a weak structure; hence, score assigned is -2. But if there is a column of 'X' after Double Bottom Sell signal that has not yet generated a buy signal, then score is -1.
 
 **Image 7.1.2: Matrix score**
 
-![](./images/image-976.png)
+![](images/image-976.png)
 
 But if there is no Buy or Sell pattern on the chart, then score given is 0.
 
 **Image 7.1.3: Matrix score**
 
-![](./images/image-977.png)
+![](images/image-977.png)
 
 Hence every stock can be scored based on the recent pattern as per the method explained above. Maximum score is 2 and the minimum is -2. It will be zero if there is no signal. Matrix calculates score on four different box-values and aggregates them. Stocks are ranked based on the total aggregate score. If signals are Double Top Buy along with column of 'X' on all four box-values, then the maximum score of 8 will be assigned, indicating strong bullish trend across box-sizes. If pattern is Double Bottom Sell signal on all four box-values, then score is -8, which is the lowest possible score, suggesting bearish structure.
 
@@ -60,7 +60,7 @@ Below is the Point & Figure performance matrix on 0.25%, 0.50%, 1% and 1.5% box-
 
 **Image 7.1.4: Nifty all sectors Matrix score chart**
 
-![](./images/image-978.png)
+![](images/image-978.png)
 
 It can be seen from the image above that price patterns of Consumption, Pharma, Metal and MNC are bullish across the box-values, whereas Service sector and PSU banks seem to be under pressure. Further analysis can be performed on individual charts of sectors or Relative strength charts, which we will discuss in Chapter 8.
 
@@ -68,7 +68,7 @@ Similarly, stocks from a sector or group can also be viewed in the matrix format
 
 **Image 7.1.5: Nifty metal index Matrix score chart**
 
-![](./images/image-979.png)
+![](images/image-979.png)
 
 A list of performing and non-performing stocks can easily be identified using this objective method. Individual analysis of stocks can be performed thereafter. Box-values shown in the example can be varied to suit the user.
 
@@ -92,13 +92,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8jcijj.jpg)
+![Meenalochani .](images/img_8jcijj.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -140,7 +140,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

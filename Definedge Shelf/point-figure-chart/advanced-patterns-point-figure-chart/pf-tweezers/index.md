@@ -32,11 +32,11 @@ Though they look simple, P&F Tweezers are an outcome of a reverse-engineering pr
 
 Have a look at the pattern shown in below Image. It is a simple horizontal pattern indicating accumulation or distribution that we usually analyse on the time-based charts. It shows us that a base is created before price changes direction.
 
-![](./images/image-284.png)
+![](images/image-284.png)
 
 The same formation can also be designed on P&F charts. Have a look at below Image.
 
-![](./images/image-285.png)
+![](images/image-285.png)
 
 There is a price consolidation pattern between two columns. For the bullish pattern, column of ‘O’ is entry into the pattern and column of 'X' is exit from the pattern. Similarly, for bearish pattern, entry column should be column of 'X' and exit column should be of 'O'.
 
@@ -46,7 +46,7 @@ The first rule is that entry and exit columns of Tweezer should be anchor column
 
 pattern. A bearish Tweezer gets active when price goes below the low price of column of 'O' that completes the pattern. (See below Image)
 
-![](./images/image-286.png)
+![](images/image-286.png)
 
 Activation can happen in the next immediate column or few columns later. But price shouldn't fall below the Bottom of the bullish pattern or the Top of the bearish pattern before activation.
 
@@ -54,13 +54,13 @@ To begin with, I recommend this pattern on 1% (medium term) box-value. If consol
 
 Have a look at chart shown below, which shows the chart of Axis bank showing the Tweezer formation.
 
-![](./images/image-287.png)
+![](images/image-287.png)
 
 Notice that the columns marked by arrows on the chart are the entry and exit anchor columns. There is a six-column consolidation pattern between them and the bullish Tweezer pattern gets activated in the subsequent column when price goes above the column of 'X' that completed the Tweezer. For simplicity and to begin with, one can define anchor column on 1% box-value as a column with at least ten boxes.
 
 This way, the pattern becomes objective. There is a logical projection method also in the P&F arsenal that can be used in these base breakout formations. We can use the “aggressive horizontal counts” in Tweezer patterns to calculate targets. Have a look at the same chart of Axis bank along with counts, shown below.
 
-![](./images/image-288.png)
+![](images/image-288.png)
 
 The count gets activated along with Tweezer.
 
@@ -76,11 +76,11 @@ The Tweezer formation captures the shift in the demand-supply equation. The seco
 
 Below is a chart of Bharat Forge showing the Tweezer formation.
 
-![](./images/image-289.png)
+![](images/image-289.png)
 
 A nonactivated bearish Tweezer is shown in the above chart. Remember, only active Tweezers are valid and should be traded. Never pre-empt the pattern because you will find many Tweezers and apparently good-looking formations that do not get active or become active later. So, it is always advisable to wait for the confirmation of the pattern completion before initiating trades
 
-![](./images/image-290.png)
+![](images/image-290.png)
 
 A bullish ABC pattern and 45-degree upsloping trend lines from Mini Bottoms are also shown in the above chart above. A bullish Tweezer pattern is also highlighted. Notice that Follow-through that activates bullish Tweezer pattern is also a Super pattern in this instance.
 
@@ -92,7 +92,7 @@ One can also trade basic signal after the Tweezer pattern and ignore the targets
 
 Below is a chart of Andhra bank showing different active Tweezers.
 
-![](./images/image-291.png)
+![](images/image-291.png)
 
 It can be observed from the above chart that not all the Tweezer patterns turned out to be profitable, but the overall win ratio is high.
 
@@ -102,7 +102,7 @@ Tweezers are applicable on all box-values and time frames, but the rules need to
 
 Below is a chart of Asian Paints, showing the Tweezer pattern on a 0.25% box-value chart.
 
-![](./images/image-292.png)
+![](images/image-292.png)
 
 There can be Tweezers within the Tweezer; all of them are valid as long as they comply with the rules.
 
@@ -119,7 +119,7 @@ The P&F Tweezer bullish formation rules are:
 5.  A column breakout in any of the subsequent columns, activates the tweezer and the count
 6. The bullish pattern gets negated when bottom of the pattern gets broken
 
-![](./images/TP_011.png)
+![](images/TP_011.png)
 
 A – First Anchor column – Minimum 10 boxes in the column.
 
@@ -139,7 +139,7 @@ I find price pattern trading very effective. Below is an explanation to how a pa
 
 ‘Cup and handle’ is a popular pattern.
 
-![](./images/image-58.png)
+![](images/image-58.png)
 
 Characteristics:
 
@@ -153,7 +153,7 @@ C1 = Small base
 
 D = Breakout
 
-![](./images/image-59-1024x616.png)
+![](images/image-59-1024x616.png)
 
 It can be defined on a P&F chart:
 
@@ -167,7 +167,7 @@ C1 = Small base
 
 D = Follow-through DTB
 
-![](./images/image-60-1024x908.png)
+![](images/image-60-1024x908.png)
 
 C1 is mostly a single column correction but of 2 – 4 small size column consolidation is a possibility.
 
@@ -177,7 +177,7 @@ Plot it on multiple box-values to identify the pattern of varying size.
 
 An example of it:
 
-![](./images/image-61.png)
+![](images/image-61.png)
 
 Most important pattern: Its objective in nature. So, you can scan and backtest it.
 
@@ -193,13 +193,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_lb8n86.jpg)
+![Meenalochani .](images/img_lb8n86.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -241,7 +241,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

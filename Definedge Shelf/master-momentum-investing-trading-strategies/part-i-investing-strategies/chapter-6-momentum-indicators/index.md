@@ -52,7 +52,7 @@ Let us try to understand the underlying formula and logic behind this indicator.
 
 The RSI indicator is calculated based on the closing price. We can define bullish and bearish prices on a closing basis (line chart) as follows.
 
-![RSI](./images/Image-6_1-Bullish-and-bearish-price-on-the-line-chart.jpg)
+![RSI](images/Image-6_1-Bullish-and-bearish-price-on-the-line-chart.jpg)
 
 Image 6.1: Bullish and bearish price on the line chart.
 
@@ -62,7 +62,7 @@ Price moves help us understand how much bullish and bearish. Let us now discuss 
 
 See image 6.2.
 
-![RSI](./images/Image-6_2-Bullish-and-bearish-price-length-on-the-line-chart.png)
+![RSI](images/Image-6_2-Bullish-and-bearish-price-length-on-the-line-chart.png)
 
 Image 6.2: Bullish and bearish price length on the line chart.
 
@@ -70,7 +70,7 @@ The price increased by 10 points and decreased by 15 points. This is more of a b
 
 See Figure 6.3. It is a chart connecting the 10 closing prices and the gains and losses for each session.
 
-![RSI](./images/Image-6_3-Gain-and-loss-calculation-on-the-line-chart.png)
+![RSI](images/Image-6_3-Gain-and-loss-calculation-on-the-line-chart.png)
 
 Image 6.3: Gain and loss calculation on the line chart.
 
@@ -118,7 +118,7 @@ If RSI is at 70, the average gains are 70% of the total gains and losses. If the
 
 RSI oscillates between 0 and 100, but it is a momentum indicator because it calculates the strength of the average gains (bulls) over the total gain or loss marked. A higher RSI reading or increasing RSI indicates that the momentum is bullish. An RSI reading greater than 50 indicates that the average gains are higher than the average loss.
 
-![](./images/Image-6_4-ABB-Daily-Candlestick-chart-with-14-period-RSI-indicator.jpg)
+![](images/Image-6_4-ABB-Daily-Candlestick-chart-with-14-period-RSI-indicator.jpg)
 
 Image 6.4: ABB Daily Candlestick chart with 14-period RSI indicator.
 
@@ -134,7 +134,7 @@ The 252-period is chosen because our price performance filter in the strategy is
 
 Take a look at image 6.5.
 
-![](./images/Image-6_5-CHAMBLFERT-Daily-Candlestick-chart-with-252-period-RSI-indicator.jpg)
+![](images/Image-6_5-CHAMBLFERT-Daily-Candlestick-chart-with-252-period-RSI-indicator.jpg)
 
 Image 6.5: CHAMBLFERT Daily Candlestick chart with 252-period RSI indicator.
 
@@ -163,7 +163,7 @@ Strategy details:
 
 Table 6.1: Month- and Year-wise Total P&L Data for Strategy MIP-22, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-6_1-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-6_1-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -212,7 +212,7 @@ Strategy Details:
 
 Table 6.2: Month- and Year-wise Total P&L Data for Strategy MIP-23, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-6_2-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-6_2-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -253,7 +253,7 @@ Can you decipher why this was the case? Ask yourself what causes the short-term 
 
 The short-term average will be above the long-term average when there are bullish prices in the short term. Therefore, if the short-term trend is strong, the distance between both averages will increase.
 
-![MACD](./images/Image-6_6-RELIANCE-Daily-Candlestick-chart.jpg)
+![MACD](images/Image-6_6-RELIANCE-Daily-Candlestick-chart.jpg)
 
 Image 6.6: RELIANCE Daily Candlestick chart with 12-period and 26-period moving averages.
 
@@ -277,7 +277,7 @@ When the MACD line rises above the zero line, the trend is bullish, and the dist
 
 Image 6.7 illustrates this concept.
 
-![MACD](./images/Image-6_7-RELIANCE-Daily-Candlestick-chart.jpg)
+![MACD](images/Image-6_7-RELIANCE-Daily-Candlestick-chart.jpg)
 
 Image 6.7: RELIANCE Daily Candlestick chart with 12-day & 26-day moving averages and 12,26 MACD line.
 
@@ -291,7 +291,7 @@ We now have two lines: the MACD line and the signal line.
 
 MACD line falling below the signal line indicates that even though the short-term average is above the long-term average, the difference between them is narrowing, and vice versa. See image 6.8 for more details on this concept.
 
-![MACD](./images/Image-6_8-RELIANCE-Daily-Candlestick-chart.jpg)
+![MACD](images/Image-6_8-RELIANCE-Daily-Candlestick-chart.jpg)
 
 Image 6.8: RELIANCE Daily Candlestick chart with 12,26,9 period MACD Indicator.
 
@@ -299,7 +299,7 @@ An MACD line above the signal line is considered bullish, while an MACD line bel
 
 The difference between the MACD line and the signal line is typically plotted as a MACD Histogram on the chart. It was developed by Thomas Aspray. See image 6.9.
 
-![MACD](./images/Image-6_9-RELIANCE-Daily-Candlestick-chart.jpg)
+![MACD](images/Image-6_9-RELIANCE-Daily-Candlestick-chart.jpg)
 
 Image 6.9: RELIANCE Daily Candlestick chart with 12,26,9 period MACD-Histogram Indicator.
 
@@ -309,7 +309,7 @@ When the Histogram bar is rising, it indicates that the difference between the M
 
 See Image 6.10.
 
-![](./images/Image-6_10-MACD-indicator-explanation.jpg)
+![](images/Image-6_10-MACD-indicator-explanation.jpg)
 
 Image 6.10: MACD indicator explanation.
 
@@ -342,7 +342,7 @@ Below are the strategy details:
 
 Table 6.3: Month- and Year-wise Total P&L Data for Strategy MIP-24, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-6_3-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-6_3-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -379,7 +379,7 @@ George Lane developed Stochastic indicator during late 1950s. It is a very popul
 
 See image 6.11.
 
-![CMO](./images/Image-6_11-Five-candles-merged-into-one.jpg)
+![CMO](images/Image-6_11-Five-candles-merged-into-one.jpg)
 
 Image 6.11: Five candles merged into one.
 
@@ -393,7 +393,7 @@ For example, the high of this merged candle is 120, and the low is 80. So, the r
 
 The range of this candle shows the price range for the last five sessions.
 
-![CMO](./images/Image-6_12-High-and-low-prices-of-the-merged-candle.png)
+![CMO](images/Image-6_12-High-and-low-prices-of-the-merged-candle.png)
 
 Image 6.12: High and low prices of the merged candle.
 
@@ -407,7 +407,7 @@ If the value of CL is a large number, it is a bullish sign, indicating that the 
 
 However, how do we determine whether it is high or low just from the absolute number? We can get to know that if we divide this by range – Let’s call it K.
 
-![CMO](./images/Image-6_13-CL-Positioning.jpg)
+![CMO](images/Image-6_13-CL-Positioning.jpg)
 
 Image 6.13: CL Positioning.
 
@@ -433,7 +433,7 @@ The stochastic indicator oscillates between 0 and 100.
 
 See below image. It is 5,3,3 Stochastics indicator is plotted below the Nifty Candlestick chart.
 
-![Stochastics](./images/Image-6_14-Nifty-50-daily-candlestick-chart-with-533-Stochastic-indicator.jpg)
+![Stochastics](images/Image-6_14-Nifty-50-daily-candlestick-chart-with-533-Stochastic-indicator.jpg)
 
 Image 6.14: Nifty 50 daily candlestick chart with 5,3,3 Stochastic indicator.
 
@@ -463,7 +463,7 @@ Imagine 200 candles instead of 5 candles in image 6.11 and 6.12. The stochastic 
 
 See image 6.15.
 
-![](./images/Image-6_15-NTPC-daily-candlestick-chart-with-200-period-Stochastic-indicator.jpg)
+![](images/Image-6_15-NTPC-daily-candlestick-chart-with-200-period-Stochastic-indicator.jpg)
 
 Image 6.15: NTPC daily candlestick chart with 200-period Stochastic indicator.
 
@@ -490,7 +490,7 @@ Strategy details:
 
 Table 6.4: Month- and Year-wise Total P&L Data for Strategy MIP-25, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-6_4-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-6_4-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -521,7 +521,7 @@ J. Welles Wilder developed ADX indicator. Similar to the RSI, it is a very popul
 
 You will see three lines that form part of the ADX indicator appearing in the lower panel in the chart below. Let us understand them.
 
-![](./images/Image-6_16-Nifty-50-daily-candlestick-chart.jpg)
+![](images/Image-6_16-Nifty-50-daily-candlestick-chart.jpg)
 
 Image 6.16: Nifty 50 daily candlestick chart with 14-period ADX indicator.
 
@@ -529,7 +529,7 @@ Before we understand the ADX and its components, it is important to sort out a f
 
 Let us start with the Range. The range of any candle is the difference between the High and Low prices.
 
-![ADX](./images/Image-6_17-Candle-range.jpg)
+![ADX](images/Image-6_17-Candle-range.jpg)
 
 Image 6.17: Candle range.
 
@@ -537,7 +537,7 @@ J. Welles Wilder introduced a concept called True Range.
 
 Formula of True Range: Maximum of (Current High – Current Low, Current Low – Prev Close, Current High – Prev Close)
 
-![](./images/Image-6_18-True-range-calculation.jpg)
+![](images/Image-6_18-True-range-calculation.jpg)
 
 Image 6.18: True range calculation.
 
@@ -557,13 +557,13 @@ Difference between low of current candle with previous candle is B.
 
 If there is a new high in the current candle, it is bullish; if there is a new low, it is bearish.
 
-![ADX](./images/Image-6_19-New-high-and-new-low.jpg)
+![ADX](images/Image-6_19-New-high-and-new-low.jpg)
 
 Image 6.19: New high and new low.
 
 Thus, there are four possibilities for defining the direction of every candle. See image 6.20.
 
-![](./images/Image-6_20-Four-possibilities-for-defining-direction.png)
+![](images/Image-6_20-Four-possibilities-for-defining-direction.png)
 
 Image 6.20: Four possibilities for defining direction.
 
@@ -575,13 +575,13 @@ If we divide the Bullish direction by ATR (volatility), we get Bullish Direction
 
 Directional movement indicator = Direction / Volatility.
 
-![](./images/Image-6_21-Direction-divided-by-volatility.png)
+![](images/Image-6_21-Direction-divided-by-volatility.png)
 
 Image 6.21: Direction divided by volatility.
 
 The green line in the image 6.21 is the Bullish DMI+ line, and the red line is the DMI − line, as explained above.
 
-![ADX](./images/Image-6_22-DRREDDY-daily-candlestick-chart-with-14-period-ADX-indicator.jpg)
+![ADX](images/Image-6_22-DRREDDY-daily-candlestick-chart-with-14-period-ADX-indicator.jpg)
 
 Image 6.22: DRREDDY daily candlestick chart with 14-period ADX indicator.
 
@@ -597,7 +597,7 @@ Let me explain this using an example.
 
 If I have 5 green balls and 10 red balls in a basket. Who has majority?
 
-![](./images/Image-6_23-Green-and-Red-balls.jpg)
+![](images/Image-6_23-Green-and-Red-balls.jpg)
 
 Image 6.23: Green and Red balls.
 
@@ -613,7 +613,7 @@ If the DMI+ line is above the DMI- line and the ADX is rising, the trend is bull
 
 If the DMI+ line is below the DMI- line and the ADX is rising, the trend is bearish, and there is a strong momentum.
 
-![ADX](./images/Image-6_24-DRREDDY-daily-candlestick-chart-with-ADX-indicator-showing-ADX-lines.png)
+![ADX](images/Image-6_24-DRREDDY-daily-candlestick-chart-with-ADX-indicator-showing-ADX-lines.png)
 
 Image 6.24: DRREDDY daily candlestick chart with ADX indicator showing ADX lines.
 
@@ -623,7 +623,7 @@ For the momentum investing plan, we can use the trend of the DMI lines over a la
 
 Let us try the 200-period ADX DMI crossover rule as a strategy in the momentum-investing plan. The DMI lines remain bullish as long as the trend is stronger than volatility in a long-term pattern.
 
-![](./images/Image-6_25-CRISIL-daily-candlestick-chart-with-200-period-ADX-indicator.jpg)
+![](images/Image-6_25-CRISIL-daily-candlestick-chart-with-200-period-ADX-indicator.jpg)
 
 Image 6.25 CRISIL daily candlestick chart with 200-period ADX indicator.
 
@@ -648,7 +648,7 @@ Below are the strategy details:
 
 Table 6.5: Month- and Year-wise Total P&L Data for Strategy MIP-26, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-6_5-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-6_5-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -685,13 +685,13 @@ While analysing the price trend, we can consider the closing price, the high pri
 
 Typical price = (High + Low + Close) / 3
 
-![CCI](./images/Image-6_26-Typical-price.jpg)
+![CCI](images/Image-6_26-Typical-price.jpg)
 
 Image 6.26: Typical price.
 
 If the closing price is exactly in the mid-range of the candle, the typical price would be equal to the closing price.
 
-![MAST](./images/Image-6_27-Typical-price.jpg)
+![MAST](images/Image-6_27-Typical-price.jpg)
 
 Image 6.27: Typical price.
 
@@ -701,7 +701,7 @@ If there are 5 members in a family. We can calculate the average weight of the f
 
 For example, the average weight of the family members is 80 kg.
 
-![A diagram of a family  AI-generated content may be incorrect.](./images/Image-6_28-Weight-of-family-members.jpg)
+![A diagram of a family  AI-generated content may be incorrect.](images/Image-6_28-Weight-of-family-members.jpg)
 
 Image 6.28: Weight of family members.
 
@@ -719,7 +719,7 @@ Motu: 20 (100 – 80)
 
 Kittu has relatively less weight because it is farther from the average, while Motu has relatively more weight.
 
-![](./images/Image-6_29-Weight-of-family-members.jpg)
+![](images/Image-6_29-Weight-of-family-members.jpg)
 
 Image 6.29: Weight of family members.
 
@@ -737,7 +737,7 @@ This calculation can also be applied to price data. We can calculate the average
 
 For example, the average of last 20-day price of Nifty is 10200. The mean deviation is 100 points. This means that, on average, price has remained within 100 points from the moving average over the last 20 bars. What if the current price is 10400? Difference would be 200 points (10400 – 10200). This is twice the average difference. That’s bullish, is not it?
 
-![CCI](./images/Image-6_30-Deviation.jpg)
+![CCI](images/Image-6_30-Deviation.jpg)
 
 Image 6.30: Deviation.
 
@@ -759,7 +759,7 @@ If the price (typical price) is above the moving average line, the CCI is above 
 
 If the difference is more than 1.5x, the CCI would move above +100 (Bullish) or below -100 (Bearish).
 
-![CCI](./images/Image-6_31-RELIANCE-daily-candlestick-chart.jpg)
+![CCI](images/Image-6_31-RELIANCE-daily-candlestick-chart.jpg)
 
 Image 6.31: RELIANCE daily candlestick chart with CCI Indicator.
 
@@ -771,7 +771,7 @@ Similar to the moving average, we will use the 200-period CCI in our momentum st
 
 Take a look at Image 6.32.
 
-![](./images/Image-6_32-ATUL-Daily-candlestick-chart.jpg)
+![](images/Image-6_32-ATUL-Daily-candlestick-chart.jpg)
 
 Image 6.32 ATUL Daily candlestick chart with 200-period CCI indicator.
 
@@ -796,7 +796,7 @@ Strategy details:
 
 Table 6.6: Month- and Year-wise Total P&L Data for Strategy MIP-27, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-6_6-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-6_6-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -833,7 +833,7 @@ Have you played Seesaw?
 
 Imagine Bulls and Bears are sitting on either side of the seesaw and playing on your screen.
 
-![](./images/Image-6_33-Seesaw.jpg)
+![](images/Image-6_33-Seesaw.jpg)
 
 Image 6.33: Seesaw.
 
@@ -849,7 +849,7 @@ In this example, let us assume that there are 5 bullish sessions and 5 bearish s
 
 Image 6.34 shows the points gained in each bullish session and the price lost in each bearish session.
 
-![](./images/Image-6_34-Gains-and-Losses.jpg)
+![](images/Image-6_34-Gains-and-Losses.jpg)
 
 Image 6.34: Gains and Losses.
 
@@ -895,7 +895,7 @@ We can also calculate the PFI on Typical price, instead of the closing price. We
 
 Typical price = (High + Low + Close) / 3
 
-![MFI](./images/Image-6_35-Typical-price.jpg)
+![MFI](images/Image-6_35-Typical-price.jpg)
 
 Image 6.35: Typical price.
 
@@ -931,7 +931,7 @@ Price falling with lower volume = Bearish but weak
 
 On the seesaw, when bulls win, there is buying pressure. When the bears win, there is selling pressure.
 
-![](./images/Image-6_36-Buying-and-selling-pressure.jpg)
+![](images/Image-6_36-Buying-and-selling-pressure.jpg)
 
 Image 6.36: Buying and selling pressure.
 
@@ -943,7 +943,7 @@ For this reason, I covered the MFI indicator in this section on momentum indicat
 
 See Image 6.37. The 10-period MFI is plotted on the chart. Observe bullish and bearish boxes.
 
-![](./images/Image-6_37-Buying-and-selling-pressure.jpg)
+![](images/Image-6_37-Buying-and-selling-pressure.jpg)
 
 Image 6.37: Buying and selling pressure.
 
@@ -955,7 +955,7 @@ The indicator uses ‘Sum’ in the formula; hence, I used the example of Seesaw
 
 MFI can also be used as a strategy in the momentum investing engine. The condition is that the 252-period MFI should be above 50. This ensures that the price- and volume-weighted index is bullish over the last 252 candles.
 
-![](./images/Image-6_38-SUNDARMFIN-Daily-candlestick-chart.jpg)
+![](images/Image-6_38-SUNDARMFIN-Daily-candlestick-chart.jpg)
 
 Image 6.38 SUNDARMFIN Daily candlestick chart with 252-period MFI indicator.
 
@@ -980,7 +980,7 @@ Strategy details:
 
 Table 6.7: Month- and Year-wise Total P&L Data for Strategy MIP-28, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-6_7-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-6_7-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -1017,7 +1017,7 @@ TSI, which combines momentum and the smoothing factor, is a helpful indicator fo
 
 Let us look at Image 6.39. It captures the daily fluctuations in the price over the past four sessions.
 
-![](./images/image-7.png)
+![](images/image-7.png)
 
 Image 6.39: Price fluctuations.
 
@@ -1043,7 +1043,7 @@ B = 13-period (Half of 25) EMA of A
 
 This is a double smoothing of the daily returns.
 
-![](./images/Image-6_40-Double-smoothing.png)
+![](images/Image-6_40-Double-smoothing.png)
 
 Image 6.40: Double smoothing.
 
@@ -1051,7 +1051,7 @@ However, daily fluctuations also show the volatility of the stock.
 
 See the image 6.41.
 
-![](./images/Image-6_41-Daily-volatility.png)
+![](images/Image-6_41-Daily-volatility.png)
 
 Image 6.41: Daily volatility.
 
@@ -1077,13 +1077,13 @@ The trend divided by the volatility is the TSI indicator.
 
 In the above example, the TSI indicator = (B / B1) x 100.
 
-![](./images/Image-6_42-Nifty-50-daily-candlestick-chart.png)
+![](images/Image-6_42-Nifty-50-daily-candlestick-chart.png)
 
 Image 6.42: Nifty 50 daily candlestick chart with TSI indicator.
 
 Thus, the rising TSI line indicates that the trend is bullish and stronger than that of volatility. The falling TSI line is bearish.
 
-![](./images/Image-6_43-Nifty-50-daily-candlestick-chart.png)
+![](images/Image-6_43-Nifty-50-daily-candlestick-chart.png)
 
 Image 6.43: Nifty 50 daily candlestick chart with TSI indicator.
 
@@ -1095,13 +1095,13 @@ There are three key readings of this indicator:
 
 Overbought – Oversold:The indicator fluctuates between +100 & -100. As Blau recommended, +25 is an overbought level, while -25 is an oversold level, as most indicator readings fall within these levels. However, OB-OS levels depend on market trends and instruments.
 
-![](./images/Image-6_44-Nifty-50-daily-candlestick-chart.png)
+![](images/Image-6_44-Nifty-50-daily-candlestick-chart.png)
 
 Image 6.44: Nifty 50 daily candlestick chart with TSI indicator showing overbought and oversold levels.
 
 Zero line:A TSI above zero indicates that the trend is greater than the volatility, so it is bullish when the TSI is above zero, and bearish when the TSI is below zero.
 
-![](./images/Image-6_45-Nifty-50-daily-candlestick-chart.png)
+![](images/Image-6_45-Nifty-50-daily-candlestick-chart.png)
 
 Image 6.45: Nifty 50 daily candlestick chart with TSI indicator showing zero-line crossover.
 
@@ -1109,7 +1109,7 @@ Signal line: Based on the TSI line, a 7-period (half of 13) EMA is calculated. I
 
 If the TSI line crosses the signal line from below (bullish crossover), it indicates that the trend is bullish. A bearish crossover indicates that the trend is becoming bearish.
 
-![](./images/Image-6_46-Nifty-50-daily-candlestick-chart.png)
+![](images/Image-6_46-Nifty-50-daily-candlestick-chart.png)
 
 Image 6.46: Nifty 50 daily candlestick chart with TSI indicator showing signal line crossover.
 
@@ -1117,7 +1117,7 @@ The rising gap between the TSI and the signal line is more bullish when the TSI 
 
 Bullish crossover from oversold levels and bearish crossover from overbought levels can be effective, especially in rangebound markets.
 
-![](./images/Image-6_47-Nifty-50-daily-candlestick-chart.png)
+![](images/Image-6_47-Nifty-50-daily-candlestick-chart.png)
 
 Image 6.47: Nifty 50 daily candlestick chart with TSI indicator showing signal line crossover from extreme zones.
 
@@ -1131,7 +1131,7 @@ Both the momentum and moving average characteristics are present in the TSI indi
 
 Let us use 250, 150 and 50 period EMA for the trend and momentum strategy in our momentum strategy plan.
 
-![](./images/Image-6_48-BANKBARODA-daily-candlestick-chart.jpg)
+![](images/Image-6_48-BANKBARODA-daily-candlestick-chart.jpg)
 
 Image 6.48: BANKBARODA daily candlestick chart with 20,150,50 TSI indicator.
 
@@ -1156,7 +1156,7 @@ Strategy details:
 
 Table 6.8: Month- and Year-wise Total P&L Data for Strategy MIP-29, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-6_8-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-6_8-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -1215,7 +1215,7 @@ Below are the strategy details:
 
 Table 6.9: Month- and Year-wise Total P&L Data for Strategy MIP-30, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-6_9-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-6_9-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -1264,7 +1264,7 @@ The purpose of this chapter is to tell you that having a _Tadka_ strategy field 
 
 In the next chapter, we will enter into a noiseless charting method world to explore whether there is something that can help our momentum strategies perform better.
 
-![](./images/image-8.png)
+![](images/image-8.png)
 
 Me: Tell me, which is the best indicator from these studies?
 
@@ -1284,13 +1284,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_haoxvq.jpg)
+![Meenalochani .](images/img_haoxvq.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -1332,7 +1332,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

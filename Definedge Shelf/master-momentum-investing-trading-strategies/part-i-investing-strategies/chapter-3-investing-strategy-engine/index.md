@@ -147,7 +147,7 @@ From the investment perspective, a 52-week high breakout is a popular breakout t
 
 There are 52 weeks in a year, so a new 52-week high is a new yearly high for the stock. When the price crosses the highest high of the last 52-week high, it is a 52-week high breakout. Many traders track stocks that hitting the new 52-week high.
 
-![BSE Daily candlestick chart showing 52-week high breakout](./images/Image-3_1-BSE-Daily-candlestick-chart-showing-52-week-high-breakout.jpg)
+![BSE Daily candlestick chart showing 52-week high breakout](images/Image-3_1-BSE-Daily-candlestick-chart-showing-52-week-high-breakout.jpg)
 
 Image 3.1: BSE Daily candlestick chart showing 52-week high breakout.
 
@@ -173,7 +173,7 @@ The table shows the performance of holding stock for a quarter, half-year, year 
 
 Table 3.1: Statistics of 52-Week High Occurrences from 1st January 2001 to 30th September 2024 for Historical Nifty 500 Index Constituents.
 
-![](./images/Table-3_1-Statistics-of-52-Week-High-Occurrences.png)
+![](images/Table-3_1-Statistics-of-52-Week-High-Occurrences.png)
 
 The occurrence column in the table shows the number of occurrences when the breakout condition is qualified.
 
@@ -213,7 +213,7 @@ Table 3.2 shows the backtested data of investing based on an all-time high break
 
 Table 3.2: Statistics of All-Time High Occurrences from 1st January 2001 to 30th September 2024 for Historical Nifty 500 Index Constituents.
 
-![](./images/Table-3_2-Statistics-of-All-Time-High-Occurrences.png)
+![](images/Table-3_2-Statistics-of-All-Time-High-Occurrences.png)
 
 It is an equally effective momentum strategy. The occurrences are naturally fewer compared to the 52-week high breakout pattern.
 
@@ -221,7 +221,7 @@ Momentum strategies can be designed using this simple, yet effective, breakout m
 
 We use the breakout component in our momentum strategy, because it is an effective strategy to identify stocks in momentum. The stocks hitting a 52-week high or an all-time high might have an accumulation pattern on a larger base. Popular classical chart patterns, such as rounding bottom, inverted head and shoulder, cup, and handle, and their variations will be part of this pattern. It is easy to identify and objective in nature.
 
-![Breakout patterns](./images/Image-3_2-Breakout-patterns.jpg)
+![Breakout patterns](images/Image-3_2-Breakout-patterns.jpg)
 
 Image 3.2: Breakout patterns.
 
@@ -235,7 +235,7 @@ The 200-day moving average is the average closing price of a stock over the past
 
 When the price is above the 200-day moving average, the stock is considered to be in a long-term upward trend and vice-versa.
 
-![](./images/Image-3_3-BSE-daily-candlestick-chart-plotted-with-200-day-Exponential-Moving-Average.png)
+![](images/Image-3_3-BSE-daily-candlestick-chart-plotted-with-200-day-Exponential-Moving-Average.png)
 
 Image 3.3: BSE daily candlestick chart plotted with 200-day Exponential Moving Average.
 
@@ -253,7 +253,7 @@ Table 3.3 shows the backtested data for the investing strategy based on the 200-
 
 Table 3.3: Statistics of 200-Day Exponential Moving Average Strategy Occurrences from 1st January 2001 to 30th September 2024 for Historical Nifty 500 Index Constituents.
 
-![](./images/Table-3_3-Statistics-of-200-Day-Exponential-Moving-Average-Strategy.png)
+![](images/Table-3_3-Statistics-of-200-Day-Exponential-Moving-Average-Strategy.png)
 
 For the backtesting data presented in Table 3.3, a stock crossing above its 200-day moving average is considered an entry point. The first row in Table 3.3 outlines an approach for exiting by selling the stock if it drops below the 200-day moving average. Other rows describe approaches where the exit occurs either after a specified period or when the stock falls below the 200-day moving average, whichever comes first.
 
@@ -279,7 +279,7 @@ Below is the backtested data.
 
 Table 3.4: Statistics of 52-Week High and All-Time High Breakout Occurrences with an Exit Condition Based on the 200-Day Moving Average from 1st January 2001 to 30th September 2024 for Historical Nifty 500 Index Constituents.
 
-![](./images/Table-3_4-Statistics-of-52-Week-High-and-All-Time-High-Breakout.png)
+![](images/Table-3_4-Statistics-of-52-Week-High-and-All-Time-High-Breakout.png)
 
 The table shows that the statistics of the combined approach are better. The success ratio is moderate, and the risk-reward ratio has improved.
 
@@ -345,7 +345,7 @@ Alpha can be plotted as an indicator on the chart, it is known as a Relative Str
 
 See Image 3.4.
 
-![](./images/Image-3_4-RAILTEL-daily-candlestick-chart.jpg)
+![](images/Image-3_4-RAILTEL-daily-candlestick-chart.jpg)
 
 Image 3.4: RAILTEL daily candlestick chart plotted with 252-period Relative Strength Alpha indicator.
 
@@ -367,7 +367,7 @@ The fear is valid. Therefore, there is a need for more data and evidence. It is 
 
 See image 3.5.
 
-![](./images/Image-3_5-TIMETECHNO-daily-candlestick-chart.jpg)
+![](images/Image-3_5-TIMETECHNO-daily-candlestick-chart.jpg)
 
 Image 3.5: TIMETECHNO daily candlestick chart showing 252-period performance.
 
@@ -375,7 +375,7 @@ In the image 3.5, at point A in March 2024, the stock was up by 242% over past 2
 
 See image 3.6.
 
-![](./images/Image-3_6-TIMETECHNO-daily-candlestick-chart.jpg)
+![](images/Image-3_6-TIMETECHNO-daily-candlestick-chart.jpg)
 
 Image 3.6: TIMETECHNO daily candlestick chart showing price move after 252-period performance.
 
@@ -405,7 +405,7 @@ If today the price of the stock is 125 and it is 100 before 252-days, the return
 
 See image 3.7.
 
-![](./images/Image-3_7-Daily-252-day-Performance-based-ranking-calculation.jpg)
+![](images/Image-3_7-Daily-252-day-Performance-based-ranking-calculation.jpg)
 
 Image 3.7: Daily 252-day Performance-based ranking calculation.
 
@@ -415,7 +415,7 @@ So, it is not that 252-day performance will increase only if stock moves up. It 
 
 See Image 3.8.
 
-![](./images/Image-3_8-HINDOILEXP-daily-candlestick-chart-plotted.jpg)
+![](images/Image-3_8-HINDOILEXP-daily-candlestick-chart-plotted.jpg)
 
 Image 3.8: HINDOILEXP daily candlestick chart plotted with 252-period performance indicator.
 
@@ -453,7 +453,7 @@ Second, stocks can consolidate after generating a 52-week high. This does not me
 
 See image 3.9.
 
-![](./images/Image-3_9-HBLPOWER-daily-candlestick-chart.jpg)
+![](images/Image-3_9-HBLPOWER-daily-candlestick-chart.jpg)
 
 Image 3.9: HBLPOWER daily candlestick chart showing consolidation pattern after marking high.
 
@@ -505,7 +505,7 @@ Recall that we have 200-day moving average criteria in the strategy. The stocks 
 
 When a strategy is created with a combination of multiple studies, there is a pattern you trade. If we plot the above setup on a chart, it will resemble the pattern shown in Image 3.10.
 
-![](./images/Image-3_10-Momentum-Strategy-plan.jpg)
+![](images/Image-3_10-Momentum-Strategy-plan.jpg)
 
 Image 3.10: Momentum Strategy plan pattern.
 
@@ -515,7 +515,7 @@ Have a look at the table 3.5 that shows retracement percentage of different stoc
 
 Table 3.5: Percentage Retracement from 52-Week High.
 
-![](./images/Table-3_5-Percentage-Retracement-from-52-Week-High.png)
+![](images/Table-3_5-Percentage-Retracement-from-52-Week-High.png)
 
 If the strategy rule is to invest in stocks within 20% of the retracement, Stocks A, B, C and D would qualify.
 
@@ -529,7 +529,7 @@ Stocks C and D witnessed a correction after the 52-week high. However, they are 
 
 In both cases, the stocks are the top bullish stocks over the year; hence, the pattern appears, as shown in the charts below.
 
-![](./images/Image-3_11-Retracement-pattern.png)
+![](images/Image-3_11-Retracement-pattern.png)
 
 Image 3.11: Retracement pattern
 
@@ -537,7 +537,7 @@ This shows how the performance, breakout, and pullback rules complement each oth
 
 See Image 3.12 for an example.
 
-![](./images/Image-3_12-JAIBALAJI-Daily-candlestick-chart.jpg)
+![](images/Image-3_12-JAIBALAJI-Daily-candlestick-chart.jpg)
 
 Image 3.12: JAIBALAJI Daily candlestick chart showing momentum strategy pattern.
 
@@ -569,7 +569,7 @@ There are ready-made indices offered by NSE indices Limited. The groups were cre
 
 Refer image 3.13.
 
-![](./images/Image-3_13-NSE-Market-Cap-Indices.jpg)
+![](images/Image-3_13-NSE-Market-Cap-Indices.jpg)
 
 Image 3.13: NSE Market-Cap Indices.
 
@@ -665,7 +665,7 @@ This is called a 100% buffer because entry is in the top 20 and exit rank is 40.
 
 See image 3.14.
 
-![](./images/Image-3_14-Exit-rank-explanation.jpg)
+![](images/Image-3_14-Exit-rank-explanation.jpg)
 
 Image 3.14: Exit rank explanation
 
@@ -673,7 +673,7 @@ Stock P was in the first 20 stock when the portfolio was created. The following 
 
 See image 3.15.
 
-![](./images/Image-3_15-Exit-rank-explanation.jpg)
+![](images/Image-3_15-Exit-rank-explanation.jpg)
 
 Image 3.15: Exit rank explanation
 
@@ -834,7 +834,7 @@ Table 3.6 shows the month and year-wise total returns for the MIP-1 strategy.
 
 Table 3.6: Month- and Year-wise Total P&L Data for Strategy MIP-1, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-3_6-Month-and-Year-wise-Total-PL-Data-for-Strategy-MIP-1.jpg)
+![](images/Table-3_6-Month-and-Year-wise-Total-PL-Data-for-Strategy-MIP-1.jpg)
 
 Table 3.6 presents the strategy's performance, including both realised and unrealised returns, expressed in percentages and broken down by month and year. It highlights the total returns for each year, the average monthly returns for that year, and the percentage of positive months (PM%) during the year.
 
@@ -885,7 +885,7 @@ Table 3.7 shows the month and annual realised returns for the MIP-1 strategy.
 
 Table 3.7: Month- and Year-wise Realised P&L Data for Strategy MIP-1, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-3_7-Month-and-Year-wise-Realised-PL-Data-for-Strategy-MIP-1.jpg)
+![](images/Table-3_7-Month-and-Year-wise-Realised-PL-Data-for-Strategy-MIP-1.jpg)
 
 Realised P&L is registered when stocks are exited from the portfolio. It shows positive returns in 2008 because the stocks in the portfolio were down, but the loss was not booked. The stocks remain in the portfolio.
 
@@ -917,7 +917,7 @@ Strategy details:
 - Exit Rank: 40
 
 Table 3.8: Month- and Year-wise Total P&L Data for ‘252-period return Strategy’ Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
-![](./images/Table-3_8-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-3_8-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -952,7 +952,7 @@ Strategy details:
 - Number of stocks: 20
 - Exit Rank: 40
 
-Table 3.9: Month- and Year-wise Total P&L Data for ‘252-period return with 20% retracement from 52-week high Strategy’ Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024. ![](./images/Table-3_9-Month-and-Year-wise-Total-PL-Data.jpg)
+Table 3.9: Month- and Year-wise Total P&L Data for ‘252-period return with 20% retracement from 52-week high Strategy’ Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024. ![](images/Table-3_9-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -988,7 +988,7 @@ Strategy details:
 - Exit Rank: 40
 
 Table 3.10: Month- and Year-wise Total P&L Data for ‘252-period return with 200-EMA Strategy’ Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
-![](./images/Table-3_10-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-3_10-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -1023,7 +1023,7 @@ There is scope for improvement of this strategy. Our objective is to determine w
 
 We will attempt to achieve this in the coming chapters.
 
-![](./images/image-4.png)
+![](images/image-4.png)
 
 Me: If momentum investing is so simple, I wonder why isn't everyone implementing it?
 
@@ -1043,13 +1043,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_0kk8bi.jpg)
+![Meenalochani .](images/img_0kk8bi.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -1091,7 +1091,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

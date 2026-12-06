@@ -8,7 +8,7 @@ An educational portal for learning various methods and techniques of trading & i
 
 [Browse all books](books/index.md)
 
-![](./images/homebanner1.png)
+![](images/homebanner1.png)
 
 **Structured knowledge sharing.** You can read all the books for FREE. However, some books require a Definedge Securities login.
 
@@ -53,7 +53,7 @@ Learn about trading options right from the beginning. Everything related to opt
 
 [![](images/Shelf-trading-options-274x300.png)](https://shelf.definedgesecurities.com/category/trading-options/index-trading-options/)
 
-[**Renko Chart**](category/renko-chart/index-renko-chart/index.md)
+[**Renko Chart**](renko-chart/index-renko-chart/index.md)
 
 Renko charts are an ancient Japanese method that can help a trader build some wonderful strategies. This is a comprehensive work that will help you learn that right from the beginning.
 
@@ -113,13 +113,13 @@ Coming Soon...
 
 [![](images/Book-50.png)](https://shelf.definedgesecurities.com/category/point-and-figure-chart-gujarati/index-point-and-figure-chart-gujarati/)
 
-[**Renko Chart - Hindi**](category/renko-chart-hindi/index-renko-chart-hindi/index.md)
+[**Renko Chart - Hindi**](renko-chart-hindi/index-renko-chart-hindi/index.md)
 
 रेंको चार्ट की खास खूबी है उसमे बनती ब्रिकस। ये दुनिया के एक मात्र किताब है जिसमे रेंको चार्ट्स को शुरू से समझाया भी गया है और हम उसमे कैसे ट्रेडिंग या इन्वेस्टमेंट स्ट्रैटेजीस बना सकते है ये भी बताया गया है।
 
 [![](images/Book-52-274x300.png)](https://shelf.definedgesecurities.com/category/renko-chart-hindi/index-renko-chart-hindi/)
 
-[**Renko Chart - Gujarati**](category/renko-chart-gujarati/index-renko-chart-gujarati/index.md)
+[**Renko Chart - Gujarati**](renko-chart-gujarati/index-renko-chart-gujarati/index.md)
 
 રેન્કો ચાર્ટ ની ખાસ વિશેષતા છે એની બ્રિકસ. આ દુનિયાની એક માત્ર પુસ્તક છે જેમાં રેન્કો ચાર્ટ ની ઉપર પુરી ટ્રેડિંગ અને ઇન્વેસ્ટમેન્ટ ની રીત ને સમજાવી છે અને પ્રેક્ટિકલ ટ્રેડિંગ ની સ્ટ્રેટેજીસ સાંગવી છે \- એ પણ ગુજરાતી માં!
 
@@ -149,7 +149,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

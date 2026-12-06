@@ -38,7 +38,7 @@ Mid-price of every column: (High price of the column + Low price of the column) 
 
 **Image 4.1.1: Moving average calculation**
 
-![](./images/image-870.png)
+![](images/image-870.png)
 
 Image above shows 1 column simple moving average plotted by connecting the mid-price of every column. Mid-price of the first column is 130 as per formula shown above. Mid-price of second column is also 130. Flat line is drawn showing the moving average on these columns. Mid-price of the third column is 150 and fourth column is 160. All these prices are connected to draw the one column moving average line. It is worth noting that fourth column is of 'O' that shows a downward price move but moving average went up because the mid-price of the column was higher than its previous column.
 
@@ -50,7 +50,7 @@ Below is the Nifty bank 0.50% x 3 P&F chart showing the 5 column moving average 
 
 **Figure 4.1.1: Nifty bank daily 0.50% x 3 cl Point & Figure chart**
 
-![](./images/image-871.png)
+![](images/image-871.png)
 
 ###### **2)  Closing price method**
 
@@ -58,7 +58,7 @@ Another method is to consider closing price of the column as a proxy price of th
 
 **Image 4.1.2: Moving average calculation**
 
-![](./images/image-872.png)
+![](images/image-872.png)
 
 Image above shows the moving average plotted by connecting the closing prices of every column, that is high price of column of 'X' and low price of column of 'O'. Rest of the things remain same, moving average of any parameter can be calculated in the same manner using this method.
 
@@ -68,7 +68,7 @@ Below is the Nifty bank 0.50% x 3 P&F chart showing the 5 column moving average 
 
 **Figure 4.1.2: Nifty bank daily 0.50% x 3 cl Point & Figure chart**
 
-![](./images/image-873.png)
+![](images/image-873.png)
 
 Both these moving averages can be plotted using Simple Moving Average (SMA), Exponential Moving Average (EMA), Weighted Moving Average (WMA), Adaptive Moving Average (AMA) or any other method of calculating the moving average.
 
@@ -78,7 +78,7 @@ P&F chart connected with 1 SMA using closing price method was shown in the chapt
 
 **Figure 4.1.3: Nifty bank daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-874.png)
+![](images/image-874.png)
 
 There is not much of a difference between them when the parameter used is not small. However, a moving average with closing price method would be preferred because it doesn't require the mid- price of column to be above the moving average to indicate a valid breakout. This makes it simple to comprehend and use the crossovers effectively.
 
@@ -97,13 +97,13 @@ Figure shown below is 1% x 3 P&F chart of Aban plotted with daily closing prices
 
 **Figure 4.1.4: Aban daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-875.png)
+![](images/image-875.png)
 
 The moving average is in sync with the price swings during this phase. Below is the 15 years chart from June 2001 to Jan 2016 of Aban with same parameters to visualize the effectiveness of the moving average.
 
 **Figure 4.1.5: Aban daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-876.png)
+![](images/image-876.png)
 
 You will notice in the chart above that simple crossover of averages along with pattern confirmation could be an effective trading technique.
 
@@ -113,13 +113,13 @@ Moving average in trending markets act as an excellent tool to identify pullback
 
 **Image 4.1.3: Moving average pullback**
 
-![](./images/image-877.png)
+![](images/image-877.png)
 
 Below is 0.50% x 3 P&F chart of SKS micro-plotted using daily closing prices.
 
 **Figure 4.1.6: SKS micro daily 0.50% x 3 cl Point & Figure chart**
 
-![](./images/image-878.png)
+![](images/image-878.png)
 
 All arrows in chart indicate bullish patterns that occurred near the moving average line. Pattern A is negation of the High Pole pattern. Pattern B is an affordable Double Top Buy taking support at the moving average line. Pattern C is bullish Broadening formation. Pattern D is 100% Pole and also a Bear Trap. Pattern E is Bullish Double Broadening formation. Pattern F is 100% Pole near the average line.
 
@@ -127,7 +127,7 @@ People tend to focus on the support level in a Downtrend and resistance in an Up
 
 **Figure 4.1.7: Hindalco daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-879.png)
+![](images/image-879.png)
 
 All patterns shown in the chart above are bearish patterns touching the average line. Pattern A is Bearish 100% pole. Pattern B is Bull Trap, which is also a Follow-through to pole at point A. Pattern C is Bullish pattern reversed and bearish Double pattern. Pattern D is Double Bottom Sell which is a Follow-through to Bull Trap. Pattern E is High Pole. Pattern F is Bearish 100% Pole.
 
@@ -139,7 +139,7 @@ Double and triple moving average crossover reading can be applied on Point & Fig
 
 **Figure 4.1.8: Star daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-880.png)
+![](images/image-880.png)
 
 Circled area is an area of convergence. Three averages coming close to each other is a convergence that shows the consolidation phase. On P&F chart, convergence indicates a period of consolidation post which a breakout and a trending move is expected. The basic signal after convergence will indicate the direction of the breakout
 
@@ -149,7 +149,7 @@ Adaptive moving average (AMA) is a type of moving average developed by Perry Kau
 
 **Figure 4.1.9: Nifty bank daily 0.50% x 3 cl Point & Figure chart**
 
-![](./images/image-881.png)
+![](images/image-881.png)
 
 Idea of averages on P&F charts was a great invention indeed that has opened opportunities to explore these charts in many ways. Apply them and have a feel. You may find many other ways to utilize them. It can also be used along with Bollinger bands which is our next discussion.
 
@@ -173,13 +173,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_gr61ok.jpg)
+![Meenalochani .](images/img_gr61ok.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -221,7 +221,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -22,7 +22,7 @@ It is easy for you to understand theta decay.
 
 Let’s discuss another example of Dora Nifty.
 
-![](./images/image-227.png)
+![](images/image-227.png)
 
 Dora Nifty decided to run the race from 0 to 200 meters in 10 minutes. He was prepared for the race. When he started, he had a better chance of completing the race in 10 minutes.
 
@@ -30,11 +30,11 @@ He went till 50 in 2 mins. There was a better chance it would complete before 10
 
 It took him 6 minutes to reach 100. Now, it was less likely that he would finish it in 10 minutes.
 
-![](./images/image-228.png)
+![](images/image-228.png)
 
 He went till 150 in 8 minutes. Now his chances are even lower if he can complete it in 10 minutes.
 
-![](./images/image-229.png)
+![](images/image-229.png)
 
 Why were the chances reduced? The time was rapidly approaching and he appeared unable to reach his destination in time.
 
@@ -46,7 +46,7 @@ Theta Greek measures this time decay. It measures how much change will occur in 
 
 We discussed that Options’ value is a function of its intrinsic and extrinsic values.
 
-![](./images/image-230.png)
+![](images/image-230.png)
 
 Extrinsic value is also known as time value. As time passes, the time value portion of the option gradually depreciates until expiry. At expiration the time value becomes zero and the option value becomes exactly equal to the intrinsic value.
 
@@ -60,7 +60,7 @@ Assuming other conditions are constant, the more time left in the life of an opt
 
 See the below image.
 
-![](./images/image-231.png)
+![](images/image-231.png)
 
 Theta is -5 and the price of the underlying is 1000. Assuming all things remain the same including the price of the underlying, the option premium next day will be 95. Had theta been -10, the option premium next day would have been 90.
 
@@ -68,7 +68,7 @@ All options would lose value with each passing day; hence all options would have
 
 All long option positions would have negative theta. They will lose with the passing of time. When you buy naked options, you are negative in Theta. Short option positions would have positive theta. They will benefit from the passing time.
 
-![](./images/image-232.png)
+![](images/image-232.png)
 
 Theta hurts the long option positions due to time-value depreciation whereas it aids the short option positions because they gain with the passage of time. Theta can act as a double-edged sword and it can be a good thing or a bad thing depending on the option position.
 
@@ -86,29 +86,29 @@ ATM options have highest extrinsic value hence highest theta.
 
 See below Option chain table in Opstra.
 
-![](./images/image-233.png)
+![](images/image-233.png)
 
 Let’s see some examples.
 
 Nifty is trading near 15830. I bought 15850 CE. It is ATM option. Below are Greeks.
 
-![](./images/image-234.png)
+![](images/image-234.png)
 
 We have bought the Option; hence Theta is negative.
 
 Theta is presented in decimals as shown above. It looks like below when decimals are not used.
 
-![](./images/image-235.png)
+![](images/image-235.png)
 
 Below is theta when if I buy 15500 PE.
 
-![](./images/image-236.png)
+![](images/image-236.png)
 
 Theta is negative since we have bought the option but less than the ATM option.
 
 Below is theta when I sell 15000 CE instead of buying.
 
-![](./images/image-237.png)
+![](images/image-237.png)
 
 Theta is positive since we have sold the options.
 
@@ -116,7 +116,7 @@ Watching theta in rupee terms can give you a nice idea about how much your strat
 
 See the below table.
 
-![](./images/image-238.png)
+![](images/image-238.png)
 
 For example, the 28JUL2022 expiry ATM option call (16000CE) has a theta of rupees -318.68. It means, at that instance, assuming other conditions remain constant, the option loses the value of rupees 318.68 every passing day.
 
@@ -134,11 +134,11 @@ We sold 15650 PE at 56.50 and 16000 CE at 55.40.
 
 Total premium paid is 80.20. Total premium received is 111.90. Net premium received is 31.70.
 
-![](./images/image-239.png)
+![](images/image-239.png)
 
 Below are total Greeks of the position.
 
-![](./images/image-240.png)
+![](images/image-240.png)
 
 In this strategy, theta is positive since there are more short positions in options. Gamma is negative. Delta is negative but near zero.
 
@@ -148,7 +148,7 @@ The days to expiration have a direct relationship to theta. Theta value increase
 
 Below chart shows the behaviour of Theta.
 
-![](./images/image-241.png)
+![](images/image-241.png)
 
 This could be the duration of the contract or an intraday session. Theta typically behaves like the graph shown above.
 
@@ -176,7 +176,7 @@ Option sellers bet on positive theta but there is no free lunch. Positive Theta 
 
 When you have short options, you are positive in theta. We discussed in the last chapter that Gamma is negative if you have shorted the options. Hence, if you are short on options, you are positive in Theta but negative in Gamma.
 
-[Previous](../gamma-%ce%b3/index.md)
+[Previous](../gamma-%CE%B3/index.md)
 
 [Next](../vega/index.md)
 
@@ -186,13 +186,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_uulq6t.jpg)
+![Meenalochani .](images/img_uulq6t.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -234,7 +234,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

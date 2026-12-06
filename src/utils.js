@@ -49,6 +49,13 @@ function urlToLocalPath(targetUrl, seedUrl, outputDir) {
 
     let pathname = url.pathname;
     
+    // Custom mapping: merge category/renko-chart and renko-chart
+    if (pathname === '/category/renko-chart') {
+      pathname = '/renko-chart';
+    } else if (pathname.startsWith('/category/renko-chart/')) {
+      pathname = pathname.replace('/category/renko-chart/', '/renko-chart/');
+    }
+    
     // Normalize index/empty paths
     if (pathname === '/' || pathname === '') {
       pathname = '/index.md';

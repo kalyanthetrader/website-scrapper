@@ -16,7 +16,7 @@
 
 by **PRASHANT SHAH** -
 
-![](./images/D-Smart-indicator.png)
+![](images/D-Smart-indicator.png)
 
 Creator: Definedge
 
@@ -42,11 +42,11 @@ Therefore, I believe we can let the indicator change its behavior based on price
 
 When you plot a D Smart line on a Renko chart, you get a single line with some starts, arrows, and ‘P’ signals.
 
-![](./images/D-smart-1.png)
+![](images/D-smart-1.png)
 
 Renko bricks above the D Smart line indicate a strong bullish trend. Renko bricks below the D Smart line indicate a strong bearish trend. In addition to acting as a stop-loss line, it may also act as a trend-following line. In this case, the trend is not determined by the criteria assigned by the user; instead, it is determined by the nature of the swing move. In this manner, it can be viewed as a dynamic indicator.
 
-![](./images/D-smart-3.png)
+![](images/D-smart-3.png)
 
 The bullish arrow will appear below the brick when the chart crosses above the significant high or the upper band of the donchian channel is rising. In the same way, when the lower band of the donchian channel falls, the bearish arrow will appear above the brick. As shown by the arrows, this is a continuation trade opportunity.
 
@@ -54,7 +54,7 @@ When there is a low-risk bullish pullback in the uptrend, the ‘P’ symbol w
 
 A bullish trade opportunity is when the ‘P’ appears above the D Smart line. D Smart line is a stop-loss line in that case. In the event that the ‘P’ appears below the D Smart line, a bearish trade opportunity with a stop-loss at the D Smart line appears.
 
-![](./images/D-smart-2.png)
+![](images/D-smart-2.png)
 
 On Renko charts, the disparity index is a very useful indicator. The star will appear above the brick when the brick changes direction from up to down indicates exhaustion in the uptrend. The star will appear below the brick when the brick changes direction from up to down when the disparity index suggests exhaustion in the downtrend.
 
@@ -78,17 +78,17 @@ D Smart line addresses these issues in two ways.
 
 Another line is introduced in the D Smart line. Earlier line is a walking line and new line is a Running line.
 
-![](./images/d-smart-4.png)
+![](images/d-smart-4.png)
 
 Walking line is a steady line that adjusted its pace based on the market situation but it is a relatively steady line. Running line is an aggressive line, it wants to change its direction early but that aggression is also controlled by market trends.
 
 The combination of Running line and Waling line creates a cloud.
 
-![](./images/d-smart-5.png)
+![](images/d-smart-5.png)
 
 Instead of a signal line, there are two lines and a cloud on the chart in the new version of D Smart line. You have an option to select a single line or two lines.
 
-![](./images/d-smart-6.png)
+![](images/d-smart-6.png)
 
 When price is above the walking line, the clouds are bullish. When price is below the walking line the clouds are bearish.
 
@@ -102,13 +102,13 @@ Likewise, when price is below the bearish cloud, it indicates strong bearish tre
 
 When price is within the clouds, it shows a possibility of consolidation or correction.
 
-![](./images/d-smart-7.png)
+![](images/d-smart-7.png)
 
 **D Smart line on P&F charts**
 
 D Smart line is also plotted on P&F charts now. The concept remains same but formula are different. The construction is changed taking P&F chart properties into account.
 
-![](./images/d-smart-8.png)
+![](images/d-smart-8.png)
 
 Instead of Donchian channel, bullish turtle breakout above the cloud and bearish turtle breakout below the cloud is plotted along with this indicator.
 
@@ -116,7 +116,7 @@ Instead of Donchian channel, bullish turtle breakout above the cloud and bearish
 
 D Smart line is also plotted on candlestick charts now. The concept remains same but formula are different. The construction is changed taking candlestick chart properties into account.
 
-![](./images/d-smart-10.png)
+![](images/d-smart-10.png)
 
 The D Smart clouds are designed to identify strong trends and normal trends. When price is outside cloud, there is a strong trend.
 
@@ -143,13 +143,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_knn404.jpg)
+![Meenalochani .](images/img_knn404.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -165,7 +165,7 @@ Inline Feedbacks
 
 View all comments
 
-![INDRAJIT RAJENDRAKUMAR GANDHI](./images/img_g2ommd.jpg)
+![INDRAJIT RAJENDRAKUMAR GANDHI](images/img_g2ommd.jpg)
 
 Member
 
@@ -205,7 +205,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

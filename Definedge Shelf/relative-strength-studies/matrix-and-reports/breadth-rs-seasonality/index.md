@@ -25,25 +25,25 @@ by **PRASHANT SHAH** -
 
 Advance-decline ratio is a popular breadth indicator. The chart below captures the percentage of Nifty 50 stocks that registered an advance in the monthly time frame.
 
-![BRS](./images/1_BRS_Advanceratio.png)
+![BRS](images/1_BRS_Advanceratio.png)
 
 For the month of July 2019, the advance ratio was less than 15%. In other words, almost 85% stocks have declined in July 2019.
 
 Below is a chart showing Advance ratio of last week of all NSE sectors and indices.
 
-![BRS](./images/2_BRS_WeeklyAdvance_25.png)
+![BRS](images/2_BRS_WeeklyAdvance_25.png)
 
 Most of the indices are below 20%. Meaning, 80% stocks on most of the sectors are declining.
 
 The chart below displays the breadth of all NSE groups put together from a medium-term perspective.
 
-![BRS](./images/17_BRS_Renko_20all_20NSE_20group_20breadth.png)
+![BRS](images/17_BRS_Renko_20all_20NSE_20group_20breadth.png)
 
 The breadth ratio in the above chart is 20% indicating that over 80% of sectors and indices are bearish over medium term.
 
 Below is a medium term breadth chart of Nifty 50.
 
-![BRS](./images/18_BRS_Renkobreadth.png)
+![BRS](images/18_BRS_Renkobreadth.png)
 
 The indicator is below mid-value but in neutral zone. It shows that only around 30% stocks are bullish on medium term price chart. Below mid-value meaning most of the stocks are bearish. Neutral would mean:
 
@@ -55,7 +55,7 @@ What to read from above?
 
 Let us increase the brick-value of breadth indicator to check the scenario on long-term basis. Featured below is the chart capturing that.
 
-![BRS](./images/3_BRS_Renko_20all_20NSE_20group_203_25_20breadth.png)
+![BRS](images/3_BRS_Renko_20all_20NSE_20group_203_25_20breadth.png)
 
 We have seen this kind of picture during March 2018 and Oct 2018 in the recent history. Price witnessed good recovery post such scenario. But it can remain around same levels and Nifty continue to fall.
 
@@ -69,13 +69,13 @@ Let’s have a look at performance of the Sectors.
 
 Below is a chart showing performance of all sectors during last week.
 
-![BRS](./images/4_BRS_Weekly_20PER.png)
+![BRS](images/4_BRS_Weekly_20PER.png)
 
 Only IT and GS composite were positive!
 
 Below is a performance chart of major market indices post 1st Jul 2019.
 
-![BRS](./images/5_BRS_Multipleindices_Aug.png)
+![BRS](images/5_BRS_Multipleindices_Aug.png)
 
 There are three instruments positioned above Nifty. They are Nifty Alpha 50 index, Nifty Next 50 index (though both are negative) and Nifty GS composite (only positive average).
 
@@ -83,17 +83,17 @@ Before we discuss the sectors further, let’s have a look at seasonality data.
 
 Below is a month wise performance data of Nifty.
 
-![5_BRS](./images/6_BRS_Niftymonthlyperf.png)
+![5_BRS](images/6_BRS_Niftymonthlyperf.png)
 
 August has been historically quiet.
 
 Below is average performance of all sectors for the month of August.
 
-![RS](./images/7_BRS_Aug_Ave_20performance.png)
+![RS](images/7_BRS_Aug_Ave_20performance.png)
 
 Below is a data showing positive month ratio of all sectors.
 
-![5_BRS](./images/8_BRS_Aug_Pos_20ratio.png)
+![5_BRS](images/8_BRS_Aug_Pos_20ratio.png)
 
 IT, Private banks, FMCG, Pharma, Metal, Consumption and Auto have performed well during August months.
 
@@ -101,7 +101,7 @@ But this is seasonality analysis based on past data. This time can always be dif
 
 Below is a table showing last week performance of every sector vs Nifty.
 
-![BRS](./images/9_BRS_RSReport_weekly_all_20sectors.png)
+![BRS](images/9_BRS_RSReport_weekly_all_20sectors.png)
 
 Media, Metal and most of the sectors contributed to the Nifty downside. IT, FMCG, Consumption and service sector have shown the signs of strength!
 
@@ -111,19 +111,19 @@ When everything is falling, it will be reflected in two types of charts – Firs
 
 Let’s have a look at multi-timeframe relative performance. Below is a chart of price matrix multi-timeframe analysis. We score chart patterns on different timeframes analyse. Score of -8 is underperformance on all timeframes. And score of +8 is outperformance on all timeframes.
 
-![RS](./images/10_BRS_Sector_Matrix.png)
+![RS](images/10_BRS_Sector_Matrix.png)
 
 Financial services, IT, Banks and Service sector have positive scores when we see them on multi-time frame. These are the averages underperforming in short-term but overall relative performance are still bullish in higher time frames.
 
 Below is a chart showing performance of each sector against every other sector in the medium-term.  It is a true picture of relative strength because performance of every sector is being compared with the performance of other sectors.
 
-![BRS](./images/11_BRS_UM.png)
+![BRS](images/11_BRS_UM.png)
 
 Consumption, IT, FMCG, Service sector etc are showing the strength in the medium term.
 
 Below is a price chart of Nifty.
 
-![BRS](./images/12_BRS_Nifty50.png)
+![BRS](images/12_BRS_Nifty50.png)
 
 - Price is trading around 45-degree trend line support.
 - Anchor point support zone around 10800.
@@ -133,13 +133,13 @@ Below is a price chart of Nifty.
 
 Below are the price charts of a few sectors with support zones for reference. But price pattern confirmation is more important and trading without price confirmation could be suicidal.
 
-![BRS](./images/13_BRS_Consumption.png)
+![BRS](images/13_BRS_Consumption.png)
 
-![BRS](./images/13_BRS_Consumption.png)
+![BRS](images/13_BRS_Consumption.png)
 
-![BRS](./images/15_BRS_Pvtbank.png)
+![BRS](images/15_BRS_Pvtbank.png)
 
-![BRS](./images/16_BRS_Pharma.png)
+![BRS](images/16_BRS_Pharma.png)
 
 **In nutshell:**
 
@@ -158,13 +158,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_jofeoh.jpg)
+![Meenalochani .](images/img_jofeoh.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -206,7 +206,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -33,7 +33,7 @@ The following are some bullish patterns that I found to be interesting.
 
 **The** **Rising three pattern**
 
-![](./images/image-116.png)
+![](images/image-116.png)
 
 Rising three doesn't occur frequently but it has decent performance data. It shows that the pattern of consolidation after a strong candle, followed by a breakout is useful.
 
@@ -41,7 +41,7 @@ Rising three doesn't occur frequently but it has decent performance data. It sho
 
 **Bullish Kicker & Separating lines**
 
-![](./images/image-109.png)
+![](images/image-109.png)
 
 The open price of the second candle is higher than the closing price of the first candle in case of a kicker. The opening price is similar to the previous closing price in case of Separating lines. Bearish candle is followed by bullish candle in both cases. These patterns resemble each other and have decent performance data.
 
@@ -49,7 +49,7 @@ The open price of the second candle is higher than the closing price of the firs
 
 **Three Inside Up**
 
-![](./images/image-105.png)
+![](images/image-105.png)
 
 Breakouts after the inside candle have produced better results. A bullish Harami pattern and a bullish Harami cross pattern also have decent performance data, however their occurrence is more frequent. Three inside out provides confirmation and makes trades more productive. A Doji pattern in the middle would be beneficial.
 
@@ -57,7 +57,7 @@ Breakouts after the inside candle have produced better results. A bullish Harami
 
 **Mat-hold Pattern**
 
-![](./images/image-117.png)
+![](images/image-117.png)
 
 After a strong bullish candle, consolidation is followed by a bullish breakout. The mat-hold pattern has a decent performance record.
 
@@ -65,7 +65,7 @@ After a strong bullish candle, consolidation is followed by a bullish breakout. 
 
 **3 unclosed window**
 
-![](./images/image-118.png)
+![](images/image-118.png)
 
 When the bullish gap or window is not closed for three sessions, it is bullish.
 
@@ -73,13 +73,13 @@ When the bullish gap or window is not closed for three sessions, it is bullish.
 
 **Three Line Strike & Ladder bottom**
 
-![](./images/image-108.png)
+![](images/image-108.png)
 
 There are some differences between these patterns, but they are both essentially a reversal after a series of bearish candlesticks. Both of them have a decent performance record when tested on various parameters.
 
 **Inverted hammer or Gravestone doji**
 
-![](./images/image-63.png)
+![](images/image-63.png)
 
 The patterns with small bodies on the lower part of the candles are effective. It can be a helpful observation when these patterns are part of multi-candlestick patterns you are studying or other strategies that you are following.
 
@@ -87,7 +87,7 @@ The patterns with small bodies on the lower part of the candles are effective. I
 
 **Narrow body 7**
 
-![](./images/image-94.png)
+![](images/image-94.png)
 
 A narrow body in the last 7 candles is associated with positive outcomes in bullish trades.
 
@@ -95,7 +95,7 @@ A narrow body in the last 7 candles is associated with positive outcomes in bull
 
 **Three Morning Star**
 
-![](./images/image-107.png)
+![](images/image-107.png)
 
 Abandoned Baby has an extremely high performance record but the pattern is less frequent. The Morning Star pattern is a variation of abandoned baby pattern that can be tracked.
 
@@ -103,7 +103,7 @@ Abandoned Baby has an extremely high performance record but the pattern is less 
 
 **Three advancing soldiers**
 
-![](./images/image-119.png)
+![](images/image-119.png)
 
 The three bullish candles in a row have produced a better performance for bullish trades. Hence, when there is a strong uptrend with a series of bullish continuation candles, look for a bullish trade opportunity rather than trying to find the top.
 
@@ -115,19 +115,19 @@ The following are some bearish patterns that I found to be interesting.
 
 **Hammer and hanging man** **or Butterfly Doji**
 
-![](./images/image-123.png)
+![](images/image-123.png)
 
 [Click here](../single-candle-patterns/hammer-hanging-man-pattern/index.md) to learn more about the pattern
 
 **Bearish Kicker**
 
-![](./images/image-110.png)
+![](images/image-110.png)
 
 A bullish candle followed by a strong bearish candle.
 
 **3 bearish unclosed Window**
 
-![](./images/image-121.png)
+![](images/image-121.png)
 
 When the bearish gap or window is not closed for three sessions, it is bearish.
 
@@ -135,7 +135,7 @@ When the bearish gap or window is not closed for three sessions, it is bearish.
 
 **Three Evening Star**
 
-![](./images/image-115.png)
+![](images/image-115.png)
 
 Abandoned Baby top has a decent performance record for bearish patterns as well but the pattern is less frequent. The Evening Star pattern is a variation of abandoned baby pattern that can be tracked.
 
@@ -143,7 +143,7 @@ Abandoned Baby top has a decent performance record for bearish patterns as well 
 
 **Dark cloud cover variation**
 
-![](./images/image-122.png)
+![](images/image-122.png)
 
 [Click here](../double-candle-patterns/dark-cloud-cover-pattern/index.md) to learn more about the pattern
 
@@ -161,13 +161,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_0caf9s.jpg)
+![Meenalochani .](images/img_0caf9s.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -209,7 +209,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

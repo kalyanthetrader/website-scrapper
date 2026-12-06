@@ -35,13 +35,13 @@ Broadly, there are two types of market analyses: financial and technical. Financ
 
 by **PRASHANT SHAH** \-
 
-Construction As mentioned earlier, P&F charts have a long history and an interesting journey that began from the figure charts. Unlike the usual candlestick or bar charts, P&F charts are plotted vertically. They are explained stepwise below. It is said that plotting of prices began from these charts, and I am sure you will find ... [Read more](../../../point-figure-chart/introduction-point-figure-chart/construction-exercise/%20%22Construction%20&%20Exercise%22.md)
+Construction As mentioned earlier, P&F charts have a long history and an interesting journey that began from the figure charts. Unlike the usual candlestick or bar charts, P&F charts are plotted vertically. They are explained stepwise below. It is said that plotting of prices began from these charts, and I am sure you will find ... [Read more](../../../point-figure-chart/introduction-point-figure-chart/construction-exercise/%20%22Construction%20%26%20Exercise%22.md)
 
 ## [Box-value, Timeframe & Chart settings](../../../point-figure-chart/introduction-point-figure-chart/box-value-timeframe-chart-settings/index.md)
 
 by **PRASHANT SHAH** \-
 
-It must be now clear that the P&F chart moves only when price moves. There were instances where we did not plot anything. At any point in time, the continuation and reversal price level will be known. Nothing gets plotted until price either trades at or above the continuation or reversal level. Box-value Below chart ... [Read more](../../../point-figure-chart/introduction-point-figure-chart/box-value-timeframe-chart-settings/%20%22Box-value,%20Timeframe%20&%20Chart%20settings%22.md)
+It must be now clear that the P&F chart moves only when price moves. There were instances where we did not plot anything. At any point in time, the continuation and reversal price level will be known. Nothing gets plotted until price either trades at or above the continuation or reversal level. Box-value Below chart ... [Read more](../../../point-figure-chart/introduction-point-figure-chart/box-value-timeframe-chart-settings/%20%22Box-value%2C%20Timeframe%20%26%20Chart%20settings%22.md)
 
 ## [Introduction](../../../point-figure-chart/introduction-point-figure-chart/introduction/index.md)
 
@@ -53,13 +53,13 @@ Broadly, there are two types of market analyses: financial and technical. Financ
 
 by **PRASHANT SHAH** \-
 
-Construction As mentioned earlier, P&F charts have a long history and an interesting journey that began from the figure charts. Unlike the usual candlestick or bar charts, P&F charts are plotted vertically. They are explained stepwise below. It is said that plotting of prices began from these charts, and I am sure you will find ... [Read more](../../../point-figure-chart/introduction-point-figure-chart/construction-exercise/%20%22Construction%20&%20Exercise%22.md)
+Construction As mentioned earlier, P&F charts have a long history and an interesting journey that began from the figure charts. Unlike the usual candlestick or bar charts, P&F charts are plotted vertically. They are explained stepwise below. It is said that plotting of prices began from these charts, and I am sure you will find ... [Read more](../../../point-figure-chart/introduction-point-figure-chart/construction-exercise/%20%22Construction%20%26%20Exercise%22.md)
 
 ## [Box-value, Timeframe & Chart settings](../../../point-figure-chart/introduction-point-figure-chart/box-value-timeframe-chart-settings/index.md)
 
 by **PRASHANT SHAH** \-
 
-It must be now clear that the P&F chart moves only when price moves. There were instances where we did not plot anything. At any point in time, the continuation and reversal price level will be known. Nothing gets plotted until price either trades at or above the continuation or reversal level. Box-value Below chart ... [Read more](../../../point-figure-chart/introduction-point-figure-chart/box-value-timeframe-chart-settings/%20%22Box-value,%20Timeframe%20&%20Chart%20settings%22.md)
+It must be now clear that the P&F chart moves only when price moves. There were instances where we did not plot anything. At any point in time, the continuation and reversal price level will be known. Nothing gets plotted until price either trades at or above the continuation or reversal level. Box-value Below chart ... [Read more](../../../point-figure-chart/introduction-point-figure-chart/box-value-timeframe-chart-settings/%20%22Box-value%2C%20Timeframe%20%26%20Chart%20settings%22.md)
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -85,7 +85,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

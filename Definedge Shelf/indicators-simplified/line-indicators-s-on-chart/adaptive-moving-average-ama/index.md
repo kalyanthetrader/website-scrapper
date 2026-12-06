@@ -30,7 +30,7 @@ So, a price move that shows us a trend, also shows us range. When price is trend
 
 See below image. It shows daily fluctuation of a stock over 10 sessions.
 
-![AMA](./images/1_AMA.png)
+![AMA](images/1_AMA.png)
 
 Let us calculate total of daily absolute rate of change:
 
@@ -67,23 +67,23 @@ We can plot the ER indicator on the chart. ER trading above 0.25 (25%) indicates
 - ER < 0.10 = Dull phase
 - ER < 0.05 = Trend might emerge (Volatility cycle)
 
-![AMA](./images/1ER.png)
+![AMA](images/1ER.png)
 
 We can plot moving average on chart for trend identification along with ER.
 
 Moving average is a trend following indicator. Price crossing moving average is bullish and falling below moving average is bearish. But during sideways or volatile period, price fluctuates around moving average resulting in whipsaws.
 
-![AMA](./images/3_AMA.png)
+![AMA](images/3_AMA.png)
 
 How about a moving average that considers volatility as well? Moving average should move when the trend is strong and should not move much when it is not. This is what Adaptive Moving Average (AMA) does. It is a combination of Moving average and ER.
 
 AMA moves fast when ER is rising (Trend > Noise) and becomes slow when ER is falling (Noise > Trend). So, AMA moves relatively slow during the sideways period but moves swiftly or relatively faster when the price is trending. So, it is a moving average that adapts to the volatility.
 
-![AMA](./images/4AMA.png)
+![AMA](images/4AMA.png)
 
 Kaufman used Fast (FSC = 2) and Slow smoothing constant (SSC = 30) for making the average line adapt to ER. It gives less weightage to change in price if ER is falling and more weight if ER is increasing.
 
-![5 AMA](./images/5_AMA_A.png)
+![5 AMA](images/5_AMA_A.png)
 
 Meaning, a rising AMA line and falling AMA line are also good signals. Price and AMA breakout signals a change in trend.
 
@@ -96,7 +96,7 @@ Adaptability is in strategy itself. Its a method that reduces trades when phase 
 
 All other logic or interpretation of Moving averages are applicable to AMA too.
 
-![AMA](./images/6AMA.png)
+![AMA](images/6AMA.png)
 
 Now:
 
@@ -138,13 +138,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_uskn25.jpg)
+![Meenalochani .](images/img_uskn25.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -186,7 +186,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Examples of Renko Pattern Analysis
@@ -30,7 +30,7 @@ From an analysis persepctive, a combination of patterns can help in analysing an
 
 Below is a 2% brick value chart of Reliance industries covering price action for more than three years.
 
-![](./images/image-448.png)
+![](images/image-448.png)
 
 Point A is a bullish weak breakout when the brick reversed to bullish. Point B is a bullish ABCD and triple bottom support Renko pattern, indicating strong demand level at that price zone. Pattern C is again a triple bottom support pattern around the same levels, confirming the demand zone. This indicates that the price is range bound, but forming a base at lower levels. Pattern D again confirms holding the support zone, but a bullish weak breakout when the brick turned positive adds the flavor of pattern failure. Triple-top resistance breakout at Point E confirms that the price has broken out from the accumulation phase.
 
@@ -38,7 +38,7 @@ Point F is a bearish zigzag breakout that indicates confusion at higher price le
 
 Below is a continuation of the above chart of 2% brick-value Reliance industries, and covers the price action of the subsequent two years.
 
-![](./images/image-449.png)
+![](images/image-449.png)
 
 Point J turned out to be a bullish ABCD at the previous demand zone. Point K formed a double bottom support around the same price levels. Point L is a weak bearish breakout at the same price level as the bearish zigzag pattern at Point F (refer to the earlier chart). Point M is a bullish weak breakout at the support zone. Point N is a bearish weak breakout at a previous resistance zone. Point O is a bullish two-back breakout, and the price is above the previous resistance zone thus offering a trading opportunity. Point P is a bullish one-back continuation pattern. Points Q and R are bullish two-back continuation price patterns. Notice that there is no bearish swing breakout since Point O in the chart. This is a simple and effective price action analysis that needs no special analytical skills.
 
@@ -46,7 +46,7 @@ The below chart shows how continuation patterns can be traded with affordable st
 
 1% brick value daily Renko chart of Tata Steel.
 
-![](./images/image-450.png)
+![](images/image-450.png)
 
 Point A is a bullish two-back and also a swing engulfing follow through pattern. Point B is a bullish two-back. Points C and D are bullish one-back continuation patterns. Point E is a bullish ABCD, and Point F is a bullish one-back. Point G is bearish zigzag breakout at top.
 
@@ -54,7 +54,7 @@ Below is a chart of Engineers India with Fibonacci retracement.
 
 Fibonacci retracement in a 1% brick value daily Renko chart of Engineers India.
 
-![](./images/image-451.png)
+![](images/image-451.png)
 
 Patterns A and B are bullish two-backs while Pattern C is a bullish one-back continuation pattern. Pattern D is a bearish ABCD. The price is taking support at the earlier swing low brick at Pattern E, which also coincides with 50% retracement of the earlier upswing. Pattern F is a bullish weak breakout at the same level indicating strength of the buyers. Pattern G forms Renko support pattern at same levels, highlighting the stubbornness of the bulls. This is followed by swing engulfing follow through pattern at Point H.
 
@@ -62,7 +62,7 @@ Below is a 0.50% brick value chart of Raymond highlighting swing breakouts and c
 
 Swing breakout and chart pattern analysis in a 0.50% brick value daily Renko chart of Raymond.
 
-![](./images/image-452.png)
+![](images/image-452.png)
 
 Pattern A is a bullish one-back and also a bullish swing engulfing follow through. Pattern B is a swing breakout which is also a swing engulfing pattern triggered after forming a higher low. Patterns C, D and E are bullish one-back continuation patterns. Pattern F is a bearish zigzag breakout which occurred post a significant rally, followed by bearish one-back at G. Pattern H is a bearish swing breakout post a triangular formation.
 
@@ -80,13 +80,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_dbmcup.jpg)
+![Meenalochani .](images/img_dbmcup.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -128,7 +128,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

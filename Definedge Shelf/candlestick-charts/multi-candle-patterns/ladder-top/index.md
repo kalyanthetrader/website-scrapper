@@ -29,23 +29,23 @@ Latter Top is not very common but an interesting trend reversal formation.
 
 Imagine four consecutive bullish candles appearing in the uptrend. There is a series of higher low, higher high and higher closing prices.  The trend and price action are very bullish.
 
-![](./images/image-309.png)
+![](images/image-309.png)
 
 In the next session, price opens lower and below the closing price of previous bullish candlestick pattern and closes below the body of the previous candlestick pattern. It turns out to be a significant bearish body candle. This pattern is known as a Ladder top formation.
 
-![](./images/image-310.png)
+![](images/image-310.png)
 
 This pattern indicates that the significant top is in place. The pattern gets negated if price goes above the high price of the fifth candle of the pattern.
 
 Even though this is a bearish reversal pattern, the price action is not very bearish. There is a strong uptrend followed by a bearish candle stick pattern which could be possibly a short-term pullback or a short-term correction. Seek more confirmation and evidence that there is a supply in the ladder top area and that the top is strong.
 
-![](./images/image-311.png)
+![](images/image-311.png)
 
 The pattern needs more evidence. Higher the size of the fifth candlestick pattern and higher the volume in that pattern, stronger the pattern.
 
 Below is a chart example of Ladder top.
 
-![](./images/Ladder-top-1024x486.png)
+![](images/Ladder-top-1024x486.png)
 
 [Previous](../ladder-bottom/index.md)
 
@@ -57,13 +57,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_n8ptjx.jpg)
+![Meenalochani .](images/img_n8ptjx.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -105,7 +105,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -36,13 +36,13 @@ Renko charts are constructed, or plotted, by connecting two prices.
 
 See below image.
 
-![](./images/image-207.png)
+![](images/image-207.png)
 
 Above is the image of a simple line chart that is drawn by connecting successive closing prices. The closing prices at 100 and 105 are connected by a line.
 
 Instead of connecting the closing prices with a line, a Renko chart connects the two prices by drawing a box as shown below.
 
-![](./images/image-208.png)
+![](images/image-208.png)
 
 A Renko chart is drawn by connecting closing prices of a minimum stipulated price difference as a box, called a brick.
 
@@ -52,11 +52,11 @@ The brick shown below is bullish because the price is rising. Typically, bullish
 
 Continuing the example, if the price goes up to, say, 110, another brick would be drawn diagonal to the existing brick, starting from the existing brick’s top right corner.
 
-![](./images/image-209.png)
+![](images/image-209.png)
 
 The second brick plotted is also a bullish brick as the new price has closed above the previous brick’s price level. The low price of the new brick is 105 and the high price is 110. Note that 105 is also the high price of the previous brick, and we drew the current brick starting from that price.
 
-![](./images/image-210.png)
+![](images/image-210.png)
 
 Another bullish brick will get drawn in the same manner if the price advances further.
 
@@ -64,7 +64,7 @@ The low price of the latest brick (Brick 3 in above image) is 110 and its high p
 
 In the example in the above image, the current high price is 115 and the low price is 110. For a reversal, the price has to move down to 105, or below that, which is the low price of the previous brick.
 
-![](./images/image-211.png)
+![](images/image-211.png)
 
 Above image shows the bearish brick that would be formed were the price to fall to 105.
 
@@ -98,7 +98,7 @@ Remember, the X-axis in a Renko chart does not capture time. Therefore, a series
 
 Below is the Renko chart of Hindalco with 1% brick value.
 
-![](./images/image-212.png)
+![](images/image-212.png)
 
 Instead of plotting charts using weekly or monthly price data, I recommend plotting higher brick value charts using the daily price data in order to analyse the bigger time frame picture, as follows:
 
@@ -116,11 +116,11 @@ The major difference between Point & Figure chart and the Renko chart is that P&
 
 See below image of a swing move plotted in Renko chart.
 
-![](./images/image-213.png)
+![](images/image-213.png)
 
 See below image.
 
-![](./images/image-214.png)
+![](images/image-214.png)
 
 The formation in line chart is same that we discussed earlier for P&F chart. The pattern in Renko chart is different from the one in P&F but it also removes noise of the line chart.
 
@@ -134,7 +134,7 @@ A series of bullish or bearish bricks represents a swing move, minus unnecessary
 
 Below chart explains swing breakout formations.
 
-![](./images/image-215.png)
+![](images/image-215.png)
 
 A bullish swing breakout from an immediate previous swing high (left) and a bearish swing breakout from an immediate previous swing low (right)
 
@@ -144,14 +144,14 @@ Correspondingly, if the next series of bearish bricks goes below the low of an i
 
 Bullish and bearish swing breakouts in the daily 0.25% brick value Renko chart of Nifty are shown below.
 
-![](./images/image-216-1024x555.png)
+![](images/image-216-1024x555.png)
 
 All patterns marked A are bullish swing breakout and all patterns marked B are bearish swing breakouts in the above chart.
 
 - A bullish swing breakout pattern fails if the price falls one brick below the swing low.
 - A bearish swing breakout pattern will get invalidated if the price goes one brick above the swing high of the pattern - see below image.
 
-![](./images/image-217.png)
+![](images/image-217.png)
 
 The failure levels highlighted in above image can be used as stop loss when initiating trades.
 
@@ -161,11 +161,11 @@ The swing breakout is a simple and effective method of trading. It can also be c
 
 Before reading further, observe below image and guess at what level bullish swing breakout will get occurred.
 
-![](./images/image-218.png)
+![](images/image-218.png)
 
 From the chart shown above, it can be observed that a bullish swing breakout will occur if the price goes to, or above, 1,100.
 
-![](./images/image-219.png)
+![](images/image-219.png)
 
 Bullish swing breakout gets formed above 1,100 after a series of bullish bricks triggered a bullish swing breakout pattern when the latest brick got formed at the price level of 1,100.
 
@@ -200,13 +200,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_97jhc3.jpg)
+![Meenalochani .](images/img_97jhc3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -222,7 +222,7 @@ Inline Feedbacks
 
 View all comments
 
-![Pushpa Ranjan](./images/img_bttl5s.jpg)
+![Pushpa Ranjan](images/img_bttl5s.jpg)
 
 Member
 
@@ -262,7 +262,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

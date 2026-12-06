@@ -19,7 +19,7 @@ by **PRASHANT SHAH** -
 
 Know the types of charts in stock market.
 
-![](./images/Things-to-know-before-opening-a-demat-account.png)
+![](images/Things-to-know-before-opening-a-demat-account.png)
 
 **WHAT IS A CHART AND ITS CONSTRUCTION?**
 
@@ -51,7 +51,7 @@ The most important types of charts, commonly used by chartists, are:
 
 1. **Line Chart:** Line charts are composed of a single line from left to right that connects the closing prices (or any specified price data point) at each specified time interval. The chart looks like a basic graph. It gives a bird’s eye view of the historical price action in a single line. This is a popular type of chart used in presentations and reports to give a very general view of the historical and current trajectory. A common method is to draw trend lines to connect the peaks and valleys to anticipate potential price inflection and break points. For the most part, this chart may be a bit too simple for active day traders.
 
-![](./images/image-1024x493.png)
+![](images/image-1024x493.png)
 
 **2\. Bar Chart:**
 
@@ -59,7 +59,7 @@ Bar charts are also known as open-high-low-close (OHLC) charts. They are the Wes
 
 The absence of a colour filled in body between the open and close is the main distinction that between a bar chart and a line chart. Many traders feel line charts are easier to follow due to their simplicity. Bar charts tend to visualize the price range easier than candlestick charts, which tend to illustrate emotions. For example, a large red body can indicate pure fear (resulting in panic selling), which can be a distraction to some traders who prefer to maintain a neutral interpretation based on the price range expansion and contraction.
 
-![](./images/image-1-1024x490.png)
+![](images/image-1-1024x490.png)
 
 [Here](../../category/technical-analysis/index-technical-analysis/index.md) is a detailed explanation of the line chart, bar chart, and technical analysis by Prashant Shah.
 
@@ -71,7 +71,7 @@ The candlestick is composed of _three parts: the body, the upper tail and lower 
 
 _A red candle indicates that the closing price is lower than the opening price, resulting in a net price drop,_ which is _bearish_. The upper and lower tails are two thin lines extending from the top and bottom of the body towards the highest price and lowest price for the period. Traders often search for specific candlestick pattern formations to generate trade signals.
 
-![](./images/image-2-1024x490.png)
+![](images/image-2-1024x490.png)
 
 [Here](../../category/candlestick-charts/index-candlestick-charts/index.md) is a complete explanation of the candlestick chart from the beginning. The methods of trading the candlestick chart are explained in detail by Prashant Shah in this book.
 
@@ -83,7 +83,7 @@ A point-and-figure chart plots price movements for stocks, bonds, commodities, o
 
 Contrary to some other types of charts, like [candlesticks](https://www.investopedia.com/trading/candlestick-charting-what-is-it/), which mark the degree of an asset's movement over set time periods, P&F charts utilize columns consisting of stacked X's or O's, each of which represents a set amount of price movement. The X's illustrate rising prices, while O's represent a falling price.
 
-![](./images/image-3-1024x487.png)
+![](images/image-3-1024x487.png)
 
 [Here](../../category/point-figure-chart/index-point-figure-chart/index.md) is a complete explanation of the P&F chart from the beginning. The methods of trading the P&F chart are explained in detail by Prashant Shah in this book.
 
@@ -93,9 +93,9 @@ Like point-and-figure chart, Renko chart also plots price movements for stocks, 
 
 Bullish bricks in Renko chart shows rising prices, while bearish bricks represent a falling price.
 
-![](./images/image-4-1024x490.png)
+![](images/image-4-1024x490.png)
 
-[Here](../../category/renko-chart/index-renko-chart/index.md) is a complete explanation of the Renko chart from the beginning. The methods of trading the Renko chart are explained in detail by Prashant Shah in this book. This is perhaps the only book on the global level that explains the Renko chart so well and in detail.
+[Here](../../renko-chart/index-renko-chart/index.md) is a complete explanation of the Renko chart from the beginning. The methods of trading the Renko chart are explained in detail by Prashant Shah in this book. This is perhaps the only book on the global level that explains the Renko chart so well and in detail.
 
 There are other charting types as well.
 
@@ -131,13 +131,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_b8cvpy.jpg)
+![Meenalochani .](images/img_b8cvpy.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -179,7 +179,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

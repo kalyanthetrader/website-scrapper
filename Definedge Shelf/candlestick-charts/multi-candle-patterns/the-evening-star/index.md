@@ -27,31 +27,31 @@ Type: Strong
 
 The Evening star is a three-candle formation. It is an extension to the Bearish star pattern that we discussed earlier.
 
-![](./images/image-103.png)
+![](images/image-103.png)
 
 A bullish candle in the uptrend followed by a small body candle that opens above the body of the previous candle is a bearish star pattern with a body gap (gap between bodies).
 
-![](./images/image-105.png)
+![](images/image-105.png)
 
 The third candle appearing after the bearish star pattern opens below the body of the middle candle. It closes lower and within the body of the first candle. This formation is known as The Evening star.
 
-![](./images/image-106.png)![](./images/image-108.png)
+![](images/image-106.png)![](images/image-108.png)
 
 The Evening star is a bearish trend reversal pattern. Higher the size and body of the third candle, stronger it is. The bearish star pattern suggests that the bullls are losing the momentum. A strong bearish candle followed after it indicates that bears have gained the momentum. The momentum is shifted to bears.
 
 Ideal Evening star pattern would have shadow gaps between the candles. But it is very rare to find idea Evening star pattern. In real life, we need to be flexible with this requirement. The body gap between the candle would be sufficient to call it an Evening star pattern.
 
-![](./images/image-109.png)
+![](images/image-109.png)
 
 We should consider it as an Evening star pattern even if there is no gap between last two candles and other criteria are met. It is important to understand the essence of the pattern.
 
-![](./images/image-110.png)
+![](images/image-110.png)
 
 If volume is lower in the middle candle stick pattern and higher in the third candle stick pattern, it is a confirmation that now the bears are more powerful and the bulls have lost the momentum. Higher the volume in the third candle, stronger the pattern. The Evening star pattern remains valid as long as prices remain below the high price of the middle candle. The retracement or any other bearish pattern as long as price remains below the high price of the middle candle provides an affordable trade opportunity to bears.
 
 Below is an example of the evening star pattern.
 
-![](./images/Evening-star-1024x488.png)![](./images/image-41.png)![](./images/image-42.png)
+![](images/Evening-star-1024x488.png)![](images/image-41.png)![](images/image-42.png)
 
 [Previous](../the-morning-star/index.md)
 
@@ -63,13 +63,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_432nfj.jpg)
+![Meenalochani .](images/img_432nfj.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -111,7 +111,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -105,7 +105,7 @@ For example, when you are a shareholder of a company, you must know your duties 
 
 The duty of the investor is to invest wisely and monitor the stocks periodically. If you invest randomly and monitor it daily, then it is a case of being unaware of the duty and blaming the market instead.
 
-![](./images/image-53.png)
+![](images/image-53.png)
 
 **Me:** How do we ensure we remain focused on the duties? It is not easy, particularly if someone is an active trader.
 
@@ -177,7 +177,7 @@ When you realise this, there is no burden of following the process and remaining
 
 Focus on the process and execution. Learn the right lessons and improve continuously. That’s the roadmap to success.
 
-![](./images/image-54.png)
+![](images/image-54.png)
 
 **Me:** Yoga trading and fun trading.
 
@@ -229,7 +229,7 @@ Because you want to be right in the markets, you wish to take ownership of the o
 
 Better performance is a result of better execution. Better execution is achieved by diligently doing your job as a trader. It requires knowing your duties properly.
 
-![](./images/image-55.png)
+![](images/image-55.png)
 
 **Me:** Can we really achieve detachment?
 
@@ -259,7 +259,7 @@ While following your own process and method, if you fail, you can always learn a
 
 **Garbage in – Garbage out.**
 
-![](./images/image-56.png)
+![](images/image-56.png)
 
 **Me:** That’s right. But can’t we get rid of greed and fear easily in this materialistic world.
 
@@ -279,13 +279,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_zaqcjd.jpg)
+![Meenalochani .](images/img_zaqcjd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -301,7 +301,7 @@ Inline Feedbacks
 
 View all comments
 
-![AJAY SHARMA](./images/img_kppvg1.jpg)
+![AJAY SHARMA](images/img_kppvg1.jpg)
 
 Member
 
@@ -341,7 +341,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

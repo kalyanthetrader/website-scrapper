@@ -19,13 +19,13 @@ by **PRASHANT SHAH** -
 
 So, Line-break chart move only when price trend or reverse by a certain criterion. It condenses the price action of price-time charts and displays only trending moves. Below is the example of a Three-line break chart. Blue coloured lines are bullish lines and Red lines are bearish lines.
 
-![1](./images/LB_CHART1.png)
+![1](images/LB_CHART1.png)
 
 These charts are visually very appealing and captures the trending move in a visually appealing format. By constructing a price chart in this manner one can easily classify the price between bullish and bearish lines.
 
 The reversal price values are also known in advance. If you are following three-line break reversal chart, lowest price of last three lines is a bearish reversal level and highest price of last three lines is a bullish reversal level.
 
-![1](./images/Reversal_20values.png)
+![1](images/Reversal_20values.png)
 
 This can be a helpful information from a trading perspective. The user thus knows where a stop can be kept.
 
@@ -45,39 +45,39 @@ At the end of the day when we discuss market or stock, how the rate of change is
 
 When a stock rises or falls significantly, the length of the line will be big. If stock went up or down by a smaller value – length of line will be small. Have a look at the charts below.
 
-![1](./images/significant_20change.png)
+![1](images/significant_20change.png)
 
 More on Length of lines later. Each Line represent two prices: Current price and previous price. Let us call it the high price and the low price of Line.
 
-![2](./images/significant_20change1.png)
+![2](images/significant_20change1.png)
 
 **When Line is bullish:** Current closing price becomes high of the Line and previous closing price becomes Low price of the Line.
 
 **When Line is bearish:** Current closing price becomes Low of the Line and previous closing price becomes High price of the Line.
 
-![3](./images/significant_20change2.png)
+![3](images/significant_20change2.png)
 
 The combination of Lines helps us in analysing the price pattern.
 
 Have a look at below Line chart of Tata steel.
 
-![1](./images/Tatasteel_Line.png)
+![1](images/Tatasteel_Line.png)
 
 Observe the price patterns in circle A, B, C and D marked on the chart. Pattern A captures a down trend but volatile price action. Pattern B is a sideways and narrow range market condition. Pattern C captures an but there are some small corrections in between. Pattern D is a volatile market in an uptrend.
 
 Observe the same patterns in Line-break format below.
 
-![2](./images/Tatasteel_Line-break.png)
+![2](images/Tatasteel_Line-break.png)
 
 Same price formations are clearly identifiable in the Line-break charts. Trends are clear and noise-free.
 
 Advantage is - number of lines can be calculated in the trend making the chart objective and give us opportunity to design patterns and frame rules to trade.
 
-![3](./images/Tatasteel_Line-break_20patterns.png)
+![3](images/Tatasteel_Line-break_20patterns.png)
 
 Series of lines in Line-break charts shows a strong trend.
 
-![1](./images/NEW_Trend.png)
+![1](images/NEW_Trend.png)
 
 So, Line-break charts display clear trends. They are objective in nature and patterns can be designed using combination of lines.  We will discuss more about that in the chapter on Patterns.
 
@@ -103,7 +103,7 @@ There will be more of continuation Lines on the Line break charts because there 
 
 Below Table shows yearly proportion of bullish and bearish line appearance in daily Three-line break chart of Nifty 50 during 1st January 2005 to 31st December 2019.
 
-![LB Data](./images/LB_Intro_Data.png)
+![LB Data](images/LB_Intro_Data.png)
 
 It is evident that the occurrence of bullish & bearish lines are in line with the market undertone during the year. Bullish lines dominate in bullish scenarios and vice-versa. They are close to equilibrium in consolidation phase.
 
@@ -119,13 +119,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_mxwzu8.jpg)
+![Meenalochani .](images/img_mxwzu8.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -167,7 +167,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

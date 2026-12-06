@@ -67,7 +67,7 @@ But let’s understand this.
 
 Let us examine the following chart.
 
-![BERGERPAINT weekly candlestick chart showing uptrend and resistance](./images/Image-2_1-BERGERPAINT-weekly-candlestick-chart-showing-uptrend-and-resistance.jpg)
+![BERGERPAINT weekly candlestick chart showing uptrend and resistance](images/Image-2_1-BERGERPAINT-weekly-candlestick-chart-showing-uptrend-and-resistance.jpg)
 
 Image 2.1: BERGERPAINT weekly candlestick chart showing uptrend and resistance.
 
@@ -173,7 +173,7 @@ Assume that the overall price trend is bullish and there is a temporary downtren
 
 A bullish reversal pattern that occurs after a temporary downtrend within an overall bullish trend qualifies as a bullish pullback method. Similarly, a bearish reversal pattern that forms after a temporary upward trend within an overall bearish trend is referred to as a bearish pullback or throwback pattern.
 
-![](./images/image-1.jpg)
+![](images/image-1.jpg)
 
 Image 2.2: Reversal and Pullback.
 
@@ -238,7 +238,7 @@ Whether it is a technical analysis or a fundamental analysis, all trading method
 - Buy Low - Sell High.
 - Buy High – Sell Higher.
 
-![](./images/Image-2_3-Two-approaches.jpg)
+![](images/Image-2_3-Two-approaches.jpg)
 
 Image 2.3: Two approaches.
 
@@ -250,7 +250,7 @@ Investing in continuation patterns, such as growth stocks and breakout stocks, i
 
 There are times when growth and momentum differ. There are times when growth stocks are not in momentum. There are times when value stocks are in momentum. The above observation highlights that all strategies essentially boil down to two core approaches: buy low, sell high or buy high, sell higher.
 
-![Investing and Trading Strategies](./images/Image-2_4-Investing-and-Trading-Strategies.png)
+![Investing and Trading Strategies](images/Image-2_4-Investing-and-Trading-Strategies.png)
 
 Image 2.4: Investing and Trading Strategies.
 
@@ -362,7 +362,7 @@ To reflect this distinction, I have divided this book into two parts: Part 1 foc
 
 Let us begin with part 1
 
-![](./images/image-3.png)
+![](images/image-3.png)
 
 Me: Dow Theory, trend-following methods, breakout strategies, pullbacks, pyramiding, buying strength, and riding trends all fall under the umbrella of momentum strategies. However, does this imply that all breakout patterns qualify as momentum strategies?
 
@@ -382,13 +382,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_pi4mb5.jpg)
+![Meenalochani .](images/img_pi4mb5.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -430,7 +430,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

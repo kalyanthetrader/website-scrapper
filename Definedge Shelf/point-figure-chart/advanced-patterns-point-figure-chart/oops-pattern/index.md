@@ -30,21 +30,21 @@ by **PRASHANT SHAH** -
 
 Oops pattern is a combination of support and resistance patterns. See below image.
 
-![Four things](./images/OP_0.png)
+![Four things](images/OP_0.png)
 
 ‘O’ at same level indicates support. But it is possible that price will continue to fall further and trigger a bearish breakout pattern. If column reverses to ‘X’ from these levels, then we know that the support is level is respected.
 
-![](./images/OP_1.png)
+![](images/OP_1.png)
 
 Practically, we have seen that price doesn’t always turn from same levels. It will breach the low, generate double-bottom sell pattern and then reverse. The pattern is known as Bullish weak breakout pattern (Explained in the book Trading the markets Point & Figure way).
 
-![](./images/OP_2.png)
+![](images/OP_2.png)
 
 Another possibility is - price reverses near from support levels.
 
 How to define near? – Let’s decide a range. From 2-box above previous ‘O’ can be considered as support pattern.
 
-![](./images/OP_3.png)
+![](images/OP_3.png)
 
 All these possibilities are considered in OOPS patterns. OOPS support pattern plots the price patterns those are reversed from previous support and resistance levels. Default range value is 2. So, it will consider price patterns reversed from 2 box above or below the previous support or resistance level. User can experiment with the parameter.
 
@@ -58,13 +58,13 @@ Go to Matrix -> P&F System Matrix
 
 Select OOPS Bullish Support pattern condition in all box-values.
 
-![](./images/OP_4.png)
+![](images/OP_4.png)
 
 Select the group of stocks and scan.
 
 In the output section, the score will be 1 if pattern is qualified on that box-value. Sort the total score column and look for candidates having score of 1 and above. Ignore the remark column.
 
-![](./images/OP_5.png)
+![](images/OP_5.png)
 
 Now you have list of stocks qualifying for the pattern on any of the chosen box-values. You can save them in a group and run other systems such as Relative strength or Matrix on that group.
 
@@ -77,13 +77,13 @@ Go to Back-testing -> System Builder -> P&F charts Select patterns:
 - ‘O’ at same level and
 - OOPS bullish support pattern Write in Expression: 1 or 2.
 
-![](./images/OP_6.png)
+![](images/OP_6.png)
 
 Save the system builder and go to P&F System matrix.
 
 Select ‘OOPS or O’ system on higher box-values.
 
-![](./images/OP_7.png)
+![](images/OP_7.png)
 
 Look for stocks having score 1 and above. Understood? Vice versa for bearish stocks.
 
@@ -103,13 +103,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_jycgea.jpg)
+![Meenalochani .](images/img_jycgea.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -151,7 +151,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

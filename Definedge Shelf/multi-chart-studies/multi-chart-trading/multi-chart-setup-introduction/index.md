@@ -26,7 +26,7 @@ Let’s assume we are plotting a 10-period indicator on candlestick chart. It ca
 
 See below image.
 
-![](./images/image-220.png)
+![](images/image-220.png)
 
 When 10-period indicator is plotted it calculates the indicator on last 10 candles on each candle. When new candle at B appears the first candle in data at A moves out from the calculation. When a large candle or bar moves out from the data and relatively small bar comes in, the change in calculation occurs mainly because of outgoing candle.
 
@@ -36,7 +36,7 @@ When we plot indicator on the Renko chart, it is calculated on the number of bri
 
 Have a look at below image.
 
-![](./images/image-221.png)
+![](images/image-221.png)
 
 If a 10-brick indicator is plotted on the above chart, the A is an outgoing brick and B is incoming brick. The size of both brick is same hence there is no impact of dropping brick on the indicator on Renko chart. There is a possibility that bearish brick moves out and bullish bricks comes in or bullish moves out and bearish comes in but the impact will not be significant since the size of both bricks is same.
 
@@ -54,13 +54,13 @@ Let’s start discussing that.
 
 Now that we have discussed various charting methods, have a look at below image.
 
-![](./images/image-222.png)
+![](images/image-222.png)
 
 A bullish swing move is plotted on the line, candlestick, P&F as well as Renko chart.
 
 The plotting of line and candlestick would be similar because both of them consider price and time dimensions to plot the chart. Just that the candles will appear instead of line. So, let’s focus on the line, P&F and Renko charts for now.
 
-![](./images/image-223.png)
+![](images/image-223.png)
 
 The same swing move is captured as a series of fixed-size vertical boxes in P&F chart. The same move will be plotted as a fixed-size diagonal bricks or boxes in a Renko chart.
 
@@ -68,7 +68,7 @@ How does that matter?
 
 Let’s have a look at a swing breakout pattern.
 
-![](./images/image-224-1024x329.png)
+![](images/image-224-1024x329.png)
 
 Line chart captures the price action of multiple sessions, P&F has just three columns and Renko has three swings represented by multiple bricks. The price action is essentially the same.
 
@@ -84,13 +84,13 @@ The definition to define the pattern changes as per the charting method we use.
 
 We discussed about Impulse and corrective. They can be marked on P&F and Renko charts as well. See below image.
 
-![](./images/image-225.png)
+![](images/image-225.png)
 
 Moving average is a popular indicator plotted on the charts. It calculates the average price for the period defined for the chart.
 
 Have a look at below image.
 
-![](./images/image-226.png)
+![](images/image-226.png)
 
 Green line in the above chart is the moving average.
 
@@ -146,19 +146,19 @@ Even volume that we so on each charting method is different.
 
 Below chart shows the volume on a candlestick chart of Nifty.
 
-![](./images/image-227.png)
+![](images/image-227.png)
 
 The total volume of the session is shown below each candle.
 
 Have a look at below image of Nifty P&F chart.
 
-![](./images/image-228.png)
+![](images/image-228.png)
 
 Total volume of each swing move is plotted below the column. For the calculation, if the price meets criteria and the box gets printed then the volume of that session is considered. So, the volume in this case becomes a swing volume.
 
 See below Renko chart of Nifty.
 
-![](./images/image-229.png)
+![](images/image-229.png)
 
 If price meets criteria and brick gets printed, then total volume of that session is shown below the brick. If multiple bricks get printed for a single session, same volume will be shown in each brick.
 
@@ -180,13 +180,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_r27vyx.jpg)
+![Meenalochani .](images/img_r27vyx.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -228,7 +228,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

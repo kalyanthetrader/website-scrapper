@@ -32,13 +32,13 @@ Given below is an image that shows the price at the previous important base:
 
 Image 7.34: Support at the previous base. [\[WJ1\]](https://shelf.definedgesecurities.com/point-figure-chart/oops-patterns/#_msocom_1)
 
-![](./images/image-715.png)
+![](images/image-715.png)
 
 This pattern can also be defined in the P&F pattern. Look at the image below.
 
 Image 7.35: Bottom of ‘O’ at the same level.
 
-![](./images/image-716.png)
+![](images/image-716.png)
 
 When two columns of ‘O’ are at the same level, it can be defined as a pattern of support. This is a simple and objective way to identify supports.
 
@@ -46,7 +46,7 @@ But practically, price does not always reverse from the previous bottom or suppo
 
 Image 7.36: Bullish support patterns.
 
-![](./images/image-717.png)
+![](images/image-717.png)
 
 In the first pattern in the above image, the price breached the previous bottom. In the second pattern, the price makes a higher bottom and in the third image, the price is right at the previous low. The price can typically reverse after any of these patterns.
 
@@ -54,7 +54,7 @@ Given below is a picture that helps us define the above patterns in the P&F char
 
 Image 7.37: Bullish P&F support patterns.
 
-![](./images/image-718.png)
+![](images/image-718.png)
 
 In pattern 1, the price is right at the support at the previous low. In pattern 2, the price drops below the prior low but the maximum tolerance is two boxes. If the price drops by more than two boxes then the support possibility is invalidated. If the price reverses within two boxes of the breakout below the prior low, it indicates the weakness of the bears. Pattern 3 indicates a scenario where the price is forming a higher bottom if there is a turnaround.
 
@@ -64,13 +64,13 @@ In the price chart, such patterns can offer precise entry locations with an affo
 
 Image 7.38: Column reversal after support pattern.
 
-![](./images/image-719.png)
+![](images/image-719.png)
 
 In the image below, a column of ‘X’ is printed, which confirms the support pattern.
 
 Image 7.39: Bullish column reversal after support patterns.
 
-![](./images/image-720.png)
+![](images/image-720.png)
 
 I call them the OOPs patterns.
 
@@ -78,7 +78,7 @@ Below is a pattern of OOPs resistance.
 
 Image 7.40: Bearish column reversal after resistance patterns.
 
-![](./images/image-721.png)
+![](images/image-721.png)
 
 The above pattern on the relative strength chart shows that the ratio has taken support and reversed.
 
@@ -88,7 +88,7 @@ Below is a daily 1% x 3 P&F RS chart of the Nifty FMCG index to Nifty 50.
 
 Figure 7.9: Daily 1% x 3 P&F RS chart of Nifty FMCG index to Nifty 50.
 
-![](./images/image-722.png)
+![](images/image-722.png)
 
 Pattern A is a bullish OOPs support pattern completed in October 2018. Pattern B is a bearish OOPs pattern formed that was triggered in January 2019. FMCG underperformed until the multiple bullish OPPs pattern triggered at C and D in February 2020. The index outperformed significantly till there was a bearish OOPs pattern at E in April 2020. Bullish OOPs pattern during June 2020 was short-lived and followed by bearish OOPs pattern at G in July 2020. It was followed by a strong anchor column of underperformance. Pattern H was a bullish OOPs pattern but turned out to be a double bottom sell pattern at I in February 2021.
 
@@ -98,7 +98,7 @@ Below is a daily 0.25% x 3 P&F RS chart of the Nifty Financial Services index to
 
 Figure 7.10: Daily 0.25% x 3 P&F RS chart of Nifty Financial Services index to Nifty 50.
 
-![](./images/image-723.png)
+![](images/image-723.png)
 
 Pattern A is a strong bullish anchor column follow through. Pattern B is a bearish OOPs pattern followed by bearish triangle breakout at C. Pattern D is a bearish OOPs pattern followed by a triangle pattern. Pattern E is a bullish OOPs support pattern followed by a triangle breakout at F which turns out to be a strong anchor column. Pattern G is a bullish OOPs support pattern and H is a bullish triangle breakout as well as a bullish follow-through pattern of anchor column at F. Pattern I is a bullish four-column triangle breakout.
 
@@ -108,13 +108,13 @@ Let's discuss one example of identifying pullback trade opportunity by analysing
 
 Have a look at below image.
 
-![](./images/CTLY_0.png)
+![](images/CTLY_0.png)
 
 I am looking for the pattern where stock is in a tight consolidation mode, but overall trend is strong and bullish
 
 We can refer to stocks trading above moving average and look at overall chart pattern to find out such stocks. Below is a chart showing this pattern using couple of indicators and trend lines.
 
-![](./images/CTLY_1.jpg)
+![](images/CTLY_1.jpg)
 
 Three tools are used in the above chart:
 
@@ -136,7 +136,7 @@ The stock is bullish if price maintains recent bottom.
 
 Below is a chart of BRITANNIA.
 
-![](./images/CTLY_2.png)
+![](images/CTLY_2.png)
 
 1. Bullish OOPS pattern in 0.25% chart.
 2. ‘O’s at same level in 1% box-value chart near previous peak. Pricing taking support at previous resistance is known as a principle of polarity.
@@ -153,13 +153,13 @@ Go to Matrix -> P&F System Matrix
 
 Select OOPS Bullish Support pattern condition in all box-values.
 
-![](./images/CTLY_3.png)
+![](images/CTLY_3.png)
 
 Select the group of stocks and scan.
 
 In the output section, the score will be 1 if pattern is qualified on that box-value. Sort the total score column and look for candidates having score of 1 and above. Ignore the remark column.
 
-![](./images/CTLY_4.png)
+![](images/CTLY_4.png)
 
 Now you have list of stocks qualifying for the pattern on any of the chosen box-values. You can save them in a group and run other systems such as Relative strength or Matrix on that group.
 
@@ -174,13 +174,13 @@ Go to Back-testing -> System Builder -> P&F charts
 
 Write in Expression: 1 or 2.
 
-![](./images/CTLY_5.png)
+![](images/CTLY_5.png)
 
 Save the system builder and go to P&F System matrix.
 
 Select ‘OOPS or O’ system on higher box-values.
 
-![](./images/CTLY_6.png)
+![](images/CTLY_6.png)
 
 Look for stocks having score 1 and above. Understood? Vice versa for bearish stocks.
 
@@ -196,13 +196,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8zierf.jpg)
+![Meenalochani .](images/img_8zierf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -244,7 +244,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

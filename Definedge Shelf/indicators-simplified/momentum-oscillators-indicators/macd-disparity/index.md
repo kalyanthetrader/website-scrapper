@@ -18,13 +18,13 @@ by **PRASHANT SHAH** -
 
 MACD is a popular indicator created by Gerald Appel. MACD stands for Moving Average Convergence Divergence.
 
-![MACD](./images/0_MACD.png)
+![MACD](images/0_MACD.png)
 
 When we plot two moving averages in a chart, the trend is considered bullish when the short-term moving average (Lower parameter) is above the long-term moving average (higher parameter) and bearish when the short-term average is below long-term average.
 
 Can you decipher why this is the case? Ask yourself what will cause the short-term average to be above the long-term average? The short-term average will be above the long-term average when there are more bullish prices in short-term. So, if the short-term trend is strong, the distance between both averages will increase.
 
-![MACD](./images/1_MACD.png)
+![MACD](images/1_MACD.png)
 
 So, the distance between averages can be an important indicator to gauge the strength of the short-term trend. MACD line calculates the difference between two averages.
 
@@ -48,7 +48,7 @@ MACD line > 0 + Rising = Trend is bullish and distance between averages is incre
 
 MACD line < 0 + Falling = Trend is bearish and distance between averages is increasing
 
-![MACD](./images/2_MACD.png)
+![MACD](images/2_MACD.png)
 
 This also means,
 
@@ -62,11 +62,11 @@ So, the MACD line turning down could indicate that an exhaustion in the short-te
 
 Now we have two lines: MACD line and Signal line. MACD line turning below Signal line indicates that the even though short-term average is above long-term average, difference is reducing and vice versa.
 
-![MACD](./images/3_MACD.png)
+![MACD](images/3_MACD.png)
 
 It is important to realise that one can read and interpret the difference between MACD line and signal line as well. The difference between MACD line and Signal line is typically plotted as a MACD Histogram on the chart. It was developed by Thomas Aspray.
 
-![MACD](./images/4_MACD.png)
+![MACD](images/4_MACD.png)
 
 So,
 
@@ -80,7 +80,7 @@ Falling histogram = Difference between MACD line and signal line is falling
 
 Clear what is MACD and Histogram? See below image.
 
-![MACD](./images/5_MACD.png)
+![MACD](images/5_MACD.png)
 
 When everything is in green box, trend is bullish and strong. When everything is in red box, trend is bearish and strong.
 
@@ -92,7 +92,7 @@ The typical and popular settings for MACD indicator is 12-period for short term 
 
 What if short-term moving average parameter in MACD is 1? It will be a proxy for the actual price right? This way, it will calculate the distance between price and average line. In this case, Rising MACD line would mean distance between price and Moving average is rising.
 
-![MACD](./images/6_MACD.png)
+![MACD](images/6_MACD.png)
 
 This concept of price and average line distance is also known as Disparity. Disparity index indicator was introduced by Steve Nison in his book, Beyond Candlesticks.
 
@@ -110,13 +110,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_zkueyd.jpg)
+![Meenalochani .](images/img_zkueyd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -132,7 +132,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Elder Impulse System - Definedge Shelf
 
@@ -144,7 +144,7 @@ Elder Impulse System - Definedge Shelf
 
 Reply
 
-![SUBRAMANYA SRIPAD JOSHI](./images/img_66udcz.jpg)
+![SUBRAMANYA SRIPAD JOSHI](images/img_66udcz.jpg)
 
 Member
 
@@ -184,7 +184,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

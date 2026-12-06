@@ -32,17 +32,17 @@ If the major patterns that we discussed till now are followed by a basic Double 
 
 Such Follow-through trade signals come across as high probability trading opportunity. Follow- through indicates that the initial pattern has strength. Hence, it is a simple yet powerful formation. Clear P&F signals enable us to define it easily.
 
-![](./images/image-148.png)
+![](images/image-148.png)
 
 Usually, initial reversal levels in case of Traps or Poles are quite far. Hence, Bear Trap or Low Pole if followed by Double Top Buy signal indicates not only the strength behind the pattern, but provides a low-risk trading opportunity as well. Similarly, Double Bottom Sell signal after High Pole or Bull Trap is a bearish Follow-through signal. See below Images that show Follow-through to Trap and Pole formations.
 
-![](./images/image-149.png)
+![](images/image-149.png)
 
 Follow-through is a Continuation signal and indicates that the major pattern is in control. Note that it is not necessary that Follow-though must occur in the immediate column; it can happen in subsequent columns as well. Remember, a bullish Follow-through formation is valid only if price has not gone below the bottom of the initial bullish pattern. Similarly, a bearish Follow-through is valid if price is below the top of the initial bearish pattern.
 
 Broadening formation is an interesting setup but may not offer an affordable trade due to large initial reversal level. A Follow-through to the signal makes it an affordable setup that has the benefit of strong formation as well. Image below shows Follow-through to the Broadening formations.
 
-![](./images/image-150.png)
+![](images/image-150.png)
 
 Thus, there are two important aspects of Follow-through. First is that it proves the strength of the initial move. The other aspect is that several formations are difficult to trade initially due to wide stop; they can be traded when Follow-through appears.
 
@@ -50,7 +50,7 @@ The Follow-through formation entry signals could be quite lagging but they are m
 
 Below is a 0.25% x 3 P&F chart of CEAT Ltd.
 
-![](./images/image-151.png)
+![](images/image-151.png)
 
 Triple Bottom Sell signal in the above chart occurred right at major swing top during October 2015 followed by price consolidation. Follow-through in the form of Double Bottom Sell signal without negating the initial pattern provided the opportunity to short with better risk–reward proposition.
 
@@ -58,13 +58,13 @@ A pattern remains valid unless negated; it can be traded for a profit target bas
 
 Below is a 0.25% x 3 P&F chart of RCOM.
 
-![](./images/image-152.png)
+![](images/image-152.png)
 
 Pattern A is Low Pole followed by Double Top Buy signal, which is a Follow-through to Low Pole. Pattern B is Bullish Broadening formation. Pattern C is High Pole formation that occurred during June 2014, which was followed by price consolidation. But Follow-through provided another affordable setup, which resulted in severe crash that generated a series of basic Double Bottom Sell signals.
 
 Below is a 0.25% x 3 P&F chart of JSW Steel.
 
-![](./images/image-153.png)
+![](images/image-153.png)
 
 Pattern A is a 100% Pole that did not witness Follow-through. Pattern B is a Low Pole which did not see Follow-through as well. So price is witnessing initial thrust in the Downtrend but not being able to see sustained demand. Pattern C is Low pole that witnessed the Follow-through. Pattern D is High Pole which got negated immediately. Pattern E is High Pole followed by price consolidation. Pattern F is a Low Pole followed by consolidation and another Low Pole at Pattern G. Both of them eventually witnessed the Follow-through resulting in sharp rise in prices.
 
@@ -88,13 +88,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_p5on4a.jpg)
+![Meenalochani .](images/img_p5on4a.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -110,7 +110,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Swing Failure: BMR Setup - Definedge Shelf
 
@@ -122,7 +122,7 @@ Swing Failure: BMR Setup - Definedge Shelf
 
 Reply
 
-![AMIT DILIPKUMAR MODHA](./images/img_0ukjh1.jpg)
+![AMIT DILIPKUMAR MODHA](images/img_0ukjh1.jpg)
 
 Member
 
@@ -164,7 +164,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

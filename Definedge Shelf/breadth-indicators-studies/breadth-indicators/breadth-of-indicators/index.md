@@ -27,7 +27,7 @@ Below is the daily advance-decline breadth indicator along with the Nifty 50 ind
 
 Figure 10.6: Nifty daily candlestick chart with advance-decline breadth indicator on Nifty 500 index.
 
-![](./images/image-790.png)
+![](images/image-790.png)
 
 Plotting the indicator on a larger universe helps in understanding what happened to the broad market. Logically, more numbers of stocks should be advancing if the market session was bullish, and more numbers of stocks would be declining when the market session was bearish. In scenario A in the above chart, price when moved up over multiple sessions but more stocks were declining that indicated that the sentiment was not positive. More stocks declining would mean that portfolios are not gaining even though the benchmark index was rising.
 
@@ -63,7 +63,7 @@ Below is a chart showing a breadth indicator that calculates the number of stock
 
 Figure 10.7: Breadth indicator that calculates the number of stocks trading above their 5% ATR in the Nifty 500 index.
 
-![](./images/image-791.png)
+![](images/image-791.png)
 
 The chart above shows that the indicator recorded a high in March 2020 suggesting that stocks were moving in a wide range. The indicator was consistently falling till August 2020. Interestingly, Nifty appreciated by more than 30% during this period. It shows that the trend was strong, and volatility was contracting. Trend following systems, breakouts and riding the move should be a preferred strategy during such times.
 
@@ -71,7 +71,7 @@ Below is a Nifty daily candlestick chart along with a 14-period ATR 5% breadth i
 
 Figure 10.8: Nifty daily candlestick chart along with 14-period ATR 5% breadth indicator on Nifty 500 Universe.
 
-![](./images/image-792.png)
+![](images/image-792.png)
 
 ATR 5% breadth indicator in the above chart calculates the percentage of stocks where the ATR is 5% or more in the Nifty 500 universe. Usually, this indicator moves in the 0-25% range. The indicator typically rises when the market falls. During period A, the price fell, and the indicator was also falling showing that the downtrend was steep but less volatile. The lack of volatility during the fall suggests a strong momentum of the downtrend.
 
@@ -85,7 +85,7 @@ Featured below is the Nifty 50 daily candlestick chart along with the 14-period 
 
 Figure 10.9: Nifty 50 daily candlestick chart along with a 14-period ATR 5% breadth indicator on Nifty 500 Universe.
 
-![](./images/image-793.png)
+![](images/image-793.png)
 
 Indicator started increasing at point A after price made a high in January 2020. Price fell and volatility breadth indicator was rising at B. It moved beyond 25% towards the end of February 2020 at C. This was followed by a sharp fall in the index. The indicator reading was 100% in March 2020.
 
@@ -95,7 +95,7 @@ Below is a daily candlestick chart of Nifty 50 along with 14-period RSI breadth 
 
 Figure 10.10: Daily candlestick chart of Nifty 50 along with 14-period RSI breadth for mid-level.
 
-![](./images/image-794.png)
+![](images/image-794.png)
 
 The RSI breadth indicator in the above chart plots the number of stocks in the group whose RSI reading is above 50. Stock will be above RSI 50 if its trend is bullish. In a bull market, more stocks are expected to have their RSI above the 50-mark. During period A, the price is moving up and the number of stocks above mid-level RSI was also increasing. This is a classic bull market. At B, the price was rising but the indicator reached extreme levels and stopped making new highs indicating a bearish divergence. At C, the price and the stocks above 50-RSI were falling, suggesting a bear market. At D, the price made a new low but the number of stocks above 50 level started increasing. This is a typical bullish divergence scenario.
 
@@ -120,7 +120,7 @@ Here is the Nifty 50 candlestick chart along with the 50-period moving average. 
 
 Figure 10.11: Nifty 50 candlestick chart along with the 50-period moving average. The breadth indicator displayed in the lower pane is the 52-week high low breadth indicator of the Nifty 500 index.
 
-![](./images/image-795.png)
+![](images/image-795.png)
 
 At A, the price was rising and was trading above the moving average, but the number of stocks recording 52-week highs was reducing. It was followed by a short-term correction where the price pulled back to the moving average at B while the breadth indicator dropped to the oversold zone. The price holding above the average and oversold breadth indicator provides the ideal environment to consider pullback trading opportunities. The price moved up to hit a peak at C, but the breadth indicator was not keeping pace.
 
@@ -142,13 +142,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_chiss6.jpg)
+![Meenalochani .](images/img_chiss6.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -164,7 +164,7 @@ Inline Feedbacks
 
 View all comments
 
-![DHRUV PRALHAD SAWANT](./images/img_7gyaas.jpg)
+![DHRUV PRALHAD SAWANT](images/img_7gyaas.jpg)
 
 Member
 
@@ -204,7 +204,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

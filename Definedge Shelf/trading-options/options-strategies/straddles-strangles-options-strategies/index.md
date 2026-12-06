@@ -52,7 +52,7 @@ Let’s assume you are not sure about the direction of the market, but you expec
 
 You are not sure about the direction but your view is that there will be a movement in the market. Assume you have seen the market remaining sideways or in a bracket since many days and now you expect a breakout.
 
-![Straddles & Strangles Strategies](./images/image-300.png)
+![Straddles & Strangles Strategies](images/image-300.png)
 
 You can trade a Straddle or strangle option strategy in this scenario.
 
@@ -68,11 +68,11 @@ We have already discussed in the previous chapter about the calculation of the b
 
 The payoff graph will change. It will be the addition of long call and long put strategies.
 
-![Long Straddle Strategy](./images/image-301.png)
+![Long Straddle Strategy](images/image-301.png)
 
 The sum of both payoffs will become like the one shown in the image below.
 
-![Sum of Both Pay Off](./images/image-302.png)
+![Sum of Both Pay Off](images/image-302.png)
 
 The left leg is upward because reward is unlimited if price moves down. Right leg is upward because reward is unlimited if price moves up. If price doesn’t move, both the positions will lose hence the strategy will be in loss.
 
@@ -82,7 +82,7 @@ For example, Nifty is trading at 15780. We can buy call and put option of Nifty 
 
 Click on straddle in the Opstra strategy builder page and the straddle positions will get added.
 
-![Adding Straddle Option](./images/image-303.png)
+![Adding Straddle Option](images/image-303.png)
 
 The Call option premium is 291.65
 
@@ -90,7 +90,7 @@ The Put option premium is 307.30
 
 See the below payoff graph.
 
-![Long Straddle Pay Off Graph](./images/image-304.png)
+![Long Straddle Pay Off Graph](images/image-304.png)
 
 The payoff graph for long-straddle captures the combination of buying Call and Put.
 
@@ -132,13 +132,13 @@ Let us assume that Nifty is trading near 15838.
 
 Let’s click on the strangle button in the Opstra platform and buy the call and put options of the OTM strikes so that premium that we need to pay is relatively lesser.
 
-![Strangle Button Image](./images/image-305.png)
+![Strangle Button Image](images/image-305.png)
 
 Strike price for CE is 16200 and the call option is traded at 141.15. Let us chose 15500 OTM strike price for PE which is traded at 161.65.
 
 Below is the payoff graph for this strategy.
 
-![Strangle Strategy Image](./images/image-306.png)
+![Strangle Strategy Image](images/image-306.png)
 
 Total premium paid = 302.80 (141.15 + 161.65)
 
@@ -172,17 +172,17 @@ The payoff graph will be opposite of that of buying straddles.
 
 It will be a sum of selling call and selling put.
 
-![Write Put and Write Call Image](./images/image-307.png)
+![Write Put and Write Call Image](images/image-307.png)
 
 The addition of both looks like a tent. See the image below.
 
-![A Formation of Tent](./images/image-308.png)
+![A Formation of Tent](images/image-308.png)
 
 Let’s discuss with an example.
 
 Let us assume that Nifty Futures is trading at 15848. We sell the straddle of 15850 strike price.
 
-![Straddle Strike Price](./images/image-309.png)
+![Straddle Strike Price](images/image-309.png)
 
 The call option premium is 292.05, and the put option premium is 295.20.
 
@@ -192,7 +192,7 @@ Since we have written options, the premium received is the maximum benefit we wi
 
 See the payoff graph featured below.
 
-![Written Option Image](./images/image-310.png)
+![Written Option Image](images/image-310.png)
 
 The risk is unlimited in this strategy. The strategy will lose if the price moves beyond a particular range.
 
@@ -226,7 +226,7 @@ Below is an example of selling a strangle.
 
 Let us assume that Nifty is currently at 15841. Let’s sell the OTM CE option of strike price 16500 and OTM PE of strike price 15200.
 
-![Selling Strangle Image](./images/image-311.png)
+![Selling Strangle Image](images/image-311.png)
 
 16500 CE is trading at 60.10 and 15200 PE is trading at 94.05. Premium is less since both are OTM options.
 
@@ -238,7 +238,7 @@ Total margin required is ₹87951. Hence, maximum return potential on the margin
 
 Below is the payoff graph.
 
-![Strangle Breakeven Image](./images/image-312.png)
+![Strangle Breakeven Image](images/image-312.png)
 
 The breakeven on higher side is:
 
@@ -264,7 +264,7 @@ You can see the running P&L in Opstra tab. You can also check the P&L amount on 
 
 See below image.
 
-![Running P&L Image](./images/image-313.png)
+![Running P&L Image](images/image-313.png)
 
 One more point before we proceed: We are discussing returns on the margin deployed but that’s not the return on your portfolio. It is just for your idea about return potential on the strategy deployed. Showcasing returns only on the margin on portfolio level is incorrect. We will discuss more about this later.
 
@@ -290,13 +290,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_wgs3ct.jpg)
+![Meenalochani .](images/img_wgs3ct.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -338,7 +338,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

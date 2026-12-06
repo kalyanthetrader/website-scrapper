@@ -35,7 +35,7 @@ Figure shown below is the daily Ratio chart of Bank Nifty to Nifty.
 
 **Figure 8.1.1: Bank Nifty/Nifty daily Ratio chart**
 
-![](./images/image-989.png)
+![](images/image-989.png)
 
 The ratio line shown in the chart can also be analyzed the way we do price, but understand what it represents. The rising or falling lines are not showing the trend of the price, but of the ratio line.
 
@@ -55,7 +55,7 @@ Below is Bank Nifty/Nifty 50 Relative strength chart plotted using 1% x 3 parame
 
 **Figure 8.1.2: Bank Nifty / Nifty 1% x3 daily Relative Strength Point & Figure chart**
 
-![](./images/image-990.png)
+![](images/image-990.png)
 
 Above chart shows the performance of Bank Nifty against Nifty for about 3 years. A to B represents the performance in the year 2013, B to C is 2014 and C to D captures 2015.
 
@@ -91,7 +91,7 @@ Sector performance can be compared against the broader market index to assess th
 
 **Figure 8.1.3: Nifty Pharma / Nifty 0.50% x 3 daily Relative Strength Point & Figure chart**
 
-![](./images/image-991.png)
+![](images/image-991.png)
 
 Pattern A is Bear Trap. Pattern B is two consecutive Triangles that display prolonged congestion. Pattern D is High Pole, followed by Bear Trap at pattern E. Pattern F is another Triangle at the top. Pattern G is a Triangle and bullish Double pattern followed by rising ratio. Pattern H is timely occurrence of bullish pattern reversed.
 
@@ -101,13 +101,13 @@ Below is the same chart plotted with 1% and 1.5% box-value.
 
 **Figure 8.1.4: Nifty Pharma / Nifty 1% x 3 daily Relative Strength Point & Figure chart**
 
-![](./images/image-992.png)
+![](images/image-992.png)
 
 Only basic formations are marked. It is to demonstrate what kind of information to study from charts of different slots. Even a column reversal becomes important in this chart. 45-degree trend lines can also be applied on it. Figure shown below is the same chart plotted with 1.50% box-value.
 
 **Figure 8.1.5: Nifty Pharma / Nifty 1.50% x 3 daily Point & Figure Relative Strength chart**
 
-![](./images/image-993.png)
+![](images/image-993.png)
 
 A trend or strength can be known by the column analysis itself. By looking at various charts, the view and strength analysis for long term, medium term, short term, etc., can be performed.
 
@@ -117,7 +117,7 @@ Below are the 1.5% x 3 P&F Relative Strength charts of the stocks from the Pharm
 
 **Figure 8.1.6: Pharma stocks / Nifty Pharma Relative Strength Point & Figure charts**
 
-![](./images/image-994.png)
+![](images/image-994.png)
 
 The performance of stocks against the Pharma index can easily be observed on the charts shown above. As can be seen in the RS chart of Pharma against Nifty, the sector outperformed the broader market index till September 2015, which is the earlier period of the chart. The above image displays the stocks that outperformed the sector during the same period. It can be seen that Auro Pharma, Divis Labs and Glenmark were among leaders. The left side of Pharma Relative Strength chart indicates weakness and it can be seen from the image above that Sun Pharma and Glaxo are currently leading that fall. So this way, you get to know of the stocks which are outperforming in an outperforming sector!
 
@@ -135,7 +135,7 @@ Figure 8.1.7 is a 1% x 3 P&F Relative Strength chart of Tata Steel against Nifty
 
 **Figure 8.1.7: Tata Steel/Nifty daily 1% x 3 daily Relative Strength Point & Figure chart**
 
-![](./images/image-995.png)
+![](images/image-995.png)
 
 The story of price performance of Tata Steel of couple of years can be gauged easily looking at the chart shown above.
 
@@ -145,7 +145,7 @@ Observe 1% x 3 RS P&F chart of Maruti/Nifty.
 
 **Figure 8.1.8: Maruti / Nifty daily 1% x 3 daily Relative Strength Point & Figure chart**
 
-![](./images/image-996.png)
+![](images/image-996.png)
 
 The anchor columns indicate the strength in the counter. Pattern retest, ABC and 45-degree lines from Mini Bottoms are patterns that help us know the strength in the stock. Price of stock increased more than five times in the next 3 years.
 
@@ -171,7 +171,7 @@ Figure shown below is daily 1% x 3 P&F Relative Strength chart of BPCL against O
 
 **Figure 8.1.9: BPCL / ONGC daily 1% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-997.png)
+![](images/image-997.png)
 
 Chart is in Uptrend, as shown by 45-degree lines. Fresh Double Top signals are marked in the chart. Buy signal above trend line is a bullish signal that can be traded by buying BPCL and selling ONGC. The trade shall remain open unless Sell signal is triggered in the chart.
 
@@ -179,7 +179,7 @@ Displayed below is the daily 3% x 3 P&F Relative Strength chart of Dr Reddy vers
 
 **Figure 8.1.10: Dr Reddy/Auro Pharma daily 3% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-998.png)
+![](images/image-998.png)
 
 The above chart indicates underperformance of Dr Reddy in relation to Auro Pharma since May 2013. There are two Fresh Sell signals besides long anchor columns in Downtrend. The numerator in this chart - Dr Reddy should be sold and Auro Pharma, the denominator should be bought when a sell signal is triggered in the chart. Both stocks were in Uptrend during the maximum part of the chart period but returns of Auro Pharma were significantly higher than that of Dr Reddy showing clear outperformance.
 
@@ -187,7 +187,7 @@ Now, when Auro Pharma was numerator, the stock has really performed. Below is th
 
 **Figure 8.1.11: Auro Pharma/Dr Reddy daily 3% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-999.png)
+![](images/image-999.png)
 
 Chart is bullish and is an exact opposite of the earlier one. Bullish signals will be traded here, which is executed by trading long in Auro Pharma, being numerator, and taking short positions in Dr Reddy. So the trades remain same.
 
@@ -197,7 +197,7 @@ Figure shown below is daily 1% x 3 P&F Relative Strength chart of Maruti against
 
 **Figure 8.1.12: Maruti / Tata Motors daily 1% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-1000.png)
+![](images/image-1000.png)
 
 P&F count is an effective tool to be applied on Relative Strength charts for pair trading.
 
@@ -209,7 +209,7 @@ Figure shown below is 1% x 3 RS P&F chart of FMCG sector index chart plotted aga
 
 **Figure 8.1.13: Nifty FMCG / Nifty Metal daily 1% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-1001.png)
+![](images/image-1001.png)
 
 Rising prices and bullish formations above bullish trend line suggest that consumer staples are doing better than the cyclical metal sector stocks. Falling prices indicate that one should shift focus to the cyclical sector, which would improve the performance of the portfolio.
 
@@ -217,7 +217,7 @@ Figure shown below is 3% x 3 RS P&F chart of MCX Gold chart plotted against Nift
 
 **Figure 8.1.14: MCX Gold / Nifty daily 3% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-1002.png)
+![](images/image-1002.png)
 
 Date and patterns are displayed in the chart. Bullish formations suggest that yellow metal is doing better than Nifty and bearish formations indicate that equities are a better place to be.
 
@@ -225,13 +225,13 @@ Figure 8.1.15 is a 2% x 3 RS P&F chart of Nifty 50 index plotted against Nasdaq 
 
 **Figure 8.1.15: Nifty / Nasdaq 100 daily 2% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-1003.png)
+![](images/image-1003.png)
 
 Figure 8.1.16 is a 2% x 3 RS P&F chart of Gold plotted against USDINR.
 
 **Figure 8.1.16: Gold / USD INR daily 2% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-1004.png)
+![](images/image-1004.png)
 
 Pattern A is a Fresh Buy formation that occurred during early 2009. Pattern B is a Bear Trap and Triangle failure formation. Pattern C is a Fresh Sell signal triggered in September 2011, suggesting that the currency is getting stronger than the metal. Pattern D is a Bull Trap and failure of Triple Top Buy formation. Pattern E is a bearish continuation Triple Bottom Sell signal.
 
@@ -247,7 +247,7 @@ We discussed performance matrix and the method of assigning scores in the earlie
 
 **Figure 8.1.17: Relative strength matrix chart**
 
-![](./images/image-1005.png)
+![](images/image-1005.png)
 
 A group of stocks forming part of an index or sector can be benchmarked against another instrument, Nifty in this example. The relative performance is assessed across different box-values and entire performance can be viewed at a glance in the above matrix table. To keep it simple, don't invest in stocks that have a score less than 0.
 
@@ -272,13 +272,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_xsa3uc.jpg)
+![Meenalochani .](images/img_xsa3uc.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -320,7 +320,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

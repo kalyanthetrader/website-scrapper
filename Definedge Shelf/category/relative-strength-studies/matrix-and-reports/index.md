@@ -32,7 +32,7 @@ Point and Figure charting has a few unique features which lends itself to variou
 
 by **PRASHANT SHAH** \-
 
-Advance-decline ratio is a popular breadth indicator. The chart below captures the percentage of Nifty 50 stocks that registered an advance in the monthly time frame. For the month of July 2019, the advance ratio was less than 15%. In other words, almost 85% stocks have declined in July 2019. Below is a chart showing ... [Read more](../../../relative-strength-studies/matrix-and-reports/breadth-rs-seasonality/%20%22Breadth,%20RS%20&%20Seasonality%22.md)
+Advance-decline ratio is a popular breadth indicator. The chart below captures the percentage of Nifty 50 stocks that registered an advance in the monthly time frame. For the month of July 2019, the advance ratio was less than 15%. In other words, almost 85% stocks have declined in July 2019. Below is a chart showing ... [Read more](../../../relative-strength-studies/matrix-and-reports/breadth-rs-seasonality/%20%22Breadth%2C%20RS%20%26%20Seasonality%22.md)
 
 ## [Identifying candidates using RS report](../../../relative-strength-studies/matrix-and-reports/identifying-candidates-using-rs-report/index.md)
 
@@ -50,7 +50,7 @@ Point and Figure charting has a few unique features which lends itself to variou
 
 by **PRASHANT SHAH** \-
 
-Advance-decline ratio is a popular breadth indicator. The chart below captures the percentage of Nifty 50 stocks that registered an advance in the monthly time frame. For the month of July 2019, the advance ratio was less than 15%. In other words, almost 85% stocks have declined in July 2019. Below is a chart showing ... [Read more](../../../relative-strength-studies/matrix-and-reports/breadth-rs-seasonality/%20%22Breadth,%20RS%20&%20Seasonality%22.md)
+Advance-decline ratio is a popular breadth indicator. The chart below captures the percentage of Nifty 50 stocks that registered an advance in the monthly time frame. For the month of July 2019, the advance ratio was less than 15%. In other words, almost 85% stocks have declined in July 2019. Below is a chart showing ... [Read more](../../../relative-strength-studies/matrix-and-reports/breadth-rs-seasonality/%20%22Breadth%2C%20RS%20%26%20Seasonality%22.md)
 
 ## [Identifying candidates using RS report](../../../relative-strength-studies/matrix-and-reports/identifying-candidates-using-rs-report/index.md)
 
@@ -82,7 +82,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

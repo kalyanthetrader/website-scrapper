@@ -19,13 +19,13 @@
 
 by **PRASHANT SHAH** \-
 
-Any candle’s range can be defined as the difference between its high and low price. True Range was a concept introduced by J. Welles Wilder. The true range is defined as the maximum of (current high – current low, current low – previous close, current high – previous close) Average True Range refers to the ... [Read more](../../../indicators-simplified/momentum-oscillators-indicators/atr-average-true-range/%20%22ATR%20(Average%20True%20Range.md)")
+Any candle’s range can be defined as the difference between its high and low price. True Range was a concept introduced by J. Welles Wilder. The true range is defined as the maximum of (current high – current low, current low – previous close, current high – previous close) Average True Range refers to the ... [Read more](../../../indicators-simplified/momentum-oscillators-indicators/atr-average-true-range/%20%22ATR%20%28Average%20True%20Range.md)")
 
 ## [Relative Strength Index (RSI)](../../../indicators-simplified/momentum-oscillators-indicators/relative-strength-index-rsi/index.md)
 
 by **PRASHANT SHAH** \-
 
-Devised by J. Welles Wilder, RSI (Relative Strength Index) is one the most popular indicators in Technical analysis. Let us try to understand the underlying formula and logic behind this indicator.RSI indicator is calculated on closing price. We can define bullish and bearish price on a closing basis (Line chart) chart as follows:  Now that we ... [Read more](../../../indicators-simplified/momentum-oscillators-indicators/relative-strength-index-rsi/%20%22Relative%20Strength%20Index%20(RSI.md)")
+Devised by J. Welles Wilder, RSI (Relative Strength Index) is one the most popular indicators in Technical analysis. Let us try to understand the underlying formula and logic behind this indicator.RSI indicator is calculated on closing price. We can define bullish and bearish price on a closing basis (Line chart) chart as follows:  Now that we ... [Read more](../../../indicators-simplified/momentum-oscillators-indicators/relative-strength-index-rsi/%20%22Relative%20Strength%20Index%20%28RSI.md)")
 
 ## [Decoding 2-period RSI](../../../indicators-simplified/momentum-oscillators-indicators/decoding-2-period-rsi/index.md)
 
@@ -37,13 +37,13 @@ by **PRASHANT SHAH** \-
 
 by **PRASHANT SHAH** \-
 
-Any candle’s range can be defined as the difference between its high and low price. True Range was a concept introduced by J. Welles Wilder. The true range is defined as the maximum of (current high – current low, current low – previous close, current high – previous close) Average True Range refers to the ... [Read more](../../../indicators-simplified/momentum-oscillators-indicators/atr-average-true-range/%20%22ATR%20(Average%20True%20Range.md)")
+Any candle’s range can be defined as the difference between its high and low price. True Range was a concept introduced by J. Welles Wilder. The true range is defined as the maximum of (current high – current low, current low – previous close, current high – previous close) Average True Range refers to the ... [Read more](../../../indicators-simplified/momentum-oscillators-indicators/atr-average-true-range/%20%22ATR%20%28Average%20True%20Range.md)")
 
 ## [Relative Strength Index (RSI)](../../../indicators-simplified/momentum-oscillators-indicators/relative-strength-index-rsi/index.md)
 
 by **PRASHANT SHAH** \-
 
-Devised by J. Welles Wilder, RSI (Relative Strength Index) is one the most popular indicators in Technical analysis. Let us try to understand the underlying formula and logic behind this indicator.RSI indicator is calculated on closing price. We can define bullish and bearish price on a closing basis (Line chart) chart as follows:  Now that we ... [Read more](../../../indicators-simplified/momentum-oscillators-indicators/relative-strength-index-rsi/%20%22Relative%20Strength%20Index%20(RSI.md)")
+Devised by J. Welles Wilder, RSI (Relative Strength Index) is one the most popular indicators in Technical analysis. Let us try to understand the underlying formula and logic behind this indicator.RSI indicator is calculated on closing price. We can define bullish and bearish price on a closing basis (Line chart) chart as follows:  Now that we ... [Read more](../../../indicators-simplified/momentum-oscillators-indicators/relative-strength-index-rsi/%20%22Relative%20Strength%20Index%20%28RSI.md)")
 
 ## [Decoding 2-period RSI](../../../indicators-simplified/momentum-oscillators-indicators/decoding-2-period-rsi/index.md)
 
@@ -75,7 +75,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

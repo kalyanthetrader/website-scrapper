@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Brick Values for Very Short Term Trading
@@ -36,7 +36,7 @@ Let’s now analyse a few more charts keeping this perspective in mind.
 
 40-brick zone indicator (lower panel) on a 1-minute time interval 0.25% brick value Renko chart of Asian Paints.
 
-![](./images/image-534.png)
+![](images/image-534.png)
 
 There are bearish extensions and patterns at A and B, triggered when the 40-period brick zone indicator was bullish but falling, signifying that the appearance of bearish bricks was increasing. But the price again moved up and formed bullish patterns at points C, D and E. There is a W formation from which a multi-swing extension has been plotted at Point F. A bearish one-back pattern triggered lower extensions at Point G, followed by a bearish zigzag and a bearish two-back at points H and I, respectively.
 
@@ -46,13 +46,13 @@ Let’s have a look at a chart of Ambuja Cement capturing the price action on an
 
 Pattern analysis on a 1-minute time interval 0.25% brick value Renko chart of Ambuja Cement.
 
-![](./images/image-535.png)
+![](images/image-535.png)
 
 Point A indicates the invalidation of an extended zigzag pattern. B is a bullish one-back pattern. C is a bullish 123 pattern that was followed by a bearish multi-swing breakout at Point D. Point E is a bullish two-back continuation pattern, followed by a bullish 123 pullback at Point F. Point G is a bullish two-back pattern. Point H is a bearish zigzag pattern, which was followed by bearish one-back at Point I, a bearish multi-swing breakout with a bearish weak breakout at Point J, and a bearish two-back pattern at Point K.
 
 _T_ rend line and extension analysis on a 1-minute time interval 0.25% brick value Renko chart of Jubiliant Foodworks.
 
-![](./images/image-536.png)
+![](images/image-536.png)
 
 You can use any of the indicators to read trends and divergences; they complement Renko chart pattern breakouts. One-backs and two-backs are the best Renko patterns for intraday traders. A multi-brick breakout used in combination with other observations is another great setup for intraday charts.
 
@@ -66,13 +66,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_bhohpc.jpg)
+![Meenalochani .](images/img_bhohpc.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -114,7 +114,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

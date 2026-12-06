@@ -32,7 +32,7 @@ The polarity principle is very popular in the conventional time-based charts. Th
 
 Below is a 0.50% x 3 P&F chart of Nifty.
 
-![](./images/image-268.png)
+![](images/image-268.png)
 
 Price took support at previous demand area at point A. The support seen by frequent column of 'O' that turned to Quadruple Sell signal became resistance at point B. Being aware of the important price levels can help in curbing the excitement. Point C is point of resistance and point D is support shown by multiple columns witnessing column reversal at the same price zone. A retest to the breakout is always an interesting opportunity. A support, when broken, would act as a resistance in strong trending markets. Whenever a support or resistance is broken and changes polarity, it is a strong sign of a trend reversal.
 
@@ -48,13 +48,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_7e9l8k.jpg)
+![Meenalochani .](images/img_7e9l8k.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -96,7 +96,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

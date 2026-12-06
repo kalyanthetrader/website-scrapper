@@ -38,7 +38,7 @@ Below is 0.25% x 3 P&F chart of Jisljaleqs.
 
 **Figure 12.2.1: Jisljaleqs daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-1051.png)
+![](images/image-1051.png)
 
 Pattern A is a four-column Triangle when RSI at point B is positive. Point C is bullish ABC setup when RSI at point D has turned positive after consolidation. Pattern E is super pattern that offers another opportunity to trade in the direction of the ABC setup count.
 
@@ -46,7 +46,7 @@ Below is 1% x 3 chart of Apollo Hospital
 
 **Figure 12.2.2:Apollo Hospital daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-1052.png)
+![](images/image-1052.png)
 
 Point A is bullish double pattern retest. B is bearish 100% Pole; it was invalidated at point C that led to the chart turning bullish. Point D is Ziddi bulls pattern that also triggered ABC breakout at point E. F is four-column Triangle breakout that also resulted in a Tweezer pattern. Point G activated the Tweezer and happened to be a four-column Triangle breakout.
 
@@ -56,7 +56,7 @@ Below is 0.25% x 3 chart of Reliance Industries .
 
 **Figure 12.2.3: Reliance daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-1053.png)
+![](images/image-1053.png)
 
 The chart above shows bullish 45-degree lines drawn from Mini Bottoms. Notice ABC and Tweezers when XO zone is showing the strength; there is no reason not to trade it. One more thing – Tweezer activation also negated the prior Bull Trap marked in the chart.
 
@@ -64,7 +64,7 @@ The chart above shows bullish 45-degree lines drawn from Mini Bottoms. Notice AB
 
 The relative strength analysis can be the starting point in identifying a list of counters to be traded. Find the list of sectors outperforming the broader market index and then find the outperforming from those outperforming sectors. It is a top-down approach of finding out the list of stocks to be traded. The next step is to study the chart patterns in those shortlisted candidates to execute the trades.
 
-![](./images/image-1054.png)
+![](images/image-1054.png)
 
 This method was explained in detail in Chapter 8. Below is an example.
 
@@ -72,7 +72,7 @@ Figure shown below is 0.25% x 3 Relative Strength chart of Bank Nifty against Ni
 
 **Figure 12.2.4: Bank Nifty / Nifty 0.25% x3 daily Relative Strength Point & Figure chart**
 
-![](./images/image-1055.png)
+![](images/image-1055.png)
 
 Triple Top Buy formation shown by the arrow indicates strength in the setup which is occurring above the objective trend lines. Aggressive horizontal count and bullish vertical counts derived from the pattern indicate that Bank sector may outperform broader market index.
 
@@ -80,7 +80,7 @@ Figure shown below is 0.25% x 3 P&F chart of HDFC bank for the same period.
 
 **Figure 12.2.5: HDFC bank daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-1056.png)
+![](images/image-1056.png)
 
 Triple Top formation in bullish environment when ADX also shows clear trend, indicates strength in the stock and shows that it is one of the leading candidates of the bank index, and outperforming the Nifty.
 
@@ -132,7 +132,7 @@ Figure shown below is a 1% x 3 chart of Ashok Leyland.
 
 **Figure 12.2.9: Ashok Leyland daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-1060.png)
+![](images/image-1060.png)
 
 Weakness in new high was indicated by negative RSI divergence setup when Nifty breadth also entered overbought zone. Triangular pattern and its Follow-through bearish breakout when the breadth was overbought was a perfect setting to consider a counter-trend short trade.
 
@@ -140,7 +140,7 @@ Figure shown below is a 0.25% x 3 chart of PNB.
 
 **Figure 12.2.10: PNB daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-1061.png)
+![](images/image-1061.png)
 
 Bullish double pattern when RSI was rising and breadth was in oversold zone triggered bullish mean reversion setup. Follow-through and Super pattern post also offered low-risk Continuation pattern trades.
 
@@ -160,13 +160,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ujgk8c.jpg)
+![Meenalochani .](images/img_ujgk8c.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -208,7 +208,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

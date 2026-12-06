@@ -33,7 +33,7 @@ Below is the Nifty PSU bank to Nifty 50 daily ratio chart plotted with 200-perio
 
 Figure 5.13: Daily ratio chart of Nifty PSU BANK to Nifty 50 with 200-period AMMA indicator.
 
-![](./images/image-631.png)
+![](images/image-631.png)
 
 PSU Bank index was falling and underperforming Nifty at A during July–May 2020. Notice how the ratio line was below both the averages. The PSU Bank index was outperforming Nifty 50 during March-May 2021 at B when the ratio chart went above both the average lines.
 
@@ -47,13 +47,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_6i9e3q.jpg)
+![Meenalochani .](images/img_6i9e3q.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -95,7 +95,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

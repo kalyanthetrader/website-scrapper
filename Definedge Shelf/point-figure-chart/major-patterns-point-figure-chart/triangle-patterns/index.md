@@ -32,7 +32,7 @@ The Triangle is another unique feature of P&F charts. No other method can displa
 
 As the name suggests, Inside Column is a column that is confined within the previous column; meaning that the high of the inside column is below the high of its previous column and low is above the low of its previous column.
 
-![](./images/image-102.png)
+![](images/image-102.png)
 
 I borrowed this concept from Inside Bar or Harami candlestick formation, but remember a P&F column is not a bar or candle representing a particular time period – it represents a price swing. So when range of a swing move is within the range of its previous swing move, an Inside P&F Column is formed.
 
@@ -40,23 +40,23 @@ It is also important to understand that an Inside Column actually forms upon occ
 
 Inside Columns are simple yet powerful formations that are easy to identify. It shows that current swing points are within the prior swing points that indicate price congestion. Consecutive Inside Columns display prolonged price congestion.
 
-![](./images/image-103.png)
+![](images/image-103.png)
 
 ###### **Triangles**
 
 Triangles must be a familiar pattern for someone having even a basic knowledge of Technical Analysis. It is a pattern of convergence where the length of each price leg is smaller than its previous price leg. With Point & Figure, an Inside Column shows inside swing move. Series of Inside Columns display converging price pattern. Image 2.1.16 shows three consecutive Inside Columns that create a symmetrical triangular price formation. It becomes a four-column Triangle pattern where price range of every column is within the range of its previous column.
 
-![](./images/image-104.png)
+![](images/image-104.png)
 
 Such is the beauty of Point & Figure charts that converging formation is also made objective and well defined. A convergence indicates price consolidation and it remains a consolidation until broken out. A four-column Triangle indicates strong congestion where previous three swing trends have been within their earlier trends; it is very difficult to define convergence in this manner otherwise. Breakout after such kind of congestion is expected to be followed by expansionary move. Breakout is well defined in P&F charts via basic Buy-Sell signals. Hence, a Double Top Buy after Triangle is a bullish Triangle breakout and Double Bottom Sell signal after Triangle is a bearish Triangle breakout pattern.
 
-![](./images/image-105.png)
+![](images/image-105.png)
 
 So, note that it is not a bullish triangle if last column is of 'X' and bearish Triangle if last column is of 'O'. Breakout can happen in the fifth column or any column after that; it is possible that price keeps consolidating for few more columns and generates breakout subsequently. Triangle is a neutral formation and it becomes bullish or bearish based on the direction of the breakout that may happen
 
 in any column after triangle. P&F Triangles are also important from the point of view that they don't plot time and display price congestions only. Below is a chart of Wipro showing four-column Triangles that occurred between December 2014 and June 2015.
 
-![](./images/image-106.png)
+![](images/image-106.png)
 
 Breakout from pattern A was very effective but the same from pattern B didn't last long. Breakout from pattern C was equally effective. All three breakouts occurred in the fifth column of Triangle but breakout from pattern D didn't occur immediately. The fifth column didn't register the breakout and it eventually happened in the seventh column, which also happens to be a Triple Top Buy.
 
@@ -64,7 +64,7 @@ Exit based on Double Top Buy and Double Bottom Sell signal is recommended from b
 
 Triangle formation when followed after bullish breakout remains valid until price falls below recent 'O' of the pattern. Similarly, bearish breakout after Triangle formation remains valid until price goes above recent 'X' of the pattern. Refer below Image.
 
-![](./images/image-107.png)
+![](images/image-107.png)
 
 It is possible that Inside Column keeps appearing and a four-column Triangle turns out to be a bigger one. Hence, there could be five, six or more column in a Triangle. Triangle with larger number of columns indicates some serious price congestion.
 
@@ -72,7 +72,7 @@ A four-column Triangle breakout is minimum five-column pattern because the earli
 
 But breakout appears many of the times in the fourth column itself. It is observed over so many charts that even series of two Inside Columns can be as effective and important as four-column patterns. So the three-column Triangles are also interesting congestion formations that generate effective trading opportunities.
 
-![](./images/image-108.png)
+![](images/image-108.png)
 
 Below Image shows three-column Triangles, which is a series of two Inside Columns.
 
@@ -80,7 +80,7 @@ Three-column Triangles are equally effective though their occurrence could be mo
 
 If you notice, when the first column is very large in a three-column Triangle, it suggests consolidation after trend but does not become a triangular formation. Similarly, if the first two columns are very large, then it doesn't satisfy the essence of triangle formation. Refer below Image to understand this.
 
-![](./images/image-109.png)
+![](images/image-109.png)
 
 To deal with this, I have defined a rule. Each column in the series of three-column triangle should be at least half the length of its previous column. So, column 1 shouldn't be more than double that of column 2 and column 2 shouldn't be more than double that of column 3 in length. These are the prerequisites of three-column Triangles.
 
@@ -88,23 +88,23 @@ I do not wish to complicate things, but this rule was essential to be made. To k
 
 Remember, a three-column Triangle gets locked over appearance of fourth column, and breakout happens at fourth column or thereafter.
 
-![](./images/image-110.png)
+![](images/image-110.png)
 
 Below is a 1% x 3 P&F chart of BPCL.
 
-![](./images/image-111.png)
+![](images/image-111.png)
 
 Pattern A is a three-column triangular formation. 'O' at fourth column happened to be at same level of previous 'O' so there was no breakout. It broke out to the upside in the fifth column. Pattern B is another three-column Triangle broken out at the fourth column. Breakout from pattern C also triggered in fifth column but followed by another Triangle shown at pattern D. It is important to understand that Triangles display congestion and breakouts are expected but they should not be pre-empted; consolidation can be prolonged and breakout direction is uncertain. If you have a feeling that breakout is certain in a particular direction, then don't trade it! Markets often surprise us and the best of trades happen when we are least comfortable in making them.
 
 Below is a daily P&F chart of Axis bank.
 
-![](./images/image-112.png)
+![](images/image-112.png)
 
 There are five occurrences of triangles in the Axis bank chart over the 1-year period it displays. Patterns A and B are three-column triangles around the same zone that witnessed breakout in immediate column. Patterns C, D and E are four-column Triangles that also witnessed immediate breakouts. The formations on this chart have been effective. Breakout after pattern C was retraced back immediately but it was a pullback to the pattern and price resumed the Uptrend soon afterwards.
 
 Note in the chart that breakouts from patterns B and E were compelling. There is another observation applicable to them, described in Follow-through section. Nonetheless, Triangles come with predefined exit to play breakout from consolidating price formation. Risk is usually low and a thrust is expected.
 
-![](./images/image-113.png)
+![](images/image-113.png)
 
 Above chart is a 1% x 3 High–Low P&F chart of Tech Mahindra. High–Low charts are aggressive in nature and have more columns than charts plotted with closing prices. Breakout levels on these charts can help traders to refer levels in real time also and they need not wait till closing prices. Breakout didn't happen immediately from three-column Triangle shown at pattern A. It happened to be Triple Top Buy after Triangle formation. Negative breakout after pattern B didn't sustain much and price reversed eventually to resume the Uptrend. Pattern C witnessed effective negative breakout. Downside breakout from pattern D proved to be false and price reversed immediately. But it faced stiff resistance at the area of strong supply zone, displayed by multiple 'X's seen around the same levels. Breakout from three-column triangle at pattern E didn't happen immediately and was followed by Triple Bottom Sell.
 
@@ -114,7 +114,7 @@ If you observe carefully, you will understand that if first column of a triangle
 
 Have a look at the exercise charts of the last chapter to find Triangles. They are seen on all charts except Tata Steel. below is a 1% x 3 Point & Figure chart of daily prices of PNB. You need to mark Triangles on it.
 
-![](./images/image-114.png)
+![](images/image-114.png)
 
 Correct markings are shown in the exercise section of this chapter.
 
@@ -128,13 +128,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_t3kyy0.jpg)
+![Meenalochani .](images/img_t3kyy0.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -176,7 +176,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

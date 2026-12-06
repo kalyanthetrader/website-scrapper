@@ -41,7 +41,7 @@ Not all P&F columns are Buy-Sell columns, and not all Buy-Sell columns are Fresh
 
 by **PRASHANT SHAH** \-
 
-Exit Method We discussed that it is possible to know beforehand the price at which these Buy and Sell signals will be generated. In the method discussed above, when an instrument is bought upon Double Top Buy formation, the exit pattern is Double Bottom Sell pattern. While placing the buy trade, it will be possible ... [Read more](../../../point-figure-chart/basic-pattern-point-figure-chart/exit-sar-and-affordability/%20%22Exit,%20SAR%20and%20Affordability%22.md)
+Exit Method We discussed that it is possible to know beforehand the price at which these Buy and Sell signals will be generated. In the method discussed above, when an instrument is bought upon Double Top Buy formation, the exit pattern is Double Bottom Sell pattern. While placing the buy trade, it will be possible ... [Read more](../../../point-figure-chart/basic-pattern-point-figure-chart/exit-sar-and-affordability/%20%22Exit%2C%20SAR%20and%20Affordability%22.md)
 
 ## [Basic Patterns](../../../point-figure-chart/basic-pattern-point-figure-chart/basic-patterns/index.md)
 
@@ -59,7 +59,7 @@ Not all P&F columns are Buy-Sell columns, and not all Buy-Sell columns are Fresh
 
 by **PRASHANT SHAH** \-
 
-Exit Method We discussed that it is possible to know beforehand the price at which these Buy and Sell signals will be generated. In the method discussed above, when an instrument is bought upon Double Top Buy formation, the exit pattern is Double Bottom Sell pattern. While placing the buy trade, it will be possible ... [Read more](../../../point-figure-chart/basic-pattern-point-figure-chart/exit-sar-and-affordability/%20%22Exit,%20SAR%20and%20Affordability%22.md)
+Exit Method We discussed that it is possible to know beforehand the price at which these Buy and Sell signals will be generated. In the method discussed above, when an instrument is bought upon Double Top Buy formation, the exit pattern is Double Bottom Sell pattern. While placing the buy trade, it will be possible ... [Read more](../../../point-figure-chart/basic-pattern-point-figure-chart/exit-sar-and-affordability/%20%22Exit%2C%20SAR%20and%20Affordability%22.md)
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -85,7 +85,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

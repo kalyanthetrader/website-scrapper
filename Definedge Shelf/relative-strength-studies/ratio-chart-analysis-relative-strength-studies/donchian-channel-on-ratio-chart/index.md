@@ -39,7 +39,7 @@ So, if today’s high is a new 20-day high, you will see the upper band rising. 
 
 Image 5.5: Donchian channel new high and new low is marked.
 
-![](./images/image-632.png)
+![](images/image-632.png)
 
 When the lower band is rising, that means the lowest low was the first bar in the last 20 and that bar is dropped from the calculation now. In simple words, the range has shifted and there is a new 20-day low which is higher than the previous one. The same logic is applicable when the upper band is falling.
 
@@ -47,7 +47,7 @@ So, on a given bar there are the possibilities mentioned below, for both the ban
 
 Image 5.6: Donchian channel band behaviour.
 
-![](./images/image-633.png)
+![](images/image-633.png)
 
 One can easily identify the current state of the market using just by looking at the upper and lower bands Donchian bands.
 
@@ -55,13 +55,13 @@ After dropping below the lower band if the price goes above the upper band, it i
 
 Figure 5.14: Daily candlestick chart with the Donchian channel indicator.
 
-![](./images/image-634.png)
+![](images/image-634.png)
 
 Take a look at the image displayed below. If I merge all the 20 candles and make them a single candle, the high of that merged candle will be the highest high of the 20-bars. This will also be the upper band of the Donchian Channel. Similarly, the low of the merged candles will be the lowest low of the 20-bars and it will also be the lower band of the Donchian Channel. The average price of this candle (High + Low) /2) is the middle band. A rising middle band indicates that the average price of the last 20-days is rising and vice versa.
 
 Image 5.7: Calculation of Donchian channel middle band.
 
-![](./images/image-635.png)
+![](images/image-635.png)
 
 The middle band is a helpful indicator as well. We can define bullish and bearish zone using the middle band of the Donchian channel.  To keep it simple,
 
@@ -70,17 +70,17 @@ The middle band is a helpful indicator as well. We can define bullish and bearis
 
 Figure 5.15: Daily candlestick chart showing Bollinger band indicator bullish and bearish zones.
 
-![](./images/image-636.png)
+![](images/image-636.png)
 
 The distance between the upper and lower Donchian bands captures the price volatility. When the volatility is high, the distance between the bands gets wider. When the distance between the bands contracts, it is a sign of narrow range price action.
 
 Image 5.8: Narrow range and wide range.
 
-![](./images/image-637.png)
+![](images/image-637.png)
 
 Figure 5.16: Daily candlestick chart showing narrow and wide Donchian channel.
 
-![](./images/image-638.png)
+![](images/image-638.png)
 
 We can use the Donchian channel on the ratio chart as well. Instead of high and low prices, we will use the closing price in the ratio chart to plot the Donchian channels. The middle band in the Donchian channel acts as a trend filter like moving average.
 
@@ -90,7 +90,7 @@ Below is a daily ratio chart of Britannia to Nifty 50 with a 40-period Donchian 
 
 Figure 5.17: Daily ratio chart of Britannia to Nifty 50 with 40-period Donchian Channel
 
-![](./images/image-639.png)
+![](images/image-639.png)
 
 Using the Donchian channels, we can demarcate the ratio chart into bullish and bearish zones. If the ratio is in the bullish zone, look for bullish patterns in the stock to initiate trades. The rising upper band shows fresh breakout and indicates further outperformance. If the ratio line drops below the middle band, then it enters the underperformance zone. A falling lower band indicates that the ratio is making fresh lows. In other words, fresh lows indicate sustained underperformance.
 
@@ -108,13 +108,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_lnxoah.jpg)
+![Meenalochani .](images/img_lnxoah.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -130,7 +130,7 @@ Inline Feedbacks
 
 View all comments
 
-![SHRINATH VIJAY RASANE](./images/img_oqqb10.jpg)
+![SHRINATH VIJAY RASANE](images/img_oqqb10.jpg)
 
 Member
 
@@ -144,7 +144,7 @@ fig.5.16 bollinger band ya donchian channel
 
 Reply
 
-![PRASHANT SHAH](./images/img_7gls88.jpg)
+![PRASHANT SHAH](images/img_7gls88.jpg)
 
 Author
 
@@ -191,7 +191,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

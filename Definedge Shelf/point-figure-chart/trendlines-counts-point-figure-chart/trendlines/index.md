@@ -32,21 +32,21 @@ These are called subjective trend lines because minimum two points are required 
 
 Below chart shows the subjective trend lines on a P&F chart of HDFC. Line A and D are bullish lines drawn by connecting the bottom points of two columns of 'O'. Line B and C are bearish lines drawn by connecting the peak points of two columns of 'X'. Slope or angle of these lines can be steep or flattish, which depends on the points elected to draw them.
 
-![](./images/image-210.png)
+![](images/image-210.png)
 
 The unique and popular method of P&F charts is 45-degree objective trend lines. Unlike subjective lines, two points are not needed to draw the objective trend line. Just one point is required to draw it because angle of the line is always 45-degrees. Before discussing the points or columns from which these lines should be drawn, understand their importance. A 45-degree line can be drawn only when there is a perfect square; meaning height and width of the box are equal. Unlike usual charts, P&F charts are plotted on fixed square grid; hence, it is possible to draw 45-degree trend lines on these charts. (See below Image)
 
-![](./images/image-211.png)
+![](images/image-211.png)
 
 The plotting on square grid gives the advantage of objective lines to P&F charts. These lines are more relevant not only because of their fixed angle but also due to their importance from a mathematical perspective. Below Image shows two charts showing upward and downward 45-degree lines.
 
-![](./images/image-212.png)
+![](images/image-212.png)
 
 Note: in the image shown above that every new column of 'X' has to go above previous column of 'X' to maintain the 45-degree line. Not only that, the rise has to be at least two boxes more after breakout from previous column of 'X'. Similarly, every column of 'O' has to fall at least two boxes more after breakout from previous column of 'O' to maintain 45-degree bearish line. So it can be said that each column should rise by a minimum one box more to maintain the bullish 45-degree line. It should be maintained on an average basis, so large columns will offset the requirement for falling columns and take the price away from trend line, but pace needs to be maintained to ensure that trend line remains intact. Hence, rises should be more than falls for price to maintain bullish 45- degree line and falls should be more than rises to keep bearish 45-degree line intact –This helps in clear definition and identification of the underlying trend. The 45-degree Downtrend lines are also referred to as 135 degree lines, which is a 45-degree angle turned upside down (180-45 = 135). But for simplicity, we will refer both the lines as 45-degree lines. A 45-degree trend line plotted from column of 'O' moving upwards is a bullish line and line plotted from column of 'X' moving downward is a bearish line.
 
 We just need one point to draw the 45-degree line because the slope of the line is already fixed, but it shouldn't be drawn from any column arbitrarily. Major peaks and troughs are the points from which we should plot these lines. If the price rises more than it falls from the important Bottom, it is a sign that Uptrend from that Bottom is strong and the Uptrend is intact. Similarly, bearishness remains in force as long as the price trades below the down-sloping 45-degree trend line drawn from a major or significant high. The traditional technique is to draw just one line at a time. Hence, if 45- degree bullish line is active, bearish line is not drawn and the moment bullish line gets broken, bearish line becomes active. So it means that there will always be one line plotted at any point in time as price is either in Uptrend (above trend line) or Downtrend (below trend line). Refer Figure shown below.
 
-![](./images/image-213.png)
+![](images/image-213.png)
 
 Line A is a 45-degree bullish line drawn from the Bottom. Bearish line is drawn at point B once line A gets broken. Bullish line C is drawn once line B is broken. All these lines are 45-degree lines drawn from Major Tops and Bottoms.
 
@@ -56,13 +56,13 @@ Apart from major peaks and troughs, 45-degree lines can also be plotted from Min
 
 Below is a daily 0.50% x 3 P&F chart of Aban that explains the method of plotting the 45- degree trend lines.
 
-![](./images/image-214.png)
+![](images/image-214.png)
 
 Lines A, B, C and D are bearish 45-degree lines drawn from all Mini Tops of the chart. Bullish 45- degree line is drawn once line D is broken. Bullish 45-degree line E was drawn from the last Mini Bottom. It is obvious that a breakout of 45-degree lines will occur earlier than the breach of Mini Tops and Bottoms.
 
 Below is the next picture of the same chart. Lines F, G, H and I, shown in the chart, are 45- degree bullish lines drawn from all Mini Bottoms. The strength of these Bottoms remains intact unless the objective line drawn from them gets broken.
 
-![](./images/image-215.png)
+![](images/image-215.png)
 
 There can be different ways in which trend line breach is considered as valid. It can be considered as broken only when Double Top or Double Bottom signals are formed beyond the trend lines. But at
 
@@ -80,7 +80,7 @@ Consider a bullish line as broken if column of 'O' falls below it. But if price 
 
 If price recovered immediately in the next column, then it proves strength of the trend line. Plot new line if price regains the territory immediately, so the trend is considered as reinstated with new column. Hence, the next column is always a test of the breach or breakout, whether it is sustained or proved false. Refer below Image.
 
-![](./images/image-216.png)
+![](images/image-216.png)
 
 The bullish trend line drawn in the above image is broken but price again moved inside the trend line in the next column. So trend has regained control and new trend line should be drawn from new Bottom which is at point B. And that should be referred to for further analysis. Vice versa rules are applied for bearish trend lines.
 
@@ -88,7 +88,7 @@ Similarly, treat the breach as valid when column of 'X' rises above bearish line
 
 Below is a daily 0.50% x 3 P&F chart of Axis bank showing the method discussed above.
 
-![](./images/image-217.png)
+![](images/image-217.png)
 
 Trend line A is initial 45-degree bullish line. Bullish line B is drawn from Mini Bottom that trails up the Bottom. It got breached but immediately regained at point C from which new bullish line is drawn. Bearish line from point D is drawn once bullish line C was broken. Price attempted breach of line D but reversed immediately in the next column; hence, new bearish line E is drawn from the column that attempted the breakout. Bullish line F is drawn from Mini Bottom that broke eventually, which gave early indication of weakness in the structure. Points G, H, I and J are bearish 45-degree lines drawn from Mini Tops that trailed the downward trend.
 
@@ -104,13 +104,13 @@ We discussed trend identification and riding technique using Mini Bottoms and Mi
 
 Below are charts that were shown in the section on Mini Tops and Bottoms. Same charts are shown applying 45-degree lines on them as per method discussed above.
 
-![](./images/image-218.png)
+![](images/image-218.png)
 
 Below chart shows P&F chart of Aban with 45-degree lines drawn from all the Mini Tops and Mini Bottoms. We get the early indication of weakness of Tops or Bottoms with the help of trend lines. A trend reversal happens only when the bullish 45-degree line gets broken. The technique is very effective when it comes to riding the trends.
 
 Below is the chart of Bajaj Auto that was given previously for exercise. Objective trend lines from all the Mini Top and Mini Bottoms are marked on the chart.
 
-![](./images/image-219.png)
+![](images/image-219.png)
 
 Point A is where bearish 45-degree trend line was breached, indicating a reversal of the Downtrend. Point B is where trend turned to down when the price fell below the bullish trend line drawn from Mini Bottom. Point C is where Downtrend ended with the breach of bearish trend line.
 
@@ -130,7 +130,7 @@ In brief, don’t trade short when price is above trend line and avoid long trad
 
 Below is the same Bajaj Auto chart that we discussed earlier. Patterns are shown along with trend line on the chart.
 
-![](./images/image-220.png)
+![](images/image-220.png)
 
 All patterns highlighted in the above chart represent Fresh basic signals. Fresh Sell signals below bearish line and Fresh Buy signals above bullish line are marked on the chart. Pattern A is a Fresh Sell signal. Pattern B is a Bull Trap, which is also a Fresh Sell signal. Pattern C is Bearish Broadening formation. Pattern D is Double Top Buy after Low Pole when trend turned up. Pattern E is Bear Trap in Uptrend. Pattern F is Double Top Buy after Low Pole (Follow-through) that was immediately followed by High Pole. Pattern G is Bear Trap. Pattern H is failure of Low Pole formation and also a Follow-through to 100% Pole appearing along with breach of bullish trend line. Pattern I is a Triangle breakout. The Triangle failed in the immediate column that breached the Downtrend line. Pattern J is a Buy signal above trend line and also a Follow-through to the Bear Trap and Triangle failure patterns.
 
@@ -138,7 +138,7 @@ We discussed earlier that poles can also be used for exiting the trades especial
 
 Below is a P&F chart of Arvind that we discussed in the Mini Top and Bottom section. It is a three-box reversal hourly chart plotted using closing prices with absolute box-value of 1-rupee.
 
-![](./images/image-221.png)
+![](images/image-221.png)
 
 There are only two trend lines shown in the chart which are broken lines. Trend line 1 was broken and indicated that the trend has turned up. Trend line 2 was broken, indicating the beginning of a Downtrend. All signals marked in the chart are Fresh signals.
 
@@ -152,17 +152,17 @@ The 45-degree trend lines prove to be very important support and resistance line
 
 Patterns around trend lines should be monitored, which gives opportunity to trade the bounce. Refer below Image.
 
-![](./images/image-222.png)
+![](images/image-222.png)
 
 See 1% x 3 P&F chart of Dr Reddy shown in below chart.
 
-![](./images/image-223.png)
+![](images/image-223.png)
 
 The above chart shows numerous opportunities that patterns near trend lines were generated. A bullish formation after a breach of the bullish trend line or bearish pattern after flirting around bearish trend lines are effective pullback setups and often provide trading opportunities during strong trends.
 
 Below is a daily 1% x 3 chart of Reliance Capital showing price flirting near 45-degree lines.
 
-![](./images/image-224.png)
+![](images/image-224.png)
 
 The 45-degree lines along with patterns can help in ascertaining price supports and resistances. Angle of these lines is certain, they are not flat or non-trending and hence flirting around these lines provides nice pullback trading opportunities. When price witnesses some retracement during established trends, a pattern near trend line becomes an effective pullback setup.
 
@@ -176,7 +176,7 @@ Let me explain the concept in three simple steps.
 
 Open any Point & Figure chart, and spot the major or significant Tops and Bottoms that can be easily identified. It should be a very simple task as we are looking for Tops and Bottoms that are clearly visible and identifiable. Refer chart of Tata Motors shown in below chart.
 
-![](./images/image-225.png)
+![](images/image-225.png)
 
 Points A, B & C are the major swing points in the above chart. Point A and C are Major Bottoms and point B a Major Top.
 
@@ -186,7 +186,7 @@ Plot 45-degree trend line from these Tops and Bottoms.
 
 In the TradePoint software, select the 45-degree trend line and click on that column to draw the line; bearish line will be drawn from the top of the column of ‘X’ and bullish line will be drawn from the bottom of ‘O’.
 
-![](./images/image-226.png)
+![](images/image-226.png)
 
 Bullish lines are drawn from points A and C and bearish line is drawn from point B as shown in the chart below.
 
@@ -196,23 +196,23 @@ Uptrend, it would be logical to expect the price to breakout above the down-slop
 
 Below is a chart of BHEL showing 45-degree trend lines drawn from important Tops and Bottoms.
 
-![](./images/image-227.png)
+![](images/image-227.png)
 
 ###### **Step 3**
 
 When a trend line is broken, refer to the patterns to identify the trading opportunity. Even the basic P&F patterns will suffice.
 
-![](./images/image-228.png)
+![](images/image-228.png)
 
 Have a look at the chart of CESC shown in above chart. Point A is when price has crossed above trend line but there was not even a basic Buy signal thereafter. The breach at Point B also failed to generate any bullish pattern. Similar story at Point C . Point D is where basic bullish signal was triggered above the trend line; hence, it becomes an important marker and confirms trend reversal.
 
 Below is a P&F chart of Federal bank. Price sustained above the bullish trend line for about 40 months. A bearish line is drawn from significant Top that shows the breakout along with pattern.
 
-![](./images/image-229.png)
+![](images/image-229.png)
 
 The method is applicable on all time frames, instruments and box-values. Below is a chart of Andhra bank showing bearish trend line and pattern breakout on a 0.25% chart.
 
-![](./images/image-230.png)
+![](images/image-230.png)
 
 With this method, we are playing 45-degree trend line breaks. The trend line breakout will be more significant the longer and the more tested the trend line is. If there was a vertical move before
 
@@ -220,7 +220,7 @@ breaching the line, there may be some exhaustion in the short term; pattern will
 
 Below are daily charts of PEL and CESC, respectively, showing 45-degree line breakouts along with major patterns.
 
-![](./images/image-231.png)![](./images/image-232.png)
+![](images/image-231.png)![](images/image-232.png)
 
 ###### **Summary**
 
@@ -245,13 +245,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_hrea1f.jpg)
+![Meenalochani .](images/img_hrea1f.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -293,7 +293,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

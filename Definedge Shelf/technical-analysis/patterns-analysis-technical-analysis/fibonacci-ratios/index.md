@@ -23,7 +23,7 @@ by **PRASHANT SHAH** -
 
 The Fibonacci sequence is named after Italian Mathematician Leonardo of Pisa, Italy. He was known as Fibonacci. He wrote about mathematical series of number which became popular and known as Fibonacci Numbers.
 
-![](./images/image.png)
+![](images/image.png)
 
 He introduced the sequence to the Western world in the 12th century.
 
@@ -31,7 +31,7 @@ But He did not invent it. He gave credit for it to Indians. It is said that Indi
 
 But even he did not event it. There was a mention 600 – 700 years before that by mathematician Viharika. Reference goes back to work of Rishi Pingala during 200 B.C. It was known as Matra Meru. Rishi Pingla invented Binary numbers.
 
-![](./images/image-1.png)
+![](images/image-1.png)
 
 **Fib Numbers**
 
@@ -65,7 +65,7 @@ If one number of the series is divided by the number that follows it, the ratio 
 
 If one number in the series is divided by the number after the next one in the sequence, the ratio we get is 38.20%. Similarly, every number in the sequence is 23.60% of the number after the next two numbers in the sequence. Have a look at the excel sheet shown in Image below.
 
-![](./images/image-2.png)
+![](images/image-2.png)
 
 Generally, 23.60%, 38.20%, 50%, 61.80% and 78.60% are treated as key Fibonacci ratios.
 
@@ -73,7 +73,7 @@ Actually, the 50% level has nothing to do with the Fibonacci sequence but trader
 
 It is said that these Fib Ratios can be seen in most of the supernatural things such as Galaxy, Storms, tornadoes, planets, body parts, flowers etc have Fib ratios. It is known as Number of nature.
 
-![](./images/image-4.png)
+![](images/image-4.png)
 
 **Fibonacci in technical analysis**
 
@@ -91,7 +91,7 @@ Step 2:
 
 Calculate the distance between two points and apply Fibonacci ratio to the distance to project price retracement.
 
-![](./images/image-5.png)
+![](images/image-5.png)
 
 For example, if point A is 100 and point B is 200 in an up move, the method to calculate 50% retracement is as follows:
 
@@ -103,11 +103,11 @@ All ratios are calculated in a similar manner. For the bearish retracement, pric
 
 Below image is a picture showing retracement to bullish price move from point A to B.
 
-![](./images/image-6.png)
+![](images/image-6.png)
 
 Below Image shows retracement to bearish price move from point A to B.
 
-![](./images/image-7.png)
+![](images/image-7.png)
 
 Price correction to the strong move is the logical scenario to enter the trade. The risk is usually low and there is a sense of comfort of not buying at high or selling at low price points.
 
@@ -115,7 +115,7 @@ The Fibonacci ratio is a mathematical calculation to identify retracement points
 
 Traders also plot Fibonacci extensions. The advancing move can travel up to 161.80% or 261.80% of the trend A to B. See below image.
 
-![](./images/image-8.png)
+![](images/image-8.png)
 
 When you divide next number with its previous number in the Fibonacci sequence, you get 161.80%. when you divide next number with its previous number in the sequence, you get 261.80%.
 
@@ -135,13 +135,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_hr82o8.jpg)
+![Meenalochani .](images/img_hr82o8.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -157,7 +157,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Elliott Wave Theory - II - Definedge Shelf
 
@@ -195,7 +195,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Brick-value and Time-frame
@@ -68,7 +68,7 @@ Let's begin with the first price. We cannot plot the first price simply because 
 
 As the second price is 110.20, which is higher than the first price,  we begin with a bullish brick and draw it as shown below.
 
-![](./images/image-305.png)
+![](images/image-305.png)
 
 The first brick, a bullish one. The number '2' written above the brick is a price series number for reference, indicating that this brick is formed after the second price.
 
@@ -100,7 +100,7 @@ Price Table _(contd._)
 
 The fifth price leads to a bullish brick, then the eighth one triggers a bearish brick.
 
-![](./images/image-307.png)
+![](images/image-307.png)
 
 The ninth price triggers a reversal from a bearish to a bullish brick as the price moves back above 120 - see below table. The next bullish brick level is 130, and the subsequent bearish brick level is 100. The eleventh and twelfth prices remain between the bands, so no bricks. The thirteenth price warrants plotting a bullish brick as the price moved above 140. The fourteenth price doesn't allow plotting.
 
@@ -126,7 +126,7 @@ Price Table _(contd.)_
 
 Above Table summarises the status of the plotting thus far, and the below chart is the resultant Renko chart.
 
-![](./images/image-306.png)
+![](images/image-306.png)
 
 If you have followed the logic behind the plotting so far, the rest of the sequence should be easy to comprehend.
 
@@ -152,13 +152,13 @@ Price Table _(contd.)_
 
 The remaining price action is illustrated in the below chart.
 
-![](./images/image-308.png)
+![](images/image-308.png)
 
 The chart shown above is actually based on real time daily closing prices of Hindalco between 2013 and 2014.
 
 Below is the chart showing the same.
 
-![](./images/image-309.png)
+![](images/image-309.png)
 
 Thus far we have plotted Renko charts using closing prices. As observed earlier, Renko charts can’t be plotted with only one price.
 
@@ -188,7 +188,7 @@ Below Table and Chart provide brick-wise explanation of the construction of a hi
 | 9 | 142.95 | Bullish brick |
 | 10 | 152.95 | Bullish brick |
 
-![](./images/image-310.png)
+![](images/image-310.png)
 
 High-Low Renko Charts are More Dynamic and More Aggressive
 
@@ -208,23 +208,23 @@ Remember, the X-axis in a Renko chart does not capture time. Therefore, a series
 
 Below is the Renko chart of Hindalco with 1% brick value.
 
-![](./images/image-311.png)
+![](images/image-311.png)
 
 Below is the chart of Bhel plotted with 5 brick size Renko.
 
-![](./images/image-312.png)
+![](images/image-312.png)
 
 The BHEL stock was trading around Rs. 300 in February 2015 and then fell below Rs. 100 in March 2016. This 5-brick value chart looks good but is difficult to trade in the later stages because of the brick value issue. In simple words, a brick value of 5 when the stock was trading at Rs. 300 is 1.66% of price, but when it is trading at Rs. 100, it represents 5% of the price.
 
 Below is the Renko chart of Bhel plotted with 5% brick size for the same period.
 
-![](./images/image-313.png)
+![](images/image-313.png)
 
 Above is the Renko chart of BHEL plotted with a brick value of 5. It aptly highlights why log bricks are of great advantage while studying longer term charts.
 
 Below is a Renko chart of BHEL plotted with a daily 5% brick value for the same period as in the case of above chart.
 
-![](./images/image-314.png)
+![](images/image-314.png)
 
 The brick value changes as per the price level due to the log scale, which is logical for analysing longer term trends. Notice that in the chart in Figure 1.16, the earlier bricks are larger because the price level was high and they later turn smaller as the price fell to lower levels.
 
@@ -266,15 +266,15 @@ Thus, instead of plotting charts using weekly or monthly price data, I recommend
 
 Below is a Renko chart of TVS Motors plotted with 0.50% brick value.
 
-![](./images/image-315.png)
+![](images/image-315.png)
 
 Below is the corresponding chart plotted using a 1% brick value. You would notice that in this chart, brick values are more compressed and the noise is reduced.
 
-![](./images/image-316.png)
+![](images/image-316.png)
 
 Below is the corresponding chart of TVS Motor plotted with 5% brick value to get the larger picture.
 
-![](./images/image-317.png)
+![](images/image-317.png)
 
 You can see in above chart that the size of the brick is increasing with price. This is the advantage of log charts and hence trend lines and other analysis becomes more logical on these charts.
 
@@ -292,13 +292,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_nhrjd3.jpg)
+![Meenalochani .](images/img_nhrjd3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -314,7 +314,7 @@ Inline Feedbacks
 
 View all comments
 
-![SWAPAN KUMAR ROY](./images/img_etgmki.jpg)
+![SWAPAN KUMAR ROY](images/img_etgmki.jpg)
 
 Member
 
@@ -328,7 +328,7 @@ Bearish Brick for Sl. No.6 for Rs.107 need to be formed.
 
 Reply
 
-![SWAPAN KUMAR ROY](./images/8586492e277d2daa2f289fe7b96afd192993fbd0e98f9d7de40c29f0c9135682)
+![SWAPAN KUMAR ROY](images/8586492e277d2daa2f289fe7b96afd192993fbd0e98f9d7de40c29f0c9135682)
 
 Member
 
@@ -342,7 +342,7 @@ Sorry, reversal brick required to be formed from 120 by minimum 20(10+10) points
 
 Reply
 
-![PRASHANT SHAH](./images/img_lp0u4t.jpg)
+![PRASHANT SHAH](images/img_lp0u4t.jpg)
 
 Author
 
@@ -389,7 +389,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

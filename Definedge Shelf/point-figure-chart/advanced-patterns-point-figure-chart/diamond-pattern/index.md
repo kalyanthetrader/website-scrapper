@@ -30,17 +30,17 @@ by **PRASHANT SHAH** -
 
 Diamond is a popular chart pattern which is considered as a strong formation that usually occurs when price is forming a significant top or bottom. Below Image shows a diamond pattern.
 
-![](./images/image-187.png)
+![](images/image-187.png)
 
 The same can be designed on Point & Figure as well. If you look at it carefully, it can be described as a P&F Broadening formation followed by P&F triangle. See below Image.
 
-![](./images/image-188.png)
+![](images/image-188.png)
 
 There could be variations of that also, but this is how we can make it objective and which makes it simple to identify, test or scan. Shape of the diamond will be determined by the length of the Broadening and Triangle patterns.
 
 Below is a chart of JSW Energy showing P&F diamond pattern.
 
-![](./images/image-189.png)
+![](images/image-189.png)
 
 Diamond breakout is also a Triangle breakout; hence, rules of trading the Triangle pattern are applicable here as well. But here, the triangle pattern occurs after the Broadening pattern, making it a Diamond.
 
@@ -54,13 +54,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_p71rro.jpg)
+![Meenalochani .](images/img_p71rro.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -102,7 +102,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

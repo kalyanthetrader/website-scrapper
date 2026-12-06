@@ -82,7 +82,7 @@ As discussed in Chapter 15, multi-asset relative strength analysis provides valu
 
 Refer to Image 17.1 for further illustration.
 
-![](./images/Image-17_1-Multi-asset-PF-Relative-Strength-analysis.jpg)
+![](images/Image-17_1-Multi-asset-PF-Relative-Strength-analysis.jpg)
 
 Image 17.1: Multi-asset P&F Relative Strength analysis.
 
@@ -158,7 +158,7 @@ A disciplined momentum trader or investor would avoid buying into such declines,
 
 Refer to Image 17.2 for a detailed illustration.
 
-![](./images/Image-17_2-YESBANK-Daily-3-x-3-Point-Figure-chart.jpg)
+![](images/Image-17_2-YESBANK-Daily-3-x-3-Point-Figure-chart.jpg)
 
 Image 17.2: YESBANK Daily 3% x 3 Point & Figure chart with D Smart (6) Indicator.
 
@@ -179,19 +179,19 @@ The bearish price patterns are essentially the inverse of the patterns discussed
 
 Noiseless chart setups remain my favourite approach. Patterns like the Bearish Anchor-Column Follow-Through and Bearish Turtle Breakout are particularly effective for identifying bearish opportunities.
 
-![](./images/Image-17_3-Bearish-IFT-pattern.jpg)
+![](images/Image-17_3-Bearish-IFT-pattern.jpg)
 
 Image 17.3: Bearish IFT pattern.
 
 In Image 17.3, a bearish anchor column is immediately followed by a double bottom sell pattern, thereby completing a Bearish Immediate Anchor Column Follow-Through (IFT) pattern. This pattern is considered activated once the double bottom sell occurs. However, the pattern is deemed invalid if the price moves above the high of the bearish anchor column.
 
-![](./images/Image-17_4-Bearish-AFT-pattern.jpg)
+![](images/Image-17_4-Bearish-AFT-pattern.jpg)
 
 Image 17.4: Bearish AFT pattern.
 
 In Image 17.4, a bearish anchor column is followed by a double bottom sell pattern after a few columns, forming the Bearish Anchor Column Follow-Through (AFT) pattern. The double bottom sell pattern can occur in any column within nine columns following the bearish anchor column. The pattern is considered valid when the double bottom sell signal occurs but fails if the price moves above the high of the bearish anchor column.
 
-![](./images/Image-17_4A-Bearish-Turtle-Breakout.jpg)
+![](images/Image-17_4A-Bearish-Turtle-Breakout.jpg)
 
 Image 17.4A: Bearish Turtle Breakout.
 
@@ -203,7 +203,7 @@ Similarly, Renko Bearish Super Bricks are highly effective setups for bearish mo
 
 Refer to Image 17.4B for an illustration of these setups.
 
-![](./images/Image-17_4B-Bearish-Super-bricks-pattern.jpg)
+![](images/Image-17_4B-Bearish-Super-bricks-pattern.jpg)
 
 Image 17.4B: Bearish Super bricks pattern.
 
@@ -233,7 +233,7 @@ Execution should occur on the one-minute timeframe, with a recommended box value
 
 **Examples**
 
-![](./images/Image-17_5-IGL-0_25-x-3-One-minute-Point-Figure-chart.jpg)
+![](images/Image-17_5-IGL-0_25-x-3-One-minute-Point-Figure-chart.jpg)
 
 Image 17.5: IGL 0.25% x 3 One-minute Point & Figure chart with D Smart (6) indicator.
 
@@ -243,7 +243,7 @@ It was a substantial price correction, and this trend can be effectively managed
 
 Image 17.6 displays the daily timeframe chart of IGL during that period.
 
-![](./images/Image-17_6-IGL-0_25-x-3-Daily-Point-Figure-chart.png)
+![](images/Image-17_6-IGL-0_25-x-3-Daily-Point-Figure-chart.png)
 
 Image 17.6: IGL 0.25% x 3 Daily Point & Figure chart with D Smart (6) indicator.
 
@@ -257,7 +257,7 @@ Combining daily timeframe analysis for trend and pattern identification with one
 
 Image 17.7 illustrates a Renko chart of ASIANPAINT on a one-minute timeframe.
 
-![](./images/Image-17_7-ASIANPAINT-0_25-Brick-value-One-min-Renko-chart.jpg)
+![](images/Image-17_7-ASIANPAINT-0_25-Brick-value-One-min-Renko-chart.jpg)
 
 Image 17.7: ASIANPAINT 0.25% Brick value One-min Renko chart with D Smart (40) indicator.
 
@@ -267,7 +267,7 @@ This chart demonstrates the potential for a positional bearish trend on the one-
 
 Image 17.8 displays the daily Point & Figure (P&F) chart of ASIANPAINT for October 2024.
 
-![](./images/Image-17_8-ASIANPAINT-0_25-x-3-Point-Figure-One-min-chart.jpg)
+![](images/Image-17_8-ASIANPAINT-0_25-x-3-Point-Figure-One-min-chart.jpg)
 
 Image 17.8: ASIANPAINT 0.25% x 3 Point & Figure One-min chart with D Smart (6) indicator.
 
@@ -279,7 +279,7 @@ A 0.25% brick value was selected since this setup is not strictly an intraday tr
 
 Renko bearish momentum patterns are equally effective in identifying trade opportunities. Refer to Image 17.9 for an example.
 
-![](./images/Image-17_9-DLF-0_25-Brick-value-One-min-Renko-chart.jpg)
+![](images/Image-17_9-DLF-0_25-Brick-value-One-min-Renko-chart.jpg)
 
 Image 17.9: DLF 0.25% Brick value One-min Renko chart.
 
@@ -289,7 +289,7 @@ The chart spans two trading sessions, beginning from 21st October 2023, and alig
 
 Refer to Image 17.10.
 
-![](./images/Image-17_10-DLF-0_25-Brick-value-Daily-Point-Figure-chart.jpg)
+![](images/Image-17_10-DLF-0_25-Brick-value-Daily-Point-Figure-chart.jpg)
 
 Image 17.10: DLF 0.25% Brick value Daily Point & Figure chart.
 
@@ -320,7 +320,7 @@ This chapter focused on positional short-selling strategies. The same principles
 
 Short selling is not recommended for beginners. It should only be attempted after gaining a solid understanding of market dynamics and developing confidence in your strategy. Start small, preferably in the cash segment, and look for bearish setups only when you have enough experience to execute them effectively.
 
-![](./images/image-21.png)
+![](images/image-21.png)
 
 Me: They say fortunes are made in bear markets, not bull markets. Doesn’t a falling market offer great opportunities?
 
@@ -344,13 +344,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_s41wqk.jpg)
+![Meenalochani .](images/img_s41wqk.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -392,7 +392,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -30,7 +30,7 @@ This section is relatively advanced and will take you to the next level of under
 
 We discussed earlier that a column of 'X' can either be a Double Top Buy or not. There are two other possibilities if it is not a Double Top Buy. Either it will be a falling 'X' or 'X' occurring at the same level. Similarly, any column of 'O' has three possibilities: Double Bottom Sell, Rising 'O' or 'O' at same level.
 
-![](./images/image-173.png)
+![](images/image-173.png)
 
 Observe above Image very carefully. It will help you understand P&F in a much better manner. Every column falls in one of the three categories shown in the image. We have discussed Double Top Buy and Double Bottom Sell patterns at length. Let us discuss the other two formations.
 
@@ -38,11 +38,11 @@ Observe above Image very carefully. It will help you understand P&F in a much be
 
 When column of 'O' stops falling exactly at the low of previous column of 'O', it indicates demand at that price level. If it changes the column and turns up again from the same level instead of triggering a Double Bottom Sell signal, it is then a sign of strong demand at the level where twin ‘O’ occurred. Similarly, 'X' at same level indicates supply or strong resistance. Hence, a pattern that turns around from same levels indicates strong support or resistance area (see below Image).
 
-![](./images/image-174.png)
+![](images/image-174.png)
 
 After forming ‘O’ at the same level, if price turns around and generates a Double Top buy signal in the immediate next column of ‘X’, the pattern is called “Double Top Buy after support.” The exactly opposite set of conditions is required to complete a “Double Bottom Sell after resistance pattern.” (See below Image)
 
-![](./images/image-175.png)
+![](images/image-175.png)
 
 Although this pattern may come across as a basic pattern with a slight twist, such distinction between basic patterns is necessary as they convey extra-bit of information about the supply- demand equation. Besides, defining various patterns “with subtle variations” will be helpful while scanning and back-testing the past occurrence of the pattern and their performance.
 
@@ -52,7 +52,7 @@ Although this pattern may come across as a basic pattern with a slight twist, su
 
 If the top of the current column of ‘X’ is lower than the high of the previous column of ‘X’, it is a sign of diminishing demand. Similarly, if the low of current column of ‘O’ is higher than the low of the previous column of ‘O’, then it is a pattern of Rising ‘O’, suggesting strong buying interest or demand. (See below Image)
 
-![](./images/image-176.png)
+![](images/image-176.png)
 
 Basic Buy pattern after such formation displays breakout when demand is rising and a sell pattern shows downside breakout when demand is falling. These patterns typically occur as continuation buy **-** sell signals in the midst of a trending move.
 
@@ -78,7 +78,7 @@ You may recall that a Triple Top Buy pattern is a five-column pattern where two 
 
 Triple Top pattern is not a common pattern as prices do not always line-up at the same level. They tend to exceed or fall short of prior levels. Once the basic patterns are internalized, the variations will be far easier to comprehend. Look at below Image.
 
-![](./images/image-177.png)
+![](images/image-177.png)
 
 A and B: It could have been a Triple Top Buy pattern had middle column not exceeded the previous column by one box. They are known as diagonal patterns. Image 2.7.5 C and E are known as spread Triple Top and spread Triple Bottom formation, respectively. When Triple Top has Rising bottom, it becomes ascending Triangle. When Triple Bottom has Falling Tops, it becomes descending Triangle. Though there may be many such pattern variations, what needs to be understood is that these variations are nothing but multi-column breakouts.
 
@@ -92,13 +92,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_9o5x99.jpg)
+![Meenalochani .](images/img_9o5x99.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -140,7 +140,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -30,7 +30,7 @@ Long P&F column display trend, there could be a time consolidation in between th
 
 **Image 11.1.1: P&F column and candlestick pattern**
 
-![](./images/image-1020.png)
+![](images/image-1020.png)
 
 In the image shown above, hanging man and bearish engulfing failed when price went above the high of the red candle. One can trade it with stop based on candlestick formation. It is a simple yet powerful formation that traps the weak positions in the strong trend and provides fuel for the next move.
 
@@ -38,7 +38,7 @@ Similarly, bullish pattern failing when there is a large bearish P&F column is a
 
 **Image 11.1.2: P&F column and candlestick pattern**
 
-![](./images/image-1021.png)
+![](images/image-1021.png)
 
 In the above image, bullish piercing and Harami candlestick patterns failed. Bearish trade can be taken with stop placed at top of the candle and bullish trade can be taken with stop placed at bottom of the candle that qualified the setup.
 
@@ -50,7 +50,7 @@ Triangular P&F formations or series of inside columns display converging trend. 
 
 **Image 11.1.3: P&F and candlestick pattern**
 
-![](./images/image-1022.png)
+![](images/image-1022.png)
 
 It can be three- or four-column Triangle P&F formation and series of Doji candlestick formations or NR7 (Narrowest range in last 7 bars) that show serious congestion. This a strong signal of an impending breakout and a trending move. Breakouts in candlestick chart can also be traded in such cases as narrow range candles offer low-risk opportunities. Here, combination of both charts confirms the major congestion or squeeze in volatility.
 
@@ -58,7 +58,7 @@ It can be three- or four-column Triangle P&F formation and series of Doji candle
 
 **Image 11.1.4: Candlestick pattern and P&F chart**
 
-![](./images/image-1023.png)
+![](images/image-1023.png)
 
 Have a look at the image shown above. Point A is bullish engulfing pattern that resulted in column reversal in P&F chart. As we know, a reversal candlestick formation indicates change in trend and not necessarily a reversal. In other words, it is possible that it is followed by the series of narrow candles instead of immediate breakout. The simple P&F formation can help in trading them. Point B is another bullish engulfing pattern that not only triggered a column reversal, but also ended up as a Double Top Buy pattern in the P&F chart. Reversal candlestick formations in such cases can be traded.
 
@@ -72,7 +72,7 @@ Figure shown below is a Nifty daily candlestick chart and a High–Low P&F chart
 
 **Figure 11.1.1: Nifty daily candlestick chart and 10 x 3 H-L Point & Figure chart**
 
-![](./images/image-1024.png)
+![](images/image-1024.png)
 
 The Bull Trap P&F formation in the chart shown above is also marked on candlestick chart. Price made new high but failed when previous swing low got broken. The level that will trigger a P&F Bull Trap is clearly known, which can be helpful while trading even short-term candlestick patterns. It helps in knowing that bulls have become weak and continuation candlestick formations can be traded. Vice versa is applicable for Bear traps. Notice in the chart that there are only continuation bearish patterns post Bull Trap, whereas, there are many candlestick formations in between.
 
@@ -84,7 +84,7 @@ Below is the chart of Reliance Infra.
 
 **Figure 11.1.2: Reliance Infra daily candlestick chart and 1% x 3 cl Point & Figure chart**
 
-![](./images/image-1025.png)
+![](images/image-1025.png)
 
 Ascending Triangle formation of usual charts is marked on the chart shown above. It was diagonal Triple Top at the same time on P&F charts. It is possible that one is not aware of such multi-column P&F patterns, but familiar with a significant pattern breakout on usual candlestick charts. In such a scenario, one can trade basic continuation P&F signals post the breakout in candlestick charts. This way one knows how to take advantage of such popular pattern breakouts by trading simple P&F signals. Observe that there was a low-risk trade after the diagonal pattern in the above chart. By the way, the Follow-through Buy after the diagonal pattern is also a super pattern. The above observation is applicable for all popular patterns such as H&S, cup and handle, rounding Tops– Bottoms, etc.
 
@@ -100,13 +100,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_yyyyds.jpg)
+![Meenalochani .](images/img_yyyyds.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -148,7 +148,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

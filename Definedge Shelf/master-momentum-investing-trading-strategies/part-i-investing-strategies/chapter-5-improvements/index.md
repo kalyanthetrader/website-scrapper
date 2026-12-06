@@ -40,7 +40,7 @@ The rule sounds good, and observations indicate that this criterion       
 
 Take a look at image 5.1
 
-![](./images/Image-5_1-GODFRYPHLP-Daily-candle-stick-chart.jpg)
+![](images/Image-5_1-GODFRYPHLP-Daily-candle-stick-chart.jpg)
 
 Image 5.1 GODFRYPHLP Daily candle stick chart showing pullback pattern in the Momentum investing plan.
 
@@ -71,7 +71,7 @@ Below are the strategy details:
 
 Table 5.1: Month- and Year-wise Total P&L Data for Strategy MIP-3, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_1-Month-and-Year-wise-Total-PL.jpg)
+![](images/Table-5_1-Month-and-Year-wise-Total-PL.jpg)
 
 Below are the statistics:
 
@@ -148,7 +148,7 @@ Below are the strategy details:
 
 Table 5.2: Month- and Year-wise Total P&L Data for Strategy MIP-4, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_2-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_2-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -188,7 +188,7 @@ Here are the strategy details:
 
 Table 5.3: Month- and Year-wise Total P&L Data for Strategy MIP-5, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_3-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_3-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -254,7 +254,7 @@ Here are the backtest results of the strategy, using volar as the ranking method
 
 Table 5.4: Month- and Year-wise Total P&L Data for Strategy MIP-6, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_4-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_4-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -353,7 +353,7 @@ You can use any indicator of your choice to determine whether the index is in a 
 
 Take a look at image 5.2.
 
-![](./images/Image-5_2-Nifty-500-Daily-candlestick-chart.png)
+![](images/Image-5_2-Nifty-500-Daily-candlestick-chart.png)
 
 Image 5.2: Nifty 500 Daily candlestick chart plotted with 200-period EMA.
 
@@ -387,7 +387,7 @@ Here are the backtesting details of the strategy tested using 200-EMA as a filte
 
 Table 5.5: Month- and Year-wise Total P&L Data for Strategy MIP-7, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_5-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_5-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -426,7 +426,7 @@ Below are the backtesting details of the strategy tested using 200-EMA as a filt
 
 Table 5.6: Month- and Year-wise Total P&L Data for Strategy MIP-8, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_6-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_6-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -465,7 +465,7 @@ Below are the backtesting details of the strategy tested using 200-EMA as a filt
 
 Table 5.7: Month- and Year-wise Total P&L Data for Strategy MIP-9, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_7-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_7-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -498,7 +498,7 @@ Thus, we can reduce the moving average period. A simple way to define if the ind
 
 Have a look at image 5.3
 
-![](./images/Image-5_3-Nifty-500-Daily-candlestick-chart.png)
+![](images/Image-5_3-Nifty-500-Daily-candlestick-chart.png)
 
 Image 5.3: Nifty 500 Daily candlestick chart plotted with 20-period EMA.
 
@@ -532,7 +532,7 @@ Below are the backtesting details of the strategy tested using 20-EMA as a filte
 
 Table 5.8: Month- and Year-wise Total P&L Data for Strategy MIP-10, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_8-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_8-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -571,7 +571,7 @@ Below are the backtesting details of the strategy tested using 20-EMA as a filte
 
 Table 5.9: Month- and Year-wise Total P&L Data for Strategy MIP-11, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_9-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_9-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -610,7 +610,7 @@ Below are the backtesting details of the strategy tested using 20-EMA as a filte
 
 Table 5.10: Month- and Year-wise Total P&L Data for Strategy MIP-12, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_10-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_10-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -635,7 +635,7 @@ Though the 20-EMA filter is relatively aggressive but it is effective. The retur
 
 Take a look at Image 5.4.
 
-![](./images/Image-5_4-Nifty-500-Daily-candlestick-chart.jpg)
+![](images/Image-5_4-Nifty-500-Daily-candlestick-chart.jpg)
 
 Image 5.4: Nifty 500 Daily candlestick chart plotted with 200-period EMA.
 
@@ -643,7 +643,7 @@ In Image 5.4, period A represents a time when the index is well above the 200-pe
 
 Take a look at Image 5.5.
 
-![](./images/Image-5_5-Nifty-500-Daily-candlestick-chart.jpg)
+![](images/Image-5_5-Nifty-500-Daily-candlestick-chart.jpg)
 
 Image 5.5: Nifty 500 Daily candlestick chart plotted with 20-period EMA.
 
@@ -683,7 +683,7 @@ We can use the all-time high instead of the 52-week high as the retracement peri
 
 Table 5.11: Month- and Year-wise Total P&L Data for Strategy MIP-13, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_11-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_11-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -730,7 +730,7 @@ Below is the backtesting data based on the second approach.
 
 Table 5.12: Month- and Year-wise Total P&L Data for Strategy MIP-14, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_12-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_12-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -781,7 +781,7 @@ Because it is an index ratio chart, we can apply 20-EMA as a trend filter. The n
 
 See image 5.6.
 
-![](./images/Image-5_6-Nifty-500-index-versus-Nifty-GS-Composite-Index-daily-ratio-chart.png)
+![](images/Image-5_6-Nifty-500-index-versus-Nifty-GS-Composite-Index-daily-ratio-chart.png)
 
 Image 5.6: Nifty 500 index versus Nifty GS Composite Index daily ratio chart plotted with 20-period EMA.
 
@@ -815,7 +815,7 @@ Below are the backtesting details of the strategy tested using Performance or Re
 
 Table 5.13: Month- and Year-wise Total P&L Data for Strategy MIP-15, Backtested on the Nifty 500 Universe from 1st January 2017 to 30th September 2024.
 
-![](./images/Table-5_13-Month-and-Year-wise-Total-PL-Data.png)
+![](images/Table-5_13-Month-and-Year-wise-Total-PL-Data.png)
 
 Below are the statistics:
 
@@ -873,7 +873,7 @@ Strategy details:
 
 Table 5.14: Month- and Year-wise Total P&L Data for Strategy MIP-16, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_14-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_14-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -912,7 +912,7 @@ Strategy details:
 
 Table 5.15: Month- and Year-wise Total P&L Data for Strategy MIP-17, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_15-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_15-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -955,7 +955,7 @@ Strategy details:
 
 Table 5.16: Month- and Year-wise Total P&L Data for Strategy MIP-18, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_16-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_16-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -1017,7 +1017,7 @@ Strategy details:
 
 Table 5.17: Month- and Year-wise Total P&L Data for Strategy MIP-19, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_17-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_17-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -1076,7 +1076,7 @@ Below are the details:
 
 Table 5.18: Month- and Year-wise Total P&L Data for Strategy MIP-20, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_18-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_18-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -1133,7 +1133,7 @@ Below are the details:
 
 Table 5.19: Month- and Year-wise Total P&L Data for Strategy MIP-21, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-5_19-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-5_19-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -1188,7 +1188,7 @@ Table 5.35 outlines the components of the momentum investing strategy engine.
 
 Table 5.20: Momentum Investing Strategy Engine
 
-![](./images/Table-5_35-outlines-the-components-of-the-momentum-investing-strategy-engine.jpg)
+![](images/Table-5_35-outlines-the-components-of-the-momentum-investing-strategy-engine.jpg)
 
 We have discussed each component and the preferred options. You can complete Table 5.35 based on your choices and preferences to design your momentum investing plan.
 
@@ -1226,7 +1226,7 @@ However, with some further study, the performance can be further improved. This 
 
 The next three chapters provide additional inputs to the system—let’s call it the _Tadka_ strategy. _Tadka_, also known as tempering, is a traditional Indian cooking technique where spices and aromatics are briefly fried in hot oil or ghee to enhance the flavour and aroma of a dish. The next two chapters are important for understanding momentum trading strategies, which we will discuss in the second part of the book.
 
-![](./images/image-6.png)
+![](images/image-6.png)
 
 Me: This improvement series has been quite a journey. Why don’t you just recommend one best strategy?
 
@@ -1250,13 +1250,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_jhqggu.jpg)
+![Meenalochani .](images/img_jhqggu.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -1298,7 +1298,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

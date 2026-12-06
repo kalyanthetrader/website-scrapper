@@ -2,7 +2,7 @@
 
 [Back to Home](../../../index.md)
 
-![](./images/everything-about-trading-options.png)
+![](images/everything-about-trading-options.png)
 
 - Categories :    (7)
 - Language :    English
@@ -56,11 +56,11 @@ Everything related to options in simple, to-the-point words that cover all the k
 
 ## [Options Greeks](../option-greeks/index.md)
 
-## [Delta in Option Greeks (∆)](../../../trading-options/option-greeks/delta-%e2%88%86/index.md)
+## [Delta in Option Greeks (∆)](../../../trading-options/option-greeks/delta-%E2%88%86/index.md)
 
-## [Gamma in Option Greeks (γ)](../../../trading-options/option-greeks/gamma-%ce%b3/index.md)
+## [Gamma in Option Greeks (γ)](../../../trading-options/option-greeks/gamma-%CE%B3/index.md)
 
-## [Theta in Option Greeks (Θ)](../../../trading-options/option-greeks/theta-%ce%b8/index.md)
+## [Theta in Option Greeks (Θ)](../../../trading-options/option-greeks/theta-%CE%B8/index.md)
 
 ## [Vega](../../../trading-options/option-greeks/vega/index.md)
 
@@ -110,7 +110,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

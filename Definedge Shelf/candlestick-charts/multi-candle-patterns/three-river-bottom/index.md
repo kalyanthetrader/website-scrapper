@@ -29,19 +29,19 @@ Three River bottom is a three-candle pattern doesn’t occur frequently but the 
 
 In the downtrend, the strong bearish candle appears which suggests that there is a strong bearish environment.
 
-![](./images/image-291.png)
+![](images/image-291.png)
 
 It is followed by another bearish candle but the body of the second candle is relatively smaller. Even though the second candle is bearish, the closing price of the second candlestick pattern is higher than the previous candle closing price. This is an indication that even though scenario is bearish, the bears could be losing the momentum.
 
-![](./images/image-292.png)
+![](images/image-292.png)
 
 The third candle turns out to be a bullish candlestick pattern with a very small body. It indicates that now the selling is probably drying up and there is a possibility that bulls can strike back. This formation is known as a Three River Bottom pattern. It is a bullish trend reversal formation.
 
-![](./images/image-293.png)
+![](images/image-293.png)
 
 After the Three River Bottom pattern, the trend is not bearish if price remains above the bottom price of the third candle of the pattern.
 
-![](./images/image-294.png)![](./images/image-295.png)Below is an example of three river bottom.![](./images/Three-river-bottomm-1024x494.png)![](./images/image-173.png)
+![](images/image-294.png)![](images/image-295.png)Below is an example of three river bottom.![](images/Three-river-bottomm-1024x494.png)![](images/image-173.png)
 
 [Previous](../three-line-strike-pattern-bearish/index.md)
 
@@ -53,13 +53,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_530mia.jpg)
+![Meenalochani .](images/img_530mia.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -101,7 +101,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

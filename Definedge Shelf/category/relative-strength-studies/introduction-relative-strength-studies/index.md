@@ -26,25 +26,25 @@
 
 by **PRASHANT SHAH** \-
 
-We often use the words strength and weakness in markets about stocks and instruments. We often say that a particular stock or instrument is strong. This typically indicates that the behaviour of the instrument is more bullish. There are numerous tools to arrive at this conclusion, including the simple screen or tape reading. I believe ... [Read more](../../../relative-strength-studies/introduction-relative-strength-studies/strength-weakness/%20%22Strength%20&%20Weakness%22.md)
+We often use the words strength and weakness in markets about stocks and instruments. We often say that a particular stock or instrument is strong. This typically indicates that the behaviour of the instrument is more bullish. There are numerous tools to arrive at this conclusion, including the simple screen or tape reading. I believe ... [Read more](../../../relative-strength-studies/introduction-relative-strength-studies/strength-weakness/%20%22Strength%20%26%20Weakness%22.md)
 
 ## [Outperformance & Underperformance](../../../relative-strength-studies/introduction-relative-strength-studies/outperformance-underperformance/index.md)
 
 by **PRASHANT SHAH** \-
 
-When you identify the stock that is outperforming the market, buying it is easier said than done. There is always this conflict with our thought process and belief system. Human nature is such that we always ask for discounts or we like to buy stuff at a cheaper price. A stock that is traded near ... [Read more](../../../relative-strength-studies/introduction-relative-strength-studies/outperformance-underperformance/%20%22Outperformance%20&%20Underperformance%22.md)
+When you identify the stock that is outperforming the market, buying it is easier said than done. There is always this conflict with our thought process and belief system. Human nature is such that we always ask for discounts or we like to buy stuff at a cheaper price. A stock that is traded near ... [Read more](../../../relative-strength-studies/introduction-relative-strength-studies/outperformance-underperformance/%20%22Outperformance%20%26%20Underperformance%22.md)
 
 ## [Strength & Weakness](../../../relative-strength-studies/introduction-relative-strength-studies/strength-weakness/index.md)
 
 by **PRASHANT SHAH** \-
 
-We often use the words strength and weakness in markets about stocks and instruments. We often say that a particular stock or instrument is strong. This typically indicates that the behaviour of the instrument is more bullish. There are numerous tools to arrive at this conclusion, including the simple screen or tape reading. I believe ... [Read more](../../../relative-strength-studies/introduction-relative-strength-studies/strength-weakness/%20%22Strength%20&%20Weakness%22.md)
+We often use the words strength and weakness in markets about stocks and instruments. We often say that a particular stock or instrument is strong. This typically indicates that the behaviour of the instrument is more bullish. There are numerous tools to arrive at this conclusion, including the simple screen or tape reading. I believe ... [Read more](../../../relative-strength-studies/introduction-relative-strength-studies/strength-weakness/%20%22Strength%20%26%20Weakness%22.md)
 
 ## [Outperformance & Underperformance](../../../relative-strength-studies/introduction-relative-strength-studies/outperformance-underperformance/index.md)
 
 by **PRASHANT SHAH** \-
 
-When you identify the stock that is outperforming the market, buying it is easier said than done. There is always this conflict with our thought process and belief system. Human nature is such that we always ask for discounts or we like to buy stuff at a cheaper price. A stock that is traded near ... [Read more](../../../relative-strength-studies/introduction-relative-strength-studies/outperformance-underperformance/%20%22Outperformance%20&%20Underperformance%22.md)
+When you identify the stock that is outperforming the market, buying it is easier said than done. There is always this conflict with our thought process and belief system. Human nature is such that we always ask for discounts or we like to buy stuff at a cheaper price. A stock that is traded near ... [Read more](../../../relative-strength-studies/introduction-relative-strength-studies/outperformance-underperformance/%20%22Outperformance%20%26%20Underperformance%22.md)
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -70,7 +70,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

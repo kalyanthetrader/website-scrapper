@@ -38,20 +38,20 @@ Let us call this fusion as RDX which is nothing but the combination of RSI and A
 
 RM+ is DMI+ line calculated using RSI formula. RMI- is DMI- line calculated using RSI formula. RDX is ADX line calculated on RMI+ and RMI-.
 
-![](./images/0_RDX.png)Calculation based on closing price might makes the curve a bit smoother. The reading of RDX is like ADX. But I feel RMI crossovers would be more useful. Positive crossover happens when the bulls gain strength in RSI. Negative crossover is bears gaining strength. RDX will show the strength of the trend.
+![](images/0_RDX.png)Calculation based on closing price might makes the curve a bit smoother. The reading of RDX is like ADX. But I feel RMI crossovers would be more useful. Positive crossover happens when the bulls gain strength in RSI. Negative crossover is bears gaining strength. RDX will show the strength of the trend.
 
 There could be many possibilities from a trading perspective but the system that I recommend using RDX indicator would be:
 
 - Bullish: RMI+ crossing RMI- upwards and RDX is rising
 - Bearish: RMI+ crossing RMI- downwards and RDX is rising
 
-![](./images/1_RDX.png)
+![](images/1_RDX.png)
 
 The indicator is like ADX itself. RDX is just an attempt to explore different possibilities. Try it in different charting methods to see if you find it useful.
 
 The change in the formula is logically particularly useful in Noiseless charts. Bullish patterns when RDX setup is bullish and bearish patterns when RDX setup is bearish can prove useful.
 
-![](./images/2_RDX.png)
+![](images/2_RDX.png)
 
 [Previous](../elder-impulse-system/index.md)
 
@@ -63,13 +63,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_i01pnu.jpg)
+![Meenalochani .](images/img_i01pnu.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -111,7 +111,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

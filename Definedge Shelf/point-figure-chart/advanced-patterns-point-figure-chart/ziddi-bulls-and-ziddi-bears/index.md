@@ -28,13 +28,13 @@ by **PRASHANT SHAH** -
 
 _Ziddi_ in Hindi means stubborn. Below Image explains why this formation is given this name.
 
-![](./images/image-186.png)
+![](images/image-186.png)
 
 Consecutive weak breakouts followed by trap are called Ziddi formations. Ziddi bulls is a formation showing bulls that did not let price travel even by three boxes twice after breaking down and then formed the Bear Trap. It shows the stubbornness or strength of the bulls that are not letting price fall twice after bearish breakout, and weakness of bears that were unable to push the prices lower. Ziddi bear pattern indicates the inability of bulls to push the price higher on two occasions and strength of the bears that succeeded in pushing the prices lower to form the Bull Trap.
 
 Below is a 1% P&F chart of Pidilite Industries showing Ziddi Bulls formation.
 
-![](./images/image-185.png)
+![](images/image-185.png)
 
 For Ziddi bulls, there shouldn't be a Buy pattern in the earlier columns of the pattern. Similarly, there shouldn't be a Sell pattern in the earlier columns to qualify for Ziddi bears.
 
@@ -50,13 +50,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_pi8nld.jpg)
+![Meenalochani .](images/img_pi8nld.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -98,7 +98,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

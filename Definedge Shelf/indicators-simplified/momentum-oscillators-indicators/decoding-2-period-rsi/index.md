@@ -44,7 +44,7 @@ It is a pullback trading system.
 
 Price above 200 DMA indicates a bullish long-term trend. Price below 10 RSI indicates a short-term price correction. This is a bullish pullback trading system.
 
-![](./images/image-23.png)
+![](images/image-23.png)
 
 In the same manner, shorting a security requires a long-term trend down (below 200 SMA), but the price has moved up in the short term (RSI above 90).
 
@@ -58,7 +58,7 @@ First, you need to understand the RSI calculation. I have explained it in detail
 
 The 2-period RSI is calculated based on the last two candles.
 
-![](./images/image-24.png)
+![](images/image-24.png)
 
 RSI indicator calculates Gain v/s Loss in the price. Due to the fact that only the closing price is considered in this calculation, the Gains and Losses are calculated based on the closing price. For this context, a Bar chart would be more appropriate than a Candlestick chart.
 
@@ -68,7 +68,7 @@ Colors of candlestick charts are determined by the opening and closing prices of
 
 The color of the bar chart is determined by the closing price of the current bar and the closing price of the preceding bar. The current close is bullish if it is greater than the previous close, while the current close is bearish if it is less than the previous close.
 
-![](./images/image-25.png)
+![](images/image-25.png)
 
 It should be noted that the RSI is also calculated based on the closing price, so a bar chart can be useful in understanding the formation.
 
@@ -76,25 +76,25 @@ As said earlier, RSI calculates Gain v/s loss in price. The chart shows the amou
 
 A 2-period RSI would calculate the gain and loss of the last two bars. Take a look at the picture below.
 
-![](./images/image-26.png)
+![](images/image-26.png)
 
 The first bar recorded a loss (close below the previous bar) and the second bar recorded a gain (close above the previous bar). Due to the lack of dominating factors, the RSI would be moderate in this case.
 
 Observe the below image.
 
-![](./images/image-27.png)
+![](images/image-27.png)
 
 Both bars are bullish. The last two bars show only gains. For calculating the RSI, the previous RSI reading is also taken into account, so the RSI would not be 100, but it would be significantly higher than zero.
 
 The RSI would be significantly low in the case of the following image.
 
-![](./images/image-28.png)
+![](images/image-28.png)
 
 For calculation, it is also important to know the length of the bar. A tall green bar would indicate a bullish reading on the RSI and would result in a bullish reading on the bar chart. A tall red bar indicates a bearish reading of the RSI. Tall, however, is a relative term. It is determined by the length of the earlier bars on the price chart.
 
 Take a look at the images below.
 
-![](./images/image-29.png)![](./images/image-30.png)
+![](images/image-29.png)![](images/image-30.png)
 
 Due to its high move, bar A is bullish in comparison to earlier bar trends. Despite its large size, Bar B's move is average since the trend was more or less the same as earlier bars.
 
@@ -102,29 +102,29 @@ RSI would be above 90 when there is a tall bar or series of bullish bars since t
 
 Similarly, RSI would be below 10 if there is a tall bar or series of bearish bars.
 
-![](./images/image-31.png)![](./images/image-32.png)
+![](images/image-31.png)![](images/image-32.png)
 
 Observe below chart after studying above concept:
 
-![](./images/image-33.png)
+![](images/image-33.png)
 
 As a result of strong gains, the 2-period RSI for A is above 90. In the case of B, the value is below 10 as a result of comparatively steep declines. As a result of the wide bearish range in C, the RSI was below 10 at C. As can be seen in D, the price continues to trend downward with a series of tall bars and the RSI remains below 10.
 
 Exercise for you. Guess which chart would have shown an RSI below 10 in a bearish trend by examining the chart below?
 
-![](./images/image-34.png)
+![](images/image-34.png)
 
 Answer is below.
 
-![](./images/image-35.png)
+![](images/image-35.png)
 
 Bar 1 and 2 were declining and they were tall bars compared to earlier bars.
 
-![](./images/image-36.png)
+![](images/image-36.png)
 
 In same chart, also observe price patterns when RSI remained above 90 and below 10.
 
-![](./images/image-37.png)
+![](images/image-37.png)
 
 Try guessing the RSI levels by simply looking at the chart. The purpose of this exercise is simply to observe prices and develop thinking skills. It is not the purpose of this post to explain the importance of two-period RSI. I haven’t traded it. Despite the fact that we cannot trade so many different systems, we can learn the principles of the different systems and apply them to the methods that we use.
 
@@ -144,13 +144,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_vux9aj.jpg)
+![Meenalochani .](images/img_vux9aj.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -192,7 +192,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

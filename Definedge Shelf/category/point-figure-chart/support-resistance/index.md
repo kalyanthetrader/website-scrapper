@@ -29,7 +29,7 @@
 
 by **PRASHANT SHAH** \-
 
-Finding support and resistance on charts is a conventional method of analysis and well known among chart practitioners. Support is the area where demand is expected to exceed the supply; hence, price should stop falling at those levels. Similarly, resistance is the level where supply is likely to exceed demand; hence, the up move may ... [Read more](../../../point-figure-chart/support-resistance/previous-peaks-troughs/%20%22Previous%20Peaks%20&%20Troughs%22.md)
+Finding support and resistance on charts is a conventional method of analysis and well known among chart practitioners. Support is the area where demand is expected to exceed the supply; hence, price should stop falling at those levels. Similarly, resistance is the level where supply is likely to exceed demand; hence, the up move may ... [Read more](../../../point-figure-chart/support-resistance/previous-peaks-troughs/%20%22Previous%20Peaks%20%26%20Troughs%22.md)
 
 ## [Polarity Principle](../../../point-figure-chart/support-resistance/polarity-principle/index.md)
 
@@ -47,7 +47,7 @@ Anchor point is the most amazing and underused tool in the Point & Figure world.
 
 by **PRASHANT SHAH** \-
 
-Finding support and resistance on charts is a conventional method of analysis and well known among chart practitioners. Support is the area where demand is expected to exceed the supply; hence, price should stop falling at those levels. Similarly, resistance is the level where supply is likely to exceed demand; hence, the up move may ... [Read more](../../../point-figure-chart/support-resistance/previous-peaks-troughs/%20%22Previous%20Peaks%20&%20Troughs%22.md)
+Finding support and resistance on charts is a conventional method of analysis and well known among chart practitioners. Support is the area where demand is expected to exceed the supply; hence, price should stop falling at those levels. Similarly, resistance is the level where supply is likely to exceed demand; hence, the up move may ... [Read more](../../../point-figure-chart/support-resistance/previous-peaks-troughs/%20%22Previous%20Peaks%20%26%20Troughs%22.md)
 
 ## [Polarity Principle](../../../point-figure-chart/support-resistance/polarity-principle/index.md)
 
@@ -85,7 +85,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

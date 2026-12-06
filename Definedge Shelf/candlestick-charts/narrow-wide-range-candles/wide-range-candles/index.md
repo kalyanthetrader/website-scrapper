@@ -25,7 +25,7 @@ W4 stands for Wide Range 4.
 
 A W4 pattern is qualified if the candle's range is the highest in the last 4 sessions.
 
-![](./images/image-87.png)
+![](images/image-87.png)
 
 The difference between the high and low of the current session is the highest in the last four sessions.
 
@@ -33,7 +33,7 @@ It shows that the trend is strong and momentum is in favor. The expectation is t
 
 The chart below shows the W4 pattern on Nifty.
 
-![](./images/image-88.png)
+![](images/image-88.png)
 
 **W7**
 
@@ -41,7 +41,7 @@ A W7 pattern is qualified if the candle's range is the highest in the last 7 ses
 
 It shows that the difference between the high and the low of the current session is the highest in the last 7 sessions.
 
-![](./images/image-89.png)
+![](images/image-89.png)
 
 The chart below shows the W7 pattern on Nifty.
 
@@ -51,21 +51,21 @@ I have made one change here. It is a variation of W4 and W7.
 
 Instead of calculating the range of the last 4 candles, the body of the last 4 candles should be compared. The body of the current session is the highest in the last four sessions in the W4 pattern.
 
-![](./images/image-90.png)
+![](images/image-90.png)
 
 The chart below shows the W4 pattern on Nifty.
 
-![](./images/image-91.png)
+![](images/image-91.png)
 
 **Wide Body 7**
 
 The body of the current session is the highest in the last seven sessions in the W7 pattern.
 
-![](./images/image-92.png)
+![](images/image-92.png)
 
 The chart below shows the W7 pattern on Nifty.
 
-![](./images/image-93.png)
+![](images/image-93.png)
 
 All these patterns can be plotted on the TradePoint and Zone platforms. You can also scan for these patterns. You can also create your own strategies on that platform.
 
@@ -79,13 +79,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_z66ecl.jpg)
+![Meenalochani .](images/img_z66ecl.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -127,7 +127,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

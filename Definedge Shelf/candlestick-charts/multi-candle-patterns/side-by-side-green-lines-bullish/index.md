@@ -27,31 +27,31 @@ Type: Strong
 
 Imagine a strong bullish candle appears in the uptrend. The next candle gaps up, it is a rising window pattern. The low of current session is higher than the previous session hence there is a bullish price action in the uptrend.
 
-![](./images/image-218.png)
+![](images/image-218.png)
 
 Price opens lower in the next session. It opens near the opening price of the previous session and the rising window.
 
-![](./images/image-219.png)
+![](images/image-219.png)
 
 After this bearish opening, bulls managed to take the prices higher and it turns out to be a bullish candlestick pattern. In the next session as well, price opens lower near the Window but bulls manage close higher and registers another bullish candlestick patterns.
 
-![](./images/image-220.png)
+![](images/image-220.png)
 
 In the uptrend, there are two bullish candlestick patterns having opening price at around same levels. This formation is known as Side-by-side Green lines.
 
-![](./images/image-221.png)
+![](images/image-221.png)
 
 Side-by-side Green lines is a bullish continuation pattern. It offers the bullish continuation trade opportunity. The market is bullish unless this window is filled or price sustains below the rising window. The window remains intact and there are bullish consecutive Closings. And that is why this pattern is bullish. It indicates that this rising window area is a tested area now, and. A stop-loss can be placed around that, and bullish strategies can be planned.
 
-![](./images/image-222.png)
+![](images/image-222.png)
 
 We discussed in that window section that rising window is bullish. If it is not closed in next three sessions. If we get confirmation that window is not closed in next sections and if there is some bullish candlestick pattern which confirms that there is a demand in this area, then that becomes an interesting picture and trades can be planned with a stop-loss near the rising window price level.
 
 Below is a chart example of side-by-side green lines.
 
-![](./images/Side-by-side-green-bullish-1024x502.png)
+![](images/Side-by-side-green-bullish-1024x502.png)
 
-![](./images/image-163.png)
+![](images/image-163.png)
 
 [Previous](../mat-hold-pattern/index.md)
 
@@ -63,13 +63,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_6qlifh.jpg)
+![Meenalochani .](images/img_6qlifh.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -111,7 +111,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -46,13 +46,13 @@ Below is the 0.25% x 3 P&F chart of PNB plotted on daily time frame. It would be
 
 **Figure 5.4.1: PNB daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-933.png)
+![](images/image-933.png)
 
 Pattern combinations are more relevant in the chart shown in Figure 5.4.1. The chart covering the same period is displayed with different box-values based on the 1 min price. Figure 5.4.2 is a 1.5% box-value chart for the same period plotted with closing prices of every minute.
 
 **Figure 5.4.2: PNB 1 min interval 1.5% x 3 cl Point & Figure chart**
 
-![](./images/image-934.png)
+![](images/image-934.png)
 
 It is fascinating to see a five-month price action using a 1 min interval price being captured in a few columns. Pattern A is Double Bottom Sell signal after a High Pole. Pattern B is a Bull Trap in the direction of the trend. Pattern C is Pattern Retest formation with bearish 100% Pole and bullish pattern reversed in the direction of the trend. As the noise is removed to a big extent, it is a useful time frame even for positional trader. Long column of 'O' in the above chart shows a price move in the same direction for several days. Continuation signals in lower box-values during such period can be effective trade signals for short-term traders.
 
@@ -60,7 +60,7 @@ Figure 5.4.3 is the same chart plotted with 0.15% box-value along with Bollinger
 
 **Figure 5.4.3: PNB 1 min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-935.png)
+![](images/image-935.png)
 
 Vertical lines are day-separating lines to observe intraday price moves. The 45-degree trend lines and vertical counts are plotted from Mini Tops. This box-value will be ideal for very short-term or intraday traders. Information derived from higher box-values helps in identifying the instruments that are in a strong trending phase. The price action of entire day is captured in a few columns of ‘X’ and ‘O’. There are also fewer signals triggered in such charts. Columns will be lesser with clear setups during trending days. Box-value can be reduced further to generate more trading signals.
 
@@ -70,13 +70,13 @@ Below are P&F chart of Bharti Airtel shown for three different time frames. The 
 
 **Figure 5.4.4: Bharti Airtel daily and 60 min interval Point & Figure charts**
 
-![](./images/image-936.png)![](./images/image-937.png)
+![](images/image-936.png)![](images/image-937.png)
 
 Figure below shows chart of 1 min time interval during this time period.
 
 **Figure 5.4.5: Bhartiartl 1 min interval 1% x 3 cl Point & Figure chart**
 
-![](./images/image-938.png)
+![](images/image-938.png)
 
 Notice the difference between hourly and 1 min time frame chart with the same box-value. Patterns in the 1 min time frame provide nice momentum trading opportunities. It will also have a lot of opportunities to initiate trades on pull-backs.
 
@@ -88,7 +88,7 @@ Below is the chart of Nifty with absolute 25 boxes plotted using closing prices 
 
 **Figure 5.4.6: Nifty-I futures 1 min interval 25 x 3 cl Point & Figure chart**
 
-![](./images/image-939.png)
+![](images/image-939.png)
 
 Pattern A is multi-column breakout formation. Pattern B is support taken by price at pattern retest. Pattern C is a Bull Trap that witnessed Follow-through. Pattern D is bearish pole and bullish pattern reversed. Pattern E is Triple Bottom Sell signal at pattern retest. Pattern F displays strong resistance by the price, followed by Sell signal.
 
@@ -96,7 +96,7 @@ Figure 5.4.7 is a 5 x 3 chart of Nifty.
 
 **Figure 5.4.7: Nifty-I futures one min interval 5 x 3 cl Point & Figure chart**
 
-![](./images/image-940.png)
+![](images/image-940.png)
 
 Head and Shoulder price formation is visible on the chart shown above. Technique of Bollinger bands and XO zone on P&F charts is particularly useful for very short-term trading like intraday.
 
@@ -104,7 +104,7 @@ Box-value can be reduced further for intraday trading, which will generate more 
 
 **Figure 5.4.8: Nifty 1 min interval 1 x 3 cl Point & Figure chart**
 
-![](./images/image-941.png)
+![](images/image-941.png)
 
 Figure above captures the price movement of Nifty for a single day plotted using 1-point absolute box-value. There are fewer columns plotted where the price movement is lackluster. The trading gets simple and trend riding becomes far easier when price is in a trending mode during the day.
 
@@ -112,7 +112,7 @@ Below is the chart of Bank Nifty plotted using 0.25% box-value using closing pri
 
 **Figure 5.4.9: Bank Nifty-I futures 1 min interval 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-942.png)
+![](images/image-942.png)
 
 Pattern A is a Bull Trap that activated lower count. Pattern B is bullish pattern reversed and a Mini Top. Pattern C is Mini Top, which is also a Bull Trap in Downtrend. Pattern D is Bearish Broadening formation followed by a Triangle (Diamond). Pattern E is a Bull Trap that locked another Mini Top, which was followed by another Triangle.
 
@@ -120,7 +120,7 @@ Below is the chart of same period plotted using 0.15% box-value along with Bolli
 
 **Figure 5.4.10: Bank Nifty-I futures 1 min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-943.png)
+![](images/image-943.png)
 
 Patterns are marked on the charts which can be effectively implemented along with Bollinger bands.
 
@@ -151,13 +151,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_05z5uh.jpg)
+![Meenalochani .](images/img_05z5uh.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -199,7 +199,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

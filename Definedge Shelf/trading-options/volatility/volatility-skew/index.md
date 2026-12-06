@@ -28,7 +28,7 @@ High IV shows that options are expensive and low IV shows they are comparatively
 
 When we plot the chart of various IV of Options, the curve looks like a smile. It is known as a volatility smile.
 
-![](./images/image-124.png)
+![](images/image-124.png)
 
 The chart shows that ITM and OTM strike prices are relatively expensive compared to ATM strike price options. The IVs of ITM Calls, OTM Puts, OTM Calls and ITM Puts are relatively higher than the ATM Call and Puts.
 
@@ -46,7 +46,7 @@ The demand for put option compared to call option can differ.
 
 Let’s consider only OTM Calls and OTM Puts for better understanding. Also. ITM Options would have liquidity issues.
 
-![](./images/image-125.png)
+![](images/image-125.png)
 
 If the IVs of equidistant OTM Calls are higher than equidistant OTM Put options, then volatility is skewed towards the upside. This indicates that there is a higher demand for the calls.
 
@@ -58,7 +58,7 @@ When OTM Puts are more expensive than the equidistant OTM Calls, it is known as 
 
 When OTM Calls are more expensive than the equidistant OTM Puts, it is known as a Forward Volatility skew.
 
-![](./images/image-126.png)
+![](images/image-126.png)
 
 Therefore, when demand for calls is higher than the puts, the IVs for calls are higher than the puts - it is a forward skew. When demand for Puts is higher than the calls, the IVs of puts are higher than the calls - it is a reverse skew.
 
@@ -74,7 +74,7 @@ So, when a stock is extremely bullish due to an event, news or any other reason,
 
 Opstra has a table to display the volatility skew of all instruments.
 
-![](./images/image-127.png)
+![](images/image-127.png)
 
 It measures the 25 delta equidistant calls and puts of the instruments to calculate the volatility skew. We will discuss the concept of Delta in the next chapter.
 
@@ -82,19 +82,19 @@ When the volatility skew reading is positive, that means there is a reverse skew
 
 For example, the Vol skew table shows below scrips.
 
-![](./images/image-128.png)
+![](images/image-128.png)
 
 Axis bank is positive number that shows reverse skew and Idea is a negative number that shows forward skew.
 
 Below is a option chain of Axis bank.
 
-![](./images/image-129.png)
+![](images/image-129.png)
 
 See the IVs marked. The OTM Put IVs are more expensive than the OTM Call option IVs. It’s a reverse skew.
 
 Below is a Option chain table of Idea.
 
-![](./images/image-130.png)
+![](images/image-130.png)
 
 OTM Call Option IVs are more expensive than OTM Put Option IVs. It’s a forward skew.
 
@@ -118,13 +118,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_frknch.jpg)
+![Meenalochani .](images/img_frknch.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -140,7 +140,7 @@ Inline Feedbacks
 
 View all comments
 
-![PRAVIN KHETAN](./images/img_9gduhn.jpg)
+![PRAVIN KHETAN](images/img_9gduhn.jpg)
 
 Member
 
@@ -154,7 +154,7 @@ Perfectly, explained. Very helpful
 
 Reply
 
-![PRASHANT SHAH](./images/img_k1z933.jpg)
+![PRASHANT SHAH](images/img_k1z933.jpg)
 
 Author
 
@@ -175,7 +175,7 @@ Prashant
 
 Reply
 
-![ATUL SHARMA](./images/img_qw6c3l.jpg)
+![ATUL SHARMA](images/img_qw6c3l.jpg)
 
 Member
 
@@ -215,7 +215,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

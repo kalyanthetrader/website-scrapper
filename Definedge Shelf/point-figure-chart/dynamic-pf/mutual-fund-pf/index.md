@@ -30,7 +30,7 @@ Mutual Fund NAVs can be plotted using Point & Figure construction method as well
 
 **Figure 11.4.1: HDFC Mid-cap opportunities fund (G) 2% x 3 Point & Figure chart**
 
-![](./images/image-1033.png)
+![](images/image-1033.png)
 
 Trend lines and counts on the chart are drawn from Mini Bottoms. It becomes simple to read and track Mutual Funds in this manner. The above chart captures about 9 years of data. Simple moving average indicator should also be sufficient to identify the trend.
 
@@ -38,13 +38,13 @@ Figure 11.4.2 shown below captures 14 years of data. It is a 2% x 3 P&F chart of
 
 **Figure 11.4.2: HDFC top 200 (G) 2% x 3 Point & Figure chart**
 
-![](./images/image-1034.png)
+![](images/image-1034.png)
 
 P&F price patterns are equally applicable on these charts and tell us more about the sentiments of investor participants. Below is 2% x 3 P&F chart of HDFC Infrastructure Growth fund plotted along with 20-column simple moving average indicator.
 
 **Figure 11.4.3: HDFC infrastructure fund (G) 2% x 3 Point & Figure chart**
 
-![](./images/image-1035.png)
+![](images/image-1035.png)
 
 Pattern A is Multi-Bottom Sell formation. Pattern B is a Bear Trap though below moving average. Pattern C is a Bull Trap down crossing average line. Pattern D is bearish pattern that reversed followed by Buy signal above moving average at E. Pattern F is a Tripe Bottom Sell formation.
 
@@ -52,13 +52,13 @@ We usually view the table displaying the returns of Mutual Funds over a period o
 
 **Figure 11.4.4: HDFC Mid-cap opportunities fund (G) / Nifty 2% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-1036.png)
+![](images/image-1036.png)
 
 The breakout from large consolidation and series of bullish signal shows better performance of the Fund. Figure shown below is 2% x 3 P&F chart of HDFC Infrastructure growth fund divided by Nifty.
 
 **Figure 11.4.5: HDFC infrastructure fund (G) / Nifty 2% x 3 Relative Strength Point & Figure chart**
 
-![](./images/image-1037.png)
+![](images/image-1037.png)
 
 Several patterns are marked on the chart. The series of Sell signal during 2010–2014 suggests underperformance of the Fund against Nifty.
 
@@ -76,13 +76,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_nbknbf.jpg)
+![Meenalochani .](images/img_nbknbf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -124,7 +124,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

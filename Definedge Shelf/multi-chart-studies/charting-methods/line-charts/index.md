@@ -40,7 +40,7 @@ We can connect the closing prices of the stock after the day is completed and dr
 
 For example, let us assume that a stock closed at 100 yesterday and at 105 today. We can connect these prices by drawing a line. See the below image.
 
-![](./images/image-43.png)
+![](images/image-43.png)
 
 The line in the above image is connecting the price of yesterday and today.
 
@@ -48,7 +48,7 @@ Similarly, we can connect the closing price of each day with the previous sessio
 
 Below is a line chart plotting using daily closing price of Nifty 50 index.
 
-![](./images/image-44.png)
+![](images/image-44.png)
 
 This way, you can plot the line chart of any instrument on any time frame.
 
@@ -58,7 +58,7 @@ We can draw a line chart by connecting the CMP during the day. This is known as 
 
 When you open the Definedge trade terminal, you can see the option to plot instruments from NSE, BSE, Future, Option, MCX, Currency and Mutual Fund markets.
 
-![](./images/image-45.png)
+![](images/image-45.png)
 
 You can select the market and plot the line chart of any instrument from the chosen market segment.
 
@@ -86,11 +86,11 @@ Friday                 107
 
 Below is how its line chart will look.
 
-![](./images/image-46.png)
+![](images/image-46.png)
 
 We can also connect the last closing price of the week and plot a weekly line chart. In the above case, the closing price on Friday of last week was 104. The last price of the current week is 107. We can connect both these price points and plot the weekly line chart.
 
-![](./images/image-47.png)
+![](images/image-47.png)
 
 The Daily line chart captures more information while the weekly line chart captures the bigger time frame trend.
 
@@ -116,7 +116,7 @@ Similarly, we can connect intraday charts. There can be various intraday time in
 
 Featured below is 5-minute chart of Nifty futures.
 
-![](./images/image-48.png)
+![](images/image-48.png)
 
 It must be apparent by now that the line charts are drawn by connecting closing prices of the chosen time interval. If we learn reading and analysing the behaviour of the price using the line chart, we can read the trend of any instrument on multiple timeframes.
 
@@ -124,7 +124,7 @@ It must be apparent by now that the line charts are drawn by connecting closing 
 
 Observe the line chart of Nifty 50 featured below.
 
-![](./images/image-49.png)
+![](images/image-49.png)
 
 Price was heading higher up at A, hence bullish. Price was falling at B, hence is bearish. Price moved up again at C, hence bullish.
 
@@ -163,13 +163,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_3t4mn1.jpg)
+![Meenalochani .](images/img_3t4mn1.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -211,7 +211,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

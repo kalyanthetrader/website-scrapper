@@ -37,11 +37,11 @@ Below are the basic tenets of technical analysis, from the classic work by Rober
 
 Line, bar and candlestick charts are very popular among technical analysts. Below image explains their construction.
 
-![](./images/image-1.png)
+![](images/image-1.png)
 
 Line charts are drawn by connecting closing prices. In bar charts, a bar is bullish when its closing price is higher than the earlier period; it is bearish when closing price is lower. For candlestick charts, a candle is bullish when close of a period is higher than open, else it is bearish.
 
-![](./images/image.png)
+![](images/image.png)
 
 The above image shows a price and time chart. There are two dimensions to these charts: price and time. In these charts, time is plotted on the _X_ axis and price on the _Y_ axis. They can be a viewed on different time frames such as daily, weekly, monthly or even intraday time intervals such as 60 min, 30 min, 15 min, etc. Two-dimensional charts move with the passage of time.
 
@@ -65,13 +65,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8zknxq.jpg)
+![Meenalochani .](images/img_8zknxq.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -87,7 +87,7 @@ Inline Feedbacks
 
 View all comments
 
-![ATIN KUMAR JAJOO](./images/img_yoejdt.png)
+![ATIN KUMAR JAJOO](images/img_yoejdt.png)
 
 Member
 
@@ -103,7 +103,7 @@ Can said as Quick approach vs clarity
 
 Reply
 
-![PRASHANT SHAH](./images/img_a4z38h.jpg)
+![PRASHANT SHAH](images/img_a4z38h.jpg)
 
 Author
 
@@ -124,7 +124,7 @@ Prashant
 
 Reply
 
-![RAJIV BEDI](./images/img_cb6m1u.jpg)
+![RAJIV BEDI](images/img_cb6m1u.jpg)
 
 Member
 
@@ -138,7 +138,7 @@ i am deeply impressed with the fact that definedge people always focuses on p&f 
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -159,7 +159,7 @@ Prashant
 
 Reply
 
-![ROHAN ANAND PARULEKAR](./images/img_m52j03.jpg)
+![ROHAN ANAND PARULEKAR](images/img_m52j03.jpg)
 
 Member
 
@@ -173,7 +173,7 @@ Have just come on board and am very excited to learn about P&F Charts. This look
 
 Reply
 
-![SONIKA](./images/img_bc0kxg.jpg)
+![SONIKA](images/img_bc0kxg.jpg)
 
 Member
 
@@ -216,7 +216,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

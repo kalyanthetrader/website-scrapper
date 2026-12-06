@@ -23,13 +23,13 @@ Let us start the discussion with a basic pattern.
 
 **Change of Lines**
 
-![1](./images/1_LB_20Patterns_Changeofline.png)
+![1](images/1_LB_20Patterns_Changeofline.png)
 
 Change of line is a simple & basic formation of Line break charts. A line in the Line-break chart changes the direction when the reversal criteria is fulfilled. Three-line break charts changes the trend when extreme price of last three lines is breached. Bearish line turning to bullish is 'Bullish change of line' & bullish line turning to bearish is a 'Bearish change of line' formation.
 
 See below chart.
 
-![2](./images/2_LB_20Patterns_Zeel_Change_20of_20line.png)
+![2](images/2_LB_20Patterns_Zeel_Change_20of_20line.png)
 
 All patterns marked with ‘A’ are bearish change of line and all patterns marked ‘B’ are bullish change of line.
 
@@ -72,7 +72,7 @@ Failure ratio is percentage of occurrences that resulted in negative outcome. Po
 
 **Back-testing of Change of line formations**
 
-![1](./images/1_LBBTChange_20of_20line.png)The Data has significant sample size to make results dependable. Expectancy is positive and numbers are encouraging for bullish trades. But it is not a profitable system for bearish trades.
+![1](images/1_LBBTChange_20of_20line.png)The Data has significant sample size to make results dependable. Expectancy is positive and numbers are encouraging for bullish trades. But it is not a profitable system for bearish trades.
 
 We can ignore bearish trades and only focus on bullish trades. So, we can think of applying filters to this pattern and try to improve it. We can also perform chart analysis and filter the trade. But the number of trades is high here, there could be 5-6 trades per stock in a year. There are two possibilities in that case: Run this system on small universe of stocks or indices, or there should be some filters to run it on a larger universe.
 
@@ -82,7 +82,7 @@ But wait - success ratio in above table is around 40% and I said results are goo
 
 We can improve the hit ratio of above strategy. Let us exit immediately on next line itself. Below is data that shows what would be the result in that case:
 
-![2](./images/1A_LBBTChange_20of_20line.png)
+![2](images/1A_LBBTChange_20of_20line.png)
 
 The success ratio would increase to more than 80%. But look at risk-reward ratio. I earn 0.28 when trade is in profit and lose 1 rupee when trade is in loss. Serious money can be made over a period with this.
 
@@ -105,9 +105,9 @@ Let us discuss patterns using combination of Lines.
 
 Like other Noiseless charts, Line-break charts are basically swing charts, and they capture the swings elegantly. Swing high or Swing low can be defined as shown in Figure 2 below.
 
-![3](./images/3_LB_20Patterns_Swing_20High.png)Breakout from last swing high qualifies for the Bullish Swing high breakout and breaching the previous swing low qualifies for Bearish swing low breakout.
+![3](images/3_LB_20Patterns_Swing_20High.png)Breakout from last swing high qualifies for the Bullish Swing high breakout and breaching the previous swing low qualifies for Bearish swing low breakout.
 
-![4](./images/4_LB_20Patterns_Swing_20breakout.png)
+![4](images/4_LB_20Patterns_Swing_20breakout.png)
 
 Remember, swing high in a Line-break chart forms when price has dropped below the low of the previous three closing prices and swing low is formed after price moves above at least previous three closing prices. Hence, swing high and swing low marked on these charts are important observations and it makes swing breakout trading on these charts’ objective and easily scannable.
 
@@ -124,11 +124,11 @@ This system also gives us clear entry and exit points that should benefit us in 
 
 Featured below is a Three-Line break chart of Reliance showing the swing breakout trades explained above.
 
-![5](./images/5_LB_20Patterns_Reliance_Swing_20breakouts.png)
+![5](images/5_LB_20Patterns_Reliance_Swing_20breakouts.png)
 
 Let us back-test this strategy.
 
-![2](./images/2_Swing_20breakout.png)
+![2](images/2_Swing_20breakout.png)
 
 As expected, the number of trades were reduced. Risk-reward ratio, Return per trade and Expectancy improved significantly for bullish trades compared to exiting based on simple change of line. Risk-reward ratio improved significantly because of the trailing method of stop-loss based on bearish swing breakout compared to aggressive method of exit based on simple change of line. But the numbers are not encouraging for bearish trades in this strategy as well.
 
@@ -147,7 +147,7 @@ So, we are merging both the systems we have discussed earlier. This is not a SAR
 
 See the Backtested numbers of this system below.
 
-![3](./images/3_Swing_20breakout_20and_20change_20of_20line.png)
+![3](images/3_Swing_20breakout_20and_20change_20of_20line.png)
 
 Key observations are:
 
@@ -162,7 +162,7 @@ An important observation from a trading perspective is that all Bullish change o
 
 Have a look at the chart of DRREDDY featured below.
 
-![6](./images/6_LB_20Patterns_Drreddy_20higher_20low_20lower_20high.png)
+![6](images/6_LB_20Patterns_Drreddy_20higher_20low_20lower_20high.png)
 
 All bullish change of line patterns marked ‘A’ are higher low patterns, and all bearish change of line patterns marked ‘B’ are lower high patterns.
 
@@ -184,7 +184,7 @@ There are four patterns in this category.  Let us understand these patterns fir
 
 As shown in Figure 3A, Bullish trend reversal is a pattern when a series of three bearish lines are followed by a bullish line. And Bearish trend reversal is a pattern where a series of three bullish line turns to a bearish line.
 
-![7](./images/7_LB_20Patterns_Trend_20Reversal.png)
+![7](images/7_LB_20Patterns_Trend_20Reversal.png)
 
 In simple words, Bullish trend reversal pattern can be defined as a series of three bearish lines followed by a bullish line. Similarly, a bearish trend reversal pattern can be defined as a series of three bullish lines followed by a bearish line.
 
@@ -194,7 +194,7 @@ Hence, all the Trend reversal patterns are Change of line formations as well but
 
 See Three-Line break chart of JSWSTEEL shown below.
 
-![8](./images/8_LB_20Patterns_JSWsteel.png)
+![8](images/8_LB_20Patterns_JSWsteel.png)
 
 It shows the Bullish and Bearish trend reversal patterns. The reversal patterns where previous three lines are not in the same direction are not considered as trend reversal patterns.
 
@@ -219,13 +219,13 @@ Imagine instead of going down, price goes above the previous high and forms a bu
 
 Figure 3B shows the Shakeout pattern defined as Four-line reversal pattern.
 
-![9](./images/9_LB_20Patterns_Shakeout.png)
+![9](images/9_LB_20Patterns_Shakeout.png)
 
 Bullish lines followed by a single bearish line immediately followed by a bullish line makes it a Bullish shakeout pattern. Bearish lines followed by a single bullish line immediately followed by a bearish line makes it a bearish shakeout pattern.
 
 Below is a chart showing bullish and bearish shakeout patterns.
 
-![10](./images/10_LB_20Patterns_Tatasteel.png)
+![10](images/10_LB_20Patterns_Tatasteel.png)
 
 Concept is similar to traps in P&F charts, but Line-break price formations are different in nature. They can also be compared with one-back or two-back patterns of Renko charts, but they are plotted based on fixed length of boxes. The length of reversal would be significant in Line-break charts and it depends on the distance between current price and reversal price. Observe the first two patterns in the above chart, even though it is a single line reversal, the length of line is significant, telling us that corrective move up was sharp and significant enough to shake out the weak traders.
 
@@ -242,15 +242,15 @@ Below could be the trading rules to trade the Shakeout pattern.
 
 Price correction in an established trend is an opportunity for traders when identified.  As shown in Figure 3C, two bearish lines between two bullish lines forms Rounding bottom pattern. Similarly, two bullish lines in between two bearish lines form Rounding top.
 
-![11](./images/11_LB_20Patterns_Rounding.png)
+![11](images/11_LB_20Patterns_Rounding.png)
 
 When time is spent in the correction, it will not appear in the Line break charts. Lines will appear only when there is a price correction. The shakeout pattern is a single line correction whereas the rounding pattern is an extension of the shakeout formation and it suggests that a deeper price correction has happened. The name 'Rounding' is given because the price structure looks like the traditional rounding formation that has resulted in a breakout.
 
 Below is a chart of SBIN showing the Rounding bottoms.
 
-![12](./images/12_LB_20Patterns_SBIN.png)
+![12](images/12_LB_20Patterns_SBIN.png)
 
-![13](./images/13_LB_20Patterns_Canbk_Rounding_20top.png)I have observed that many times the Rounding bottom pattern of Three-Line break charts are seen as ‘V’, ‘M’, ‘W’ type patterns on bar and candlestick charts because of price reversal that breaches the extreme price of previous three lines.
+![13](images/13_LB_20Patterns_Canbk_Rounding_20top.png)I have observed that many times the Rounding bottom pattern of Three-Line break charts are seen as ‘V’, ‘M’, ‘W’ type patterns on bar and candlestick charts because of price reversal that breaches the extreme price of previous three lines.
 
 So, two bearish lines between two bullish lines in four-line reversal pattern form the Rounding bottom pattern, and the two bullish lines between two bearish lines form the Rounding top pattern.
 
@@ -273,7 +273,7 @@ This is another interesting pattern of the Line break chart. Simple rules, but v
 
 Series of alternative lines in Three-Line break chart makes it a pattern of expanding triangle. See below image.
 
-![14](./images/14_LB_20Patterns_Expanding.png)
+![14](images/14_LB_20Patterns_Expanding.png)
 
 It is an expanding pattern if all four lines in four-line patterns are series of alternate lines. If last line is bullish, it is bullish expanding pattern. If last line is bearish, it is bearish exploding pattern.
 
@@ -291,13 +291,13 @@ Does this pattern mean our stop has gets triggered frequently? Yes, if you are t
 
 Below is a chart of SBIN showing the Expanding patterns.
 
-![15](./images/15_LB_20Patterns_SBI_Expanding.png)
+![15](images/15_LB_20Patterns_SBI_Expanding.png)
 
 Bullish expanding patterns marked at the bottom turned out to be a major bottom pattern. It was followed by bearish expanding pattern caused by small bullish lines. Price did not fell immediately and followed by Rounding top pattern. The Rounding top pattern was failed when price went above it.  We will discuss more about failure of patterns later.
 
 Below is a chart of M&M showing the Expanding and other four-line reversal patterns.
 
-![16](./images/16_LB_20Patterns_M_26M.png)
+![16](images/16_LB_20Patterns_M_26M.png)
 
 This bifurcation of four-line patterns is important work in this charting method because it makes us know the nature of reversal pattern and it can prove helpful from trading perspective.
 
@@ -316,7 +316,7 @@ If you will think carefully, you will realise that all reversal patterns on the 
 
 Below is a chart of ASHOKLEY explaining all four-line reversal patterns on the Line-break chart.
 
-![17](./images/17_LB_20Patterns_Ashokley.png)
+![17](images/17_LB_20Patterns_Ashokley.png)
 
 Pattern A is bearish Trend reversal. Pattern B is Bearish shake-out followed by bullish trend reversal at pattern C. Pattern D is bearish trend reversal. Pattern E is Bullish Expanding. Pattern F is bullish shakeout followed by bearish trend reversal at patter G. The correction was a series of bearish lines followed by bullish trend reversal pattern at H. Pattern I and J are bullish continuation shakeout patterns followed by bearish trend reversal pattern at K. Pattern L is a bullish trend reversal pattern.
 
@@ -326,7 +326,7 @@ One more chart before we discuss the things further.
 
 Below is a chart of BATA India showing the Line-break patterns.
 
-![18](./images/18_LB_20Patterns_Bata_20India.png)
+![18](images/18_LB_20Patterns_Bata_20India.png)
 
 Pattern A is a bullish trend reversal pattern followed by series of bullish line. Pattern B is bearish trend reversal patterns. Pattern C is a bearish shakeout pattern. The bullish line is pattern C is a bullish trend reversal pattern which turned out to be a bearish shakeout pattern. Pattern D is a bullish trend reversal pattern followed by bullish shakeout pattern at E. Pattern F is bearish trend reversal pattern, but price reversed immediately. Pattern G is a bearish rounding bottom pattern followed by a series of bearish lines and a strong downtrend. Pattern H is strong bullish line that triggered bullish trend reversal pattern.
 
@@ -334,13 +334,13 @@ I hope you are clear on these patterns. All these patterns are objective in natu
 
 Below is an example of chart analysis of patterna long with trend lines.
 
-![LB_Adanient](./images/Adanient_chart_20analysis.png)
+![LB_Adanient](images/Adanient_chart_20analysis.png)
 
 Bifurcation of patterns can help from analysis perspective. It is possible in TradePoint Desktop and Web to scan these patterns on any group of stocks on End-of-the-day as well as Real-time basis.
 
-![Scanner](./images/LB_LBS1.png)
+![Scanner](images/LB_LBS1.png)
 
-![Scanner](./images/LB_LBS2.png)
+![Scanner](images/LB_LBS2.png)
 
 Let us perform some Data testing on these pattern in the second part of this chapter.
 
@@ -354,13 +354,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_zfb8x7.jpg)
+![Meenalochani .](images/img_zfb8x7.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -402,7 +402,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

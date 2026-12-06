@@ -28,7 +28,7 @@ by **PRASHANT SHAH** -
 
 P&F charts are plotted vertically and move up and down in columns of X and O respectively. So, what we can see in large horizontal price–time charts will be captured in several columns in P&F charts. An up move seen over several candles in the candlestick chart can be captured in a single column in the P&F chart. A single column of X or O in the P&F chart can represent price action of anywhere between 1-day to several days, as long as the reversal criteria is not met. Below Image shows two columns of 'X' and 'O' that are picked from the Nifty 10 x 3 chart plotted with daily closing prices.
 
-![](./images/image-27.png)
+![](images/image-27.png)
 
 Point A is a beginning date in both the columns and Point B is the end date. Column of 'X' represents rising price, so low date is where the column begins and column of 'O' represents falling prices and hence high date is where column started, both marked by point A.
 
@@ -42,13 +42,13 @@ The method of construction is the unique feature of P&F charts that removes nois
 
 There are mainly four types of market phases: Uptrend, Downtrend, Sideways and Broadening    Phase, as shown in Image below. All market trends can be divided into these phases. Each of these has different characteristics, and a strategy that works in one phase may not work in another.
 
-![](./images/image-28.png)
+![](images/image-28.png)
 
 Every instrument will see these phases on all time frames – they are inevitable. By accepting this, we understand that any single strategy will not work in all the phases. Buying at low is a nice idea in an Uptrend but may not be a sensible idea in a downtrend. Selling on rise or negative breakout would be effective in Downtrend. Trading supports-resistances will work during Sideways and avoiding breakout, rather going contra, should be the strategy during the Broadening Phase. Knowing this is fine but implementation is not that simple because phase identification is a difficult task. To make it more complex, volatility can be different, and each time frame can have different phases. P&F is not immune to all these, but it has the major advantage of noiselessness. To a larger extent, the  sideways phase is handled during plotting itself; charts hardly move during such phases.
 
 Sideways markets are difficult to handle. Apart from boredom and frustration, a major issue a trader faces during this period is overtrading. Markets keep generating clues but do not produce strong moves; breakouts fail, and frequent trading eats out the gains made during the trending period. Trading success will be far improved only if these periods are ignored. The P&F chart is truly an effective technique here. As the P&F chart filters noise, irrelevant price moves are eliminated. Hence, overtrading too is curtailed to a big extent while using them.
 
-![](./images/image-29.png)
+![](images/image-29.png)
 
 The basic concepts of box-value, reversal value and type of charts are essential to be understood to plot a P&F chart. For revision, the terminologies are explained in brief again as follows:
 
@@ -63,7 +63,7 @@ The basic concepts of box-value, reversal value and type of charts are essential
 - **Continuation plotting:** Box plotted in the same column because price has continued the trend is known as continuation plotting.
 - **Column reversal:** Column switch from 'X' to 'O' or 'O' to 'X' because price reversal criteria are met.
 
-![](./images/image-30.png)
+![](images/image-30.png)
 
 ###### **Summary**
 
@@ -83,13 +83,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_m5x1f5.jpg)
+![Meenalochani .](images/img_m5x1f5.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -131,7 +131,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -18,7 +18,7 @@ by **PRASHANT SHAH** -
 
 Understanding of indicator with ‘averaging’ and not with ‘averaging’!
 
-![CMO](./images/0_CMO.png)
+![CMO](images/0_CMO.png)
 
 We discussed the RSI indicator in my previous thread.
 
@@ -32,7 +32,7 @@ A lot depends on the method of averaging here. If we calculate simple moving ave
 
 How about keeping the simple method of averaging in RSI instead of Wilder’s method and calculate the ratio? See below example:
 
-![CMO](./images/1_CMO.png)
+![CMO](images/1_CMO.png)
 
 Simple average of gains is 15 (10 + 20 + 15 + 10 + 20 / 5)
 
@@ -44,7 +44,7 @@ But practically, it is not that we will always have 5 gaining days and 5 losing 
 
 For example, we might have 7 gaining days and 3 losing days during last 10 days. See the image.
 
-![CMO](./images/2_CMO.png)
+![CMO](images/2_CMO.png)
 
 If we calculate the average of this:
 
@@ -106,7 +106,7 @@ In above example, n
 
 Net reading is 50 (75 – 25) and volatility is 100 (75 + 25) :  CMO is 50%. (50 / 100).
 
-![CMO](./images/3_CMO.png)
+![CMO](images/3_CMO.png)
 
 If net reading is -50, volatility is 100:  CMO would be -50%.
 
@@ -116,13 +116,13 @@ So, in that case this indicator will move between +100 to -100. If reading is 10
 
 Have a look at below Bar chart. 10 period CMO is plotted on it with 5-period average of CMO line. Observe 10-bars of both boxes. See the bullish and bearish bars and check the calculation.
 
-![CMO](./images/4_CMO.png)
+![CMO](images/4_CMO.png)
 
 The RSI below 50 would mean CMO would be below 0. This indicator does not calculate the average hence it is more aggressive in nature.
 
 Plot both indicators for the same period and observe the behaviour. You will understand how averaging or totalling plays role in plotting of indicators.
 
-![CMO](./images/5_CMO.png)
+![CMO](images/5_CMO.png)
 
 Is this better than RSI or other momentum indicators? That is not the point. Instead of asking it to others – spend some time on calculation of indicators and then decide.
 
@@ -142,13 +142,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_2ctbjy.jpg)
+![Meenalochani .](images/img_2ctbjy.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -190,7 +190,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

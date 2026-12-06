@@ -40,13 +40,13 @@ Below is daily candlestick chart of Amarajabat. A price consolidation phase betw
 
 **Figure 12.1.1: Amarrajabat daily candlestick chart**
 
-![](./images/image-1041.png)
+![](images/image-1041.png)
 
 Same consolidation phase is also displayed in the box on P&F chart below plotted with 3% box-value. Such complex phase in the candle stick chart, comes across as a Quadruple Top breakout in the P&F chart.
 
 **Figure 12.1.2: Amarrajabat daily 3% x 3 cl Point & Figure chart**
 
-![](./images/image-1042.png)
+![](images/image-1042.png)
 
 It may not be a quadruple formation always, but multi-column breakouts or variations of it on this box-value chart represent a significant breakout from large and complex formations in the traditional time-based chart. While this was a Triple Top pattern as well, a Double Top pattern after retracement on these charts is also useful information. An investment can be made and ridden on this box-value as per the trailing methods that we have discussed.
 
@@ -54,31 +54,31 @@ To keep it simple, find Triple Top and diagonal top breakouts on 3% box-value ch
 
 **Image 12.1.1: Consolidation breakout patterns**
 
-![](./images/image-1043.png)
+![](images/image-1043.png)
 
 Have a look at daily candlestick chart of Escorts shown below.
 
 **Figure 12.1.3: Escorts daily candlestick chart**
 
-![](./images/image-1044.png)
+![](images/image-1044.png)
 
 It looks like inverted head and shoulders to me. Breakout from this kind of formations suggests accumulation or distribution and I always used to look for them on usual charts. The only issue is that it is very difficult to run a scan and shortlist such candidates in the traditional time-based charts. Have a look at 3% x 3 P&F chart of Escorts below.
 
 **Figure 12.1.4: Escorts daily 3% x 3 cl Point & Figure chart**
 
-![](./images/image-1045.png)
+![](images/image-1045.png)
 
 The Triple Top Buy pattern in the above chart suggested breakout from a 9 months accumulation pattern. Being an objective pattern, it can be scanned and the candidates where such breakouts happened can easily be identified and shortlisted. At times, it throws the list of stocks we get surprised to come across because we realize how difficult otherwise it be to identify such breakouts. Have a look at chart of VST industries shown below.
 
 **Figure 12.1.5: VST industries daily 3% x 3 cl Point & Figure chart**
 
-![](./images/image-1046.png)
+![](images/image-1046.png)
 
 The above Triple Top Buy pattern duration was more than a year. Look at the accumulation pattern on candlestick chart shown below that immediately catches the eye.
 
 **Figure 12.1.6: VST industries daily candlestick chart**
 
-![](./images/image-1047.png)
+![](images/image-1047.png)
 
 The stock delivered a 100% return in the following year. There are many such examples to share. But the best part with this method is that the pattern is objective and the failure point is also clearly defined. This makes it simple to estimate the initial risk if the pattern fails. The risk–reward will be very attractive if you ride the trend using basic P&F patterns.
 
@@ -94,7 +94,7 @@ See the Sun Pharma chart shown below.
 
 **Figure 12.1.7: Sun Pharma daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-1048.png)
+![](images/image-1048.png)
 
 Such strategies for investment have delivered attractive returns when back-tested. But again, that should not be the sole reason to adopt an investment strategy. This method is objective in nature and the signals are very infrequent and come with a well-defined exit mechanism. Stocks can be scanned based on multi-column breakout for investment.
 
@@ -102,7 +102,7 @@ Below is another stock from the pharma sector showing the breakouts on High–Lo
 
 **Figure 12.1.8: Lupin daily 2% x 3 H-L Point & Figure chart**
 
-![](./images/image-1049.png)
+![](images/image-1049.png)
 
 There are about four trades in the chart shown above, two worked and two failed. Observe the gains from the profitable trades compared to the loss from the trades that didn't work. Hence, while the
 
@@ -114,7 +114,7 @@ Below is the chart of Tata Steel showing the exit based on such simple method be
 
 **Figure 12.1.9: Tata Steel daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-1050.png)
+![](images/image-1050.png)
 
 There are many such stocks that can be showcased as an example to show the importance of timely exits. Parameters can be tweaked based on personal preference but the key takeaway here is that a well-defined exit method shall outperform over a period. We have discussed in the chapter on Relative Strength that not all stocks perform even when the overall market trend is bullish.
 
@@ -140,13 +140,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_t0v9m3.jpg)
+![Meenalochani .](images/img_t0v9m3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -188,7 +188,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

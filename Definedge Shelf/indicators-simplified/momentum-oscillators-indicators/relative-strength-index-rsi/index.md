@@ -20,7 +20,7 @@ Devised by J. Welles Wilder, RSI (Relative Strength Index) is one the most popul
 
 RSI indicator is calculated on closing price. We can define bullish and bearish price on a closing basis (Line chart) chart as follows:
 
-![](./images/1_RSI-Indicator.png)
+![](images/1_RSI-Indicator.png)
 
 - If current price is higher than previous price = Bullish bar
 - If Current price is lower than previous price = Bearish bar
@@ -29,13 +29,13 @@ Now that we have defined what is bullish and bearish, it is important to find ou
 
 Price went up by 10 points and fell by 15 points is more of a bearish.
 
-![RSI](./images/2_RSI-Indicator.png)
+![RSI](images/2_RSI-Indicator.png)
 
 So, now we know price trend and the amount of gain or loss.
 
 Below is a chart connecting 10 closing prices. Let us calculate gains and losses on this chart.
 
-![RSI](./images/3_RSI-Indicator.png)
+![RSI](images/3_RSI-Indicator.png)
 
 In the above chart,
 
@@ -57,7 +57,7 @@ These are absolute points. How to know how strong the bulls are?
 
 Imagine there are 10 people from Green and Red teams are sitting in a hall. There are 7 people from Green team and 3 from Red.
 
-![RSI](./images/4_RSI-Indicator.png)
+![RSI](images/4_RSI-Indicator.png)
 
 What is the strength of Green team?
 
@@ -89,17 +89,17 @@ Remember, when you plot a14-period RSI – it shows the strength of average gain
 
 Observe the pattern in the boxes drawn on the below chart.
 
-![RSI](./images/5_RSI-Indicator.png)
+![RSI](images/5_RSI-Indicator.png)
 
 Below is a chart showing RSI at last bar on those boxes.
 
-![rsi](./images/6_RSI-Indicator.png)
+![rsi](images/6_RSI-Indicator.png)
 
 Do this exercise, remove RSI from the chart. Focus on the price action of last 14 bars – try to guess the RSI number.
 
 See two boxes in below chart.
 
-![RSI](./images/7_RSI-Indicator.png)
+![RSI](images/7_RSI-Indicator.png)
 
 RSI is 18 at end of Blue box. Price makes new low in Orange box but RSI remains at 18. Why? There were some gains recorded on a few sessions in that Orange box that did not let the RSI fall rapidly.
 
@@ -115,7 +115,7 @@ You might be grappling with a lot of questions such as are 70-30 overbought – 
 
 Observe the number of bullish and bearish lines in below boxes. Price continued to move up but RSI remained around same zone. Why?
 
-![RSI](./images/8_RSI-Indicator.png)
+![RSI](images/8_RSI-Indicator.png)
 
 ..
 
@@ -135,13 +135,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_6q2el2.jpg)
+![Meenalochani .](images/img_6q2el2.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -183,7 +183,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

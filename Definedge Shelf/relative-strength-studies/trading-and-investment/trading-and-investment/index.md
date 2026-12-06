@@ -172,7 +172,7 @@ Featured below is a daily ratio chart of the NAV of ICICI Pru Technology Fund (G
 
 Figure 12.1: Daily ratio chart of the NAV of ICICI Pru Technology Fund (G) divided by the Nifty index.
 
-![](./images/image-862.png)
+![](images/image-862.png)
 
 The green line in the above chart is a 200-period moving average. A rising ratio line suggests that the fund is outperforming Nifty while a falling ratio line suggests that the fund is underperforming versus Nifty. The ratio line crossed above the above moving average line at point A in May 2020 after recording a series of higher lows patterns. There was a horizontal resistance breakout at point B that happened above the moving average line. Another continuation breakout was triggered at C.
 
@@ -182,7 +182,7 @@ Take a look at the chart of HDFC mid-cap Opportunities fund (G) to Nifty Index i
 
 Figure 12.2: Daily HDFC mid-cap opportunities fun (G) to Nifty Index 0.25% x 3 P&F chart with the 20-column moving average and a 20-period XO zone.
 
-![](./images/image-863.png)
+![](images/image-863.png)
 
 The ratio moved above the moving average at point A in September 2013 indicating outperformance. The XO-Zone also turned bullish. The ratio turned bearish at point B during May 2018. It again turned bullish during February 2020 when a bullish anchor column was printed.
 
@@ -194,7 +194,7 @@ Below is an example of funds in the Pharma sector sorted based on the multi-time
 
 Table 12.1: Pharma sector multi-timeframe ultimate matrix.
 
-![](./images/image-864.png)
+![](images/image-864.png)
 
 The relative strength analysis of the mutual fund can be an extremely helpful tool from an investment perspective.
 
@@ -327,7 +327,7 @@ The portal Opstra.definedge.com has a wonderful set of tools to build and study 
 
 Image 12.1: Options strategy pay-off chart.
 
-![](./images/image-865.png)
+![](images/image-865.png)
 
 We can also plot Call Option Premium to Put Option premium ratio chart. Think, what will the rising ratio indicate in that case?
 
@@ -335,7 +335,7 @@ Below is a chart of 15700 CE divided by 15700 PE on a five-minute timeframe plot
 
 Figure 12.3: 15700 CE divided by 15700 PE on a five-minute timeframe plotted with a 200-period moving average.
 
-![](./images/image-866.png)
+![](images/image-866.png)
 
 The vertical lines on the chart are intraday-separating lines. You can observe the trend of each session. At A, the CE was outperforming PE. The increase in the call option premium was more than the put options premium. The trend was bullish, and the momentum was strong. The CE or call option premium was underperforming the PE or put option premium at B. But the scenario changed towards the end of the session with the ratio chart rising above its moving average indicating the strength of the bulls.
 
@@ -347,7 +347,7 @@ Below is an example of a 1% x 3 P&F RS chart of 15500 CE divided by 15500 PE on 
 
 Figure 12.5: 1% x 3 P&F RS chart of 15500 CE divided by 15500 PE on a one-minute timeframe plotted with a 10-column moving average.
 
-![](./images/image-867.png)
+![](images/image-867.png)
 
 CE was outperforming PE during A, C and D. PE was outperforming CE at B and C. You can also observe the patterns that we discussed earlier. It can help decide the trend and plan the strategy accordingly.
 
@@ -361,7 +361,7 @@ Below is a TOI chart of multiple-strike prices from 15700 CE and PE plotted in a
 
 Figure 12.6: TOI chart of multiple-strike prices from 15700 CE and PE plotted in a 15-minute timeframe.
 
-![](./images/image-868.png)
+![](images/image-868.png)
 
 Greenline is the TOI line and the orange line is the 20-period moving average line. You can keep the morning ATM strike price as the middle price of the chart and plot it to study the trend of the session. It shows multiple open interest and price trends in a single line. A rising TOI line is bullish, and a falling TOI line is bearish.
 
@@ -441,7 +441,7 @@ Life and the market are no different from the battle of Kurukshetra in Mahabhara
 
 Be Krishna and do not let yourself wander. Be Arjuna by becoming a disciple with an unwavering focus!
 
-![](./images/image-869.png)
+![](images/image-869.png)
 
 [Previous](../../noiseless-relative-strength-relative-strength-studies/rs-pf/index.md)
 
@@ -453,13 +453,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_x3oydw.jpg)
+![Meenalochani .](images/img_x3oydw.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -501,7 +501,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -31,7 +31,7 @@ Below is a daily candlestick chart of Nifty with a 1% bullish percent indicator.
 
 Figure 10.16: Daily candlestick chart of Nifty with 1% bullish percent indicator.
 
-![](./images/image-803.png)
+![](images/image-803.png)
 
 At A in the above chart, the price was bullish and the breadth indicator was also rising, indicating that more stocks were turning bullish. The price moved up during B, but the breadth indicator was falling, suggesting that many stocks that were bullish earlier, are now in a corrective mode, and hence the participation is falling. The index was essentially making new highs on the back of a few index heavyweight stocks. At C, though the price made a new low, the indicator was rising. This is a positive divergence and suggests that the correction in the market is probably over as the participation is increasing. At D, indicator, and breadth indicator both were rising, indicating a strong price trend with increasing participation.
 
@@ -47,13 +47,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_393e0b.jpg)
+![Meenalochani .](images/img_393e0b.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -69,7 +69,7 @@ Inline Feedbacks
 
 View all comments
 
-![SURESH ABHA HADIYAL](./images/img_vhg5jb.jpg)
+![SURESH ABHA HADIYAL](images/img_vhg5jb.jpg)
 
 Member
 
@@ -111,7 +111,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

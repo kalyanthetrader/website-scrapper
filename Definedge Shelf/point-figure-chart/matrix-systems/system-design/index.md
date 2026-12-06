@@ -32,7 +32,7 @@ A column represents a trend. The major ingredient of a column is the number of b
 
 **Image 7.2.1: Double Top Buy and Double Bottom Sell**
 
-![](./images/image-980.png)
+![](images/image-980.png)
 
 Same way, Double Bottom Sell signal is where low price of column 0 is lesser than low price of column 2. This is the basic P&F formation. Ask yourself if any other pattern can be defined objectively in a similar manner?
 
@@ -60,23 +60,23 @@ Minimum number of boxes after breakout in column 1 are 7 and
 
 Retracement to previous column at column 0 is 61.80%
 
-![](./images/image-981.png)
+![](images/image-981.png)
 
 A Bull Trap is a four-column setup, defined as Double Bottom Sell signal at column 0 and Double Top Buy pattern at column 1. Similarly, Bear Trap can be defined as Double Top Buy signal at column 0 and Double Bottom Sell at column 1. Follow-through formations are defined as basic signal after major patterns such as Poles, Traps or Broadenings.
 
 **Image 7.2.3: Pole Follow-through**
 
-![](./images/image-982.png)
+![](images/image-982.png)
 
 **Image 7.2.4: Trap and Broadening Follow-through**
 
-![](./images/image-983.png)
+![](images/image-983.png)
 
 A three- or four-column Triangle is defined as a series of inside columns. Breakout after Triangle and even failure like head fake can easily be defined. Refer image shown below.
 
 **Image 7.2.5: Triangle failure**
 
-![](./images/image-984.png)
+![](images/image-984.png)
 
 These formations are already built into the TradePoint software, but knowing the logic will make you design better and more advanced systems. A column reversal can also be utilized instead of basic signals. How about variation of Traps? I am sure you will easily be able to define it by now. The software provides ready to use features but designing a system on your own will make you enjoy P&F more.
 
@@ -92,7 +92,7 @@ This knowledge has helped me design so many patterns on my own. We keep coming a
 
 **Image 7.2.6: Soldiers and crows**
 
-![](./images/image-985.png)
+![](images/image-985.png)
 
 Columns 0, 2 and 4 should have Buy signals and 1 and 3 shouldn't have signals to define bullish three-consecutive trend setup. Sell signal in columns 0, 2 and 4 and absence of Buy signal in column 1 and 3 define bearish three-consecutive column setup.
 
@@ -100,11 +100,11 @@ Any price setup that one comes across can be designed if it can be clearly defin
 
 **Image 7.2.7: Bullish Wolfe Wave**
 
-![](./images/image-986.png)
+![](images/image-986.png)
 
 **Image 7.2.8: Bearish Wolfe Wave**
 
-![](./images/image-987.png)
+![](images/image-987.png)
 
 It doesn't capture all Wolfe waves and they are not valid at all times. It is difficult to define such type of pattern completely, but it can help one to get the list of probable candidates to verify it with pattern rules. I borrowed this knowledge from Wolfe waves and designed P&F WW formation. If you apply your mind, a Wolfe wave formation is nothing but a variation of bullish pattern reversed and bearish pattern reversed.
 
@@ -112,7 +112,7 @@ Let me give you some homework. See harmonic patterns in the image shown below.
 
 **Image 7.2.9: Harmonic patterns**
 
-![](./images/image-988.png)
+![](images/image-988.png)
 
 Can this be designed on P&F? Harmonic patters are reversal formations and can complement a price-following technique like P&F. The key is to view them on higher box-value charts such as slot 3 or 4 using the High–Low plotting method.
 
@@ -135,13 +135,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ovjyfx.jpg)
+![Meenalochani .](images/img_ovjyfx.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -183,7 +183,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

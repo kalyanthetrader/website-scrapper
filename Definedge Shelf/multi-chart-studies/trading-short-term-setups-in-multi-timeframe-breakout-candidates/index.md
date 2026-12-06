@@ -32,11 +32,11 @@ Let’s define rules and process for this:
 
 Matrix is a best concept for that. Whether price is bullish or bearish is best identified based on swing chart patterns. We can use P&F as a tool to do that because making such patterns objective and scoring them is best possible on P&F charts. Below is picture showing Matrix scoring method.
 
-![](./images/TS_0.png)
+![](images/TS_0.png)
 
 This is basically a method of scoring swing patterns. See the image below.
 
-![](./images/TS_1.png)
+![](images/TS_1.png)
 
 You can view videos on Matrix table at Insight.definedge.com to know more about these setups.
 
@@ -44,7 +44,7 @@ You can view videos on Matrix table at Insight.definedge.com to know more about 
 
 Got to Matrix -> P&F Matrix and Scan.
 
-![](./images/TS_2.jpg)
+![](images/TS_2.jpg)
 
 You will get list of stocks with score on each box-value based on scoring method explained above.
 
@@ -52,13 +52,13 @@ Total performance score column shows total of score on all box-values. Score of 
 
 Select performance score value above 5 and save the result in a group. Refer the image below.
 
-![](./images/TS_3.jpg)
+![](images/TS_3.jpg)
 
 Let’s name the group as ‘Above 5: 11-05-2020’.
 
 Select performance score value below- 5 and save the result in a group. Refer the image below.
 
-![](./images/TS_4.jpg)
+![](images/TS_4.jpg)
 
 Let’s name the group as ‘Below -5: 11-05-2020’.
 
@@ -80,11 +80,11 @@ There is a Gujarati hand-written book by Mr Kanti Parekh called Vayda Bazar Patt
 
 If price breaks the previous candle low in current candle, but closes above the previous close it is known as Uchchalan pattern. Color of previous candle is not important.
 
-![](./images/TS_5.png)
+![](images/TS_5.png)
 
 Price went below previous low during the session but managed to mark a positive close. This indicates that the bears are stuck in the trade and weak longs are out. This can make price rally further.
 
-![](./images/TS_6.png)
+![](images/TS_6.png)
 
 Uchchalan pattern remains valid as long as price is trading above the low of the Uchchalan candle. Buy or trade bullish setups with stop-loss placed at bottom of Uchchalan candle.
 
@@ -94,19 +94,19 @@ Got to OHLC Scanner -> Select Group ‘Above 5: 11-05-2020’, and select the pa
 
 Uchchalan – Bullish. Refer below screenshot.
 
-![](./images/TS_7.png)
+![](images/TS_7.png)
 
 **_Pachchadat – Bearish pattern:_**
 
 If price goes above the previous high during current session and closes below previous closing price, it is a bearish Pachchadat pattern. Color of previous candle is not important.
 
-![](./images/TS_8.png)
+![](images/TS_8.png)
 
 Price went above previous high during the session but closes below the previous closing price and marks a negative close. It suggests that weak shorts are out and weak longs are in
 
 – that can make price fall further.
 
-![](./images/TS_9.png)
+![](images/TS_9.png)
 
 Pachchadat pattern remains valid as long as price is trading below the high of the Pachchadat candle. Short or trade bearish setups with stop-loss placed at high of Pachchadat candle.
 
@@ -116,7 +116,7 @@ Got to OHLC Scanner -> Select Group ‘Below -5: 11-05-2020’, and select the p
 
 Pachhadat – Bearish. Refer below screenshot.
 
-![](./images/TS_10.png)
+![](images/TS_10.png)
 
 You can run this scanners on daily basis and plan the trade.
 
@@ -124,7 +124,7 @@ Please note that there are couple of other rules in Uchchalan and Pachchadat pat
 
 Below is an example of BANKBARODA that appears in the list. Stock is bearish on multiple timeframes and there is a bearish Pachchadat pattern in candlestick chart. We can plan a bearish trade as long as price is below the high of Pachchadat candlestick pattern.
 
-![](./images/TS_10.jpg)
+![](images/TS_10.jpg)
 
 Above chart is only for example.
 
@@ -144,13 +144,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_moq1cx.jpg)
+![Meenalochani .](images/img_moq1cx.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -192,7 +192,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

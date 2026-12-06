@@ -25,7 +25,7 @@ With this calculation, any breadth indicator that we plot will be oscillating be
 
 Image 10.2: Breadth indicator zones
 
-![](./images/image-812.png)
+![](images/image-812.png)
 
 The 50% mark is the mid-level indicator. When the indicator is above 50, it means a greater number of stocks in the group are bullish, when it is below 50, it shows more numbers of stocks in the group are bearish.
 
@@ -47,7 +47,7 @@ When the market is in a range or sideways phase, this breadth indicator extreme 
 
 Image 10.3: Breadth overbought and oversold zone.
 
-![](./images/image-813.png)
+![](images/image-813.png)
 
 Strategy in such period can be looking for shorting opportunity in overbought zone and looking for buying opportunity in the oversold zone. If you recognize that a market or a particular sector is in a range-bound environment, the breadth indicator can be a highly effective tool. The market can move in a strong trend after this phase that can trigger the stop-loss. To improve the chances of success you can use relative strength analysis here. While shorting, look for a relatively weak candidate. Similarly, while buying, look for a relatively strong candidate.
 
@@ -55,7 +55,7 @@ These extreme zones don’t work this effectively when the price is in a trendin
 
 Image 10.4: Breadth bullish and bearish momentum zone.
 
-![](./images/image-814.png)
+![](images/image-814.png)
 
 During the strong uptrend, markets tend to remain in a bullish extreme for a longer period. During a strong downtrend, markets tend to remain at the bearish extreme. These overbought and oversold areas behave like a strong momentum zone in such cases. When the market is in a strong uptrend, it is only logical that a greater number of stocks are bullish. This does not necessarily mean that the market will reverse. On the contrary, if there is a divergence between the price action and the breadth indicator, that would be a sign of temporary exhaustion.
 
@@ -71,13 +71,13 @@ In the same way, oversold breadth suggests that the risk-reward ratio for fresh 
 
 Image 10.5: Breadth yellow zone.
 
-![](./images/image-815.png)
+![](images/image-815.png)
 
 We have three traffic signal lights: green, red and yellow. Breadth in the extreme zone is analogous to the yellow traffic signal in trading. One should take the foot off the accelerator and reduce the speed. Though markets at an extreme zone may not necessarily reverse immediately, they can get into a sideways or volatile phase. It is therefore wise to step aside until the breadth extreme condition is resolved away from the extremes.
 
 Figure 10.24: Nifty 50 1% x 3 X-percent breadth indicator.
 
-![](./images/image-816.png)
+![](images/image-816.png)
 
 Remember, overbought or oversold breadth is not a proxy for market tops and bottoms. The breadth can remain in overbought zones for a long time while the price is in a strong uptrend—and equally so at oversold zones during a strong downtrend. Rather, they represent strong trends that can produce continuation patterns, which is why your current positions should be ridden as per the signals. There is no reason to exit existing trades or investments when breadth reaches an extreme zone. It is just that fresh trades should be curbed until the breadth returns to the neutral zone, namely between 75 and 25. Price pattern confirmation is the most important aspect for a trade decision and one should never pre-empt or trade-in anticipation.
 
@@ -99,13 +99,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_nge717.jpg)
+![Meenalochani .](images/img_nge717.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -121,7 +121,7 @@ Inline Feedbacks
 
 View all comments
 
-![ABHIJIT BASU BALL](./images/img_ei1rje.jpg)
+![ABHIJIT BASU BALL](images/img_ei1rje.jpg)
 
 Member
 
@@ -139,7 +139,7 @@ Abhijit
 
 Reply
 
-![PRASHANT SHAH](./images/img_fxtlws.jpg)
+![PRASHANT SHAH](images/img_fxtlws.jpg)
 
 Author
 
@@ -186,7 +186,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

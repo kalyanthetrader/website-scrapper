@@ -35,7 +35,7 @@ Investing Generally speaking, investment is made keeping larger time horizon in 
 
 by **PRASHANT SHAH** \-
 
-Various methods and techniques on P&F discussed throughout this book are applicable on all time frames and box-values. Even one or two things understood properly can make you trade any instrument successfully. A few strategies are discussed in this chapter from investing and trading perspective, to arm you with more ideas and use the ones ... [Read more](../../../point-figure-chart/trading-aspects-point-figure-chart/short-medium-term/%20%22Short%20&%20Medium-term%22.md)
+Various methods and techniques on P&F discussed throughout this book are applicable on all time frames and box-values. Even one or two things understood properly can make you trade any instrument successfully. A few strategies are discussed in this chapter from investing and trading perspective, to arm you with more ideas and use the ones ... [Read more](../../../point-figure-chart/trading-aspects-point-figure-chart/short-medium-term/%20%22Short%20%26%20Medium-term%22.md)
 
 ## [Index Trading](../../../point-figure-chart/trading-aspects-point-figure-chart/index-trading/index.md)
 
@@ -53,7 +53,7 @@ Investing Generally speaking, investment is made keeping larger time horizon in 
 
 by **PRASHANT SHAH** \-
 
-Various methods and techniques on P&F discussed throughout this book are applicable on all time frames and box-values. Even one or two things understood properly can make you trade any instrument successfully. A few strategies are discussed in this chapter from investing and trading perspective, to arm you with more ideas and use the ones ... [Read more](../../../point-figure-chart/trading-aspects-point-figure-chart/short-medium-term/%20%22Short%20&%20Medium-term%22.md)
+Various methods and techniques on P&F discussed throughout this book are applicable on all time frames and box-values. Even one or two things understood properly can make you trade any instrument successfully. A few strategies are discussed in this chapter from investing and trading perspective, to arm you with more ideas and use the ones ... [Read more](../../../point-figure-chart/trading-aspects-point-figure-chart/short-medium-term/%20%22Short%20%26%20Medium-term%22.md)
 
 ## [Index Trading](../../../point-figure-chart/trading-aspects-point-figure-chart/index-trading/index.md)
 
@@ -85,7 +85,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

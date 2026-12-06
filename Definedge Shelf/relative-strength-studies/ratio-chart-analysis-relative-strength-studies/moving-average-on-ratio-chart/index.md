@@ -35,7 +35,7 @@ Take a look at the ratio chart below of Nifty Pharma v/s Nifty 50 with a 40-peri
 
 Figure 5.8: Daily ratio chart of Nifty Pharma to Nifty 50 index.
 
-![](./images/image-623.png)
+![](images/image-623.png)
 
 The ratio line fell below the moving average at point A indicating underperformance of Nifty Pharma versus Nifty 50. The ratio was hovering around the moving average line at point B, suggesting that the performance of both indices was at par. The trend of underperformance continued at point C. Point D is a trend of consolidation again when both indices were moving on a par, followed by a strong trend of outperformance by Nifty Pharma at E.
 
@@ -83,7 +83,7 @@ A higher period moving average can be used for long-term trends. Featured below 
 
 Figure 5.9: Daily ratio chart of JSWSTEEL to Nifty 50 index.
 
-![](./images/image-624.png)
+![](images/image-624.png)
 
 Ratio trading below the moving average captures a period of underperformance. The ratio line trading above its moving average captures a period of outperformance. We should look for bearish price patterns during the period of underperformance and bullish price patterns during the period of outperformance to initiate trades.
 
@@ -101,13 +101,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_imicud.jpg)
+![Meenalochani .](images/img_imicud.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -149,7 +149,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

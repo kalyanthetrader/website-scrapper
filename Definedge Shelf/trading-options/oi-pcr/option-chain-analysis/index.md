@@ -36,17 +36,17 @@ Upper part of the put option data shows OTM strike price put options and lower p
 
 The below image would offer better clarity and idea about the data presented in the option chain.
 
-![](./images/image-20.png)
+![](images/image-20.png)
 
 Featured below is the Option chain table from the Opstra software.
 
-![](./images/image-21.png)
+![](images/image-21.png)
 
 The middle green line captures the ATM strike price data.
 
 Middle column is a strike price column. Observe other columns in the image shown below.
 
-![](./images/image-22.png)
+![](images/image-22.png)
 
 LTP is the last traded price. OI is the Open interest. We can see the change in open interest as well. There are also columns capturing information about the volume and Implied volatility.
 
@@ -108,13 +108,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_v4cypd.jpg)
+![Meenalochani .](images/img_v4cypd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -156,7 +156,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

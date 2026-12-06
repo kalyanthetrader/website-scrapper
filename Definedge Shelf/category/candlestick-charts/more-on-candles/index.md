@@ -22,13 +22,13 @@
 
 by **PRASHANT SHAH** \-
 
-As discussed earlier, two very important properties of a candlestick charts are: Body and shadow. In fact, that’s a major difference between bar and candlestick chart.  The body and shadows are formed on the basis on the sequence of open, high, low and close price in the session. The candlestick patterns tell us what happened ... [Read more](../../../candlestick-charts/more-on-candles/more-on-candles/%20%22More%20on%20Candles:%20Body%20%E2%80%93%20Shadow%20analysis%22.md)
+As discussed earlier, two very important properties of a candlestick charts are: Body and shadow. In fact, that’s a major difference between bar and candlestick chart.  The body and shadows are formed on the basis on the sequence of open, high, low and close price in the session. The candlestick patterns tell us what happened ... [Read more](../../../candlestick-charts/more-on-candles/more-on-candles/%20%22More%20on%20Candles%3A%20Body%20%E2%80%93%20Shadow%20analysis%22.md)
 
 ## [More on Candles: Body – Shadow analysis](../../../candlestick-charts/more-on-candles/more-on-candles/index.md)
 
 by **PRASHANT SHAH** \-
 
-As discussed earlier, two very important properties of a candlestick charts are: Body and shadow. In fact, that’s a major difference between bar and candlestick chart.  The body and shadows are formed on the basis on the sequence of open, high, low and close price in the session. The candlestick patterns tell us what happened ... [Read more](../../../candlestick-charts/more-on-candles/more-on-candles/%20%22More%20on%20Candles:%20Body%20%E2%80%93%20Shadow%20analysis%22.md)
+As discussed earlier, two very important properties of a candlestick charts are: Body and shadow. In fact, that’s a major difference between bar and candlestick chart.  The body and shadows are formed on the basis on the sequence of open, high, low and close price in the session. The candlestick patterns tell us what happened ... [Read more](../../../candlestick-charts/more-on-candles/more-on-candles/%20%22More%20on%20Candles%3A%20Body%20%E2%80%93%20Shadow%20analysis%22.md)
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -54,7 +54,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

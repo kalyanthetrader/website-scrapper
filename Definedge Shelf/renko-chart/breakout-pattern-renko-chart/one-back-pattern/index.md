@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## One-Back Pattern
@@ -26,7 +26,7 @@ We’ve discussed that two-brick patterns are swing breakout patterns with a cor
 
 One-back is a pattern that gets formed when a swing breakout occurs after a correction of one brick. Below chart illustrates a bullish one-back pattern.
 
-![](./images/image-365.png)
+![](images/image-365.png)
 
 In the case of a bullish one-back pattern:
 
@@ -38,7 +38,7 @@ Below is a chart of Biocon showing a multiple bullish one-back patterns.
 
 Below chart illustrates a bearish one-back pattern.
 
-![](./images/image-366.png)
+![](images/image-366.png)
 
 The bearish one-back pattern comprises:
 
@@ -46,11 +46,11 @@ The bearish one-back pattern comprises:
 - Bearish bricks followed by not more than one bullish brick, ( _see_ 2 in below image);
 - Correction of one brick followed by at least two bearish bricks, thus forming a bearish swing breakout ( _see_ 3 in below image).
 
-![](./images/image-367.png)
+![](images/image-367.png)
 
 Figure 3.29 is a chart of Axis Bank illustrating bearish one-back patterns.
 
-![](./images/image-369.png)
+![](images/image-369.png)
 
 Though both are equally effective, the one-back pattern is conceptually more powerful than the two-back pattern. In the case of a bullish one-back, such is strength of the bulls that bears are unable to initiate a pull-back of more than a single brick. And in case of a bearish one-back, the bulls could not hold on for more than one brick.
 
@@ -58,7 +58,7 @@ Though both are equally effective, the one-back pattern is conceptually more pow
 
 In my experience, the one-back pattern is very reliable, and it can be a significant tool in the trader’s arsenal. Below chart illustrates the rules for trading one-back patterns.
 
-![](./images/image-371.png)
+![](images/image-371.png)
 
 Rules of trading one-back patterns; a bullish one-back on the left, and a bearish one-back pattern on the right. One can enter a bullish one-back pattern upon swing breakout at Point 1 and place a stop loss one brick below the bearish brick, i.e. at Point 2. Correspondingly, short positions can be considered upon bearish one-back at the bearish swing breakout at Point 1, with a stop loss placed at one-brick above the bullish brick at Point 2.
 
@@ -68,13 +68,13 @@ A bullish one-back pattern trade is explained with the help of below chart.
 
 Bullish one-back pattern seen in the 0.50% brick value daily Renko chart of Berger Paints.
 
-![](./images/image-372.png)
+![](images/image-372.png)
 
 You would notice in above chart that a Renko double bottom support pattern occurred at Point A, followed by a complete retracement of the earlier bearish trend. This also resulted in a swing breakout at Point B. A series of bullish bricks thereafter shows strength in the trend. A one-back formation at Point B provides traders the opportunity to participate in the trend. The price level where the breakout occurred as also the level where a trader should place the stop loss are highlighted in the chart.
 
 A bearish one-back pattern trade is explained and highlighted in the 0.50% brick value daily Renko chart of Adani Enterprises.
 
-![](./images/image-373.png)
+![](images/image-373.png)
 
 The price at which the breakout occurred (137.37), and the stop loss (140.14) level are both highlighted on the chart.
 
@@ -86,7 +86,7 @@ One-back and two-back patterns are continuation patterns that occur often during
 
 Have a look at below chart where a bearish brick appears after a series of bullish bricks.
 
-![](./images/image-395.png)
+![](images/image-395.png)
 
 Can you identify the price level at which a bullish one-back pattern will be triggered in the above chart?
 
@@ -94,25 +94,25 @@ You would be right if your answer were 1,100. If your answer was different, plea
 
 Bullish one-back pattern formed at 1,100
 
-![](./images/image-396.png)
+![](images/image-396.png)
 
 **Extensions from One-Back**
 
 Like the two-back, the one-back pattern is also a swing breakout and shows the strength of the initial move. We can also plot extensions from one-back patterns the same way as we do in two-backs.
 
-![](./images/image-397.png)
+![](images/image-397.png)
 
 Calculation of extensions from one-back patterns; bullish one-back on the left, bearish one-back on the right. The one-back gets triggered at Point C, extensions should be plotted from Point B. The formula and rules of plotting and negation for extending the bricks remain same as for the two-back pattern.
 
 Bullish one-back pattern extensions in the 1% brick value daily Renko chart of Bharat Finance
 
-![](./images/image-398.png)
+![](images/image-398.png)
 
 Bullish and bearish one-back and two-back pattern extensions in the 1% brick value daily Renko chart of BEL. Points A, B and C are extensions plotted from bullish one-backs. Extension at Point D is from a bearish one-back. The extension at Point E starts from a bearish two-back pattern. Extension at Point F is from a bearish one-back, while extensions at Point G and Point H are from bearish two-back patterns.
 
 Below is a chart of BEL showing extensions from one-back and two-back patterns.
 
-![](./images/image-400.png)
+![](images/image-400.png)
 
 Extensions plotted in the below chart are from one-back and two-back continuation patterns. One-back and two-back breakouts are more significant when the price is in the midst of a strong trend.
 
@@ -134,13 +134,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_g4o62e.jpg)
+![Meenalochani .](images/img_g4o62e.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -156,7 +156,7 @@ Inline Feedbacks
 
 View all comments
 
-![VARINDER SINGH ROOPRA](./images/img_fppk32.jpg)
+![VARINDER SINGH ROOPRA](images/img_fppk32.jpg)
 
 Member
 
@@ -170,7 +170,7 @@ sir, i am new to ur family, can we get ur views on market profile and data flow 
 
 Reply
 
-![PRASHANT SHAH](./images/img_zwqo0g.jpg)
+![PRASHANT SHAH](images/img_zwqo0g.jpg)
 
 Author
 
@@ -217,7 +217,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

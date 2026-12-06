@@ -2,7 +2,7 @@
 
 [Back to Home](../../index.md)
 
-![](./images/03-Definedge-Blog-Design-23-Dec-2021-41-2.png)
+![](images/03-Definedge-Blog-Design-23-Dec-2021-41-2.png)
 
 - Categories :    (6)
 - Language :    English
@@ -68,7 +68,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

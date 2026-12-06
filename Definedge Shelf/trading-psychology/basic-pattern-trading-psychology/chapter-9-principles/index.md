@@ -25,7 +25,7 @@ When designing the plan to overcome the obstacles, you must know the problem. We
 
 At a broader scale, it starts from our desire or goal. Let’s talk about your expectations about the returns. You are practicing a method of trading and focusing on the expected outcome. The outcome will trigger emotions. You will be happy if there is success because you associate success with your skills. By the same yardstick, you will be disappointed if there is a failure. It will also impact your desire to take the next trade. If the trade was successful, you will feel excited and wish to trade more. If the trade was a failure, you may want to recover the loss. Again, you remain in this never-ending cycle of excitement and frustration.
 
-![](./images/image-46.png)
+![](images/image-46.png)
 
 **Me:** That’s right. How do we escape this cycle?
 
@@ -154,13 +154,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_bimghe.jpg)
+![Meenalochani .](images/img_bimghe.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -202,7 +202,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

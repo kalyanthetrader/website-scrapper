@@ -27,27 +27,27 @@ Type: Strong
 
 In the uptrend, price gaps higher and forms the bullish session. The low price of the candle is higher than the high price of the previous candle, hence there is a rising window in the uptrend.
 
-![](./images/image-296.png)
+![](images/image-296.png)
 
 In the next candle, price gaps down and opens lower than the previous closing price. The opening price of the candle is within the body (Below the closing price and above the opening price) of its previous bullish candle.
 
-![](./images/image-297.png)
+![](images/image-297.png)
 
 It turns out to be a bearish candlestick pattern which closes lower than the previous candle body. The price action is bearish. This formation is known as an Upward Gap Tasuki Pattern, it is a bullish pattern!
 
-![](./images/image-298.png)
+![](images/image-298.png)
 
 The rising window in uptrend is a major reason why this pattern is bullish. The bullish candlestick pattern with rising window is followed by a bearish candlestick pattern which opens within the body of the previous candle and closes below it but the rising window remains intact. It is a pullback pattern that provides opportunity to participate in the uptrend. Japanese gives a lot of importance to Windows rising windows. Rising window is a bullish pattern and Falling window is a bearish pattern.
 
-![](./images/image-299.png)
+![](images/image-299.png)
 
 This price pattern is bullish unless rising window gets closed and price sustains below it. The body of last two candles of the pattern should be similar in size.
 
-![](./images/image-300.png)
+![](images/image-300.png)
 
 Below is a chart example of upside gap tasuki pattern.
 
-![](./images/Bullish-upside-gap-two-crows-1024x704.png)![](./images/image-174.png)
+![](images/Bullish-upside-gap-two-crows-1024x704.png)![](images/image-174.png)
 
 [Previous](../three-river-bottom/index.md)
 
@@ -59,13 +59,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_qy4vvd.jpg)
+![Meenalochani .](images/img_qy4vvd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -107,7 +107,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -34,13 +34,13 @@ All testing results presented so far are on three-box reversal charts. Tables 9.
 
 **Table 9.3.1: Back-tested numbers of P&F basic strategy on two-box reversal charts on Nifty 500 stocks over 20 years of daily closing prices**
 
-![](./images/image-177.png)
+![](images/image-177.png)
 
 ###### **Five-box charts**
 
 **Table 9.3.2: Back-tested numbers of P&F basic strategy on five-box reversal charts on Nifty 500 stocks over 20 years of daily closing prices**
 
-![](./images/image-178.png)
+![](images/image-178.png)
 
 The five-box reversal method comes across as more effective bullish strategy compared to three-box reversal while the two-box reversal charts looks interesting for bearish setups.
 
@@ -56,13 +56,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_uej37y.jpg)
+![Meenalochani .](images/img_uej37y.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -104,7 +104,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

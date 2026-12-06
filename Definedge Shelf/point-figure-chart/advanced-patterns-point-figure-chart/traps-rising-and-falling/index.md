@@ -30,13 +30,13 @@ by **PRASHANT SHAH** -
 
 We discussed Trap formation in the section on major patterns. If weak breakout turns out to be a trap, it becomes a five-box trap. Below Image explains it.
 
-![](./images/image-183.png)
+![](images/image-183.png)
 
 It is a five-box Trap because the number of boxes in the column preceding the breakout is less than
 
 5\. If weak breakout is of just one box that turns out to be a Trap, it will be a four-box Trap formation. Below is a 3% x 3 chart of Tata Steel showing five-box Trap patterns.
 
-![](./images/image-184.png)
+![](images/image-184.png)
 
 From affordability and risk management perspective, initial risk with five-box Traps is less compared to other traps.
 
@@ -46,7 +46,7 @@ Trap patterns in Point & Figure chart are very useful from trading perspective. 
 
 Trap is a four-column price pattern. Double-bottom sell pattern immediately followed by Double-top buy pattern is known as Bear Trap. Double-top buy pattern immediately followed by Double-bottom sell pattern is known as Bull Trap.
 
-![](./images/TRF_0.png)
+![](images/TRF_0.png)
 
 The pattern is applicable on all instruments and timeframes, and it has stood the test of time for me. The probability of trade coming in favour increases when we find a Trap pattern along with some other setup. For example, when you find Trap pattern along with ABC, Tweezer, Multi-column breakout, with some indicator etc.
 
@@ -54,7 +54,7 @@ The pattern is applicable on all instruments and timeframes, and it has stood th
 
 For trading, stop-loss for Bear trap pattern can be placed at double-bottom sell pattern. Length of the pattern decides the stop-loss in that case. We can keep the initial risk in control by limiting the number of boxes in the last column.
 
-![](./images/TRF_1.png)
+![](images/TRF_1.png)
 
 If the stop-loss is far we can wait for the follow-through pattern for affordable trade opportunity. If the pattern is deep, it is also a Low pole or 100% pole pattern along with Bear trap.
 
@@ -69,13 +69,13 @@ I recommend 10-column moving average in all instruments and timeframes. Another 
 
 Bear trap above moving average when average is rising
 
-![](./images/TRF_2.png)
+![](images/TRF_2.png)
 
 Let’s call it **Rising Bear Trap**.
 
 Bull trap below moving average when average is falling
 
-![](./images/TRF_3.png)
+![](images/TRF_3.png)
 
 Let’s call it **Falling Bull trap**.
 
@@ -97,7 +97,7 @@ Second condition can be eliminated. Average will be rising only when the pattern
 - Select condition average rising
 - Expression: 1 and 2
 
-![](./images/TRF_4.png)
+![](images/TRF_4.png)
 
 You can also add a condition for number of boxes. Select ‘no. of boxes condition’ in the pattern section to define the initial risk you want to accept.
 
@@ -115,13 +115,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_d87s6o.jpg)
+![Meenalochani .](images/img_d87s6o.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -163,7 +163,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## M and W Patterns
@@ -26,19 +26,19 @@ M and W patterns can be easily identified and effectively traded on Renko charts
 
 Have a look at below daily line chart of Century Textile.
 
-![](./images/image-436.png)
+![](images/image-436.png)
 
 Now, have a look at below chart, which is a 0.50% daily Renko chart of Century Textile covering the same period as above chart. The bricks are connected by a line and shown for your observation.
 
 Bricks of the 0.50% brick value daily Renko chart of Century Textile connected by a line
 
-![](./images/image-437.png)
+![](images/image-437.png)
 
 Below is a line connecting the bricks in the 1% brick value Century Textile chart.
 
 Bricks of the 1% brick value daily Renko chart of Century Textile connected by a line
 
-![](./images/image-438.png)
+![](images/image-438.png)
 
 You can observe the steady line curves and noiseless data in above charts. If you observe closely, you will find many small and large “M” and “W” price patterns in these charts. Such patterns are comparatively easier to find in Renko charts than in other type of charts.
 
@@ -46,27 +46,27 @@ Below is a Renko chart covering the same period as Figure 4.44 to help you obser
 
 Daily 1% brick value Renko chart of Century Textile
 
-![](./images/image-439.png)
+![](images/image-439.png)
 
 Broadly speaking, below image shows  how the “M” and “W” patterns look.
 
-![](./images/image-440.png)
+![](images/image-440.png)
 
 The breakout from “M” and “W” patterns is completed upon the horizontal neckline breakout, one brick below the neckline in the case of an M pattern and one brick above the neckline in the case of a W pattern. In the middle two patterns of above image, where the high of second leg of “M” exceeds the previous high, and the low of the second leg of the “W” pattern falls below the previous low, they would be stronger if these turn out to be weak breakouts as well, meaning thereby that there be a less than two-brick move post the breakout..
 
 Below is a chart showing “M” and “W” patterns in the 1% brick value daily Renko chart of Engineers India.
 
-![](./images/image-441.png)
+![](images/image-441.png)
 
 Below is a chart showing “M” and “W” patterns in the 0.50% brick value daily Renko chart of Kotak Bank
 
-![](./images/image-1165.png)
+![](images/image-1165.png)
 
 **Multiple Swing Extension**
 
 The M or W pattern gets qualified when the price goes above, or below, its neckline. Often, this could be a swing breakout. Whenever that happens, we can project the pattern with multiple swing extensions, as illustrated in below chart.
 
-![](./images/image-442.png)
+![](images/image-442.png)
 
 Bullish multi-swing extensions can be plotted from W patterns, while bearish multi-swing extension can be plotted from M patterns. The brick from which we start the projection is called the projection brick. It will be the brick above the neckline in the case of W patterns, and the brick below the neckline in case of M patterns. The pattern’s height can be calculated by counting the number of bricks from the projection brick to the lowest brick of the pattern. Below is the formula for bullish extension.
 
@@ -92,19 +92,19 @@ A bullish extension gets negated when the price falls below the lowest point of 
 
 Below is a chart of Engineers India showing extensions plotted from M and W patterns.
 
-![](./images/image-443.png)
+![](images/image-443.png)
 
 Multi-swing extension in the 1% brick value daily Renko chart of Engineers India. If you notice carefully, a bearish one-back formation occurred after the M pattern while there occurred a bullish two-back formation after the W pattern.
 
 Below is a chart showing extensions plotted from the continuation patterns after M and W patterns in the earlier chart.
 
-![](./images/image-444.png)
+![](images/image-444.png)
 
 A combination of patterns and extensions can help you to design trading setups. When multiple extensions coincide, it becomes a high probability area. We will discuss more about extensions in next section.
 
 Below is a chart showing M and W patterns, and extensions from those patterns. M and W pattern extensions in the 0.50% brick value daily Renko chart of Petronet.
 
-![](./images/image-445.png)
+![](images/image-445.png)
 
 Multi-swing extensions can be plotted in all time frames, all brick values and all instruments. These are particularly useful and relevant in the high brick value charts. It is important to caution here that the identification of M and W patterns can be subjective in some cases.
 
@@ -112,7 +112,7 @@ Multi-swing extensions can be applied to horizontal patterns of accumulation or 
 
 Have a look at below chart. Multi-swing extensions in the 1% brick value daily Renko chart of Infosys.
 
-![](./images/image-446.png)
+![](images/image-446.png)
 
 Extension at Point A is plotted from an M pattern. Extension from Point B starts from a W pattern. Extension at Point C is plotted from a horizontal cup handle pattern. Multi-swing extension at Point D is plotted from a horizontal multi-brick breakout and ascending triangle breakout pattern.
 
@@ -120,7 +120,7 @@ Unlike other extensions that we have discussed, multi-swing extensions are a bit
 
 Multi-swing extension in the 5% brick value daily Renko chart of Escorts.
 
-![](./images/image-447.png)
+![](images/image-447.png)
 
 The first breakout showing extension of Rs. 128 is a two-year pattern breakout that occurred above Rs. 89 at Point A. The second extension of Rs. 254 is a 3.5-year pattern breakout that occurred, at Point B (Rs. 152). The third extension of Rs. 422 is more than a 6-year pattern breakout that occurred at Rs. 236, at Point C.
 
@@ -134,13 +134,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_u0h0xb.jpg)
+![Meenalochani .](images/img_u0h0xb.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -182,7 +182,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

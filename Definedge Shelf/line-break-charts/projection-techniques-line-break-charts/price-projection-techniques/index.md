@@ -50,7 +50,7 @@ There are Pros and Cons of both approaches mentioned above. I am not getting int
 
 People use different methods to calculate the targets. Height or width of the pattern, Fibonacci ratios, Harmonic patterns and Elliot waves are a few commonly used approaches to calculate targets. Previous pivotal points can be used for targets as well.  Vertical and Horizontal counts are popular concepts in P&F charting method. I have introduced Extensions in Renko charts. These are the method of measuring the extension from swings using the unique properties of those charts.
 
-![1](./images/1_PP.png)
+![1](images/1_PP.png)
 
 There is an interesting technique of plotting them on the Line-break charts as well when trades are planned based on the objective Line-break patterns.
 
@@ -64,27 +64,27 @@ Line break charts are combination of lines that gives us idea about the price st
 
 We discussed the Four-line patterns in the 3rd chapter. Below are the bullish four-line price patterns.
 
-![2](./images/2_PP_Projection_Four_20line_20patterns.png)
+![2](images/2_PP_Projection_Four_20line_20patterns.png)
 
 Opposite of above are bearish four-line patterns. They show us the price pattern hidden in the data behind consolidating bars.
 
 We can project the depth of these four-line patterns and calculate the projection.
 
-![3](./images/3_PP_Projection.png)
+![3](images/3_PP_Projection.png)
 
 We can calculate two projection levels from each pattern. It can be like target 1 and target 2. Idea is to check the possibility of price moving after the breakout from a particular price pattern.
 
-![4](./images/4_PP_Projection.png)
+![4](images/4_PP_Projection.png)
 
 First projection is equal to depth of the pattern. Upon breakout, it is expected for the price to move at least equal to depth of the pattern. Second target can be bit higher, around 1.5x of the depth of the pattern. We can also use the popular Fib ratio of 1.618 here.
 
 Hence, if depth of the pattern is x, first projection calculation is 1x and second is 1.618x.
 
-![5](./images/5_PP_Projection.png)
+![5](images/5_PP_Projection.png)
 
 Check below image.
 
-![6](./images/6_PP_Projection.png)
+![6](images/6_PP_Projection.png)
 
 **Calculation of Bullish Four-line projection:**
 
@@ -102,7 +102,7 @@ Second Projection = High of the pattern + (1.618 \* Depth of the pattern)
 
 9111.90 + (1501.65 \* 1.618) = 11541.57
 
-![Projection](./images/7_PP1_Projection.png)
+![Projection](images/7_PP1_Projection.png)
 
 **Calculation of Bearish Four-line projection:**
 
@@ -124,11 +124,11 @@ Bullish projection gets failed if price falls below the lowest line of the bulli
 
 Below is a chart of ACC showing the Four-line projection from the bullish trend reversal pattern.
 
-![8](./images/8_PP_Projection_Acc.png)
+![8](images/8_PP_Projection_Acc.png)
 
 Below is a same chart of ACC showing four-line projection from various reversal patterns.
 
-![9](./images/9_Projection_Acc.png)
+![9](images/9_Projection_Acc.png)
 
 These projection methods are applicable to all four-line reversal patterns.
 
@@ -148,7 +148,7 @@ For example, wide line shows a strong momentum or breakout after the phase of ac
 
 Hence, it makes sense to project targets from the single lines as well.
 
-![10](./images/10_PP_Single_20line1.png)
+![10](images/10_PP_Single_20line1.png)
 
 Difference between the prices in bullish line is projected upwards and difference in prices of bearish line is projected downwards. As discussed earlier, first projection is 1x and second projection is 1.618x. Price going below the bearish line or above the high of bullish line negates the projection.
 
@@ -161,7 +161,7 @@ A wide line with higher number of days indicates the pattern of accumulation or 
 
 Below is a chart of Reliance showing the Line-break projections.
 
-![11](./images/11_PP_Single_20line2_Reliance.png)
+![11](images/11_PP_Single_20line2_Reliance.png)
 
 In the above chart, ‘A’ are four-line projections plotted from reversal patterns. ‘B’ are single-line projection plotted from continuation lines.
 
@@ -171,7 +171,7 @@ Single line projection would typically be a continuation projection when reversa
 
 There are important accumulation and distribution patterns that can occur over multiple lines. They can be projected on the Line-break chart as well.
 
-![12](./images/12_PP_Multi_20Projection.jpg)
+![12](images/12_PP_Multi_20Projection.jpg)
 
 For the calculation, length of entire pattern is counted and projected. Projected upwards for bullish pattern breakout and downwards for bearish breakout. First projection is 1x and second projection is 1.618x.
 
@@ -188,19 +188,19 @@ When we apply the projection technique it remains valid on the chart unless nega
 
 Below is a chart of Nifty bank showing the multi-line projection,
 
-![13](./images/13_PP_Projection_Nifty_20Bank.png)
+![13](images/13_PP_Projection_Nifty_20Bank.png)
 
 It is plotted from a ‘W’ kind of pattern where large line overcomes trend of previous multiple bearish lines. The pattern seems useful hence projected upwards.
 
 Below is a same chart seen later.
 
-![14](./images/14_PP_Projection_Nifty_20Bank.png)
+![14](images/14_PP_Projection_Nifty_20Bank.png)
 
 Bearish multi-line projection in the above chart is plotted from a bearish pattern which looks like large rounding top distribution pattern.
 
 Below is a BAJAJFINSV chart showing the Line-break projections.
 
-![15](./images/15_PP_Projection_BAJAJFINSV.png)
+![15](images/15_PP_Projection_BAJAJFINSV.png)
 
 A is multi-line bearish projection from a horizontal pattern triggered bearish breakout with wide line. B and C are bearish single line projection from continuation wide lines. D is a bullish Multi-line projection from pattern reversed with wide line after forming lower low. E is a continuation single line that negated the bearish count plotted from C.
 
@@ -216,15 +216,15 @@ We will discuss more about projections using indicators and on different reversa
 
 Before signing off, sharing some old charts marked with trend lines, and projections.
 
-![16](./images/16_PP.png)
+![16](images/16_PP.png)
 
-![17](./images/17_PP.jpg)
+![17](images/17_PP.jpg)
 
-![18](./images/18_PP.jpg)
+![18](images/18_PP.jpg)
 
-![19](./images/19_PP.jpg)
+![19](images/19_PP.jpg)
 
-![20](./images/20_PP.jpg)![21](./images/21_PP.jpg)![22](./images/22_PP.jpg)![23](./images/23_PP.png)
+![20](images/20_PP.jpg)![21](images/21_PP.jpg)![22](images/22_PP.jpg)![23](images/23_PP.png)
 
 [Previous](../../one-line-reversal-charts-line-break-charts/one-line-reversal-charts/index.md)
 
@@ -236,13 +236,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_0nnjww.jpg)
+![Meenalochani .](images/img_0nnjww.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -258,7 +258,7 @@ Inline Feedbacks
 
 View all comments
 
-![Naveen Daharwal](./images/img_d32n9e.jpg)
+![Naveen Daharwal](images/img_d32n9e.jpg)
 
 Member
 
@@ -272,7 +272,7 @@ How can i project the price in Tradepoint desktop version, not able to find any 
 
 Reply
 
-![PRASHANT SHAH](./images/img_x5ybz4.jpg)
+![PRASHANT SHAH](images/img_x5ybz4.jpg)
 
 Author
 
@@ -295,7 +295,7 @@ Prashant
 
 Reply
 
-![Ganesh Rajguru](./images/img_ssfhob.jpg)
+![Ganesh Rajguru](images/img_ssfhob.jpg)
 
 Member
 
@@ -312,7 +312,7 @@ Is projections menu available on RZone ?
 
 Reply
 
-![Ganesh Rajguru](./images/72c3229eca8b87e1ad479d712f7b97a57cc526c74c061e293056b1d5e760b55a)
+![Ganesh Rajguru](images/72c3229eca8b87e1ad479d712f7b97a57cc526c74c061e293056b1d5e760b55a)
 
 Member
 
@@ -352,7 +352,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

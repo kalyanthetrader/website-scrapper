@@ -38,7 +38,7 @@ Patterns in Point& Figure chart can be clearly defined as bullish or bearish. Al
 
 **Image 12.2.1: P&F patterns**
 
-![](./images/image-1062.png)
+![](images/image-1062.png)
 
 Triangle is a neutral pattern. All other patterns can be classified either as bullish or bearish.
 
@@ -48,7 +48,7 @@ Simple trend filtration criteria such as moving average help in identifying tren
 
 **Image 12.2.2: Trend identification**
 
-![](./images/image-1063.png)
+![](images/image-1063.png)
 
 We have now defined the two components : Pattern and Trend in a P&F chart. This can be used in any instrument and time frame. One may wonder why we have this differentiation between pattern and setup. Read on to understand the importance.
 
@@ -60,7 +60,7 @@ Below is a table that lists out various possibilities based on the pattern, tren
 
 **Image 12.2.3: P&F Setup table**
 
-![](./images/image-1064.png)
+![](images/image-1064.png)
 
 One can apply own variations and use other box-values or indicators instead of moving average. That's okay. But follow one and beware of over-tweaking.
 
@@ -76,13 +76,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_l8wxz4.jpg)
+![Meenalochani .](images/img_l8wxz4.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -124,7 +124,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

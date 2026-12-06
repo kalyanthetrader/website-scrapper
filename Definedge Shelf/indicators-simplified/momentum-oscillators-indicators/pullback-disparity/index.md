@@ -16,7 +16,7 @@
 
 by **PRASHANT SHAH** -
 
-###### Broadly, there are three types of patterns that we trade: Breakout, reversal and pullback.    There are many possibilities and price patterns to find pullback trading opportunities. Check below image. It is a current chart of BHARATFORG on daily 0.25% x 3 box-value.    ![](./images/PAD_0.png)
+###### Broadly, there are three types of patterns that we trade: Breakout, reversal and pullback.    There are many possibilities and price patterns to find pullback trading opportunities. Check below image. It is a current chart of BHARATFORG on daily 0.25% x 3 box-value.    ![](images/PAD_0.png)
 
 Point A is a strong breakout pattern. Point B is a correction. When stock is in uptrend and there is a bull market, we can look for buying the stock in correction. It can provide us better risk-reward opportunity.
 
@@ -26,7 +26,7 @@ on this pullback. Price turning to column of ‘X’ could be a confirmation.
 
 Another possibility is price correcting till moving average. See point C in below image of same chart.
 
-![](./images/PAD_1.png)
+![](images/PAD_1.png)
 
 In strong trend, stocks have tendency to revert to the moving average. In Noiseless charts, there are no consolidation bars. So, bounce back must happen in price. There is not time correction or consolidation bars. Hence, they provide better trading opportunities.
 
@@ -34,7 +34,7 @@ In strong trend, stocks have tendency to revert to the moving average. In Noisel
 
 Distance between price and moving average is known as Disparity index. Steve Nison explained this concept in his book Beyond Candlesticks.
 
-![](./images/PAD_2.png)
+![](images/PAD_2.png)
 
 We can use this indicator to find the patterns trading near moving average. Disparity index will be 0 when price is trading exactly at moving average.
 
@@ -42,7 +42,7 @@ Price trading exactly near moving average is theoretical. So, looking for stocks
 
 Some percentage above moving average and below moving average price is a range we need to define.
 
-![](./images/PAD_2.png)
+![](images/PAD_2.png)
 
 For example, 0.50% above moving average and 0.50% below moving average is a range we will tolerate.
 
@@ -52,13 +52,13 @@ Let’s create a scanner in TradePoint for this.
 - Select any charting method. For example, P&F chart.
 - You will find conditions Disparity index above value and Disparity index below value.
 
-![](./images/PAD_4.png)
+![](images/PAD_4.png)
 
 - First condition is, disparity index below value 0.50%
 - Second condition is, disparity index above value -0.50%.
 - Expression should be: 1 and 2.
 
-![](./images/PAD_5.png)
+![](images/PAD_5.png)
 
 You can use this scanner to find stocks trading near moving average. It is applicable on any charting method.
 
@@ -90,7 +90,7 @@ This strategy will help us finding stocks trading near of within MAST clouds in 
 
 Below are from charts that appear in scanner if I run that today.
 
-![](./images/PAD_6.png)![](./images/PAD_7.png)![](./images/PAD_8.png)
+![](images/PAD_6.png)![](images/PAD_7.png)![](images/PAD_8.png)
 
 The concept is applicable on any charting method. We can analyse chart and look for confirmation. While seeking confirmation, look for stocks in strong trend. Pullback opportunities should be looked in established trends. Ignore stocks trading in a range bound trend.
 
@@ -104,13 +104,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_lahh9k.jpg)
+![Meenalochani .](images/img_lahh9k.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -152,7 +152,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

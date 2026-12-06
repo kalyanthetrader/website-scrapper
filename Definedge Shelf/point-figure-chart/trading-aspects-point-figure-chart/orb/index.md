@@ -34,13 +34,13 @@ Figure shown below is a 5 x 3 chart of Nifty plotted using prices of every minut
 
 **Figure 12.3.9: Nifty-I futures one min interval 5 x 3 cl Point & Figure chart**
 
-![](./images/image-1073.png)
+![](images/image-1073.png)
 
 Horizontal lines from Top and Bottom of the first column show the opening range for the day. Price remained within the range for rest of the day in the above example. Below are examples of opening range breakouts by price during the day.
 
 **Figure 12.3.10: Nifty-I futures one min interval 5 x 3 cl Point & Figure charts**
 
-![](./images/image-1074.png)
+![](images/image-1074.png)
 
 The first column reversal of the day decides the range of the day. And P&F patterns are guide to ride the trade. The patterns are traded in all cases.
 
@@ -48,7 +48,7 @@ On the other hand, many of the times the entire day is of three to four columns 
 
 **Figure 12.3.11: Nifty-I futures one min interval 5 x 3 cl Point & Figure chart**
 
-![](./images/image-1075.png)
+![](images/image-1075.png)
 
 [Previous](../intraday-trading/index.md)
 
@@ -60,13 +60,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_yt83be.jpg)
+![Meenalochani .](images/img_yt83be.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -108,7 +108,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

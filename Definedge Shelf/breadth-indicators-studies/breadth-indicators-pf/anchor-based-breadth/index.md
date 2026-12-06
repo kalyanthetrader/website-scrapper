@@ -31,7 +31,7 @@ Below is a daily candlestick chart of FMCG along with a 0.25% X-anchor column% b
 
 Figure 10.22: Daily candlestick chart of FMCG along with 0.25% X-Anchor column% breadth indicator.
 
-![](./images/image-810.png)
+![](images/image-810.png)
 
 Index and breadth indicator was rising during period A. This was bullish because it shows a greater number of stocks are showing strong momentum, the rally is strong and shows strength in the price. Stocks turned to the column of ‘O’ and breadth indicator corrected during A1, but it bounced from the oversold zone again. Price and breadth indicator, both were rising during B. During period C, the price went up, but the indicator was falling. This divergence indicated that the stocks have started correcting. They are not in a strong momentum anymore. That is a sign of impending weakness.
 
@@ -41,7 +41,7 @@ Below is a daily candlestick chart of the mid-cap 50 indexes along with a 0.25% 
 
 Figure 10.23: Daily candlestick chart of mid-cap 50 index along with 0.25% O-anchor column% breadth indicator.
 
-![](./images/image-811.png)
+![](images/image-811.png)
 
 The price index was rising during period A and the O-anchor column percent indicator was falling. That is a sign of a bullish market. The price was almost flat after A, but the O-anchor column percent indicator started rising to show that more stocks are falling, and they are in bearish momentum. The price made a new top after B, but it did not sustain. When this indicator is rising the sentiments are not bullish, it shows that the top is weak. Stocks in bearish momentum increased in fall during C. It shows that sentiments have turned bearish and there is a possibility of price correction.
 
@@ -59,13 +59,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_vksnfz.jpg)
+![Meenalochani .](images/img_vksnfz.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -81,7 +81,7 @@ Inline Feedbacks
 
 View all comments
 
-![PRASHANT BHIMTE](./images/img_kuo68x.jpg)
+![PRASHANT BHIMTE](images/img_kuo68x.jpg)
 
 Member
 
@@ -97,7 +97,7 @@ pl.guidethanks
 
 Reply
 
-![PRASHANT SHAH](./images/img_yxfk4t.jpg)
+![PRASHANT SHAH](images/img_yxfk4t.jpg)
 
 Author
 
@@ -144,7 +144,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

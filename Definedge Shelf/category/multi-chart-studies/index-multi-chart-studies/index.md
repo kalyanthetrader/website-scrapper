@@ -2,7 +2,7 @@
 
 [Back to Home](../../../index.md)
 
-![](./images/multi-chart-price-action-trading.png)
+![](images/multi-chart-price-action-trading.png)
 
 - Categories :    (7)
 - Language :    English
@@ -96,7 +96,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

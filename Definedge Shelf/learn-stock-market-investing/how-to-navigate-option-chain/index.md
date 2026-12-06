@@ -17,7 +17,7 @@
 
 by **PRASHANT SHAH** -
 
-![](./images/Things-to-know-before-opening-a-demat-account.png)
+![](images/Things-to-know-before-opening-a-demat-account.png)
 
 O [ptions](https://www.investopedia.com/terms/o/option.asp) have a language all of their own, and when you begin to trade options, the information may seem overwhelming. When looking at an options chart, it first seems like rows of random numbers, but options chain charts provide valuable information about the security today and where it might be going in the future.
 
@@ -105,13 +105,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_cr553d.jpg)
+![Meenalochani .](images/img_cr553d.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -153,7 +153,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

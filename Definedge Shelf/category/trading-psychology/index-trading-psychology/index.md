@@ -2,7 +2,7 @@
 
 [Back to Home](../../../index.md)
 
-![](./images/You-Me-and-Trading.png)
+![](images/You-Me-and-Trading.png)
 
 - Categories :    (2)
 - Language :    English
@@ -82,7 +82,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

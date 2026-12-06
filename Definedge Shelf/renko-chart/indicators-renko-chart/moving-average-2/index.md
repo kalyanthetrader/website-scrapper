@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Moving Average
@@ -26,11 +26,11 @@ Moving average is the most basic indicator that we use in all types of charts. I
 
 Below image shows moving average plotted by connecting the closing price of each brick; that is the high prices of bullish brick and the low prices of bearish bricks. All these prices are connected to draw the one-brick moving average line. The moving average of any length can be calculated in this manner. Thus, the plotting price of a 20-brick moving average will be calculated based on the closing prices of the previous 20 bricks. Each new brick will come with a new closing price. The moving average will be calculated in the usual manner by taking only the latest 20 prices into account and successively dropping the first price of the series.
 
-![](./images/image-466.png)
+![](images/image-466.png)
 
 Have a look at below chart. A 20-brick simple moving average line on _a_ 0.50% brick value daily Renko chart of Nifty
 
-![](./images/image-467.png)
+![](images/image-467.png)
 
 A bullish brick going above the average line is a bullish breakout, while a bearish brick going below the moving average line is a bearish breakout.
 
@@ -55,7 +55,7 @@ Have a look at below charts.
 
 Extensions along with 40-brick exponential moving average line on a 1% brick value daily Renko chart of Hindalco
 
-![](./images/image-468.png)
+![](images/image-468.png)
 
 All extensions in above chart are plotted from bullish one-backs or two-backs above the moving average line — and from bearish one-backs or two-backs below the moving average line. Notice the invalidation of the zigzag pattern at Point A which happens to be above the moving average line. The Renko support formation at Point B above the moving average line provides trend confirmation. Pattern C is a multi-brick breakout occurring above the moving average line. These are patterns we have discussed in the earlier chapters, but when you spot them using the moving average line as a trend filter, you get trend confirmation which adds valuable information. Point D is the culmination of a series of bearish bricks, but the price bounced back up from the moving average line. If you notice carefully, this is a bullish 123 pullback formation. The price entered into the breakout Pattern C and bounced back. Pattern E is a bearish two-back but the price flirted around the moving average and was rejected. A pullback pattern near or above the moving average line is a very effective way of trading and offers affordable initial risk. Pattern E is followed by a series of bearish continuation one-back patterns.
 
@@ -65,7 +65,7 @@ Moving averages on Renko charts are, thus, valuable in pullback formations. Pull
 
 Pullback patterns with a 40-brick exponential moving average line on the 0.50% brick value daily Renko chart of Tata Elxsi.
 
-![](./images/image-469.png)
+![](images/image-469.png)
 
 Pattern A is a Renko support level. The brick reversal going above the moving average line adds to the importance of this support formation. The positive brick reversal at A is followed by multi-brick breakout above the moving average line, confirming the strength of the up trend and the recent support pattern. Pattern B is a bullish retracement pattern which retraced between 25% and 66% of the earlier strong series of bullish bricks. There was a bullish brick reversal above the moving average line, suggesting that the trend was bullish. This adds a lot of context and meaning to the reversal.
 
@@ -85,13 +85,13 @@ Below is a chart of Just Dial showing extensions from swing breakouts, filtered 
 
 Swing breakouts filtered with 40-brick exponential moving average on the 1% daily brick value Renko chart of Just Dial
 
-![](./images/image-470.png)
+![](images/image-470.png)
 
 Below is a chart of KPIT showing extensions from swing breakouts filtered with the help of a moving average line.
 
 Swing breakouts filtered with a 40-brick exponential moving average on the 1% brick value daily Renko chart of KPIT.
 
-![](./images/image-471.png)
+![](images/image-471.png)
 
 The price is in a clear up trend and can be traded effectively using bullish patterns occurring above the moving average line. Bullish extensions are plotted from bullish swing breakouts; notice that Pattern A and Pattern B are bullish retracement formations. They occurred above the moving average line suggesting that the price had completed the retracement. This was confirmed by a brick reversal in the direction of the established trend. Pattern C is a bullish 123 pullback above the moving average line. Pattern D is a bullish weak breakout near the moving average line, followed by a bullish strike-back follow through which is also a bullish two-back.
 
@@ -117,7 +117,7 @@ Below is a 1% brick value Renko chart of Voltas plotted with 40-brick EMA and 20
 
 40-brick and 20-brick exponential moving averages lines on a 1% brick value daily Renko chart of Voltas.
 
-![](./images/image-472.png)
+![](images/image-472.png)
 
 Point A is where the 20-brick EMA line crosses above the longer-term 40-brick EMA line, which is a bullish crossover. At Point B, the 20-brick EMA line falls below the longer-term 40-brick EMA line. This is a bearish crossover. Point C is again a bullish crossover.
 
@@ -127,7 +127,7 @@ Below is a 3% brick value Renko chart of Tata Coffee plotted with 40-brick EMA a
 
 40-brick and 20-brick exponential moving averages on the 1% brick value daily Renko chart of Tata Coffee.
 
-![](./images/image-473.png)
+![](images/image-473.png)
 
 This is a 10-year chart. The bullish crossover that occurred at Point A remained intact till point B. While the period X was a sideways phase but there weren’t frequent crossovers of moving average lines that typically generate whipsaws. In fact, there was no whipsaw in the above case. Point C shows another bullish crossover. Notice that during Period Y, when the price was volatile, the moving averages did not produce whipsaws.
 
@@ -135,7 +135,7 @@ Below is a chart of Thomas Cook with two moving average lines.
 
 40- and 20-brick exponential moving averages on a 3% brick value daily Renko chart of Thomas Cook.
 
-![](./images/image-474.png)
+![](images/image-474.png)
 
 There is a bullish crossover at the arrow mark, and no bearish crossovers thereafter. But, more importantly, frequent crossovers are absent in the circled area where the price was volatile and stuck in a range. The reduction in whipsaws is an important trait of the Renko method, which increases the productivity of the trades.
 
@@ -151,13 +151,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_bzzqni.jpg)
+![Meenalochani .](images/img_bzzqni.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -199,7 +199,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -28,15 +28,15 @@ by **PRASHANT SHAH** -
 
 If high box-price of two consecutive columns of 'X' happens to be at the same level from which column has turned to 'O', then it becomes a strong resistance area. It displays strong supply area because three-box reversal has been produced from the same level twice. Similarly, if low box-price of two consecutive columns of 'O' is at the same level and price turns to the column of 'X', then it shows strong support area where price has witnessed demand. See below Image.
 
-![](./images/image-63.png)
+![](images/image-63.png)
 
 The two adjacent columns of ‘X’ are at the same level, indicating strong resistance. A breakout above this level will indicate strong buying interest. Two adjacent columns of ‘O’ that are the same level represent significant support. A break of this level will indicate breach of a significant support level. See below Image.
 
-![](./images/image-64.png)
+![](images/image-64.png)
 
 Immediate breakout is required to qualify as Triple Top Buy or Triple Bottom Sell formation. Hence, it is strictly a five-column formation, where the first two columns of 'X' have high box-price at the same level and there is a breakout above these highs in the fifth column of 'X'. Similarly, Triple Bottom Sell signal is strictly a five-column pattern, where low box-price of the first two columns of 'O' are at the same level and 'O' in the fifth column has gone below the same. Refer below Image.
 
-![](./images/image-65.png)
+![](images/image-65.png)
 
 All the above rules should be met to qualify as a valid Triple Top Buy or Triple Bottom Sell formation; any inconsistency will disqualify the setup. So if someone asks, is it ok if it is a six-column setup instead of five, or 'X' is not exactly at the same level? The answer is ‘No’. To begin with, let's be rigid and make it more of science than art. We may need to forgo a few opportunities but let's accept it – after all, money is made in markets by deciding what not to do!
 
@@ -46,23 +46,23 @@ On a daily P&F chart, it is a five-column pattern, but as discussed in the earli
 
 Figure below shows Triple Top Buy and Triple Bottom Sell formations that occurred in chart of Bajaj Auto.
 
-![](./images/image-68.png)
+![](images/image-68.png)
 
 The formation is easy to find on P&F charts once the rules are understood. With practice, one can easily find the structure of price overcoming significant supports and resistances. The BEML chart shown below shows Triple Bottom Sell signal that occurred during October 2015, which was effective because price corrected significantly thereafter.
 
-![](./images/image-69.png)
+![](images/image-69.png)
 
 There are three occurrences of Triple Top Buy formation in the 2.5-year duration chart of Dr Reddy, shown in below chart, where the first two were followed by favorable move and the third failed.
 
-![](./images/image-70.png)
+![](images/image-70.png)
 
 Price can witness pullback or fail to rise after forming Triple Top Buy Signal. If price in the five- column buy setup goes below bottom of the fourth column of 'O', which is the column prior to the breakout, then it will trigger Double Bottom Sell signal. Similarly, if price fails to go down immediately after Triple Bottom Sell signal and goes above the top of the fourth column of 'X' of the pattern, then it will generate Double Top Buy signal.
 
-![](./images/image-71.png)
+![](images/image-71.png)
 
 Double Bottom Sell signal coming after Triple Top Buy Signal can be the signal to exit the trade. But the pattern remains valid unless its bottom gets broken. Bottom level of a Triple Top Buy formation is the lowest 'O' of the entire formation. In other words, the pattern does not fail unless price falls below the lowest ‘O’ In the pattern. Similarly, Triple Bottom Sell pattern remains active, unless top of the pattern (highest level of 'X' in the pattern) is taken out.
 
-![](./images/image-72.png)
+![](images/image-72.png)
 
 The pattern that has not failed becomes a reference area for future trends. A Triple Top Buy pattern can also be traded using bottom of the formation as a stop, and similarly, Triple Bottom Sell can be traded with stop placed at top of the pattern.
 
@@ -72,11 +72,11 @@ Using different box-values of P&F helps to reveal many structures and traditiona
 
 is almost a year-long accumulation pattern which broke out during April 2014.
 
-![](./images/image-73.png)
+![](images/image-73.png)
 
 P&F chart of the same time plotted with a 3% box-value is shown below.
 
-![](./images/image-74.png)
+![](images/image-74.png)
 
 It occurred as a Triple Top Buy formation in a P&F chart. This multi-column breakout formation easily shows us breakout formation from long period of consolidation or accumulation. Such breakout patterns, especially in higher box values, are very significant events. It is far easier to identify and scan for such breakout patterns in P&F charts, which may be difficult to do with other charting methods. High box-value and their utilization will be discussed in Chapter 5, but the principle is applicable in all types of P&F charts and time frames.
 
@@ -84,31 +84,31 @@ There could be a long accumulation formation in intraday time-frame charts when 
 
 pattern on lower box-value or time-frame charts. Below chart shows a 10 x 3 P&F chart of Nifty futures on 1 min time interval.
 
-![](./images/image-75.png)
+![](images/image-75.png)
 
 There are two Triple Tops and one Triple Bottom marked in the chart for observation. The pattern is quite rare to find due to the strict requirement of having two boxes exactly at similar level before breakout. The most advantageous thing is a strong breakout formation coming with the clear rules of entry and exits. The formation which occurred during horizontal trends is part of congestion and it often results in a trap or failure.
 
 Have a look at the daily candlestick chart of Reliance Capital shown below.
 
-![](./images/image-76.png)
+![](images/image-76.png)
 
 Below is a 0.25% x 3 P&F chart of Reliance capital, which shows 10 bar consolidation pattern as Triple Top Buy breakout.
 
-![](./images/image-77.png)
+![](images/image-77.png)
 
 Whatever the instrument and time frame, objective setups can turn out to be a profitable trading strategy if execution is focused upon. Below is a 0.25% x 3 P&F chart of USDINR showing examples of Triple Top Buy patterns.
 
-![](./images/image-78.png)
+![](images/image-78.png)
 
 Below is a Bank Nifty 21500 call option premium chart plotted using 3% x 3 during April 2017.
 
-![](./images/image-79.png)
+![](images/image-79.png)
 
 There was a Triple Top Buy pattern formed earlier that failed but the one formed later worked well. Option chart analysis is discussed in the latter part of the book.
 
 Below is the 1% x 3 Point & Figure chart of daily prices of JP Associates. Mark Triple Top Buy and Triple Bottom Sell formations on the chart.
 
-![](./images/image-80.png)
+![](images/image-80.png)
 
 Correct markings are shown in the exercise section of this chapter.
 
@@ -122,13 +122,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_x4qbzu.jpg)
+![Meenalochani .](images/img_x4qbzu.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -144,7 +144,7 @@ Inline Feedbacks
 
 View all comments
 
-![DINESH KUMAR](./images/img_h17kyw.jpg)
+![DINESH KUMAR](images/img_h17kyw.jpg)
 
 Member
 
@@ -158,7 +158,7 @@ DINESH KUMAR
 
 Reply
 
-![PRASHANT SHAH](./images/img_pierhw.jpg)
+![PRASHANT SHAH](images/img_pierhw.jpg)
 
 Author
 
@@ -179,7 +179,7 @@ Prashant
 
 Reply
 
-![PRIYANKA UPADHYAY](./images/img_6ap5ch.jpg)
+![PRIYANKA UPADHYAY](images/img_6ap5ch.jpg)
 
 Member
 
@@ -219,7 +219,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

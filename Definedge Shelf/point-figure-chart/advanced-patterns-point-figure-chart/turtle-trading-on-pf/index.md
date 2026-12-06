@@ -34,23 +34,23 @@ A simple yet effective breakout strategy can be designed on Point & Figure chart
 
 Below is a 0.50% x 3 P&F chart of Balaji Tele showing the pattern discussed above.
 
-![](./images/image-168.png)
+![](images/image-168.png)
 
 You may find it similar to breakout strategies on usual charts such as price breakout above the high of several number of days. Only difference is that it is columns in case of P&F that represent trend. A 10-column breakout on vertically moving P&F charts would have a number of days and not necessarily 10-days. It would significantly reduce the number of trades and also result in improved odds of trading success.
 
 This strategy is applicable to all time frames and box-values. It is also effective on lower box-values, because number of occurrences is reduced to a large extent. Below is a 0.50% x 3 chart of Bharat Forge that illustrates how a significant trend can be captured with this strategy.
 
-![](./images/image-169.png)
+![](images/image-169.png)
 
 Below is a 10 x 3 Bank Nifty derivative chart on one-minute time frame showing the 10-column bullish and bearish breakouts.
 
-![](./images/image-170.png)
+![](images/image-170.png)
 
 Any other breakout parameter can be utilized instead of 10. It is a SAR (Stop and Reverse) method of trading if single parameter is defined for bullish and bearish breakouts. Parameter for long and short can be different. For example, a strategy can be designed for entry based on 20-X breakout and exit based on 10-O breakout. It can be any other number for that matter.
 
 Below is a Tech Mahindra chart of more than 7 years plotted with 1% x 3 parameters. It shows long setup for investment based on 10-X breakout and exit based on 5-O breakout. Whipsaws must be considered as the premium paid for timely exits before significant fall in prices that may occur any time, and particularly when everything looks good!
 
-![](./images/image-171.png)
+![](images/image-171.png)
 
 Other filters such as indicators can be applied to fine-tune the entry. The simpler the strategy, the more effective it is.
 
@@ -62,7 +62,7 @@ It was an initiative by Richard Dennis and his friend Bill Eckhardt. There was a
 
 While this method can still be followed, and we can run a scanner in TradePoint to find candidates trading above 20-day high.
 
-![](./images/TP_0.png)
+![](images/TP_0.png)
 
 You can change the period and experiment.
 
@@ -76,7 +76,7 @@ P&F chart does not get plotted during sideways period, that can help in reducing
 
 I recommend 5-X Turtle breakout for bullish trades. See below image to understand the same.
 
-![](./images/TP_1.png)
+![](images/TP_1.png)
 
 If current column of X goes above highest ‘X’ in last 5 columns (including current column), then it is a 5-X Turtle breakout.
 
@@ -96,17 +96,17 @@ Let’s create a pattern that can help you pick short-term trades?
 
 P&F Turtle breakout shows us a consolidation breakout or range breakout. It can also be a continuation breakout which tells us that price is in a strong uptrend. In any case, price trading above last 5-Xs is an important information.
 
-![](./images/TP_2.png)
+![](images/TP_2.png)
 
 P&F Follow-through is a master key to solve many problems. How about follow-through to 5-X turtle breakout?
 
 Sell below image.
 
-![](./images/TP_3.png)
+![](images/TP_3.png)
 
 We can define the initial risk and scan for the probable follow-through breakout.
 
-![](./images/TP_4.png)
+![](images/TP_4.png)
 
 **How to define a scanner?**
 
@@ -116,13 +116,13 @@ Go to TradePoint -> Backtesting -> System Builder -> P&F -> Add Put below menti
 2. Less than 8 boxes at 1
 3. Not double top buy at 0
 
-![](./images/TP_5.png)
+![](images/TP_5.png)
 
 Normally, bearish strategies are opposite of bullish strategies. But with this case, I recommend a parameter of 3-Os instead of 5.
 
 Below are conditions for Turtle FT – Bearish Probable
 
-![](./images/TP_6.jpg)
+![](images/TP_6.jpg)
 
 **Important:**
 
@@ -130,7 +130,7 @@ This strategy is more useful on lower box-value such as 0.25% on EOD chart and 0
 
 Below is a candidate that appears in EOD scanner of Bullish Turtle – FT probable.
 
-![](./images/TP_7.jpg)
+![](images/TP_7.jpg)
 
 A double-top buy breakout will trigger a turtle breakout follow-through pattern and activate a bullish vertical count placed from the Mini-bottom. It will also be a bullish 100% pole and Bullish broadening follow-through. It is also trading above moving average and bullish 45-degree trend line.
 
@@ -146,7 +146,7 @@ https://www.definedge.com/how-to-import-files-in-tradepoint/
 
 Below is a Cement sector P&F chart.
 
-![](./images/TP_8.jpg)
+![](images/TP_8.jpg)
 
 Follow-through to Bullish Turtle breakout is already triggered in this sector index chart!
 
@@ -165,13 +165,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_pkmhtt.jpg)
+![Meenalochani .](images/img_pkmhtt.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -187,7 +187,7 @@ Inline Feedbacks
 
 View all comments
 
-![SREEHARSHA VANAMALI](./images/img_vs2dkd.jpg)
+![SREEHARSHA VANAMALI](images/img_vs2dkd.jpg)
 
 Member
 
@@ -227,7 +227,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

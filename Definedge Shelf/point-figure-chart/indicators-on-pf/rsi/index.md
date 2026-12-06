@@ -42,7 +42,7 @@ Below is 0.25% x 3 P&F chart of M&M plotted using daily closing prices.
 
 **Figure 4.3.1: M&M daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-893.png)
+![](images/image-893.png)
 
 RSI remained in overbought territory for a considerable time but pattern turned bearish much later, which indicated sell signal.
 
@@ -52,7 +52,7 @@ Below is 0.25% x 3 P&F chart of LT showing bullish and bearish divergences.
 
 **Figure 4.3.2: LT daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-894.png)
+![](images/image-894.png)
 
 Pattern retest with indicator divergence is an excellent setup. Note that divergence is confirmed only when column gets locked. A column gets locked when column reversal occurs.
 
@@ -60,13 +60,13 @@ Below is 0.25% x 3 P&F chart of Mindtree plotted using daily closing prices.
 
 **Figure 4.3.3: Mindtree daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-895.png)
+![](images/image-895.png)
 
 New high made by the column of 'X' did not correspond to a similar high in RSI, resulting in a negative divergence that indicated weakness in the price. Follow-through is seen and both the counts are pointing at the same level. The sell signal is affordable and there are multiple reasons to take it. The active counts shown on the charts were eventually achieved.
 
 **Figure 4.3.4: Jp associate daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-896.png)
+![](images/image-896.png)
 
 Figure shown above is 1% x 3 chart of JP Associates. Weakness of the high marked by the patterns that correspond with negative divergence in RSI is highlighted in the chart. Formation on 1% box- value chart hinted the potential downside. Bearish formations and open bearish counts represent interesting trading opportunities. Price cracked down later and fell to much lower levels. Study of formations on higher box-values can help trader to know what to expect in the lower box-value chart formations.
 
@@ -78,7 +78,7 @@ There is an interesting observation. Trap formations can be filtered based on RS
 
 **Image 4.3.1: Trap pattern with divergence**
 
-![](./images/image-897.png)
+![](images/image-897.png)
 
 Pattern at image XA is a Bull Trap that got formed at column 4. When column of 'O' at 4 fell below its previous column of 'O' and made new low, RSI produced positive divergence by not falling below the prior low. Note that the RSI reading at column 4 gets fixed only when the column is complete and is followed by 'X' at column 5. Hence it becomes a 5 column setup that shows Bull Trap with positive divergence. Similarly, image XB shows Bear Trap formation with negative divergence in RSI.
 
@@ -88,7 +88,7 @@ Figure shown below is 1% x 3 P&F chart of Tata Motors plotted using daily closin
 
 **Figure 4.3.5: Tata Motors daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-898.png)
+![](images/image-898.png)
 
 Pattern A is a bearish formation after a negative divergence. It is a Bull Trap that occurred after a High Pole that makes the entire setup effective. Pattern B is Bull Trap in downtrend but there is positive divergence in RSI hence it could be avoided.
 
@@ -106,7 +106,7 @@ similar to signals occurring after a cluster of multi-period price cycle extreme
 
 **Figure 4.3.6: Arvind daily Point & Figure chart charts**
 
-![](./images/image-899.png)
+![](images/image-899.png)
 
 RSI approached overbought levels on all the box-values. The Sell signal that would normally occur first on lower box-value charts becomes most effective during such times. Vice versa is applied for Buy signals.
 
@@ -131,13 +131,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_izwjru.jpg)
+![Meenalochani .](images/img_izwjru.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -179,7 +179,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

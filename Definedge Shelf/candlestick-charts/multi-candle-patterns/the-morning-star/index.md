@@ -27,31 +27,31 @@ Type: Strong
 
 The Morning star is a three-candle formation. It is an extension to the Bullish star pattern that we discussed earlier.
 
-![Bullish Star Pattern Candle: Reversal Category](./images/image-95.png)
+![Bullish Star Pattern Candle: Reversal Category](images/image-95.png)
 
 A bearish candle in the downtrend followed by a small body candle that opens below the body of the previous candle is a bullish star pattern with a body gap (gap between bodies).
 
-![Small Bullish Star Pattern with a Body Gap](./images/image-96.png)
+![Small Bullish Star Pattern with a Body Gap](images/image-96.png)
 
 The third candle appearing after the bullish star pattern opens above the body of the middle candle. It closes higher and within the body of the first candle. This formation is known as The Morning star.
 
-![Morning Star Reversal Pattern](./images/image-98.png)
+![Morning Star Reversal Pattern](images/image-98.png)
 
 The Morning star is a bullish trend reversal pattern. Higher the size and body of the third candle, stronger it is. The bullish star pattern suggests that the bears are losing the momentum. A strong bullish candle followed after it indicates that bulls have gained the momentum. The momentum is shifted to bulls.
 
 Ideal Morning star pattern would have shadow gaps between the candles. But it is very rare to find idea Morning star pattern. In real life, we need to be flexible with this requirement. The body gap between the candle would be sufficient to call it a Morning star pattern.
 
-![Example of Morning Star Pattern](./images/image-39.png)![Morning Star Pattern Regardless of Criteria](./images/image-99.png)
+![Example of Morning Star Pattern](images/image-39.png)![Morning Star Pattern Regardless of Criteria](images/image-99.png)
 
 We should consider it as a Morning star pattern even if there is no gap between last two candles and other criteria are met. It is important to understand the essence of the pattern.
 
-![Pattern with Higher Volume in the Third Candle](./images/image-102.png)
+![Pattern with Higher Volume in the Third Candle](images/image-102.png)
 
 If volume is lower in the middle candle stick pattern and higher in the third candle stick pattern, it is a confirmation that now the bulls are more powerful and the bears have lost the momentum. Higher the volume in the third candle, stronger the pattern. The Morning star pattern remains valid as long as prices remain above the bottom of the middle candle. The retracement or any other bullish pattern as long as price remains above the bottom price of the middle candle provides an affordable trade opportunity to bulls.
 
 Below is an example of the morning star.
 
-![Daily Candlestick Chart](./images/Morning-star-1024x504.png)![Example of Morning Star Pattern](./images/image-40.png)
+![Daily Candlestick Chart](images/Morning-star-1024x504.png)![Example of Morning Star Pattern](images/image-40.png)
 
 [Previous](../../double-candle-patterns/raindrop/index.md)
 
@@ -63,13 +63,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_roo6sn.jpg)
+![Meenalochani .](images/img_roo6sn.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -85,7 +85,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Top Bullish & Bearish Patterns - Definedge Shelf
 
@@ -123,7 +123,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

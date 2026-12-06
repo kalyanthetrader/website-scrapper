@@ -43,7 +43,7 @@ People who perform manipulative actions will get trapped sooner or later. The ma
 
 The price and the market trend that you see is same for every participant be it the big player or a small retail trader.
 
-![](./images/image-45.png)
+![](images/image-45.png)
 
 **Me:** Right, but I presume the bigger players are better informed.
 
@@ -51,7 +51,7 @@ The price and the market trend that you see is same for every participant be it 
 
 From that perspective, even you can become a smart trader by becoming organised and becoming the process-oriented trader.
 
-![](./images/image-44.png)
+![](images/image-44.png)
 
 All your learning, knowledge, and experience of methods of trading the market play a key role in designing your process. You need to strongly believe that your process is the best in the world, and it can make you very successful in this business. Understand it well and start practicing it. The method that you understand and can practice is literally the world’s best method of trading the markets.
 
@@ -77,7 +77,7 @@ Market: The trend of the market or the phase determines the performance of your 
 
 **3M Matrix**
 
-![](./images/image-43.png)
+![](images/image-43.png)
 
 A: When the methods are practiced with discipline, but market trend is not favourable, you may witness whipsaws. Many system traders suffer during this phase. When the market phase turns favourable, the discipline and risk management practiced in this stage will help recover the expenses and make you profitable. So, accepting this phase and remaining disciplined is something that many system traders follow.
 
@@ -137,13 +137,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_l9uyke.jpg)
+![Meenalochani .](images/img_l9uyke.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -185,7 +185,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

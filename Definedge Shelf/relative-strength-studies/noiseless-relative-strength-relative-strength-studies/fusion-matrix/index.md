@@ -33,13 +33,13 @@ When the price is trading above its previous swing high and there is an establis
 
 Image 7.41: Bullish impulse and corrective.
 
-![](./images/image-730.png)
+![](images/image-730.png)
 
 Similarly, a bearish trend is a bearish impulse and the correction to the bearish trend is a corrective move to the bearish impulse.
 
 Image 7.42: Bearish impulse and corrective.
 
-![](./images/image-731.png)
+![](images/image-731.png)
 
 But these swing patterns are too simplistic and real-life scenarios may be more complicated in terms of patterns depending on the trend and volatility. Hence, it is essential to explore these patterns further.
 
@@ -49,7 +49,7 @@ Though there are several different types of swing and price patterns all these p
 
 Image 7.43: Bullish breakout.
 
-![](./images/image-732.png)
+![](images/image-732.png)
 
 Bullish breakout is the pattern where there is a price breakout above its previous swing high. Price has moved to a fresh high.
 
@@ -57,7 +57,7 @@ Bullish breakout is the pattern where there is a price breakout above its previo
 
 Image 7.44: Bearish breakout.
 
-![](./images/image-733.png)
+![](images/image-733.png)
 
 Bearish breakout is triggered where the price falls below the previous swing low. Price in essence is making a new low.
 
@@ -65,7 +65,7 @@ Bearish breakout is triggered where the price falls below the previous swing low
 
 Image 7.45: Bullish retracement.
 
-![](./images/image-734.png)
+![](images/image-734.png)
 
 In the bullish retracement pattern, the price is falling but it is a corrective move to the previous bullish breakout. There is no bearish breakout yet.
 
@@ -73,7 +73,7 @@ In the bullish retracement pattern, the price is falling but it is a corrective 
 
 Image 7.46: Bearish retracement.
 
-![](./images/image-735.png)
+![](images/image-735.png)
 
 A bearish retracement is a pattern where the price is rising but the rise is just a corrective move to the previous bearish breakout. There is no bullish breakout yet.
 
@@ -81,7 +81,7 @@ A bearish retracement is a pattern where the price is rising but the rise is jus
 
 Image 7.47: Consolidation.
 
-![](./images/image-736.png)
+![](images/image-736.png)
 
 The price would be in a consolidation pattern if it is confined to a narrow range where there is no breakout on either side.
 
@@ -95,7 +95,7 @@ As Point & Figure charts are swung charts, it allows us to define and identify t
 
 Image 7.48: Bullish breakout.
 
-![](./images/image-737.png)
+![](images/image-737.png)
 
 A bullish breakout in the P&F chart is nothing but a simple double-top-buy pattern and the last column is of ‘X’. It is a bullish pattern, and we assign a score of 2 for this pattern.
 
@@ -103,7 +103,7 @@ A bullish breakout in the P&F chart is nothing but a simple double-top-buy patte
 
 Image 7.49: Bearish breakout.
 
-![](./images/image-738.png)
+![](images/image-738.png)
 
 The bearish breakout is a simple double-bottom sell pattern and the last column is of ‘O’. It is a bearish pattern and a score of -2 is assigned.
 
@@ -111,7 +111,7 @@ The bearish breakout is a simple double-bottom sell pattern and the last column 
 
 Image 7.50: Bullish retracement.
 
-![](./images/image-739.png)
+![](images/image-739.png)
 
 In a bullish retracement pattern, the price is in a column of ‘O’ after a double-top buy and a double-bottom sell signal is not triggered. It is a semi-bullish pattern and carries a score of 1.
 
@@ -119,7 +119,7 @@ In a bullish retracement pattern, the price is in a column of ‘O’ after a do
 
 Image 7.51: Bearish retracement.
 
-![](./images/image-740.png)
+![](images/image-740.png)
 
 In a bearish retracement pattern, the price is in a column of ‘X’ after a double-bottom sell but a double-top buy is not triggered. It is a semi-bearish pattern and carries a score of -1.
 
@@ -127,7 +127,7 @@ In a bearish retracement pattern, the price is in a column of ‘X’ after a do
 
 Image 7.52: Consolidation
 
-![](./images/image-741.png)
+![](images/image-741.png)
 
 Broadly speaking, if the price action does not fit into the above four categories, it will most likely be a consolidation pattern. In a consolidation pattern, there is no buy or sell pattern triggered in the last three columns. It can be a triangle or a horizontal pattern of consolidation. The trend is neutral and a score of 0 is assigned for this pattern.
 
@@ -156,11 +156,11 @@ If the score is eight, it means that the pattern is a bullish breakout in all th
 
 Image 7.53: P&F Matrix performance score calculation.
 
-![](./images/image-742.png)
+![](images/image-742.png)
 
 Image 7.54: P&F Matrix ranking score calculation.
 
-![](./images/image-743.png)
+![](images/image-743.png)
 
 In essence, the stocks having a score of +8 are bullish on multiple timeframes and the ones having a total score of -8 are bearish on multiple timeframes. It is important to remember that stocks may remain in this bullish zone with a score of eight for several months. We will come back to this discussion later.
 
@@ -172,7 +172,7 @@ While the performance score helps identify bullish or bearish patterns, it does 
 
 Image 7.55: Ranking score of the bullish column.
 
-![](./images/image-744.png)
+![](images/image-744.png)
 
 Both A and B are double-top-buy patterns, and the performance score will be two in both these cases.  But it should be obvious that the breakout and the price action in B are more bullish as we have a long bullish anchor column.
 
@@ -201,7 +201,7 @@ Similar to the performance score, the total ranking score across different time 
 
 Image 7.56: Ranking score of bullish columns on different box-values.
 
-![](./images/image-745.png)
+![](images/image-745.png)
 
 In the above image, the last column with the number of boxes in each column is displayed. Several bullish boxes in the short-term column are more. Though the last column is bearish in the higher time frame of 3%, the number of boxes is relatively less. It means that the stock is in a downtrend on a higher timeframe but has turned bullish on lower timeframes. The total ranking score is positive because of more bullish boxes printed in other timeframes but the weightage of the bigger timeframe is the highest.
 
@@ -209,7 +209,7 @@ Here is a scenario where the last column is a column of X in the 3% box size. Ha
 
 Image 7.57: Ranking score of bullish columns on different box values.
 
-![](./images/image-746.png)
+![](images/image-746.png)
 
 The total ranking score would now be a bigger positive number.
 
@@ -221,7 +221,7 @@ Featured below is the P&F Performance and Ranking Matrix score of the Pharma ind
 
 Table 7.1: P&F Performance and the ranking score of Pharma index on four different box-values.
 
-![](./images/image-747.png)
+![](images/image-747.png)
 
 The list is sorted in descending order of the P&F performance score. DIVISLAB has the highest performance score of eight in the above example. The total ranking score of all stocks is positive except Biocon.
 
@@ -229,7 +229,7 @@ We can do a similar exercise in the RS charts too. Here is the RS matrix score o
 
 Table 7.2: Relative strength performance and the ranking score of Pharma index stocks versus Nifty 50 index on four different box-values.
 
-![](./images/image-748.png)
+![](images/image-748.png)
 
 The above table shows many stocks have a negative total ranking score.
 
@@ -241,7 +241,7 @@ Here is a screenshot of the Fusion Matrix feature from the TradePoint software. 
 
 Table 7.3: P&F Fusion matrix table showing price and relative strength performance and ranking score on four different box-values of Bank Index stocks versus Nifty 50 index.
 
-![](./images/image-749.png)
+![](images/image-749.png)
 
 **If you notice, we have four sections in the above fusion matrix:**
 
@@ -284,7 +284,7 @@ Take a look at the image below.
 
 Image 7.58: Ratio and price bullish divergence
 
-![](./images/image-750.png)
+![](images/image-750.png)
 
 If the score in the price is deducted from the score in the ratio chart, it will be a positive number indicating bullishness. This is a bullish divergence where the numerator is falling but the denominator or the benchmark is weaker.
 
@@ -292,7 +292,7 @@ Take a look at the UBL chart that we discussed earlier.
 
 Figure 7.17: Daily 1% x 3 P&F UBL price chart and RS chart compared to Nifty 50 index.
 
-![](./images/image-751.png)
+![](images/image-751.png)
 
 A is bottom in price recorded in March 2020. The price moved up until October 2020. At point B, the relative strength chart versus Nifty however recorded a fresh low. The bearish anchor column at B in the RS chart indicates severe underperformance by UBL in October. The price moved up further at point C during April 2021. The relative strength charts continued to drift lower during this period.
 
@@ -302,7 +302,7 @@ Below is a price and the P&F RS chart of BALKRISIND in 1% box-value.
 
 Figure 7.18: Daily 1% x 3 BALKRISHIND P&F price chart and RS chart compared to Nifty 50 index.
 
-![](./images/image-752.png)
+![](images/image-752.png)
 
 Price and RS both were falling and both charts recorded a low at A in July 2019. Price again tested the prior low at point B in March 2020, but the RS charts were bullish and stayed above their moving average. This indicates that the price was falling but the stock was a relative outperformer. This is a classic bullish star pattern.
 
@@ -314,13 +314,13 @@ Take a look at the below image. Consider this as a relative strength chart. The 
 
 Image 7.59: Bullish breakout.
 
-![](./images/image-753.png)
+![](images/image-753.png)
 
 It indicates that the numerator is outperforming the denominator. Consider the image below of the price chart of the numerator.
 
 Image 7.60: Bullish retracement: Scenario A.
 
-![](./images/image-754.png)
+![](images/image-754.png)
 
 The performance score will be one because the pattern is a bullish retracement. Let us call this scenario A.
 
@@ -328,7 +328,7 @@ Let us consider scenario B where the price has triggered a bearish breakout, and
 
 Image 7.61: Bearish breakout: Scenario B.
 
-![](./images/image-755.png)
+![](images/image-755.png)
 
 The performance score in this case will be -2.
 
@@ -348,7 +348,7 @@ Below is a chart of Adani Enterprises from March 2020 to early June 2021.
 
 Figure 7.19: Adani Enterprises daily 3% x 3 P&F chart.
 
-![](./images/image-756.png)
+![](images/image-756.png)
 
 The price moved up from around 127 to above 1660 during this period. The price action of more than a year is captured in these few columns of X & O.
 
@@ -356,7 +356,7 @@ Featured below is the same chart of Adani Enterprises with the RS chart in the 3
 
 Figure 7.20: Adani enterprise daily 3% x 3 P&F price chart and RS chart compared to Nifty 50 index.
 
-![](./images/image-757.png)
+![](images/image-757.png)
 
 Both the price and RS charts were bullish on multiple timeframes during this period. In the above chart, the price flipped to a column of O at A, B and C in the price chart. But the relative strength chart was bullish all along and remained in a column of X throughout.
 
@@ -380,13 +380,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_t8oljt.jpg)
+![Meenalochani .](images/img_t8oljt.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -402,7 +402,7 @@ Inline Feedbacks
 
 View all comments
 
-![VASUDEVAN JOTHEESHWAR](./images/img_xtcuaf.jpg)
+![VASUDEVAN JOTHEESHWAR](images/img_xtcuaf.jpg)
 
 Member
 
@@ -416,7 +416,7 @@ need more examples or explanation
 
 Reply
 
-![PRASHANT SHAH](./images/img_dxjqll.jpg)
+![PRASHANT SHAH](images/img_dxjqll.jpg)
 
 Author
 
@@ -463,7 +463,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

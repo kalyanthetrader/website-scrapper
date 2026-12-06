@@ -34,13 +34,13 @@ Figure shown below is 0.25% x 3 Point & Figure chart of PE ratio of Nifty.
 
 **Figure 11.5.1: Nifty PE 0.25% x 3 Point & Figure chart**
 
-![](./images/image-1038.png)
+![](images/image-1038.png)
 
 PE above moving average is bullish and below average is bearish. It is sufficient to tell us trend of PE. Let me pack the chart with more information. Below is a PE chart with trend lines, counts and XO zone.
 
 **Figure 11.5.2: Nifty PE 0.15% x 3 Point & Figure chart**
 
-![](./images/image-1039.png)
+![](images/image-1039.png)
 
 Trend, open counts and achievement or non-achievement of counts can be analyzed in chart plotted above.
 
@@ -48,7 +48,7 @@ Below is 1.50% x 3 Point & Figure chart of PE ratio of Nifty.
 
 **Figure 11.5.3: Nifty PE 0.1.5% x 3 Point & Figure chart**
 
-![](./images/image-1040.png)
+![](images/image-1040.png)
 
 Converging formation is shown by the subjective trend lines on the chart. Anchor points are shown in the chart from the first leg. It is a useful tool to plot on such typically range-bound instruments. Approximately 20 is the Anchor point level of entire chart of PE. The most traded box-price in the entire tenure of the instrument can be identified by drawing the Anchor point from the first column of the chart to the current. It is a P&F mean or average point of an instrument; price is expected to hover around that level, when revisited.
 
@@ -62,13 +62,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_epx9s8.jpg)
+![Meenalochani .](images/img_epx9s8.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -110,7 +110,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -24,7 +24,7 @@ When your view of the market is not very strong. Let's say you're bullish but un
 
 Spread is a method of designing a strategy based on two-option strike prices. The difference between the strike prices is known as a spread.
 
-![Vertical Spreads - Debit Strategies ](./images/image-69.png)
+![Vertical Spreads - Debit Strategies ](images/image-69.png)
 
 Spreads are executed for the same underlying and the same expiration are known as vertical spreads.
 
@@ -54,7 +54,7 @@ Nifty is trading near 15640.
 
 Let’s buy 15500 CE (ITM) trading at 352.60 and write 16000 CE (OTM) trading at 113.75.
 
-![Bull Call Spread Debit](./images/image-70.png)
+![Bull Call Spread Debit](images/image-70.png)
 
 The spread is the difference between the strike prices. We have selected 15500 CE and 16000 CE; hence the spread is 500 points (16000 – 15500).
 
@@ -84,7 +84,7 @@ What would be the maximum profit?
 
 Study below table. It shows the profit or loss in the above position assuming different expiry price levels.
 
-![](./images/image.png)
+![](images/image.png)
 
 If you check the right most column, the loss is capped at 11943 as per our discussion. But profit is capped at 13058. It is basically a difference between the net premium we gain on the expiry and the net premium we paid.
 
@@ -100,13 +100,13 @@ Hence, maximum profit in the strategy would be 13057.50 (261.15 x 50).
 
 Below is a pay-off graph of the strategy discussed above.
 
-![Maximum Profit Strategy](./images/image-72.png)
+![Maximum Profit Strategy](images/image-72.png)
 
 Since there is a very small net margin we have to pay in the spreads in comparison to futures contracts, there is a high probability of risk as well as a high return on investment.
 
 Check the shape of the payoff graph. In the previous chapter, we discussed how to read a payoff graph. You can understand the nature of the strategy by studying the payoff graph.
 
-![Limited Profit & Loss Graph](./images/image-73.png)
+![Limited Profit & Loss Graph](images/image-73.png)
 
 The pay-off graph shows that the loss is limited and profit is also limited.
 
@@ -122,7 +122,7 @@ See below example.
 
 Nifty is near 15500. We buy 15800 PE (ITM) trading at 435.35 and Sell 15200 PE (OTM) trading at 159.60.
 
-![Bear Put Spread Debit](./images/image-74.png)
+![Bear Put Spread Debit](images/image-74.png)
 
 Spread size = 600 (15800 – 15200)
 
@@ -144,7 +144,7 @@ In this case, it would be 15524.25 (15800 – 275.75).
 
 See below payoff graph.
 
-![Inverse Bull Call Spread](./images/image-75.png)
+![Inverse Bull Call Spread](images/image-75.png)
 
 The payoff graph for the strategy is the inverse of the Bull call spread because we are trading Puts. A horizontal line above the middle line shows that profit is limited and a horizontal line below the middle line shows that loss is limited.
 
@@ -174,13 +174,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_3ph6nd.jpg)
+![Meenalochani .](images/img_3ph6nd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -222,7 +222,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

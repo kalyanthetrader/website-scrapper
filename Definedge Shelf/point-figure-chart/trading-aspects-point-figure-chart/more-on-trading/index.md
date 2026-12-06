@@ -32,13 +32,13 @@ Figure shown below is 0.15% x 3 cl P&F chart of UPL plotted on 1 min time interv
 
 **Figure 12.5.1: UPL-I futures 1 min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-1082.png)
+![](images/image-1082.png)
 
 The Anchor point is drawn by connecting the two major points on the chart in the Uptrend. Let's assume a trader has seen the chart when the support is taken at Anchor point when price formed Low Pole. Chart is magnified in figure shown below to drill into the formation at that point in time.
 
 **Figure 12.5.2: UPL-I futures one min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-1083.png)
+![](images/image-1083.png)
 
 - Bullish 100% pole got formed at Anchor point. The setup is bullish. Column turned to 'O' but low of the formation is maintained.
 
@@ -53,13 +53,13 @@ I took this example because the ride was not smooth after price turned at suppor
 
 **Figure 12.5.3: UPL-I futures 1 min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-1084.png)
+![](images/image-1084.png)
 
 Following the basic signals proves rewarding. Can the whipsaws be avoided? Methods like trend, Bollinger band or Follow-through rules can do it to a certain extent. The setup would become most easy to trade when I apply trend lines or indicators on it. Look at figure shown below.
 
 **Figure 12.5.4: UPL-I futures 1 min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-1085.png)
+![](images/image-1085.png)
 
 Though we can take measures to reduce the number of trades and improve their efficiency, there is practically no way to avoid failures. Rather, they are an important aspect of analysis.
 
@@ -190,13 +190,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_humvvm.jpg)
+![Meenalochani .](images/img_humvvm.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -212,7 +212,7 @@ Inline Feedbacks
 
 View all comments
 
-![KARAN HEMANT DATTANI](./images/img_yyoer9.jpg)
+![KARAN HEMANT DATTANI](images/img_yyoer9.jpg)
 
 Member
 
@@ -252,7 +252,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

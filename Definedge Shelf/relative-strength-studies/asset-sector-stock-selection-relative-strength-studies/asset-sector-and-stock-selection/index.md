@@ -74,7 +74,7 @@ Below is a daily 0.25% x 3 P&F RS chart of Nifty to Dow Jones Industrial Average
 
 Figure 11.1: Daily 0.25% x 3 P&F RS chart of Nifty to Dow Jones Industrial Average.
 
-![](./images/image-824.png)
+![](images/image-824.png)
 
 Nifty is the numerator in the chart shown above. The ratio line was trading above its 10-column moving average at point A indicating that Nifty was bullish in comparison to DJIA. Nifty was underperforming at B when the ratio chart slipped below its moving average.
 
@@ -88,7 +88,7 @@ Given below is a daily line chart of Nifty along with a 50-period moving average
 
 Figure 11.2: Nifty daily line chart along with the 50-period moving average.
 
-![](./images/image-825.png)
+![](images/image-825.png)
 
 Price fell below its moving average at A in February 2020 and crossed over above this moving average in May 2020. We get to know about price breakout by analysing the chart.
 
@@ -98,7 +98,7 @@ Displayed below is a daily ratio chart of Gold to Nifty 50 along with the 50-per
 
 Figure 11.3: Daily Ratio chart of Gold to Nifty 50 along with the 50-period moving average.
 
-![](./images/image-826.png)
+![](images/image-826.png)
 
 The gold to Nifty Ratio chart moved above its moving average at A in January 2020. It fell below the moving average at B in June 2020. Gold outperformed Nifty during period M and Nifty outperformed Gold during period N.
 
@@ -106,7 +106,7 @@ It was not only Gold that was outperforming against Nifty at point A.  Check th
 
 Figure 11.4: Daily ratio chart of Nifty GS Composite to Nifty along with the 50-period moving average.
 
-![](./images/image-827.png)
+![](images/image-827.png)
 
 The ratio line moved above its moving average at A indicating outperformance. The bonds were outperforming Nifty during period M. The ratio fell below the average line at B. Nifty was outperforming bonds and also against gold during period N.
 
@@ -116,7 +116,7 @@ Featured below is the daily ratio chart of USDINR to Nifty along with the 50-per
 
 Figure 11.5: Daily Ratio chart of USDINR to Nifty along with 50-period Moving average.
 
-![](./images/image-828.png)
+![](images/image-828.png)
 
 USDINR was also indicating outperformance at A. The ratio chart slipped below the moving average line at B. USDINR was another asset class that was outperforming against Nifty during period M. Nifty was outperforming USDINR during period N.
 
@@ -132,7 +132,7 @@ You can use other tools and indicators for this analysis as well. Below is my fa
 
 Figure 11.6: Nifty performance chart with other asset classes.
 
-![](./images/image-829.png)
+![](images/image-829.png)
 
 Let me explain these charts individually.
 
@@ -140,7 +140,7 @@ Below is a daily 0.10% x 3 P&F chart of Nifty along with a 10-column moving aver
 
 Figure 11.7: Daily 0.10% x 3 P&F chart of Nifty along with 10-column moving average and a 20-column XO zone.
 
-![](./images/image-830.png)
+![](images/image-830.png)
 
 This is the Nifty chart used for price analysis. The moving average is used as a trend filter and the 20-column XO zone is used for confirmation. We can engage in reading price patterns in these charts for further insights.
 
@@ -148,7 +148,7 @@ The second chart in the window is the daily 0.10% x 3 P&F RS chart of Nifty GS C
 
 Figure 11.8: Daily 0.10% x 3 P&F chart of Nifty GS Composite to Nifty along with a 10-column moving average and a 20-column XO zone indicator.
 
-![](./images/image-831.png)
+![](images/image-831.png)
 
 This chart is to study the relationship between bonds and equity. Bonds started outperforming versus Nifty during A. The ratio dropped below the moving average at point B, and later the XO zone too turned bearish. At M, there was series of double top buy patterns above the average line with a green XO zone that indicated strong outperformance by Bonds. Period N saw a series of bearish double bottom sell patterns below moving average while the XO zone was bearish all along, suggesting strong underperformance of bonds.
 
@@ -156,7 +156,7 @@ Below is a daily 0.10% x 3 P&F chart of Nifty USDINR to Nifty along with a 10-co
 
 Figure 11.9: daily 0.10% x 3 P&F chart of Nifty USDINR to Nifty along with a 10-column moving average and a 20-column XO zone indicator.
 
-![](./images/image-832.png)
+![](images/image-832.png)
 
 The price crossed over and above the moving average at A and slipped below the moving average at B. This indicates that USDINR outperformed Nifty during period A and underperformed during period N. Notice how the price pulled back to the moving average and turned lower during the downtrend at B. These pullbacks are a classic opportunity to initiate low-risk short trades.
 
@@ -166,7 +166,7 @@ Below is a daily 0.10% x 3 P&F chart of USDINR to Nifty along with a 10-column A
 
 Figure 11.10: Daily 0.10% x 3 P&F chart of USDINR to Nifty along with a 10-column AMA and a 20-column XO zone.
 
-![](./images/image-833.png)
+![](images/image-833.png)
 
 Notice how the crossovers are clear and there are fewer instances of prices touching the AMA average line. Periods of outperformance and underperformance are also clearly delineated.
 
@@ -174,7 +174,7 @@ Below is a daily 0.10% x 3 P&F chart of Gold to Nifty along with a 10-column mov
 
 Figure 11.11: Daily 0.10% x 3 P&F chart of Gold to Nifty along with 10-column moving average and 20-column XO zone indicator.
 
-![](./images/image-834.png)
+![](images/image-834.png)
 
 Gold also moved above the average line at A and slipped below it at B. This represents the same observation of strong outperformance during M and strong underperformance during N.
 
@@ -186,7 +186,7 @@ Below is a daily 1% x 3 P&F chart of Nifty GS Composite to Nifty along with a 10
 
 Figure 11.12: Daily 1% x 3 P&F chart of Nifty GS Composite to Nifty along with 10-column moving average and a 10-column XO zone indicator.
 
-![](./images/image-835.png)
+![](images/image-835.png)
 
 Point A is a bullish turtle breakout above moving average and at bullish XO zone. Period B is a triangle breakout and fresh double top buy above the average line with a  bullish XO zone. Point C is a bearish turtle breakout below the moving average with a bearish XO zone. Point D is bearish anchor column follow-through below the moving average and bearish XO zone.
 
@@ -198,7 +198,7 @@ Below is a daily 0.25% x 3 P&F chart of GOLD futures, traded at MCX in India alo
 
 Figure 11.13: Daily 0.25% x 3 P&F chart of GOLD along with 10-column AMMA indicator.
 
-![](./images/image-836.png)
+![](images/image-836.png)
 
 Point A is a bullish turtle breakout above AMMA. Point B is a bullish anchor column follow-through with a very affordable stop-loss above AMMA. Point C is also a bullish anchor column follow-through with a very affordable stop-loss above AMMA. Point D is a bullish turtle breakout above the AMMA indicator.
 
@@ -216,13 +216,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_d4hcmw.jpg)
+![Meenalochani .](images/img_d4hcmw.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -238,7 +238,7 @@ Inline Feedbacks
 
 View all comments
 
-![SWAPNIL PRAKASH MISHRA](./images/img_31z47s.jpg)
+![SWAPNIL PRAKASH MISHRA](images/img_31z47s.jpg)
 
 Member
 
@@ -252,7 +252,7 @@ Sir on which platform you plotted NIFTY50/DJIA chart
 
 Reply
 
-![PRASHANT SHAH](./images/img_jeuv3b.jpg)
+![PRASHANT SHAH](images/img_jeuv3b.jpg)
 
 Author
 
@@ -299,7 +299,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

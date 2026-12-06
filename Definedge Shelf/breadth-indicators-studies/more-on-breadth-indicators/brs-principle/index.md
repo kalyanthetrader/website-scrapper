@@ -43,7 +43,7 @@ Below are the principles of the strategy.
 
 Table 10.6: BRS principles
 
-![](./images/image-822.png)
+![](images/image-822.png)
 
 When market breadth is overbought and the relative strength chart is bullish, the momentum is strong. There can be exhaustion, but the trend is bullish. It is a yellow zone suggesting caution. When the breadth chart is above the mid-level, it means most of the stocks from the group are bullish, and when the relative strength chart of the sector is also bullish, it simply means the trend is strong and bullish for the sector. Your allocation should be maximum for bullish strategies in the stocks from such sectors. Trade bullish breakout in these stocks. When the breadth chart is below the mid-level, but the RS chart is bullish, there is a possibility of a short-term correction. It would be logical to look for a bullish pullback opportunity in this scenario. Also, watch the RS chart for clues regarding the resumption of the prior outperformance cycle. When the breadth chart is oversold but the RS chart is bullish, it is a rare but wonderful opportunity to trade bullish reversal patterns in the stocks from such sectors.
 
@@ -65,7 +65,7 @@ When the Index makes a new low, without a similar fall in breadth or if the inde
 
 Figure 10.27: Daily Nifty 50 candlestick chart with 50-day moving average breadth indicator on Nifty 500 index.
 
-![](./images/image-823.png)
+![](images/image-823.png)
 
 It would be extremely logical and profitable to use a lower parameter breadth indicator from a trading perspective and a relatively longer parameter breadth indicator for medium investment. Buying when the short-term breadth is at an oversold zone while the trend is bullish can generate better risk-reward trades.
 
@@ -94,13 +94,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ikqryj.jpg)
+![Meenalochani .](images/img_ikqryj.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -116,7 +116,7 @@ Inline Feedbacks
 
 View all comments
 
-![NITIN SHUKLA](./images/img_oms248.jpg)
+![NITIN SHUKLA](images/img_oms248.jpg)
 
 Member
 
@@ -156,7 +156,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

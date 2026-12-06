@@ -27,7 +27,7 @@ by **PRASHANT SHAH** -
 
 When we divide a price of one instrument with another we get a ratio of two instruments. When this ratio is plotted on a daily basis we get a ratio chart. Below is a Ratio chart of Bank Nifty v/s Nifty. Numerator is Bank Nifty and denominator is Nifty in below chart.
 
-![](./images/HSSH_0.png)
+![](images/HSSH_0.png)
 
 When ratio line is rising, it means numerator is outperforming denominator and when ratio line is falling, it means numerator is underperforming denominator.
 
@@ -79,7 +79,7 @@ For example:
 
 Bullish trade = Price is above 20-day Moving average on daily, weekly and monthly chart. Bearish trade = Price is below 20-day Moving average on daily, weekly and monthly chart.
 
-![](./images/HSSH_1.png)
+![](images/HSSH_1.png)
 
 Above chart is bearish on all three time-frames. This is a kind of multi-timeframe breakout system.
 
@@ -89,7 +89,7 @@ Bullish trade confirmation = Ratio of stock v/s Nifty is above 20-day average on
 
 Bearish trade confirmation = Ratio of stock v/s Nifty is below 20-day average on daily, weekly and monthly chart.
 
-![](./images/HSSH_2.png)
+![](images/HSSH_2.png)
 
 Ratio in above chart is below its 20-SMA in all three timeframes. That means, price and RS are bearish on multiple-timeframes.
 
@@ -99,30 +99,30 @@ Ratio in above chart is below its 20-SMA in all three timeframes. That means, pr
 - Select OHLC chart.
 - Add -> Indicators -> Single Moving average -> Price above 20 SMA -> Click on Ok.
 
-![](./images/HSSH_3.png)
+![](images/HSSH_3.png)
 
 - Put Expression as 1 and give a name to the system as ‘Price above 20 SMA’. Check
 
 below image.
 
-![](./images/HSSH_4.png)
+![](images/HSSH_4.png)
 
 - Click on Ok.
 - Select Ratio chart in same System builder.
 - Add -> Indicators -> Single Moving average -> Price above 20 SMA
 
-![](./images/HSSH_5.png)
+![](images/HSSH_5.png)
 
 - Put Expression as 1 and give a name to the system as ‘Ratio above 20 SMA’ and save.
 - Go to Matrix -> OHLC System Matrix.
 
-![](./images/HSSH_6.png)
+![](images/HSSH_6.png)
 
 - Select Stock Group. Eg: F&O Stocks.
 - Select Daily, Weekly and Monthly timeframe as shown in the image below.
 - Select System as Price above 20 SMA on each timeframe and scan.
 
-![](./images/HSSH_7.png)
+![](images/HSSH_7.png)
 
 You will see score of all stocks on each timeframe and the total score. Score 1 = Price is above 20 SMA on that timeframe, rule is qualified. Score 0 = Not qualified.
 
@@ -131,17 +131,17 @@ So, when score is 3 – that means price is above 20-SMA on all three timeframes
 - Put 3 in Score Value and Save those stocks in a Group as shown in below image.
 - Give name to the group : HSSH.
 
-![](./images/HSSH_8.png)
+![](images/HSSH_8.png)
 
 - Go to Matrix -> Ratio System Matrix
 
-![](./images/HSSH_9.png)
+![](images/HSSH_9.png)
 
 - Select Stock Group: HSSH
 - Select Daily, Weekly and Monthly timeframe as shown in the image below.
 - Select System as Ratio above 20 SMA on each timeframe and scan.
 
-![](./images/HSSH_10.png)
+![](images/HSSH_10.png)
 
 Stocks with score 3 are above 20-day ratio on Daily, Weekly and Monthly chart.
 
@@ -161,7 +161,7 @@ chart. Let’s talk about a simple single timeframe system on same lines on a P&
 
 Definition of bullish price chart or RS chart = Double-top buy. Definition of bearish price chart or RS chart = Double-bottom sell.
 
-![](./images/HSSH_11.png) So trading rules on P&F charts are as follows:
+![](images/HSSH_11.png) So trading rules on P&F charts are as follows:
 
 Double-top buy in Price chart & Double-top buy in RS chart = Long Double-bottom sell in price chart = Exit Long
 
@@ -183,24 +183,24 @@ Process to select stocks based on a breakout in price and RS charts:
 
 - Go to TradePoint -> Scanner -> P&F RS Scanner
 
-![](./images/HSSH_12.png)
+![](images/HSSH_12.png)
 
 - Select Denominator as Nifty 50
 - Scanner type as Double Top Buy Signal
 - Select stock group – For example, F&O stocks
 - Scan and Save the result in a Group. Let’s give it a name ‘HSSH: 17-05-2020’.
 
-![](./images/HSSH_13.png)
+![](images/HSSH_13.png)
 
 - Go to Scanner -> P&F scanner:
 - Select Group: HSSH 17-05-2020
 - Run a scanner for Not Double top buy
 
-![](./images/HSSH_14.png)
+![](images/HSSH_14.png)
 
 Not Double-top buy is a pattern where breakout is yet to be triggered.
 
-![](./images/HSSH_15.png)
+![](images/HSSH_15.png)
 
 With this, you get a list of stocks which are bullish on RS chart and not bullish on price chart. They are outperforming the Nifty.
 
@@ -230,13 +230,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_mjkqa3.jpg)
+![Meenalochani .](images/img_mjkqa3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -278,7 +278,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -28,13 +28,13 @@ by **PRASHANT SHAH** -
 
 We discussed Trap formation in the section on major patterns. If weak breakout turns out to be a trap, it becomes a five-box trap. Image 2.7.10 explains it.
 
-![](./images/image-41.png)
+![](images/image-41.png)
 
 It is a five-box Trap because the number of boxes in the column preceding the breakout is less than 5. If weak breakout is of just one box that turns out to be a Trap, it will be a four-box Trap formation.
 
 Below chart is a 3% x 3 chart of Tata Steel showing five-box Trap patterns.
 
-![](./images/image-42.png)
+![](images/image-42.png)
 
 From affordability and risk management perspective, initial risk with five-box Traps is less compared to other traps.
 
@@ -48,13 +48,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_37bdsw.jpg)
+![Meenalochani .](images/img_37bdsw.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -96,7 +96,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

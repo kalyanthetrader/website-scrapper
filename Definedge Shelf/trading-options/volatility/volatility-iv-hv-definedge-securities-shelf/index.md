@@ -26,19 +26,19 @@ A simple explanation of volatility is that it is a fluctuation in the market.
 
 See the below image.
 
-![](./images/image-131.png)
+![](images/image-131.png)
 
 There is an uptrend, and there is some fluctuation in between. These fluctuations are low. The price is going up more than it is falling, hence the trend is strong. In other words, volatility is low.
 
 See the below image.
 
-![](./images/image-132.png)
+![](images/image-132.png)
 
 Even though price went up, the volatility was very high.
 
 Now see below image.
 
-![](./images/image-133.png)
+![](images/image-133.png)
 
 The trend is not evident and volatility is high.
 
@@ -67,13 +67,13 @@ Imagine there are 10 people sitting in the room.
 
 For example, their average height is 165 cm. This is the average height and there can be a few people taller or shorter than the average height.
 
-![](./images/image-134.png)
+![](images/image-134.png)
 
 My estimate is that most people (roughly 70%) will be covered in a 10 cm band from the average number (Band = 10 cm above average and 10 cm below average). Meaning, most people in the group are between 175 cm and 155 cm.
 
 So, we know that many people are covered by this range. This is known as the standard deviation. 10 cm in this example is 1 Standard Deviation.
 
-![](./images/image-135.png)
+![](images/image-135.png)
 
 Statistically, around 68% of numbers are covered within 1-standard deviation of the average. Around 95% is covered within the 2-standard deviation and 99% within the 3-standard deviation.
 
@@ -85,7 +85,7 @@ The same concept can be applied to price data as well.
 
 Statistically, there is the concept of a normal distribution.
 
-![](./images/image-136.png)
+![](images/image-136.png)
 
 In any given data, most of the data points will be near the mean and between -1 and 1 standard deviation. Approximately 68% of the data will be included in this range. That means the majority of data will fall into this segment. About 95% of data will be covered within 2 standard deviations and 99% of data will be covered within 3 standard deviations.
 
@@ -95,7 +95,7 @@ This is how historical volatility is calculated. Basically it shows the variatio
 
 See below image from IV chart section of Opstra. ( [https://opstra.definedgesecurities.com/ivchart](https://opstra.definedgesecurities.com/ivchart))
 
-![](./images/image-137.png)
+![](images/image-137.png)
 
 The indicator below the candlestick chart is a 30-day historical volatility. The chart shows periods of rising and falling volatility.
 
@@ -111,7 +111,7 @@ The Black-Scholes formula, also known as the Black-Scholes-Merton (BSM) model, w
 
 Below is the BSM formula.
 
-![](./images/bsmpng.png)
+![](images/bsmpng.png)
 
 - Current stock price (S)
 - Strike price of the option (K)
@@ -125,7 +125,7 @@ In the above formula, we know all other factors except volatility.
 
 The above formula is used to derive the implied volatility (IV) of the option. If we input all other known variables into the formula except volatility, we get the value of implied volatility.
 
-![](./images/image-139.png)
+![](images/image-139.png)
 
 Therefore, implied volatility (IV) is priced in options prices. The volatility component of option values is called Implied Volatility (IV).
 
@@ -153,7 +153,7 @@ Hence, in the above case, the 30-day expected range would be 1086 (1000 + (1000 
 
 On the payoff graph in Opstra platform, you can see the 1 and 2 standard deviation ranges for the strategy for the current expiry.
 
-![](./images/image-140.png)
+![](images/image-140.png)
 
 So, Implied Volatility is expressed as an annualized 1 standard deviation of the range of a stock price. It is the expected volatility in the stock’s future price as implied by the stock’s options prices.
 
@@ -163,13 +163,13 @@ If the options premiums are high, they show that the extrinsic value is high. Hi
 
 The IV value for each option can be analysed in the Option chain.
 
-![](./images/image-141.png)
+![](images/image-141.png)
 
 Usually, OTM options have high IVs. But IV is a relative term. Whether it is high or low, you can tell by observing past data. We’ll come back to this discussion.
 
 If you go to Options dashboard ( [https://opstra.definedgesecurities.com/options](https://opstra.definedgesecurities.com/options)), you can see the below table.
 
-![](./images/image-142.png)
+![](images/image-142.png)
 
 Here, you can view the IV of each instrument and the change in the IV. You can sort the list of instruments based on the percentage change in IV of each stock. Stocks with the highest IV percentage change have seen an increase in volatility, while stocks with the highest reduction in IV have seen a decrease in volatility.
 
@@ -185,7 +185,7 @@ VIX shows 30-day implied volatility. We can compare it with 30-day realised or h
 
 Below is the chart of Nifty plotted with IV and RV.
 
-![](./images/image-143.png)
+![](images/image-143.png)
 
 The green line in the above chart represents historical volatility and the purple line represents implied volatility.
 
@@ -197,7 +197,7 @@ When the implied volatility falls below the realised volatility that means the r
 
 Check out the image below.
 
-![](./images/image-144.png)
+![](images/image-144.png)
 
 In period A, the IV is greater than the HV. It is a trending market. In period B, both are hugging each other. That’s an indication of sideways markets.
 
@@ -207,7 +207,7 @@ In Opstra, you can plot IV and RV spreads.
 
 Below is a chart that shows all three lines.
 
-![](./images/image-145.png)
+![](images/image-145.png)
 
 The green line in the above chart shows historical volatility, the purple line is implied volatility, and the red line shows the difference between the two. It is a 5-day average to smoothen the line.
 
@@ -215,7 +215,7 @@ Spreads that are high are conducive to option selling. Look for writing options 
 
 Below is a chart of Nifty between July 2021 and April 2022 with an IV-RV spread chart.
 
-![](./images/image-146.png)
+![](images/image-146.png)
 
 Observe the price movement when the spread chart corrects after reaching high levels. The green circle at the bottom shows when the spread was at very low levels. It is bullish for the underlying index.
 
@@ -243,17 +243,17 @@ To frame the general rules:
 
 You can see the India VIX chart in Zone and TradePoint.
 
-![](./images/image-147.png)
+![](images/image-147.png)
 
 We can analyse the breakout in the India VIX chart to take a call on volatility. VIX crossed above previous highs at points A, B and E in the above chart. It fell below previous levels at C and D. Bullish breakout is when volatility is rising in the market and bearish breakout shows volatility is reducing.
 
 You can also plot P&F and Renko charts of the India VIX.
 
-![](./images/image-148.png)
+![](images/image-148.png)
 
 Below is a 3% brick Renko chart of India VIX.
 
-![](./images/image-149.png)
+![](images/image-149.png)
 
 A VIX above the 40-brick moving average indicates volatility is going to increase, and a VIX below the 40-brick moving average indicates volatility is going to fall.
 
@@ -267,11 +267,11 @@ Volatility is mean-reverting. That means high volatility markets are followed by
 
 See the below chart.
 
-![](./images/image-150.png)
+![](images/image-150.png)
 
 Hence over a larger period of time, volatility has a mean reverting nature.
 
-![](./images/image-151.png)
+![](images/image-151.png)
 
 In simple terms, high volatility periods are followed by normal and low volatility periods. Similarly, low volatile periods are followed by normal and high volatile periods.
 
@@ -281,7 +281,7 @@ Shorting options could prove beneficial when volatility is high but it could pro
 
 Here is a chart of Nifty with IV showing volatility during the Covid pandemic in 2020.
 
-![](./images/image-152.png)
+![](images/image-152.png)
 
 Therefore, avoid shorting options when the IV is rising. Wait for it to cool and start moving down, then you can take short positions and trade the IV.
 
@@ -305,13 +305,13 @@ _IV Rank = (25 – 10)/(85 – 10)\*100 = 20%_
 
 Therefore, IV Rank is determined based on the current IV with respect to the previous 52 week range of IV.
 
-![](./images/image-153.png)
+![](images/image-153.png)
 
 If IV Rank is 50%, it means that current IV is at 50% from low of the previous year range.
 
 In the Options dashboard, you will find IV Rank for each instrument.
 
-![](./images/image-154.png)
+![](images/image-154.png)
 
 You can sort stocks based on IV Rank. High IV Rank shows that the stock is more volatile and low IV Rank shows that the stock is less volatile.
 
@@ -337,7 +337,7 @@ High IV percentile is a high IV or high volatility stock. Low IV percentile is a
 
 If you go to Options -> Options Dashboard in Opstra ( [https://opstra.definedgesecurities.com/options](https://opstra.definedgesecurities.com/options)), you get to see the IV percentile of each stock.
 
-![](./images/image-155.png)
+![](images/image-155.png)
 
 You can sort this data and find the high IV and low IV stocks and decide your strategy accordingly.
 
@@ -349,7 +349,7 @@ We will discuss how to decide on strategies based on the IV.
 
 Check each column in the below table of the dashboard.
 
-![](./images/image-156.png)
+![](images/image-156.png)
 
 The Result column shows the quarterly result date of the stock. When the star is yellow in the liquidity indicator, the option of that instrument is liquid.
 
@@ -359,19 +359,19 @@ Straddle % shows the width of the ATM straddle of the instrument in percentage t
 
 Have a look at the below payoff graph.
 
-![](./images/image-157.png)
+![](images/image-157.png)
 
 This is a short straddle payoff graph. There is an IV percentage line below the payoff graph marked with a circle. The payoff graph shows Risk, profit and P&L based on the expiry day. The blue dotted line on the payoff graph is t+0 line. It shows P&L based on the current price.
 
 Observe the blue line if we increase the IV%.
 
-![](./images/image-158.png)
+![](images/image-158.png)
 
 The blue line went well below the tent.
 
 Check the blue line if we reduce the IV%.
 
-![](./images/image-159.png)
+![](images/image-159.png)
 
 The blue line extends well above the tent.
 
@@ -385,13 +385,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_q57xgr.jpg)
+![Meenalochani .](images/img_q57xgr.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -433,7 +433,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

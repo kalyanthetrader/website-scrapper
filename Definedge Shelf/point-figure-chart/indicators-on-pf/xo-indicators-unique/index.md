@@ -34,7 +34,7 @@ Below is 30 min interval 10x3 P&F chart of Nifty futures along with 20 column XO
 
 **Figure 4.5.1: Nifty-I futreus 30 min interval 10 x 3 cl Point & Figure chart**
 
-![](./images/image-905.png)
+![](images/image-905.png)
 
 Rising line shows that number of boxes are increasing hence strong trend and falling line suggests consolidation.
 
@@ -48,7 +48,7 @@ Parameter 20 is an example and not a recommendation. It can be plotted using any
 
 **Figure 4.5.2: Nifty-I futures 30 min interval 10 x 3 cl Point & Figure chart**
 
-![](./images/image-906.png)
+![](images/image-906.png)
 
 Blue line in the chart above is the bullish line that shows total boxes of 'X' and Red line is bearish line showing the total boxes of 'O's that occurred during the period. It is a crossover indicator that shows dominance of 'X's or 'O's. Bullish line crossing bearish line shows that there are more number of 'X's in comparison to the 'O's, indicating bullish undertone. Similarly, bearish line crossing bullish line suggests that number of 'O's have outnumbered the number of 'X's, indicating a bearish undertone.
 
@@ -60,13 +60,13 @@ The indicator will oscillate around zero line and can become negative also. It w
 
 **Figure 4.5.3: Nifty-I futures 30 min interval 10 x 3 cl Point & Figure chart**
 
-![](./images/image-907.png)
+![](images/image-907.png)
 
 It is called a zone because it displays positive and negative zones clearly. Positive zone is when net 'X' count is positive or above zero and negative zone is when it falls below zero. Another usefulness of indicator is the congestion zone that they display when they hover around zero line. The breakout from zero line along with pattern confirmation creates a great trading setup. Below is a 1% x 3 Point & Figure chart of PNB plotted with XO zone below it.
 
 **Figure 4.5.4: PNB daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-908.png)
+![](images/image-908.png)
 
 The indicator shows clear demarcation between bullish and bearish dominating boxes on the chart. The breakout from equilibrium along with bearish Triangle breakout at the beginning of chart was followed by a strong downtrend in price. Pattern A is Triple Bottom Sell in a bearish zone. Pattern B is High Pole in bearish zone that failed and did not have a Follow-through. Pattern C is series inside columns broken out when zone turned bullish. Pattern D is Bull Trap in bullish zone that should have been ignored. Pattern E is Double Top Buy after a Low pole in bull zone. Pattern F and G are Low Poles in bearish zone that should have been ignored. Pattern H is Bearish 100% pole and pattern I is a Bull Trap, both appearing in bearish zone makes them reliable trade setups.
 
@@ -74,7 +74,7 @@ XO zone crossover can be traded as well. Meaning, trade bullish pattern post bul
 
 **Image 4.5.1: XO zone indicator anlaysis**
 
-![](./images/image-909.png)
+![](images/image-909.png)
 
 ###### **Summary**
 
@@ -92,13 +92,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_9dojdp.jpg)
+![Meenalochani .](images/img_9dojdp.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -140,7 +140,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -62,7 +62,7 @@ In momentum trading, it is easier to identify the qualifying universe of stocks,
 
 Have a look at the Image 12.1 featured below.
 
-![](./images/Image-12_1-MAZDOCK-Daily-Candlestick-Chart.jpg)
+![](images/Image-12_1-MAZDOCK-Daily-Candlestick-Chart.jpg)
 
 Image 12.1: MAZDOCK Daily Candlestick Chart.
 
@@ -70,7 +70,7 @@ It is very difficult to buy at the arrow marks in the chart. The fear of an impe
 
 Have a look at image 12.2.
 
-![](./images/Image-12_2-Uptrend-with-high-volatility.jpg)
+![](images/Image-12_2-Uptrend-with-high-volatility.jpg)
 
 Image 12.2: Uptrend with high volatility.
 
@@ -78,7 +78,7 @@ This is an upward trend, but with high volatility. Even though prices moved high
 
 Have a look at image 12.3.
 
-![](./images/Image-12_3-Uptrend-with-strong-momentum.jpg)
+![](images/Image-12_3-Uptrend-with-strong-momentum.jpg)
 
 Image 12.3: Uptrend with strong momentum.
 
@@ -111,7 +111,7 @@ The techniques we discussed for momentum investing can also help refine your mom
 
 Let’s get started.
 
-![](./images/image-26.png)
+![](images/image-26.png)
 
 Me: So, momentum investing and momentum trading... they both sound the same to me. Buy high, sell higher, right? Why complicate things?
 
@@ -133,13 +133,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_l15osd.jpg)
+![Meenalochani .](images/img_l15osd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -181,7 +181,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

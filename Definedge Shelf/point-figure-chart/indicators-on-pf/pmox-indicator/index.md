@@ -72,7 +72,7 @@ This indicator is a combination of momentum and oscillator indicators that helps
 
 Have a look at below chart.
 
-![](./images/PMOX_0.jpg)
+![](images/PMOX_0.jpg)
 
 Point A and B are Green dots below 25 that shows oversold zone. They indicate strong market even though the pattern was bearish double bottom sell. The bullish signal or even a bullish column reversal after these occurrences can be a nice opportunity to initiate the bullish trade. In zone C in the above chart, there are multiple green dots showing bullish momentum.
 
@@ -84,13 +84,13 @@ It will show PMOX zone on three different box-values. 0.25% box-value is recomme
 
 It will look like this.
 
-![01042021](./images/PMOX_1.jpg)
+![01042021](images/PMOX_1.jpg)
 
 You can identify the pattern on a particular timeframe and analyse the chart for higher timeframe.
 
 A technique to identify strong oversold zone is when the instrument reaches Oversold zone in 0.25% and 1% timeframe and it is in bullish momentum on higher timeframe. Have a look at below scanner image for recent example of that.
 
-![01042021](./images/PMOX_2.jpg)
+![01042021](images/PMOX_2.jpg)
 
 HCLTECH in above example is in oversold zone in short-term and medium-term and it is in bullish momentum on long-term.
 
@@ -116,13 +116,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_xj1kzm.jpg)
+![Meenalochani .](images/img_xj1kzm.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -164,7 +164,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

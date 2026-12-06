@@ -40,7 +40,7 @@ The performance data is further divided into four segments
 
 Below are the bullish single candlestick patterns in terms of occurrences on Nifty.
 
-![](./images/image-20-1024x567.png)
+![](images/image-20-1024x567.png)
 
 Below is a table showing the number of occurrences of each pattern during the period of backtesting.
 
@@ -64,7 +64,7 @@ Below is a table showing the number of occurrences of each pattern during the pe
 
 Below are the bullish double candlestick patterns in terms of occurrences on Nifty.
 
-![](./images/image-22-1024x526.png)
+![](images/image-22-1024x526.png)
 
 Below is a table showing the number of occurrences of each pattern during the period of backtesting.
 
@@ -90,7 +90,7 @@ The bullish star, doji star, and harami cross patterns often appearing on the Ni
 
 Below are the bullish Multi-candlestick patterns in terms of occurrences on Nifty.
 
-![](./images/image-25-1024x523.png)
+![](images/image-25-1024x523.png)
 
 Below is a table showing the number of occurrences of each pattern during the period of backtesting.
 
@@ -120,7 +120,7 @@ Below is a data for bearish pattern occurrences.
 
 We discussed Doji and types of Doji patterns. Below is their bifurcation in terms of occurrences on the Nifty chart.
 
-![](./images/image-54.png)
+![](images/image-54.png)
 
 **Performance**
 
@@ -217,7 +217,7 @@ If we combine them, below are the top 15 bullish patterns based on average retur
 | Narrow Body 4 | 375 | 0.73 | 42.93 | 0.24 |
 | Counter Attack Line Bullish | 54 | 0.68 | 57.41 | 0.66 |
 
-![](./images/image-61-1024x369.png)First three patterns from the list of bullish patterns
+![](images/image-61-1024x369.png)First three patterns from the list of bullish patterns
 
 The abandoned baby bottom pattern is not shown because it is a rare pattern and there was just one incident of it.
 
@@ -308,7 +308,7 @@ The table below presents a list of patterns on the Nifty chart with a positive e
 | Inverted Hammer & Shooting Star | 181 | 0.06 | 34.81 | 0.06 |
 | Star Bearish | 289 | 0.03 | 36.33 | 0.01 |
 
-![](./images/image-62-1024x353.png)First three patterns from the list of bearish patterns
+![](images/image-62-1024x353.png)First three patterns from the list of bearish patterns
 
 The abandoned baby top pattern is not shown because it is a rare pattern and there were just two incidents of it.
 
@@ -363,13 +363,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_c97i0a.jpg)
+![Meenalochani .](images/img_c97i0a.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -411,7 +411,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

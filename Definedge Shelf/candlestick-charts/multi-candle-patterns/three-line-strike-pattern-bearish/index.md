@@ -29,7 +29,7 @@ Bearish Three Line strike is a four-candle bearish trend reversal candlestick pa
 
 Imagine there is a series of three bullish candlestick patterns in a row. It shows a strong uptrend and a bullish scenario. In the fourth candle, price opens within the body of its previous bearish candle and closes below the closing price of first bearish candle in the series of three bearish candles. It turns out to be a strong bearish candle that gives up on all the gains of three candles in a single session. This formation is known as a Bearish Three Line Strike pattern.
 
-![](./images/image-289.png)
+![](images/image-289.png)
 
 It is a strong bearish trend reversal pattern. The bears gain the tremendous strength in a single session and the bulls are in shock. As the name suggests, it’s a solid strike by bears.
 
@@ -37,11 +37,11 @@ The volume in the bearish candle of this pattern should not be low. Bearish Thre
 
 The price trend has turned bearish unless it falls goes above the high of the fourth (bearish) candle of the pattern. The price falling below the low of the fourth candle in the subsequent sessions would a bearish pattern breakout. But the consolidation or the correction after forming this pattern that protects the top of the fourth candle would be bearish pullback trade opportunity.
 
-![](./images/image-290.png)
+![](images/image-290.png)
 
 Below is an example of three line strike pattern.
 
-![](./images/Three-line-strike-bearish-1024x473.png)![](./images/image-171.png)![](./images/image-172.png)
+![](images/Three-line-strike-bearish-1024x473.png)![](images/image-171.png)![](images/image-172.png)
 
 [Previous](../three-line-strike-pattern-bullish/index.md)
 
@@ -53,13 +53,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_nxrfiu.jpg)
+![Meenalochani .](images/img_nxrfiu.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -101,7 +101,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -38,23 +38,23 @@ I will briefly explain the basics of P&F charting method and its important prope
 
 We discussed about line chart in detail. Given below is the image of a price move shown in a line chart.
 
-![](./images/image-184.png)
+![](images/image-184.png)
 
 The price moved up from 1000 to 1105. We can connect the closing prices of each day and draw a line chart. Let us divide this price move into a fixed number of boxes of say 10-points each. Have a look at the chart below.
 
-![](./images/image-185.png)
+![](images/image-185.png)
 
 The price is divided into fixed box sizes starting from 1000. The last box is drawn from 1090 to 1100. Box for the price move from 1100 to 1110 is not drawn because the price is still trading below 1110. Let me remove the line from the above chart and number the boxes.
 
-![](./images/image-186.png)
+![](images/image-186.png)
 
 There are 10 boxes on the move. Let us merge these columns and make them a single column for better visibility.
 
-![](./images/image-187.png)
+![](images/image-187.png)
 
 This vertical stacking of columns is known as vertical plotting. Let us now remove the number and plot each box as ‘X’. For the price reference, we can draw the index at the left so we can come to know about the price levels at each box.
 
-![](./images/image-188.png)
+![](images/image-188.png)
 
 We can see in above image that the price fulfilled the first box requirement at 1010 and went to 1100.
 
@@ -62,13 +62,13 @@ So, the price scale is captured in the X-axis. As we have decided to divide the 
 
 As the price is rising, we can plot this price action in a P&F chart in a column of ‘X’. When the price moves lower, we plot it in the next column.
 
-![](./images/image-189.png)
+![](images/image-189.png)
 
 As the time is ignored and only significant price action is captured in P&F charts, they are in essence swing charts. Prices are plotted in a column. There are two types of columns in P&F charts–X and O.
 
 A column of X captures rising prices while a column of O captures falling prices.
 
-![](./images/image-190.png)
+![](images/image-190.png)
 
 This fixed-size box is known as the box-value in P&F lingo. We can define the box value for any chart beforehand. For example, the above chart can also be plotted using a 5-point box-value, or 1-point box-value as well. There will be 20 boxes in the column if the chosen box value is 5.  If the chosen box value is 10 points, then any move less than 10 points will not be recorded on the chart. This is an important feature of this charting method. Because of this feature, the noise or insignificant price movements are removed from the data and we get to see a clearer picture.
 
@@ -80,7 +80,7 @@ When the price rises, it is captured in a column of ‘X’. When it turns down 
 
 Take a look at the image below.
 
-![](./images/image-191.png)
+![](images/image-191.png)
 
 The price moved up from 100 to 120 which was captured in the first column of ‘X’. The chosen box value is five points and hence, there are five boxes in the column of ‘X’. A fall of three boxes, that is 15-points (five points per box multiplied by three box reversals) from the high of 120 is required to trigger a column reversal from ‘X’ to ‘O’. So, if the price falls 15-points from 120 to 105, the reversal will then be captured in the chart via a column of ‘O’.
 
@@ -90,7 +90,7 @@ The column reversal logic is the same for flipping over from a column of ‘O’
 
 See the image given below.
 
-![](./images/image-192.png)
+![](images/image-192.png)
 
 If the box value is absolute five and reversal is three, it is called a 5 x 3 P&F chart. If the chosen box value is 10 and reversal is three, it then is called a 10 x 3 P&F chart.
 
@@ -140,7 +140,7 @@ You can always experiment with the box values. The 1% and above box sizes are mo
 
 Below is an image of Daily 0.10% box-value of Nifty.
 
-![](./images/image-193.png)
+![](images/image-193.png)
 
 Point & Figure chart removes the noise from the line chart and present the data in the vertical format. Because of some patterns become clear and objective.
 
@@ -150,19 +150,19 @@ We can scan for those patterns, back-test and design trading systems using them
 
 See below image.
 
-![](./images/image-194.png)
+![](images/image-194.png)
 
 A swing move visible in line chart is converted into a single column of ‘X’ in P&F.
 
 See below image.
 
-![](./images/image-195.png)
+![](images/image-195.png)
 
 A bit complex correction after the swing move in P&F chart was a single column of ‘O’.
 
 See below image.
 
-![](./images/image-196.png)
+![](images/image-196.png)
 
 Price again went up in the line chart after the correction which is represented by a column of ‘X’.
 
@@ -176,11 +176,11 @@ There are many price patterns on P&F chart that I have designed using these prop
 
 When the price moves above the high price of the previous column of ‘X’, it is called a double-top buy pattern. It is a bullish swing breakout.
 
-![](./images/image-197.png)
+![](images/image-197.png)
 
 When the price falls below the low of the previous column of ‘O’, it is known as a double bottom sell pattern. It is basically, a bearish swing breakout pattern.
 
-![](./images/image-198.png)
+![](images/image-198.png)
 
 The most important aspect is that swing breakout patterns are now objectively defined in the P&F charting method. The important characteristics of the basic swing breakout patterns are:
 
@@ -196,7 +196,7 @@ Remember, unlike candlestick charts, three columns do not necessarily capture th
 
 I’ll quickly explain the definition of breakout and retracement on P&F charts.
 
-![](./images/image-199.png)
+![](images/image-199.png)
 
 The last column of ‘O’ is just a retracement after a bullish breakout because the low of the last column is still higher than the low of the previous column. There are two possibilities here. There could be a positive column reversal and a fresh double top buy may be triggered, or the current column of ‘O’ can extend lower and breach the low of the previous column of ‘O’. In this scenario, a double bottom sell signal would be completed.
 
@@ -204,23 +204,23 @@ If a double bottom sell signal scenario plays out, then it becomes a bearish bre
 
 Bearish breakout.
 
-![](./images/image-200.png)
+![](images/image-200.png)
 
 Similarly, we have a column of ‘X’ after a double bottom sell signal, but the buying pattern is not triggered in the current column. So, it is just a bullish retracement column.
 
-![](./images/image-201.png)
+![](images/image-201.png)
 
 We may get another double-bottom sell pattern from here in the next column, or the current column can rise further to generate a double-top buy pattern.
 
 If a double-top buy pattern gets triggered in the current column, it becomes a bullish breakout pattern. This is captured in the image below.
 
-![](./images/image-202.png)
+![](images/image-202.png)
 
 It must be apparent by now that every column in a P&F chart can be defined either as a breakout column or retracement column. This clarity and the possibility of defining breakout and retracement objectively is a useful feature from a trading perspective.
 
 See below P&F chart of Nifty.
 
-![](./images/image-203.png)
+![](images/image-203.png)
 
 Double top buy and Double bottom sell patterns are marked on the chart for your observation.
 
@@ -232,13 +232,13 @@ P&F reduces noise from data, unnecessary trades hence help controlling overtradi
 
 Now, when you know that any price pattern can be presented in the P&F chart - See the below image.
 
-![](./images/image-204.png)
+![](images/image-204.png)
 
 Can we design this price action on P&F chart?
 
 See below image.
 
-![](./images/image-205.png)
+![](images/image-205.png)
 
 Same price action defined in 5 columns.
 
@@ -248,7 +248,7 @@ I can scan for stocks qualifying for this pattern in software easily. By the way
 
 Can you design below pattern in P&F chart?
 
-![](./images/image-206.png)
+![](images/image-206.png)
 
 Consider it as assignment.
 
@@ -285,13 +285,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_e2x40n.jpg)
+![Meenalochani .](images/img_e2x40n.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -307,7 +307,7 @@ Inline Feedbacks
 
 View all comments
 
-![Anbarasi ThamizhazhaganKabilan](./images/img_phoeqd.png)
+![Anbarasi ThamizhazhaganKabilan](images/img_phoeqd.png)
 
 Member
 
@@ -347,7 +347,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

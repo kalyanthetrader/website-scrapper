@@ -18,13 +18,13 @@ by **PRASHANT SHAH** -
 
 Ichimoku is a very popular Japanese indicator. Let's discuss how it is calculated and used.
 
-![ICHI](./images/0_ICHI.png)
+![ICHI](images/0_ICHI.png)
 
 If we collect last 52 bars and combine then to make one candle from it, the high of the combined candle will be highest high of those 52-bars and Low of the combined candle will be lowest low of the last 52-bars.
 
 See below image.
 
-![ichi](./images/1_I_SB1_ICHI.png)
+![ichi](images/1_I_SB1_ICHI.png)
 
 We now have a 52-bar candle. Eg – highest high of the pattern is 1000 and lowest los is 700.
 
@@ -34,13 +34,13 @@ This 52-bar average price plotted after 26-bars typically acts as an important s
 
 In other words, for today, the 52-bar average range of the price bar printed 26-bars earlier, is an important support resistance line. This line is known as SPAN B.
 
-![ichi](./images/2_I_SB_ICHI.png)
+![ichi](images/2_I_SB_ICHI.png)
 
 The yellow line in the chart is called as Span B which is calculated as explained above. It is a long-term reference line.
 
 The blue cloud in the chart is known as Ichomoku cloud that consists of two lines: **Span B** and **Span A**.
 
-![ichi](./images/3_I_SB3_ICHI.png)
+![ichi](images/3_I_SB3_ICHI.png)
 
 We have discussed Span B, let us see what span A is.
 
@@ -50,23 +50,23 @@ But, before getting into Span A calculation, we need to understand a couple of o
 
 We earlier combined 52 bars to calculate span B. Similarly, we can make a combined candle by merging last 9-bars. Have a look below.
 
-![ichi](./images/4_I_TL_ICHI.png)
+![ichi](images/4_I_TL_ICHI.png)
 
 For example, if the highest high of last 9 bars is 200 and lowest low is 100. Average price would be 150.
 
 We can plot this 9-bar average line on chart itself. It can work as short-term support-resistance line. Known as Tenkan Sen line in Ichimoku.
 
-![ICHI](./images/5_I_TL2_ICHI.png)
+![ICHI](images/5_I_TL2_ICHI.png)
 
 Similarly, if we make a combined candle of the last 26-bars and calculate its average price. It becomes medium term reference line on the chart, known as Kijun Sen line.
 
-![ICHI](./images/6_I_KL_ICHI.png)
+![ICHI](images/6_I_KL_ICHI.png)
 
 So, now we have three lines on the chart.
 
 Span B (Past 52-bar average price) , Tenkan Sen (9-bar average price), Kinjun Sen (26-bar average price).
 
-![ICHI](./images/7_I_Ichimoku-3-lines_ICHI.png)
+![ICHI](images/7_I_Ichimoku-3-lines_ICHI.png)
 
 Ichimoku theory states that the trend in the chart is bullish when Tenkan Sen line is above Kinjun Sen line. Basically, the trend is bullish when the short-term average line is above medium-term average line. It is bearish when Tenkan Sen line is below Kinjun sen line.
 
@@ -74,13 +74,13 @@ Let’s now look at Span B calculation.
 
 Let’s make a box of Tenkan Sen and Kijun Sen lines. It has a high price and low price.
 
-![ICHI](./images/8_I_SA_ICHI.png)
+![ICHI](images/8_I_SA_ICHI.png)
 
 Let us calculate the average price of Tenkan Sen & Kijun Sen lines and plot it 26-bar forward. This line is known as span A.
 
 Span A & Span B together constitute the ichimoku cloud.
 
-![ICHI](./images/9_I_SA_ICHI.png)
+![ICHI](images/9_I_SA_ICHI.png)
 
 Let us recap the entire process.
 
@@ -102,7 +102,7 @@ Span A = Average of TL & KL 26-days before
 
 Span B = 52-bar average price of 26-days before
 
-![ichi](./images/10_I_SA_ICHI.png)
+![ichi](images/10_I_SA_ICHI.png)
 
 Basic rules:
 
@@ -148,13 +148,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_gele14.jpg)
+![Meenalochani .](images/img_gele14.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -170,7 +170,7 @@ Inline Feedbacks
 
 View all comments
 
-![GAUTAM SATPATHY](./images/img_m3licz.jpg)
+![GAUTAM SATPATHY](images/img_m3licz.jpg)
 
 Guest
 
@@ -188,7 +188,7 @@ Zone and Tradepoint both plot Ichimoku without the future Kumo extension – the
 
 Reply
 
-![RUPINDER SINGH](./images/img_edmgqk.jpg)
+![RUPINDER SINGH](images/img_edmgqk.jpg)
 
 Member
 
@@ -231,7 +231,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

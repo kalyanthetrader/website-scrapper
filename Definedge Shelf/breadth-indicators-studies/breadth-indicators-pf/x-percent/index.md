@@ -29,7 +29,7 @@ Below is a daily candlestick chart of Nifty plotted with a 1% x 3 X-percent brea
 
 Figure 10.17: Daily candlestick chart of Nifty plotted with 1% x 3 X-percent breadth indicator.
 
-![](./images/image-804.png)
+![](images/image-804.png)
 
 Price triggered an important breakout from a cup-and-handle pattern at A. The breadth was above the mid-level but not at the extreme zone. If a breakout is triggered in the price chart when the breadth indicator is at an extreme zone, it shows that there is a lack of fuel and the breakout may not result in any significant move. Price often gets into a correction after such breakouts.
 
@@ -43,7 +43,7 @@ Featured below is a daily candlestick chart of the Nifty 50 index along with an 
 
 Figure 10.18: Daily candlestick chart of Nifty 50 index along with 1% x 3 X-percent breadth indicator on Nifty 500 universe.
 
-![](./images/image-805.png)
+![](images/image-805.png)
 
 Period A is when the price made a new low, but X-percent breadth was rising. This indicated that more stocks are turning to a bullish column. Simply stated, this was a classic case of bullish divergence. Price and indicator were bullish and rising at B. The price was rising but the breadth indicator was hovering around the overbought zone at C.
 
@@ -59,13 +59,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_iowt9u.jpg)
+![Meenalochani .](images/img_iowt9u.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -107,7 +107,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

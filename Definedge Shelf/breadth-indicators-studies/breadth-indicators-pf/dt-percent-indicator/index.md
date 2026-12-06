@@ -25,7 +25,7 @@ Below is the Nifty 50 candlestick chart along with the 1% x 3 DT% breadth indica
 
 Figure 10.19: Nifty 50 candlestick chart along with 1% x 3 DT% breadth indicator on Nifty 500 index.
 
-![](./images/image-806.png)
+![](images/image-806.png)
 
 The price was falling during period A, the breadth indicator was in an extreme zone which shows strong bearish momentum. Very few stocks were above their swing highs during that time. The price made a new bottom and formed a range during B, while DT% went up significantly during that period. This shows that many stocks broke their previous swing high and turned bullish. This was a bullish indication. The index made a double bottom at C when the breadth indicator was also corrected. After the breakout, the breadth indicator corrected till the lower extreme point D and the price also corrected but maintained its previous bottom. It was trading near its previous peak that formed a bullish polarity pattern. Price and DT% went up during period E, showing a strong uptrend. The breadth corrected during F, but the price maintained its previous bottom that indicated a bullish correction. The breadth indicator went to the upper extremity during period G. Breadth and price made lower high at H.
 
@@ -39,7 +39,7 @@ See the image given below.
 
 Image 10.1: Beamer pattern.
 
-![](./images/image-807.png)
+![](images/image-807.png)
 
 The breadth indicator suddenly moves up during period A. It means a greater number of stocks are crossing their previous highs. Price may or may not be going up at point A. The breadth indicator corrects at point B. Price corrects but stays above its previous bottom. The breadth indicator may or may not breach its previous bottom at B. It may not come in an oversold zone, but if it comes below 20% it would be a more favourable scenario. The up move in the price indicated at C is expected if the price stays above the previous bottom of B. Price going above high of move A would be more bullish, positions can be added there.
 
@@ -49,7 +49,7 @@ Look at the chart below. It’s a Nifty 50 candlestick chart along with a 1% x 3
 
 Figure 10.20: Nifty 50 daily candlestick chart along with 1% x 3 DT% breadth indicator on Nifty 500 index.
 
-![](./images/image-808.png)
+![](images/image-808.png)
 
 Solid spike in breadth indicator at point A. Breadth moved back to point B but price maintained its previous bottom. It’s a Beamer pattern at B.
 
@@ -59,7 +59,7 @@ Below the chart is the Nifty 50 candlestick chart along with a 1% x 3 DT% breadt
 
 Figure 10.21: Nifty 50 daily candlestick chart along with 1% x 3 DT% breadth indicator on Nifty 500 index.
 
-![](./images/image-809.png)
+![](images/image-809.png)
 
 Point A is when DT% went to oversold zone showing that a greater number of stocks are in a column of O. The indicator turned overbought at B followed by correction in price and breadth indicator. The indicator again came near the oversold zone at C.
 
@@ -87,7 +87,7 @@ Below is the DT-Percent indicator of Nifty-50 group of stocks that calculates th
 
 **Figure 10.1.1: Nifty daily 0.25% x 3 cl DT-percent P&F Breadth chart**
 
-![](./images/image-1009.png)
+![](images/image-1009.png)
 
 Breadth indicator in the chart shown above is plotted with 0.25% x 3 P&F charts. Meaning, it calculates the percentage of stocks trading in the double-top signal column on 0.25% x 3 individual P&F charts of the Nifty constituents. This indicator oscillates between 0 and 100. The indicator scans all the stocks in the group and therefore tells us about health of the overall market and state of the trend. When indicator shows a reading of 60%, it shows that 30 stocks out of the Nifty-50 universe are in column of 'X' where double-top buy pattern is triggered. This certainly happens when trend is up and strong, but it also indicates exhaustion or too much bullishness. Most of the individual charts will be in a bullish mode during such phases. Similarly, when the indicator drops below 20%, it suggests that 40 out of the 50 stocks forming part of the Nifty index are not in the column of double- top buy signal.
 
@@ -107,13 +107,13 @@ A pattern in breadth indicator when it is in the extreme zone generates nice tra
 
 **Image 10.1.1: Patterns on breadth chart**
 
-![](./images/image-1010.png)
+![](images/image-1010.png)
 
 Below is the Nifty-50 0.25% x 3 DT-percent breadth indicator showing simple pattern analysis.
 
 **Figure 10.1.2: Nifty daily 0.25% x 3 cl DT-percent P&F Breadth chart**
 
-![](./images/image-1011.png)
+![](images/image-1011.png)
 
 Price leaving oversold zone is when long trades have a better risk–reward and price leaving overbought zone is when the risk–reward for short trades is more favorable. But the breadth indicator alone is not sufficient; individual pattern of charts needs to confirm before a trade can be initiated.
 
@@ -123,7 +123,7 @@ How about this? For short trades, look for a sell signal in RS chart against Nif
 
 Breadth indicator can be plotted using different box-values. Lower box-values will be volatile and higher box-values will be relatively flat. Box-value of 0.25% is useful information for all kinds of traders. But one can track multiple breadth indicators to see if all price charts are indicating exhaustion. Major cyclical Tops and Bottoms get formed during such times. Observe Figure 10.1.3 showing breadth indicator of Nifty-50 for the period of around 15 months, plotted on four different box-values.
 
-![](./images/image-1012.png)
+![](images/image-1012.png)
 
 Higher box-value indicators move at a slow pace and hence have a less-cluttered look. Lower box- value indicators oscillate smoothly but they are more aggressive and generate more signals compared to others. When multi-box-value breadth indicators are in sync and at an extreme zone, it is time to pay serious attention to the patterns that indicate reversal. For example, look what happened during late Jan 2015 and late February 2016 in the above charts. These specific instances are highlighted by arrows, indicating buying / selling extremes. Post these instances, Nifty made significant tops and bottoms respectively.
 
@@ -135,7 +135,7 @@ There are many possible rules that can be designed using breadth. The area of ex
 
 **Figure 10.1.4: Nifty daily 0.25% x 3 cl DT-percent P&F Breadth chart**
 
-![](./images/image-1013.png)
+![](images/image-1013.png)
 
 Instances when the momentum is strong will push the breadth to the extreme zone, it is a sign that the market should be given some breathing space. When the breadth indicator is at an overbought extreme, the risk–reward parameter is not typically in favor of the bulls. Hence, the position sizing should be reduced for Fresh longs. Same way, oversold breadth suggests that risk–reward for fresh shorts is not favorable. So, breadth tells us what not to do. Markets at an extreme zone may not necessarily reverse immediately. They can turn into a Sideways or volatile phase. It is therefore wise to step aside until the breadth extreme condition is resolved and it moves away from the extremes. I call it a yellow signal. We have three traffic signal rules in India, Green, Red and Yellow. Breadth in extreme zone is analogous to the yellow traffic signal in trading. One should slow down the accelerator and reduce the speed.
 
@@ -151,7 +151,7 @@ Below is the 0.25% x 3 DT-percent breadth indicator of Nifty, plotted along with
 
 **Figure 10.1.5: Nifty daily 0.25% x 3 cl DT-percent P&F Breadth chart plotted along with 5-column SMA**
 
-![](./images/image-1014.png)
+![](images/image-1014.png)
 
 Above is an example of applying trend indicator on breadth. Bearish crossover once breadth line moves above 50 and bullish crossover below 20 are useful tools to apply contra –trend strategies.
 
@@ -161,7 +161,7 @@ Let me show you an interesting chart. Have a look at 0.25% x 3 DT-percent breadt
 
 **Figure 10.1.6: Nifty daily 0.25% x 3 cl DT-percent P&F Breadth chart**
 
-![](./images/image-1015.png)
+![](images/image-1015.png)
 
 Breadth was in neutral zone for about six months and Nifty went from ~8600 to ~9800 during this period. It helps us in identifying strong trends and focusing on continuation breakouts during such phase and avoiding mean reversion techniques. Price oscillators would typically show overbought reading during such rally. The breadth considers the trend of all the group constituents and tracking it will help one assess the overall state of the market.
 
@@ -173,11 +173,11 @@ We have seen breadth of Nifty-50, which should usually be followed to gauge the 
 
 Being cautious when there is euphoria associated with mid-caps and small caps can save one from getting stuck at the wrong levels. Figure 10.1.7 and 10.1.8 shows the 1% x 3, DT-percent breadth indicator chart of Nifty-500 and Nifty Mid-Small cap 400, respectively.
 
-![](./images/image-1016.png)
+![](images/image-1016.png)
 
 **Figure 10.1.7: Nifty 500 daily 1% x 3 cl DT-percent P&F Breadth chart**
 
-![](./images/image-1017.png)
+![](images/image-1017.png)
 
 All three approaches discussed can be observed on the above charts.
 
@@ -187,7 +187,7 @@ Below is an example of a table showing breadth reading and comment against all s
 
 **Figure 10.1.9: Nifty all sectors breadth indicator reading**
 
-![](./images/image-1018.png)
+![](images/image-1018.png)
 
 Sector Relative Strength and Breadth can help to ascertain favorable risk–reward setups in a sector. Price and / or Relative Strength breakout in sector index when breadth is in neutral zone is an effective setup. When breadth of any sector is in extreme zone, look for the RS chart for indication of reversal – this could be one of the best reversal setups. One can also monitor the breadth of the personal portfolio on a regular basis or a group of interesting stocks to identify exhaustion. Breadth is one of the most important, logical and vital tool in any trading kit. The best part is that it complements other methods of analysis.
 
@@ -199,7 +199,7 @@ Figure shown below is 1 x 3 P&F chart of 1% x 3 DT-Percent breadth indicator cha
 
 **Figure 10.1.10: 1 x 3 P&F chart of Nifty daily 0.25 x 3 cl DT-percent P&F Breadth**
 
-![](./images/image-1019.png)
+![](images/image-1019.png)
 
 The above P&F chart was plotted using absolute box-value 1, because it is an oscillator going to move within specific range; it is not a price range where log value is important. This can make all readings we discussed above very simple and objective. Follow pattern retest and breakouts during extreme zones. In fact, simple column reversal during extreme zones can be helpful because a price can remain there for a long time during strong trends. In simple words, we don't know how far the breadth can go after crossing 60 or going below 20, nor do we know how long it will remain at those extremes. A column reversal pattern will help in timely indication of an impending reversal and patterns will provide further confirmation. Bearish patterns on P&F chart of breadth are very helpful and turn out to be leading signals many of the times.
 
@@ -251,13 +251,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_oe4ad4.jpg)
+![Meenalochani .](images/img_oe4ad4.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -299,7 +299,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

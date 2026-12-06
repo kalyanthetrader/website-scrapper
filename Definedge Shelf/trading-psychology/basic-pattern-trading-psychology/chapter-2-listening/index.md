@@ -125,13 +125,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_xyfmmh.jpg)
+![Meenalochani .](images/img_xyfmmh.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -147,7 +147,7 @@ Inline Feedbacks
 
 View all comments
 
-![RUSHABH SURESHCHANDRA MAISURIA](./images/img_0uqkhk.jpg)
+![RUSHABH SURESHCHANDRA MAISURIA](images/img_0uqkhk.jpg)
 
 Member
 
@@ -161,7 +161,7 @@ The same way it’s happening with me right now.
 
 Reply
 
-![PRASHANT SHAH](./images/img_1gnvkr.jpg)
+![PRASHANT SHAH](images/img_1gnvkr.jpg)
 
 Author
 
@@ -182,7 +182,7 @@ Prashant
 
 Reply
 
-![PRAVESH KUMAR SAINI](./images/img_7zs2hw.jpg)
+![PRAVESH KUMAR SAINI](images/img_7zs2hw.jpg)
 
 Member
 
@@ -196,7 +196,7 @@ Same situation with me
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -217,7 +217,7 @@ Prashant
 
 Reply
 
-![SIVA SANKARA BOKAM](./images/img_l25n5e.jpg)
+![SIVA SANKARA BOKAM](images/img_l25n5e.jpg)
 
 Member
 
@@ -231,7 +231,7 @@ all these issues are i am facing
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -252,7 +252,7 @@ Prashant
 
 Reply
 
-![MAYUR SHANKARLAL TRIVEDI](./images/img_3wofz6.jpg)
+![MAYUR SHANKARLAL TRIVEDI](images/img_3wofz6.jpg)
 
 Member
 
@@ -280,7 +280,7 @@ Last edited 1 year ago by MAYUR SHANKARLAL TRIVEDI
 
 Reply
 
-![Nileshkumar MoreshwarPawar](./images/img_u0plz7.jpg)
+![Nileshkumar MoreshwarPawar](images/img_u0plz7.jpg)
 
 Member
 
@@ -320,7 +320,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

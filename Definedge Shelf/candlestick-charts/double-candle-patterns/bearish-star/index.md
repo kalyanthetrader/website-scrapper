@@ -29,29 +29,29 @@ Bearish Star is a two-candle formation.
 
 Imagine a strong bullish body candle appears in the uptrend.
 
-![](./images/image-261.png)
+![](images/image-261.png)
 
 The price gaps up in the next session, it opens above the closing price of the previous bullish candlestick formation.
 
-![](./images/image-262.png)
+![](images/image-262.png)
 
 The price doesn’t move much in the next session.
 
-![](./images/image-263.png)
+![](images/image-263.png)
 
 Irrespective of the color of the candle, the body of the next session candle is relatively smaller.  This is an indication that bulls are becoming weak. It indicates that the bulls are possibly losing the momentum.
 
-![](./images/48-1-1024x619.png)
+![](images/48-1-1024x619.png)
 
 Bearish star is a bearish trend reversal pattern. Smaller the body of the next session, better it is. If second candle is Doji, it is a stronger formation and known as a Bearish Doji star.
 
-![](./images/image-264.png)
+![](images/image-264.png)
 
 This formation needs more confirmation. Price sustaining below the body of the second candle in the subsequent sessions is a bearish sign.
 
 You will find these patterns in the pattern as well as system builder section of the Definedge software.
 
-![](./images/image-23.png)_Bearish Doji Star resulted in a change of trend. Notice a candle with a long upper shadow after the bearish star pattern that indicated supply at higher level._
+![](images/image-23.png)_Bearish Doji Star resulted in a change of trend. Notice a candle with a long upper shadow after the bearish star pattern that indicated supply at higher level._
 
 [Previous](../bearish-counter-attack-lines/index.md)
 
@@ -63,13 +63,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ttsgq7.jpg)
+![Meenalochani .](images/img_ttsgq7.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -111,7 +111,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Swing Breakout Patterns
@@ -32,7 +32,7 @@ Renko charts are basically swing charts. A series of bullish or bearish bricks r
 
 Below chart shows a series of bullish and bearish bricks.
 
-![](./images/image-382.png)![](./images/image-352.png)
+![](images/image-382.png)![](images/image-352.png)
 
 A series of bricks in one direction is called a swing move. A series of bullish bricks indicates a bullish trend and a series of bearish bricks captures a bearish trend. As discussed earlier, a brick reversal occurs only when the reversal criteria is met. Hence, the price in a daily Renko chart can progress in the same brick colour for several days until the brick reversal criteria is met.
 
@@ -45,7 +45,7 @@ This basically implies that there will be a swing high or swing low at every bri
 
 Below chart explains swing breakout formations.
 
-![](./images/image-353.png)
+![](images/image-353.png)
 
 A bullish swing breakout from an immediate previous swing high (left) and a bearish swing breakout from an immediate previous swing low (right)
 
@@ -57,13 +57,13 @@ Please note that a breakout above or below the immediate previous swing high or 
 
 Bullish and bearish swing breakouts in the daily 1% brick value Renko chart of BEML are shown below.
 
-![](./images/image-354.png)
+![](images/image-354.png)
 
 A, B, C, E, G and L are bullish swing breakouts while D, F, I, J, K and M are bearish swing breakout patterns. Pattern H is a resistance level and N shows a double bottom support pattern.
 
 Below is a BAJAJAUTO daily 1% brick Renko Chart showing swing breakouts.
 
-![](./images/image-355.png)
+![](images/image-355.png)
 
 Bullish and bearish swing breakouts in the daily 1% brick value Renko chart of Bajaj Auto. A, C, D, G and J are bearish swing breakouts, while B, E, F, H, I, K, M and N are bullish swing breakout patterns. Pattern C is also a multiple-swing breakout and L is a double bottom support pattern.
 
@@ -74,7 +74,7 @@ Price going above the previous swing high has bullish implications. As noted, th
 - A bullish swing breakout pattern fails if the price falls one brick below the swing low.
 - A bearish swing breakout pattern will get invalidated if the price goes one brick above the swing high of the pattern - see below chart.
 
-![](./images/image-383.png)
+![](images/image-383.png)
 
 The failure levels highlighted in Figure 3.6 can be used as stop loss when initiating trades. This approach has the advantage of objectively identifying the initial risk in the trade. If the risk in a particular trade is unaffordable, you can skip that trade and wait for the next suitable opportunity. Or, you can adjust the position size (explained later in the book) while initiating the trade and add to the position later if the initial stop loss is too wide.
 
@@ -82,7 +82,7 @@ Renko chart swing breakouts can also be effective when it comes to trailing the 
 
 Let’s have a look at the chart of Maruti in below chart. Trailing stop loss technique based on Renko swing breakout patterns in the daily 1% brick value Renko chart of Maruti.
 
-![](./images/image-384.png)
+![](images/image-384.png)
 
 Once established, a trend can be analysed, or traded, using continuation swing breakout patterns. But look carefully at all the points shown by arrows in above chart. The stop could have been trailed at the bearish swing breakout level (one brick below previous swing low) as the bullish bricks advance. Interestingly, there is no bearish swing breakout pattern in the above chart of Maruti in from levels of around \` 4,800 in November 2017 to about \` 9,700 in December 2017.
 
@@ -96,11 +96,11 @@ Have a look at below chart showing a series of bullish bricks followed by a seri
 
 Before reading further, guess at what level bullish swing breakout will get occured.
 
-![](./images/image-386.png)
+![](images/image-386.png)
 
 From the chart shown above, it can be observed that a bullish swing breakout will occur if the price goes to, or above, 1,100.
 
-![](./images/image-387.png)
+![](images/image-387.png)
 
 Bullish swing breakout gets formed above 1,100 after a series of bullish bricks triggered a bullish swing breakout pattern when the latest brick got formed at the price level of 1,100.
 
@@ -116,7 +116,7 @@ Bullish swing extension is a method of extending, or projecting, the corrective 
 
 **Calculation of bullish swing extension**
 
-![](./images/image-356.png)
+![](images/image-356.png)
 
 Consider a bullish swing breakout pattern formed at Point A in Figure 3.10. Once the breakout gets triggered, one counts the number of bricks from the top of the corrective swing move from Point B to the swing low at Point C, and multiply it with the brick value. You then add the result to the breakout price at point B.
 
@@ -136,7 +136,7 @@ A bullish extension gets negated if the price falls below the low of Point C bef
 
 Let us now consider a bearish swing extension - see below image showing the calculation of bearish swing.
 
-![](./images/image-357.png)
+![](images/image-357.png)
 
 In above image, the swing breakout happens at Point A, where we can plot a bearish projection. The formula for bearish swing extension projection, is as follows:
 
@@ -168,7 +168,7 @@ As noted earlier, these extensions are not only price projections or targets fro
 
 In an uptrend, for example, the achievement of extension levels shows the strength of the bullish breakout, and non-achievement indicates underlying weakness since the price could not even travel up to corrective bricks from the breakout level.
 
-![](./images/image-385.png)
+![](images/image-385.png)
 
 [Next](../multi-brick-breakout-patterns/index.md)
 
@@ -178,13 +178,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_yr5onm.jpg)
+![Meenalochani .](images/img_yr5onm.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -200,7 +200,7 @@ Inline Feedbacks
 
 View all comments
 
-![VED PRAKASH MISHRA](./images/img_d1x14p.jpg)
+![VED PRAKASH MISHRA](images/img_d1x14p.jpg)
 
 Member
 
@@ -240,7 +240,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

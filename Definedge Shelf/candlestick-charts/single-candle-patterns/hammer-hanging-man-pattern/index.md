@@ -27,27 +27,27 @@ Type: Weak
 
 Hammer or Hanging man are a single candlestick pattern with no or a very little upper shadow. The pattern looks like the Hammer, hence the name.
 
-![](./images/image-92.png)
+![](images/image-92.png)
 
 The major feature of this pattern is the long lower shadow. Longer the lower shadow, stronger the pattern. To quantify, the shadow should be at least 2 times of the body. For example, if the size of the body is 10 points, the size of the shadow should be more than 20 points.
 
-![](./images/image-94.png)
+![](images/image-94.png)
 
 The color of this candlestick pattern is not very important.
 
-![](./images/dogi-1024x552.jpg)
+![](images/dogi-1024x552.jpg)
 
 The price went down after the opening but bulls manage to recover the major portion. If the close higher than the open, the color will be green. If they close lower than the open, the color will be red. Therefore, the color is not very important, size of the body is important. Lower the size of the body and higher the shadow, stronger the pattern.
 
-![](./images/image-104.png)
+![](images/image-104.png)
 
 When this pattern appears in the downtrend, it is known as Hammer.
 
-![](./images/image-107.png)
+![](images/image-107.png)
 
 When this pattern appears in uptrend, it is known as Hanging man.
 
-![](./images/image-111.png)
+![](images/image-111.png)
 
 So, the Hammer is a bullish reversal pattern and the hanging man is a bearish reversal pattern.
 
@@ -67,7 +67,7 @@ After the price has reacted by moving higher new buyers will emerge as they see 
 
 _Hanging Man:_ In case of hanging man appearance the previous trend is Up so bulls were in full control taking the price higher and higher. On hanging man day the long lower shadow suggest that bears are able to enter in the market that’s why the price moved lower but the lower prices suggest and emergence of bear. There are chances that bear might come back stronger next day though this pattern is slightly less convincing then Hammer. Another point of view is those who are in long trade in uptrend are likely to book there profit by taking short position ,more so if Hanging man appears at previous resistance, this will create a supply for the stock and will take the price downward. Seeing the price going south new short seller might appear and put fresh short orders creating a further supply and so the trend might reverse to an down trend.
 
-![](./images/image-112.png)
+![](images/image-112.png)
 
 More lower shadows in a particular price area shows the strong demand area and more higher shadows in a particular area shows more supply area.
 
@@ -81,11 +81,11 @@ Below are charts showing Hammer & Hanging man pattern.
 
 Below are examples of Hammer pattern.
 
-![](./images/Hammer-1024x500.png)![](./images/image-114.png)
+![](images/Hammer-1024x500.png)![](images/image-114.png)
 
 Below is an example of Hanging man pattern that appears in uptrend.
 
-![](./images/image-115.png)![](./images/Hanging-man-1024x507.png)
+![](images/image-115.png)![](images/Hanging-man-1024x507.png)
 
 The candle before Hanging man pattern in above chart is a shooting star pattern. Let's discuss it in the next post.
 
@@ -99,13 +99,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_b55t38.jpg)
+![Meenalochani .](images/img_b55t38.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -147,7 +147,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

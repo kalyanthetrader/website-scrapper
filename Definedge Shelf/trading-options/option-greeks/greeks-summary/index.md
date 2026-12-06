@@ -87,7 +87,7 @@ Now when you have knowledge about Greeks, see if you can relate to the below sta
 
 Gamma and Theta are like Tom and Jerry. They can never be friends.
 
-![](./images/image-213.png)
+![](images/image-213.png)
 
 Gamma and Theta have an inverse relationship.
 
@@ -145,7 +145,7 @@ With the above knowledge, let's see what Greeks would do with a simple Long and 
 
 Below is an example of Buying Nifty 15800 strike price Call.
 
-![](./images/image-214.png)
+![](images/image-214.png)
 
 Long in Options with bullish bias. Below are the traits.
 
@@ -158,7 +158,7 @@ Long in Options with bullish bias. Below are the traits.
 
 Below is an example of Buying Nifty 15800 strike price Put.
 
-![](./images/image-215.png)
+![](images/image-215.png)
 
 Long in Options with bearish bias. Below are the traits.
 
@@ -171,7 +171,7 @@ Long in Options with bearish bias. Below are the traits.
 
 Below is an example of Shorting Nifty 15800 strike price Call.
 
-![](./images/image-216.png)
+![](images/image-216.png)
 
 Short in Options with bearish bias. Below are the traits.
 
@@ -184,7 +184,7 @@ Short in Options with bearish bias. Below are the traits.
 
 Below is an example of Shorting Nifty 15800 strike price Put.
 
-![](./images/image-217.png)
+![](images/image-217.png)
 
 Short in Options with bullish bias. Below are the traits.
 
@@ -225,13 +225,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_mt9xbi.jpg)
+![Meenalochani .](images/img_mt9xbi.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -273,7 +273,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

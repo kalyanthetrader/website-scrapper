@@ -27,7 +27,7 @@ It’s a mean reversion as well as a pull back setup. Meaning, we can trade it w
 
 The setup shows that there is a failure of breakout. See below image.
 
-![](./images/image-213.png)
+![](images/image-213.png)
 
 B = Breakout. From previous high in this example.
 
@@ -39,7 +39,7 @@ This is an example of bearish trend reversal pattern. There is a trade opportuni
 
 See below image for bullish trend reversal setup.
 
-![](./images/image-214.png)
+![](images/image-214.png)
 
 B = Bearish breakout. Price went below previous bottom.
 
@@ -53,19 +53,19 @@ Swing failure is a concept. Previous high and low points are used in above examp
 
 See below chart of Nifty.
 
-![](./images/image-215.png)
+![](images/image-215.png)
 
 B is a bullish breakout, price went above previous important high. M is a small move in favour of bulls. R is a reversal point where price went below point B.
 
 Another chart of Nifty showing bullish reversal.
 
-![](./images/image-216.png)
+![](images/image-216.png)
 
 B is bearish breakout; price went below previous strong bearish candle. M is a move in favour. R is a reversal candle and price going above point B.
 
 Below is a daily candlestick chart of Nifty with 50-day moving average applied on it.
 
-![](./images/image-217.png)
+![](images/image-217.png)
 
 B is a bearish breakout with strong bearish candle. Price went below the moving average. M is a move in favour of bears. R is a reversal point where price moved above the moving average line.
 
@@ -83,7 +83,7 @@ Even a single candle with lower shadow or upper shadow below for breakout will q
 
 See below image.
 
-![](./images/image-221-1024x512.png)Breakout, Move and reversal, occurred in a single candle itself.
+![](images/image-221-1024x512.png)Breakout, Move and reversal, occurred in a single candle itself.
 
 When this setup occurs in the uptrend, it offers a bullish pullback trade opportunity. When it occurs in the downtrend, it offers bearish pullback trade opportunity.
 
@@ -91,7 +91,7 @@ There is also a concept of warning sign in this setup.
 
 See below chart of Nifty.
 
-![](./images/image-218.png)
+![](images/image-218.png)
 
 B is a trendline breakout. M is a small move in favour of bulls. W is a warning sign when price went below the price level at point B where bullish breakout happened. R is a reversal point when price went below the trend line.
 
@@ -99,13 +99,13 @@ This concept is applicable on all charting method.
 
 Below is a Nifty 0.25% x 3 P&F chart for example.
 
-![](./images/image-219.png)
+![](images/image-219.png)
 
 B is a breakout when price went above previous important high. M is a move in favour of bulls. R is a reversal point when price went below the breakout level.
 
 Below is a Nifty 0.25% x 3 P&F chart plotted with 45-degree trendline plotted on it.
 
-![](./images/image-220.png)
+![](images/image-220.png)
 
 At B price went below the 45-degree line plotted from the previous bottom. At M, there is a small move in the breakout column itself. At R, price went above the 45-degree trendline and previous breakout point B. This setup is followed by a breakout from the trend line plotted from important top.
 
@@ -121,13 +121,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_b9eiq6.jpg)
+![Meenalochani .](images/img_b9eiq6.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -169,7 +169,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -17,25 +17,25 @@
 
 by **PRASHANT SHAH** \-
 
-“We are not makers of history. We are made by history.” – Martin Luther King Jr. In this book, we will delve into the concept of ‘Momentum,’ exploring it in depth and developing effective momentum investing and trading strategies. To begin this journey, I will start with a discussion on key studies, historical insights, and ... [Read more](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-1-the-roots/%20%22Chapter%201:%20The%20Roots%22.md)
+“We are not makers of history. We are made by history.” – Martin Luther King Jr. In this book, we will delve into the concept of ‘Momentum,’ exploring it in depth and developing effective momentum investing and trading strategies. To begin this journey, I will start with a discussion on key studies, historical insights, and ... [Read more](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-1-the-roots/%20%22Chapter%201%3A%20The%20Roots%22.md)
 
 ## [Chapter 2: The Momentum](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-2-the-momentum/index.md)
 
 by **PRASHANT SHAH** \-
 
-“Momentum begets momentum, and the best way to start is to start.” – Gil Penchina. We have discussed about research papers and experiments highlighting that momentum persists across markets, countries, indices, sectors, and asset classes. In this chapter, we will delve deeper into the concept of momentum to gain a more comprehensive understanding. While discussing ... [Read more](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-2-the-momentum/%20%22Chapter%202:%20The%20Momentum%22.md)
+“Momentum begets momentum, and the best way to start is to start.” – Gil Penchina. We have discussed about research papers and experiments highlighting that momentum persists across markets, countries, indices, sectors, and asset classes. In this chapter, we will delve deeper into the concept of momentum to gain a more comprehensive understanding. While discussing ... [Read more](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-2-the-momentum/%20%22Chapter%202%3A%20The%20Momentum%22.md)
 
 ## [Chapter 1: The Roots](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-1-the-roots/index.md)
 
 by **PRASHANT SHAH** \-
 
-“We are not makers of history. We are made by history.” – Martin Luther King Jr. In this book, we will delve into the concept of ‘Momentum,’ exploring it in depth and developing effective momentum investing and trading strategies. To begin this journey, I will start with a discussion on key studies, historical insights, and ... [Read more](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-1-the-roots/%20%22Chapter%201:%20The%20Roots%22.md)
+“We are not makers of history. We are made by history.” – Martin Luther King Jr. In this book, we will delve into the concept of ‘Momentum,’ exploring it in depth and developing effective momentum investing and trading strategies. To begin this journey, I will start with a discussion on key studies, historical insights, and ... [Read more](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-1-the-roots/%20%22Chapter%201%3A%20The%20Roots%22.md)
 
 ## [Chapter 2: The Momentum](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-2-the-momentum/index.md)
 
 by **PRASHANT SHAH** \-
 
-“Momentum begets momentum, and the best way to start is to start.” – Gil Penchina. We have discussed about research papers and experiments highlighting that momentum persists across markets, countries, indices, sectors, and asset classes. In this chapter, we will delve deeper into the concept of momentum to gain a more comprehensive understanding. While discussing ... [Read more](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-2-the-momentum/%20%22Chapter%202:%20The%20Momentum%22.md)
+“Momentum begets momentum, and the best way to start is to start.” – Gil Penchina. We have discussed about research papers and experiments highlighting that momentum persists across markets, countries, indices, sectors, and asset classes. In this chapter, we will delve deeper into the concept of momentum to gain a more comprehensive understanding. While discussing ... [Read more](../../../master-momentum-investing-trading-strategies/understanding-momentum/chapter-2-the-momentum/%20%22Chapter%202%3A%20The%20Momentum%22.md)
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -61,7 +61,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

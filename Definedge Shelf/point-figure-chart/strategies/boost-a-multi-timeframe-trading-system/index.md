@@ -40,11 +40,11 @@ Let’s design it on Point & Figure charts:
 
 “‘O’ at same level” condition shows that price is at a support level – Please read our Newsletter dated 13th April 2020 for more details.
 
-![](./images/BOOST_0.png)
+![](images/BOOST_0.png)
 
 I would add Weak breakout condition also in this. Below is an image explaining bullish Weak Breakout pattern.
 
-![](./images/BOOST_1.png)
+![](images/BOOST_1.png)
 
 After Double-bottom sell pattern, bears could not take price down by more than 2-boxes and column reversed to ‘X’. It is a bullish swing failure pattern and indicates that bears are weak. Support was breached but bulls managed to take price above the support level.
 
@@ -52,13 +52,13 @@ After Double-bottom sell pattern, bears could not take price down by more than 2
 
 If price is in a column of ‘X’ – it is in uptrend. Simple yet very useful pattern
 
-![](./images/BOOST_2.png)
+![](images/BOOST_2.png)
 
 **3) Probable breakout on lower timeframe**
 
 Double-top buy is a bullish breakout pattern. There is a pattern called ‘Not Double-top buy’.
 
-![](./images/BOOST_3.png)
+![](images/BOOST_3.png)
 
 Not Double top buy pattern shows us the list of stocks which are in column of ‘X’ but double-top buy pattern has not been triggered as yet.
 
@@ -86,7 +86,7 @@ This will help you to remember the strategy.
 
 Below is a table showing conditions against each box-value.
 
-![](./images/BOOST_4.png)
+![](images/BOOST_4.png)
 
 ##### **Scanner:**
 
@@ -133,7 +133,7 @@ Steps
 - Select Group name
 - Select appropriate conditions for each box-value. Check below image:
 
-![](./images/BOOST_5.jpg)
+![](images/BOOST_5.jpg)
 
 Run the scan
 
@@ -142,13 +142,13 @@ You will see a table with score against each box-value.
 - If score is 1, stock qualifies for the condition selected for that box-value.
 - If score is 0, stock is not qualified.
 
-![](./images/BOOST_6.jpg)
+![](images/BOOST_6.jpg)
 
 If total score is 4, stock is qualified for all conditions and you will be able to see that in the remark column.
 
 We can sort that column and check the list of qualified stocks and probable breakout candidates.
 
-![](./images/BOOST_7.jpg)
+![](images/BOOST_7.jpg)
 
 You can also export this list and check stocks having score of 3 to check which condition was missed. They can also be interesting candidates.
 
@@ -166,13 +166,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_1ekpwf.jpg)
+![Meenalochani .](images/img_1ekpwf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -214,7 +214,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

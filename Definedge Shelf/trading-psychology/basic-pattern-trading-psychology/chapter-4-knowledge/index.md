@@ -115,7 +115,7 @@ Shadow P&L is the reason for the pain you go through when trading. At times, the
 
 **You:** Well, in a candlestick chart, the high and low prices are plotted as shadows. The body is what a price did from open to close. So, this phrase was borrowed from candlestick charting literature.
 
-![](./images/image-50.png)
+![](images/image-50.png)
 
 **Me:** Okay. So, not calculating shadow P&L is like not focusing on the outcome.
 
@@ -125,13 +125,13 @@ Remember, to achieve an actual profit of 30%, you will have to accept seeing a s
 
 For instance, an equity curve is a chart of how a portfolio or trading system has performed. Below is an example of an equity curve chart.
 
-![](./images/image-51.png)
+![](images/image-51.png)
 
 Above the equity curve looks great and shows that the system has generated good returns.
 
 Now, see the corrections or the period when the system did not perform well and went through a drawdown. The lowest point between two equity curve highs is known as a drawdown.
 
-![](./images/image-52.png)
+![](images/image-52.png)
 
 It is practically difficult to remain disciplined and stick to the method during the period A and B shown in the above chart. Most of the people are unlikely to sit through such periods. Hence, the bullish equity curve remains only on the paper for many. There are many wonderful backtested systems that remain good on backtesting only.
 
@@ -335,13 +335,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_dnxphw.jpg)
+![Meenalochani .](images/img_dnxphw.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -383,7 +383,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

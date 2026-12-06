@@ -28,15 +28,15 @@ by **PRASHANT SHAH** -
 
 Price going above previous high is a bullish swing breakout. Price falling below previous bottom is bearish swing breakout.
 
-![](./images/ap_0.png)
+![](images/ap_0.png)
 
 We can trade based on these simple swing breakout patterns. For example, buy when price goes above previous swing high and exit if it falls below the previous bottom. Hence, previous bottom becomes our stop-loss.
 
-![01042021](./images/ap_1.png)
+![01042021](images/ap_1.png)
 
 P&F helps in trading these simple yet effective swing patterns. P& Double-top buy is a bullish swing breakout and double bottom sell is a bearish swing breakout pattern.
 
-![01042021](./images/ap_2.png)
+![01042021](images/ap_2.png)
 
 Using P&F, the pattern becomes objective. We can change the box-value to trade this pattern for short-term, medium-term, and long-term horizon. Box-value can also help us assess the risk
 
@@ -48,13 +48,13 @@ When we scan for the double-top buy pattern, it is possible that stock has trave
 
 See below image.
 
-![01042021](./images/ap_3.png)
+![01042021](images/ap_3.png)
 
 In above image, number of boxes in column of ‘O’ are 7 and boxes in the breakout column are not more than 12. They are defined as 12 because criterion is 7 boxes in retracement column and not more than 5 boxes after the breakout column.
 
 This pattern is defined as ‘Affordable breakout - bullish’ pattern in TradePoint. Similarly, there is ‘Affordable breakout – bearish’ pattern available in TradePoint.
 
-![01042021](./images/ap_4.png)
+![01042021](images/ap_4.png)
 
 These patterns are available in pre-defined pattern list. Criteria of 12 and 7 boxes can be altered based on the risk appetite and the preference of the trader.
 
@@ -72,13 +72,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_faxfwb.jpg)
+![Meenalochani .](images/img_faxfwb.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -94,7 +94,7 @@ Inline Feedbacks
 
 View all comments
 
-![DINESH KUMAR](./images/img_awzlj1.jpg)
+![DINESH KUMAR](images/img_awzlj1.jpg)
 
 Member
 
@@ -108,7 +108,7 @@ Great learning experience and insight. Thank you for sharing valuable informatio
 
 Reply
 
-![PRASHANT SHAH](./images/img_551rhu.jpg)
+![PRASHANT SHAH](images/img_551rhu.jpg)
 
 Author
 
@@ -129,7 +129,7 @@ Prashant
 
 Reply
 
-![MaheshBharadwaj HK](./images/img_8iqw8x.jpg)
+![MaheshBharadwaj HK](images/img_8iqw8x.jpg)
 
 Member
 
@@ -169,7 +169,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

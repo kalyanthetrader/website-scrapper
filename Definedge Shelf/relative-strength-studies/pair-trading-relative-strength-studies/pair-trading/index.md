@@ -38,7 +38,7 @@ Below is a daily ratio chart of Nifty bank to Nifty 50 along with a 40-period si
 
 Figure 9.1: Daily ratio chart of Nifty bank to Nifty 50 along with 40-period simple moving average line.
 
-![](./images/image-766.png)
+![](images/image-766.png)
 
 If we delineate the trend using moving average in the ratio chart, we may simply state that the trend is bullish if the price is above the moving average and vice-versa.
 
@@ -112,7 +112,7 @@ Here is an example. Featured below is a daily 0.25% x 3 P&F RS chart of DR REDDY
 
 Figure 9.2: Daily 0.25% x 3 P&F RS chart of DR REDDY / SUN PHARMA with 10-column moving average.
 
-![](./images/image-767.png)
+![](images/image-767.png)
 
 Pattern A is a four-column triangle breakout that indicated the outperformance of DR REDDY versus SUN PHARMA. It was a strong rally till the double bottom sell pattern triggered at B. Pattern C was a continuation double top buy the pattern. Pattern D is double bottom sell above moving average. Pattern E is a fresh double top buy above moving average that was followed by a fresh double bottom sell below the moving average at F.
 
@@ -137,7 +137,7 @@ Here is an example using daily 0.25% x 3 P&F RS chart of DR REDDY / SUN PHARMA.
 
 Figure 9.3: Daily 0.25% x 3 P&F RS chart of DR REDDY / SUN PHARMA with 10-column moving average.
 
-![](./images/image-768.png)
+![](images/image-768.png)
 
 At A and C, the ratio chart was below the moving average, indicating underperformance of the numerator. Pattern B and D are positive prices moving average crossovers, indicating outperformance by the numerator.
 
@@ -155,7 +155,7 @@ This kind of approach is applicable in instruments that you think move within a 
 
 Image 9.1: Reversal pair trading on the ratio chart
 
-![](./images/image-769.png)
+![](images/image-769.png)
 
 **Bollinger Bands**
 
@@ -169,13 +169,13 @@ We can calculate the average height of this group and let us assume the average 
 
 Image 9.2: Average height of a group of people.
 
-![](./images/image-770.png)
+![](images/image-770.png)
 
 If I say that most people (roughly around 70%) will be covered in 10 cm band from the average number (Band = 10 cm above average and 10 cm below average). Meaning, most people in the group are within 175 cm and 155 cm.
 
 Image 9.2:10 cm deviation from average height of a group of people.
 
-![](./images/image-771.png)
+![](images/image-771.png)
 
 So, we now know that most people are covered in this range. This is known as standard deviation. The 10 cm in this example is a standard deviation.
 
@@ -193,13 +193,13 @@ Bollinger bands are calculated based on the standard deviation from the moving a
 
 Image 9.3: Calculation of Upper, Middle and Lower band
 
-![](./images/image-772.png)
+![](images/image-772.png)
 
 So, there are three lines on the chart when we plot Bollinger bands. Below is a Nifty 50 candlestick chart with Bollinger bands.
 
 Figure 9.4: Nifty 50 Daily candlestick chart with 20,2 Bollinger bands
 
-![](./images/image-773.png)
+![](images/image-773.png)
 
 The moving average lookback period of 20 and a standard deviation offset of two are the default parameters recommended by John Bollinger. That means a 20-period moving average is plotted and the upper and lower bands are plotted 2-standard deviations away bands from the moving average. These bands would cover most of the data. You can experiment with other settings too.
 
@@ -216,7 +216,7 @@ To put it in simple words,
 
 Image 9.4: Trend of bands.
 
-![](./images/image-774.png)
+![](images/image-774.png)
 
 If volatility is higher, the gap between the upper and lower band will be higher or the bands would be expanding. If volatility is low, the gap between the two bands will be smaller or the bands would converge.
 
@@ -224,7 +224,7 @@ If the volatility is significantly low and two bands are in a very tight range, 
 
 Image 9.5: Gap between bands.
 
-![](./images/image-775.png)
+![](images/image-775.png)
 
 The narrow range is expected to be followed by a spike in high volatility or trend (Volatility cycle). Extremely low volatility (Squeeze) is a precursor to high volatility. Look for the breakout after a Squeeze.
 
@@ -234,11 +234,11 @@ Mean reversion strategies may be adopted at band extremes but it needs confirmat
 
 Figure 9.5: Nifty 50 daily candlestick chart with 20, 2 Bollinger bands showing the pattern of Walking the Bands.
 
-![](./images/image-776.png)
+![](images/image-776.png)
 
 Figure 9.6: Nifty 50 daily candlestick chart with 20, 2 Bollinger bands showing the pattern of Walking the Bands.
 
-![](./images/image-777.png)
+![](images/image-777.png)
 
 **Reverse Expansion**
 
@@ -246,7 +246,7 @@ The falling lower band and the rising upper band is known as reverse expansion. 
 
 Figure 9.7: Nifty 50 daily candlestick chart with 20, 2 Bollinger bands showing the reverse expansion pattern.
 
-![](./images/image-778.png)
+![](images/image-778.png)
 
 For Walking the Bands, a reversal from bands and reverse expansion–confirmation is required before considering a trade. It can be in the form of other indicators or volume analysis. My preference would be price pattern confirmation. It helps in planning the trades, placing the stops, and managing the trades.
 
@@ -260,7 +260,7 @@ Below is a daily ratio chart of INFY / TCS along with 20-period Bollinger bands.
 
 Figure 9.8: INFY to TCS Daily ratio chart with 20,2 Bollinger bands.
 
-![](./images/image-779.png)
+![](images/image-779.png)
 
 The strategy based on the above chart would be to buy the pair when the ratio chart turns up from the lower band. A short trade in this pair may be considered when the ratio chart turns down at the upper band. The ratio chart touched the lower band and moved up at point A. It is a pattern suggesting a long trade in the pair. So, the strategy would be to take long trade in INFY and a short trade in TCS. Pattern B is also a bullish pair trade opportunity. At C, the ratio turned lower from the upper band. This is when a short pair strategy may be considered. The short trade would mean selling INFY and buying TCS. Pattern D and F are bullish patterns and E, and G are bearish patterns.
 
@@ -270,7 +270,7 @@ Below is a chart of AXISBANK / ICICIBANK along with 20-period and two-standard d
 
 Figure 9.9: AXISBANK to ICICIBANK Daily ratio chart with 20.2 Bollinger bands.
 
-![](./images/image-780.png)
+![](images/image-780.png)
 
 Pattern A is when there was a reverse expansion. The Bands were trending lower at B. C was a tight squeeze showing that the performance of both the instruments was at par. Pattern D is expanding bands. The ratio went above the lower band at E after the pattern of walking the bands.
 
@@ -290,7 +290,7 @@ Most of the time the indicator remains between 2 and -2.
 
 Image 9.6: Z-score between 2 and -2
 
-![](./images/image-781.png)
+![](images/image-781.png)
 
 The mean reversion strategy based on Z-score on the ratio chart is to buy pair when the indicator reaches below -2-SD and turns up. Close this trade when the indicator moves above the zero line. Sell the pair when the indicator reaches 2-SD and starts falling. Exit the trade when the indicator falls below the zero line.
 
@@ -298,7 +298,7 @@ Below is a daily ratio chart of Nifty bank to Nifty plotted with 20-period Z-Sco
 
 Figure 9.10: Daily ratio chart of Nifty bank to Nifty plotted with 20-period Z-Score.
 
-![](./images/image-782.png)
+![](images/image-782.png)
 
 Point A is when the indicator falls below the 2-SD band after exceeding it. This is when you sell Nifty bank (Numerator) and buy Nifty (Denominator) in the above chart. The indicator went below the zero line at B which is when you exit the trade. The ratio fell hence it was a profitable trade. Pattern C is when the indicator touched -2 and started turning up. Ratio again touched lower band of -2-SD and went up at D. These are the occasions when you buy numerator and sell denominator. The ratio went above zero line at E, where you can cover or exit the long pair trade.
 
@@ -310,7 +310,7 @@ Below is a daily ratio chart of BANK BARODA to CANBK with a 20-period Z-Score in
 
 Figure 9.11: Daily ratio chart of BANK BARODA to CANBK with 20-period Z-Score indicator.
 
-![](./images/image-783.png)
+![](images/image-783.png)
 
 Both stocks in the above chart are from the PSU Bank index. Pattern A, D, E and F are instances when the indicator reached -2-SD when you should buy numerator and sell the denominator. Pattern B, C and G are instances when the indicator reached the upper extreme when you can sell ratio, by shorting the numerator and buying the denominator.
 
@@ -320,7 +320,7 @@ Below is a Daily 1% x 3 P&F RS chart of Maruti to Tata Motors.
 
 Figure 9.12: Daily 1% x 3 P&F RS chart of Maruti to Tata Motors.
 
-![](./images/image-784.png)
+![](images/image-784.png)
 
 Pattern A and C are bullish OOPs patterns and B, and D are bearish OOPs patterns. You can look for reversal patterns in candidates to identify such types of trades.
 
@@ -349,13 +349,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_w88zwa.jpg)
+![Meenalochani .](images/img_w88zwa.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -371,7 +371,7 @@ Inline Feedbacks
 
 View all comments
 
-![SHRINATH VIJAY RASANE](./images/img_hs4hyd.jpg)
+![SHRINATH VIJAY RASANE](images/img_hs4hyd.jpg)
 
 Member
 
@@ -411,7 +411,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

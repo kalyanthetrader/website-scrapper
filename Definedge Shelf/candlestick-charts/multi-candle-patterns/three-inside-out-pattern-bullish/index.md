@@ -29,21 +29,21 @@ Three Inside Out is a three-candle bullish trend reversal pattern.
 
 A bearish candlestick pattern is followed by a bullish candlestick pattern that opens above the closing price and closes below the opening price of its previous candlestick pattern. In other words, the body of the second bullish candle stick pattern is within the body of its previous bearish candle stick pattern. It is an Inside candle, or the Bullish Harami pattern that we discussed earlier.
 
-![](./images/image-312.png)
+![](images/image-312.png)
 
 Above pattern is followed by a bullish candlestick pattern which closes higher than the body of the first bearish candlestick pattern. It is a breakout pattern and known as a Bullish Three Inside Out pattern. It is a bullish trend reversal formation.
 
-![](./images/image-313.png)![](./images/image-314.png)
+![](images/image-313.png)![](images/image-314.png)
 
 The pattern remains bullish as long as price is trading above the low price of the third candle of the pattern. If there are evidence of the demand near the bottom price of the third candle, the bullish trades can be planned in case of price retracement to that level or the price consolidation.
 
-![](./images/image-315.png)
+![](images/image-315.png)
 
 More volume in the third & bullish candle in the pattern indicates that the breakout is strong. Three Inside Out pattern is basically a Bullish Harami pattern breakout in the next candle itself. This pattern is stronger than the Bullish Harami pattern.
 
 Below is a chart example of three inside out pattern.
 
-![](./images/Three-inside-up-bullish-1024x490.png)![](./images/image-178.png)
+![](images/Three-inside-up-bullish-1024x490.png)![](images/image-178.png)
 
 [Previous](../ladder-top/index.md)
 
@@ -55,13 +55,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_603tt8.jpg)
+![Meenalochani .](images/img_603tt8.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -77,7 +77,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Top Bullish & Bearish Patterns - Definedge Shelf
 
@@ -115,7 +115,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

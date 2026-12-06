@@ -85,41 +85,41 @@ Even the charts in Noiseless category are different in nature. Just have a look 
 
 Below is an example a set of data appears across different charting styles.
 
-![](./images/image-150.png)
+![](images/image-150.png)
 
 There are 57 candles in the data (Daily candlestick). A 10-day moving average is also plotted in the above chart.
 
 Below is how line chart looks for the same period and moving average.
 
-![](./images/image-151.png)
+![](images/image-151.png)
 
 Plotted below is the P&F chart of the same data.
 
-![](./images/image-152.png)
+![](images/image-152.png)
 
 There are 19 columns in the chart. A 10-column moving average is also plotted in the above chart.
 
 Below is a Renko chart of the same period.
 
-![](./images/image-153.png)
+![](images/image-153.png)
 
 There are 355 bricks during the same period in Renko chart. A 40-period exponential moving average is also plotted.
 
 Below is a Three line-break chart of the same period.
 
-![](./images/image-154.png)
+![](images/image-154.png)
 
 There are 4 lines on the line break chart of the same data (3-line reversal size).
 
 Below is a Kagi chart during the same period.
 
-![](./images/image-155.png)
+![](images/image-155.png)
 
 There are 37 lines on the Kagi chart during the same period. 10-line moving average is applied on it.
 
 Below is a Heikin-ashi chart during the same period.
 
-![](./images/image-156.png)
+![](images/image-156.png)
 
 There are 57 candles in the Heikin-ashi chart shown along with 10-candle moving average.
 
@@ -133,7 +133,7 @@ Now observe this,
 
 Below image shows the comparison of P&F and Renko chart with moving average plotted on it.
 
-![](./images/image-157.png)
+![](images/image-157.png)
 
 There are four columns in P&F chart while many bricks are printed in the Renko chart. The moving average is calculated on the closing price of each column in the point and figure chart whereas in the Renko chart, the moving average is calculated based on the closing price of each brick.
 
@@ -161,13 +161,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_t31fbv.jpg)
+![Meenalochani .](images/img_t31fbv.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -209,7 +209,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

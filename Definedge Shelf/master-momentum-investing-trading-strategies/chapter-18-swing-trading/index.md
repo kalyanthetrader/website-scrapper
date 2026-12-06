@@ -30,7 +30,7 @@ Lower timeframes combined with noiseless charts are particularly effective for i
 
 Take a look at image 18.1.
 
-![](./images/Image-18_1-ADANIENSOL-0_25-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-18_1-ADANIENSOL-0_25-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 18.1: ADANIENSOL 0.25% x 3 One-min Point & Figure chart.
 
@@ -47,7 +47,7 @@ Lower timeframe swings can be effectively traded using this strategy, allowing t
 
 Refer to Image 18.2.
 
-![](./images/Image-18_2-DIXON-0_15-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-18_2-DIXON-0_15-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 18.2: DIXON 0.15% x 3 One-min Point & Figure chart.
 
@@ -63,7 +63,7 @@ This strategy eliminates the ambiguity of waiting for the closing price to confi
 
 Now, refer to Image 18.3 for further insights.
 
-![](./images/Image-18_3-ADANIGREEN-0_25-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-18_3-ADANIGREEN-0_25-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 18.3: ADANIGREEN 0.25% x 3 One-min Point & Figure chart.
 
@@ -75,7 +75,7 @@ This highlights how stock volatility and price swings could have been effectivel
 
 Refer to Image 18.4 for further analysis.
 
-![](./images/Image-18_4-BHEL-0_15-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-18_4-BHEL-0_15-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 18.4: BHEL 0.15% x 3 One-min Point & Figure chart.
 
@@ -87,7 +87,7 @@ Swing trading requires active market monitoring. If you cannot track the market 
 
 To implement this strategy efficiently, you can also set up intraday alerts or use algos or programs to automate your actions. Positional strategies based on momentum trading plans can also be adapted as swing trading strategies. Lower timeframe noiseless charts provide an excellent approach to swing trading, which is why they are discussed in this chapter.
 
-![](./images/image-20.png)
+![](images/image-20.png)
 
 Me: Can swing strategies be applied only to selected scrips?
 
@@ -107,13 +107,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_cwwf5o.jpg)
+![Meenalochani .](images/img_cwwf5o.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -155,7 +155,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

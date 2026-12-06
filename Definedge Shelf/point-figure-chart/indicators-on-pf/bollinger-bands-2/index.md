@@ -38,19 +38,19 @@ Below are 10-column with 2 standard deviation Bollinger bands plotted on a P&F c
 
 **Image 4.2.1: Mid-price method Bollinger bands on P&F**
 
-![](./images/image-882.png)
+![](images/image-882.png)
 
 Below is same chart plotted with 1 column simple moving average line using mid-price method shown with red color that display the mid-value of every column. It can be seen that the average remained well within bands during entire period except during the last breach when it fell below the lower band.
 
 **Image 4.2.2: Mid-price method Bollinger bands on P&F**
 
-![](./images/image-883.png)
+![](images/image-883.png)
 
 Chart below shows the Bollinger bands plotted with closing price method on the same chart. It is not required for mid-value of the column to be above or below bands to call it a valid breach with this method.
 
 **Image 4.2.3: Closing price method Bollinger bands on P&F**
 
-![](./images/image-884.png)
+![](images/image-884.png)
 
 Breach is very simple to view with closing price method but bands are very wide and difference between both is visible. Though Bands plotted with this method easily display price excursions, the ones plotted with the mid-price methods are more effective and useful.
 
@@ -60,7 +60,7 @@ Below is a figure showing Bollinger bands plotted on P&F chart but X and O are r
 
 **Image 4.2.4: Bollinger bands on P&F swings**
 
-![](./images/image-885.png)
+![](images/image-885.png)
 
 Apart from all popular methods of reading of Bollinger bands, I found behavior of bands quite intriguing and useful when applied on P&F charts.
 
@@ -68,7 +68,7 @@ Broadly there are four types of band behavior that can be distinguished. Flat ba
 
 **Image 4.2.5: Bollinger band shapes**
 
-![](./images/image-886.png)
+![](images/image-886.png)
 
 Below is the explanation in brief and how P&F patterns can be filtered based on it
 
@@ -94,7 +94,7 @@ Below is 1% x 3 chart of Ajanta Pharma plotted with daily closing prices with 10
 
 **Figure 4.2.1: Ajanta Pharma daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-887.png)
+![](images/image-887.png)
 
 Price touched lower band during August 2013 that did not happen again until November 2015. Walking the bands would have been effective strategy during this period. No bearish pattern occurred during the period that witnessed a Follow-through.
 
@@ -106,7 +106,7 @@ Figure below is 0.25% x 3 P&F chart of Amararajabat plotted using daily closing 
 
 **Figure 4.2.2: Amararajabat daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-888.png)
+![](images/image-888.png)
 
 Arrow shows pattern retest formation with series of Low Poles that occurred around same levels. Third occurrence of pole at lower band was followed by expanding bands and the pattern turned out to be a bullish 100% Pole.
 
@@ -116,7 +116,7 @@ Figure shown below is 0.25% x 3 P&F chart of SBI plotted with closing prices.
 
 **Figure 4.2.3: SBI daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-889.png)
+![](images/image-889.png)
 
 Pattern A is Triple Bottom Sell signal that occurred while the bands were expanding. Pattern B and C are bearish patterns at upper band during converging or non-trending bands. Pattern C is Bearish Double Pattern followed by Triangle formation and expanding bands.
 
@@ -124,7 +124,7 @@ When broader markets are trading in a Sideways mode or when bands are not trendi
 
 **Figure 4.2.4: Bank Nifty-I futures one min interval 10 x 3 cl Point & Figure chart**
 
-![](./images/image-890.png)
+![](images/image-890.png)
 
 During the time of above formation, pattern was bearish on daily time frame and bands on them were trending down. As can be seen on the chart, Bands are trending down with series of P&F bearish continuation signals on 4th Jan 2016. Later, bearish formations at flat upper bands indicated resistance and proved important information when context in the higher time frame is known.
 
@@ -138,7 +138,7 @@ Below is a chart of DLF plotted with indicator showing difference between two ba
 
 **Figure 4.2.5: DLF daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-891.png)
+![](images/image-891.png)
 
 Observe how both complement each other. Point A shows indicator coming out from narrow zone, next follow-through Double Bottom Sell signal provide affordable bet. P&F patterns during the time it was in narrow zone could have been avoided. Point B is where indicator came out from exhaustion zone and Follow-through bullish signal gave affordable trading opportunity. Point C is another move indicated by bands where bullish P&F signal could have been traded.
 
@@ -148,7 +148,7 @@ Even Relative High and Relative Low can be easily defined using P&F formations. 
 
 **Figure 4.2.6: SBI daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-892.png)
+![](images/image-892.png)
 
 I have consistently experienced the usefulness of Bollinger bands on P&F on time interval charts.
 
@@ -168,7 +168,7 @@ applicable in P&F charts. Vertical plotting is the advantage and patterns comple
 
 **Figure 4.4.4: Century textile daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-904.png)
+![](images/image-904.png)
 
 Explore your favorite indicators on P&F, and take advantage of strength of both the worlds. But discussion on indicator doesn't end here.
 
@@ -182,13 +182,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_9rvf5c.jpg)
+![Meenalochani .](images/img_9rvf5c.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -230,7 +230,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

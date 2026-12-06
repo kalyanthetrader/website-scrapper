@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Renko ABCD
@@ -26,7 +26,7 @@ Harmonic patterns are popular reversal patterns. One can refer to the book writt
 
 ABCD is a three leg pattern, with AB being first move, BC the second, and CD the third. Rules of the Renko ABCD pattern are explained below with the help of below chart.
 
-![](./images/image-423.png)
+![](images/image-423.png)
 
 Bullish Renko ABCD (left) and bearish Renko ABCD (right) patterns
 
@@ -50,13 +50,13 @@ From a trading perspective, one can short upon the bearish brick reversal with t
 
 Below is a chart of TCS showing a bullish ABCD pattern.
 
-![](./images/image-424.png)
+![](images/image-424.png)
 
 Bullish Renko ABCD pattern in a 1% brick value daily Renko chart of TCS which was in an up trend but witnessed a three-leg correction from April to May 2018. The price resumed its uptrend post the ABCD corrective pattern. Can you spot the four one-back patterns earlier in the up trend?
 
 Below is a chart of Century Textile showing a bearish ABCD pattern. Bearish Renko ABCD pattern in a 1% brick value daily Renko chart of Century Textile.
 
-![](./images/image-1169-1024x667.png)
+![](images/image-1169-1024x667.png)
 
 The ABCD pattern that got formed at the higher prices was followed by a bearish one-back pattern after which we witnessed a sharp fall in price. Yes, ABCD was also a bullish two-back pattern.
 
@@ -82,13 +82,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_7mbul2.jpg)
+![Meenalochani .](images/img_7mbul2.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -130,7 +130,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -25,39 +25,39 @@ by **PRASHANT SHAH** -
 
 ###### How one can shortlist sectors and stocks that are outperforming or underperforming in a simple manner by using scanners in TradePoint.    In TradePoint there is a feature under Table --> Relative Strength report.
 
-![](./images/POIS_0.png)
+![](images/POIS_0.png)
 
 This table captures sectors that are outperforming or underperforming against Nifty 50 in the Daily time frame. So, I have selected NSE All sectors as the Group and in Scrip 2, I have selected Nifty 50. I have chosen Daily time frame for analysis.
 
 The scanner output indicates that there are three sectors that are outperforming against Nifty 50.
 
-![](./images/POIS_1.png)
+![](images/POIS_1.png)
 
 I changed the frequency or time frame from Daily to Weekly and found that Nifty IT and Nifty Pharma is outperforming against Nifty 50
 
-![](./images/POIS_2.png)
+![](images/POIS_2.png)
 
 Again I have run the same scanner on Monthly time frame and found that Nifty Realty and Nifty IT are outperforming against Nifty 50.
 
-![](./images/POIS_3.png)
+![](images/POIS_3.png)
 
 After Monthly have change the frequency to yearly and found that Nifty IT and Nifty Pharma is outperforming against the nifty 50. In every time frame, Nifty IT and Nifty Pharma sectors are outperforming against the Nifty 50.
 
 Now that outperforming sectors across timeframes are identified, I wish to know which stocks to focus from the Nifty IT sector. Again I will run the same scanner and this time in the Group I have selected IT index and in scrip 2 Nifty IT is selected. I start off with the scanner in the Daly timeframe.
 
-![](./images/POIS_4.png)
+![](images/POIS_4.png)
 
 So above marked stock is outperforming against Nifty IT in daily time frame
 
-![](./images/POIS_5.png)
+![](images/POIS_5.png)
 
 On weekly basis I found that MPHASIS and LTI is outperforming against the Nifty IT.
 
-![](./images/POIS_6.png)
+![](images/POIS_6.png)
 
 On Monthly basis also MPHASIS and LTI is outperforming.
 
-![](./images/POIS_7.png)
+![](images/POIS_7.png)
 
 On yearly basis too, LTI and MINDTREE are outperforming. So I can easily say that LTI and MPHASIS are the outperforming stocks across multiple time frames from the Nifty IT sector.
 
@@ -67,7 +67,7 @@ Simple answer is in both the stocks, long positions may be considered on every P
 
 Below is chart of LTI and Mphasis and hope it helps in identifying trade entry and exits.
 
-![](./images/POIS_8.png)![](./images/POIS_9.png)
+![](images/POIS_8.png)![](images/POIS_9.png)
 
 [Previous](../breadth-rs-seasonality/index.md)
 
@@ -79,13 +79,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_t4n9py.jpg)
+![Meenalochani .](images/img_t4n9py.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -127,7 +127,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

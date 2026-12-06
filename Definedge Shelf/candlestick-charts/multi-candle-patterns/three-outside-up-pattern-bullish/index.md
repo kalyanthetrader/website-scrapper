@@ -29,19 +29,19 @@ Three Outside Up is a three-candle bullish trend reversal pattern.
 
 A bearish candlestick pattern is followed by a bullish candlestick pattern that opens below the closing price and closes above the opening price of its previous candlestick pattern. In other words, the body of the second bullish candle stick pattern engulfs the body of its previous bearish candle stick pattern. It is a Bullish Engulfing pattern that we discussed earlier.
 
-![](./images/image-320.png)
+![](images/image-320.png)
 
 Above pattern is followed by a bullish candlestick pattern which closes higher than the body of the previous bullish candlestick pattern. It is a breakout pattern and known as a Bullish Three Outside Up pattern. It is a bullish trend reversal formation.
 
-![](./images/image-321.png)
+![](images/image-321.png)
 
 The pattern remains bullish as long as price is trading above the high price of the third candle of the pattern. More volume in the third & bullish candle in the pattern indicates that the breakout is strong. Three Outside Up pattern is basically a Bullish Engulfing pattern breakout in the next candle itself. This pattern is stronger than the Bullish Engulfing pattern.
 
-![](./images/image-322.png)
+![](images/image-322.png)
 
 Below is a chart example of Three Outside up pattern.
 
-![](./images/image-180.png)![](./images/image-181.png)
+![](images/image-180.png)![](images/image-181.png)
 
 [Previous](../../single-candle-patterns/single-candlestick-patterns/index.md)
 
@@ -53,13 +53,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_5jb5rs.jpg)
+![Meenalochani .](images/img_5jb5rs.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -101,7 +101,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

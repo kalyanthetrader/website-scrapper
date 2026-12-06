@@ -40,7 +40,7 @@ P&F charts are plotted vertically, while Renko charts are plotted diagonally. Bo
 
 Take a look at Image 7.1, which illustrates a price movement displayed on a line chart.
 
-![](./images/Image-7_1-Line-chart.png)
+![](images/Image-7_1-Line-chart.png)
 
 Image 7.1: Line chart.
 
@@ -48,25 +48,25 @@ We can connect the closing prices of each day and draw a line chart. In image 7.
 
 Let us divide this price move into a fixed number of boxes of say 10-points each. Have a look at the image 7.2.
 
-![](./images/Image-7_2-Fixed-size-boxes-on-the-line-chart.png)
+![](images/Image-7_2-Fixed-size-boxes-on-the-line-chart.png)
 
 Image 7.2: Fixed-size boxes on the line chart.
 
 The price is divided into fixed box sizes starting from 1000. The last box is drawn from 1090 to 1100. The box for the price moves from 1100 to 1110 is not drawn because the price is still trading below 1110. Let us remove the line from the chart and number the boxes.
 
-![](./images/Image-7_3-Fixed-size-boxes.png)
+![](images/Image-7_3-Fixed-size-boxes.png)
 
 Image 7.3 Fixed-size boxes.
 
 There are 10 boxes in the move. Let us merge these columns and make them a single column for better visibility.
 
-![](./images/Image-7_4-Fixed-size-boxes-in-a-single-column.png)
+![](images/Image-7_4-Fixed-size-boxes-in-a-single-column.png)
 
 Image 7.4: Fixed-size boxes in a single column.
 
 This vertical stacking of columns is known as a vertical plotting. Let us now remove the number and plot each box as ‘X.’ For the price reference, we can draw the index on the left, so we can come to know the price levels in each box.
 
-![](./images/Image-7_5-Fixed-size-boxes-as-a-column-of-_E2_80_98X.png)
+![](images/Image-7_5-Fixed-size-boxes-as-a-column-of-_E2_80_98X.png)
 
 Image 7.5: Fixed-size boxes as a column of ‘X’.
 
@@ -80,7 +80,7 @@ Column ‘X’ captures rising prices, whereas column ‘O’ captures falling p
 
 The price remains in the column of 'X' as long as it is rising. When it starts falling, it moves to the next column marked with the letter 'O.' Similarly, as long as the price continues to fall, it remains in the column of 'O.
 
-![](./images/Image-7_6-Column-of-_E2_80_98X-Bullish-and-column-of-_E2_80_98O-Bearish.png)
+![](images/Image-7_6-Column-of-_E2_80_98X-Bullish-and-column-of-_E2_80_98O-Bearish.png)
 
 Image 7.6: Column of ‘X’ (Bullish) and column of ‘O’ (Bearish).
 
@@ -96,7 +96,7 @@ The three-box reversal is a popular method of plotting P&F charts. If the box va
 
 Take a look at the image 7.7.
 
-![](./images/Image-7_7-Column-of-_E2_80_98X-turning-to-column-of-_E2_80_98O.png)
+![](images/Image-7_7-Column-of-_E2_80_98X-turning-to-column-of-_E2_80_98O.png)
 
 Image 7.7: Column of ‘X’ turning to column of ‘O’.
 
@@ -108,7 +108,7 @@ The column reversal logic is the same for flipping over from a column of ‘O’
 
 See the image 7.8.
 
-![](./images/Image-7_8-Column-of-_E2_80_98O-turning-to-column-of-_E2_80_98X.png)
+![](images/Image-7_8-Column-of-_E2_80_98O-turning-to-column-of-_E2_80_98X.png)
 
 Image 7.8: Column of ‘O’ turning to column of ‘X’.
 
@@ -162,7 +162,7 @@ You can always experiment with different box values that suits your trading time
 
 Image 7.9 is a 0.10% × 3 Point & Figure chart of the Nifty 50 index.
 
-![](./images/Image-7_9-Nifty-50-daily-0_10-_C3_97-3-Point-Figure-chart.jpg)
+![](images/Image-7_9-Nifty-50-daily-0_10-_C3_97-3-Point-Figure-chart.jpg)
 
 Image 7.9: Nifty 50 daily 0.10% × 3 Point & Figure chart.
 
@@ -172,7 +172,7 @@ Everything in P&F is objective in nature. We can scan for those patterns, back-t
 
 Have a look at the image 7.10.
 
-![](./images/Image-7_10-Swing-move-converted-to-a-column-of-_E2_80_98X.png)
+![](images/Image-7_10-Swing-move-converted-to-a-column-of-_E2_80_98X.png)
 
 Image 7.10: Swing move converted to a column of ‘X’.
 
@@ -180,7 +180,7 @@ A swing move visible in line chart is converted into a single column of ‘X’ 
 
 See image 7.11.
 
-![](./images/Image-7_11-Price-correction-as-column-of-_E2_80_98O-after-_E2_80_98X.png)
+![](images/Image-7_11-Price-correction-as-column-of-_E2_80_98O-after-_E2_80_98X.png)
 
 Image 7.11: Price correction as column of ‘O’ after ‘X’.
 
@@ -188,7 +188,7 @@ A complex correction after the swing move in P&F chart was a captured in a singl
 
 See image 7.12.
 
-![](./images/Image-7_12-Swing-moves-converted-to-PF-columns.png)
+![](images/Image-7_12-Swing-moves-converted-to-PF-columns.png)
 
 Image 7.12: Swing moves converted to P&F columns.
 
@@ -202,7 +202,7 @@ Defining a price move in this manner is not possible using other charting method
 
 See Image 7.13.
 
-![](./images/Image-7_13-WOCKPHARMA-Daily-candlestick-and-Point-Figure-3-x-3-chart.jpg)
+![](images/Image-7_13-WOCKPHARMA-Daily-candlestick-and-Point-Figure-3-x-3-chart.jpg)
 
 Image 7.13: WOCKPHARMA Daily candlestick and Point & Figure (3% x 3) chart.
 
@@ -220,7 +220,7 @@ In many aspects, the construction of the Renko chart is the similar to the P&F c
 
 See image 7.14.
 
-![](./images/Image-7_14-Line-chart.png)
+![](images/Image-7_14-Line-chart.png)
 
 Image 7.14: Line chart.
 
@@ -228,7 +228,7 @@ Image 7.14 is a simple line chart drawn by connecting successive closing prices.
 
 Instead of connecting closing prices with a line, a Renko chart connects the two prices by drawing a box, as shown in image 7.15.
 
-![](./images/Image-7_15-Brick.png)
+![](images/Image-7_15-Brick.png)
 
 Image 7.15: Brick.
 
@@ -240,13 +240,13 @@ The brick shown in the Image 7.15 is bullish because the price is rising. Typica
 
 Continuing the example, if the price goes up to, say, 110, another brick would be drawn diagonal to the existing brick, starting from the existing brick’s top right corner.
 
-![](./images/Image-7_16-Second-bullish-brick.png)
+![](images/Image-7_16-Second-bullish-brick.png)
 
 Image 7.16: Second bullish brick.
 
 The second brick is also a bullish brick, as the new price has closed above the price level of the previous brick. The low price of the new brick is 105 and the high price is 110. Note that 105 is also the high price of the previous brick, and we drew the current brick starting from that price.
 
-![](./images/Image-7_17-Third-bullish-brick.png)
+![](images/Image-7_17-Third-bullish-brick.png)
 
 Image 7.17: Third bullish brick.
 
@@ -256,7 +256,7 @@ The low price of the latest brick (third bullish brick in the image 7.17) is 110
 
 In the example in the above image, the current high price is 115, and the low price is 110. For a reversal, the price must move down to 105 or below, which is the low price of the previous brick.
 
-![](./images/Image-7_18-Bearish-brick-reversal.png)
+![](images/Image-7_18-Bearish-brick-reversal.png)
 
 Image 7.18: Bearish brick reversal.
 
@@ -288,13 +288,13 @@ Recommended Brick-values on Point & Figure chart on daily timeframe are 1% and 3
 
 Image 7.19 shows the Renko chart of Hindalco plotted with 3% brick value.
 
-![](./images/Image-7_19-Hindalco-3-brick-daily-Renko-chart.jpg)
+![](images/Image-7_19-Hindalco-3-brick-daily-Renko-chart.jpg)
 
 Image 7.19: Hindalco 3% brick daily Renko chart.
 
 Image 7.20 is a Renko chart of the Nifty 500 index plotted with a 0.25% brick value.
 
-![](./images/Image-7_20-Nifty-500-0_25-brick-daily-Renko-chart.jpg)
+![](images/Image-7_20-Nifty-500-0_25-brick-daily-Renko-chart.jpg)
 
 Image 7.20: Nifty 500 0.25% brick daily Renko chart.
 
@@ -304,13 +304,13 @@ Remember that the X-axis in a Renko chart does not capture time. Therefore, a se
 
 Image 7.21 of captures a swing move plotted in the Renko chart.
 
-![](./images/Image-7_21-Swing-move-as-Renko-bricks.png)
+![](images/Image-7_21-Swing-move-as-Renko-bricks.png)
 
 Image 7.21: Swing move as Renko bricks.
 
 See image 7.22.
 
-![](./images/Image-7_22-Swing-moves-converted-to-Renko-chart.png)
+![](images/Image-7_22-Swing-moves-converted-to-Renko-chart.png)
 
 Image 7.22: Swing moves converted to Renko chart.
 
@@ -318,7 +318,7 @@ The formation of the line chart is the same as that we discussed earlier for the
 
 Now that we have discussed P&F and Renko charting methods, have a look at image 7.23.
 
-![](./images/Image-7_23-Same-price-action-in-Line-Candle-PF-and-Renko-charts.png)
+![](images/Image-7_23-Same-price-action-in-Line-Candle-PF-and-Renko-charts.png)
 
 Image 7.23: Same price action in Line, Candle, P&F, and Renko charts.
 
@@ -326,7 +326,7 @@ In Image 7.23, a bullish swing move is plotted on the line, candlestick, P&F, an
 
 The plotting of line and candlestick would be similar because both consider price and time dimensions when plotting the chart. Just that candlestick is printed instead of line.
 
-![](./images/Image-7_24-Same-price-action-in-Line-PF-and-Renko-charts.png)
+![](images/Image-7_24-Same-price-action-in-Line-PF-and-Renko-charts.png)
 
 Image 7.24: Same price action in Line, P&F, and Renko charts.
 
@@ -349,7 +349,7 @@ Here are some of the key differences between the P&F and Renko charts:
 
 Table 7.1: Key differences between the P&F and Renko charts
 
-![](./images/Table-7_1-Key-differences-between-the-PF-and-Renko-charts.jpg)
+![](images/Table-7_1-Key-differences-between-the-PF-and-Renko-charts.jpg)
 
 **Indicators and trade systems**
 
@@ -371,7 +371,7 @@ Moving averages can be used as an effective and objective trend filter. Using mo
 
 Moving average and price crossover is a traditional trading strategy that is simple and successful that has stood the test of time. The major problem with this strategy on time-based charts is the whipsaws during sideways price action. This problem is effectively addressed in the P&F charts. As the P&F charts filter out much of the noise, it results in fewer columns of ‘X’ & ‘O’ getting printed during the sideways phase. Therefore, the moving average remains flat during this phase. As trades are initiated based on price-based patterns instead of crossovers, there will be far fewer trades and comparatively fewer whipsaws using moving averages in the P&F chart.
 
-![](./images/Image-7_25-MOTHERSON-1-x-3-daily-Point-Figure-chart-with-10-column-moving-average.jpg)
+![](images/Image-7_25-MOTHERSON-1-x-3-daily-Point-Figure-chart-with-10-column-moving-average.jpg)
 
 Image 7.25: MOTHERSON 1% x 3 daily Point & Figure chart with 10-column moving average.
 
@@ -379,7 +379,7 @@ In P&F charts, the trend can be considered bullish if the last column is closing
 
 In Renko chart, the moving average is calculated using the closing price of each brick. The high price of a bullish brick and the low price of a bearish brick are considered when calculating the moving average in the Renko chart.
 
-![](./images/Image-7_26-Nifty-0_50-brick-daily-Renko-chart.png)
+![](images/Image-7_26-Nifty-0_50-brick-daily-Renko-chart.png)
 
 Image 7.26: Nifty 0.50% brick daily Renko chart with 40-brick moving average
 
@@ -391,7 +391,7 @@ An upward trend can be objectively defined as a phase when the price is trading 
 
 Have a look at the image 7.27.
 
-![](./images/Image-7_27-Moving-average-on-the-Line.png)
+![](images/Image-7_27-Moving-average-on-the-Line.png)
 
 Image 7.27: Moving average on the Line, Candlestick, P&F, and Renko charts
 
@@ -429,7 +429,7 @@ The arrow mark indicates a breakout, indicating a continuation trade opportunity
 
 Image 7.28: D Smart line on Renko chart showing indicator arrows
 
-![](./images/Image-7_28-D-Smart-line-on-Renko-chart.jpg)
+![](images/Image-7_28-D-Smart-line-on-Renko-chart.jpg)
 
 When there is a low-risk bullish pullback in the uptrend, the ‘P’ symbol will appear below the bearish brick after the next bullish brick shows up. In the downtrend, when there is a low-risk bearish pullback, the ‘P’ symbol will appear above the bullish brick when the next bearish brick occurs.
 
@@ -437,7 +437,7 @@ A bullish pullback trade opportunity is when the ‘P’ appears above the D Sma
 
 Image 7.29: D Smart line on Renko chart showing ‘P’ setup
 
-![](./images/Image-7_29-D-Smart-line-on-Renko-chart.jpg)
+![](images/Image-7_29-D-Smart-line-on-Renko-chart.jpg)
 
 On Renko charts, the Disparity Index is a highly useful indicator. It measures the difference between the price and the indicator line. When this distance becomes relatively large, it suggests that the price is stretched.
 
@@ -461,7 +461,7 @@ There are two lines in the D Smart indicator. An aggressive line is called a run
 
 Image 7.30: Running line and Walking line
 
-![](./images/Image-7_30-Running-line-and-Walking-line.jpg)
+![](images/Image-7_30-Running-line-and-Walking-line.jpg)
 
 The walking line is a steady line that adjusts its pace based on the market situation, but it is relatively steady and slow moving. The running line is an aggressive line; it tends to change its direction early, but the sensitivity is still linked to market trends.
 
@@ -469,7 +469,7 @@ The combination of running and walking lines creates a cloud.
 
 Image 7.31: D Smart Cloud
 
-![](./images/Image-7_31-D-Smart-Cloud.jpg)
+![](images/Image-7_31-D-Smart-Cloud.jpg)
 
 When the price is above the walking line, clouds are bullish. When the price is below the walking line, clouds are bearish.
 
@@ -477,7 +477,7 @@ The running line is an aggressive line, which is the upper line of the bullish c
 
 Image 7.32: Price within and beyond D Smart cloud
 
-![](./images/Image-7_32-Price-within-and-beyond-D-Smart-cloud.jpg)
+![](images/Image-7_32-Price-within-and-beyond-D-Smart-cloud.jpg)
 
 When the price is above the walking line but falls below the running line, it enters the bullish cloud. Conversely, when the price is below the walking line but exceeds the running line, it enters the bearish cloud.
 
@@ -491,7 +491,7 @@ The 80-brick D Smart is a suggested setting for the medium-to long-term perspect
 
 Image 7.33 is a 1% brick-value Daily Renko chart of JUBLPHARMA plotted with 40-brick D Smart indicator.
 
-![](./images/Image-7_33-JUBLPHARMA-1-brick-daily-Renko-chart.jpg)
+![](images/Image-7_33-JUBLPHARMA-1-brick-daily-Renko-chart.jpg)
 
 Image 7.33: JUBLPHARMA 1% brick daily Renko chart with 40-brick D Smart indicator.
 
@@ -507,7 +507,7 @@ It considers the important properties of P&F charts, such as vertical plotting, 
 
 Image 7.34 is a 0.25% × 3 Nifty 500 daily Point & Figure chart plotted with 6-period D Smart clouds.
 
-![](./images/Image-7_34-Nifty-500-0_25-x-3-daily-Point-Figure-chart.jpg)
+![](images/Image-7_34-Nifty-500-0_25-x-3-daily-Point-Figure-chart.jpg)
 
 Image 7.34: Nifty 500 0.25% x 3 daily Point & Figure chart with 6-column D Smart indicator.
 
@@ -523,7 +523,7 @@ The D Smart line is also plotted on candlestick charts. The concept remains the 
 
 Image 7.35 is a Daily candlestick chart of the Nifty Small Cap 250 index plotted with 20-period D Smart clouds.
 
-![](./images/Image-7_35-Nifty-Small-cap-250-index-daily-candlestick-chart.png)
+![](images/Image-7_35-Nifty-Small-cap-250-index-daily-candlestick-chart.png)
 
 Image 7.35: Nifty Small cap 250 index daily candlestick chart with 10-candle D Smart indicator.
 
@@ -565,7 +565,7 @@ We have discussed indicators such as the moving average and D Smart.
 
 If the P&F or Renko chart is above the D smart line, then the numerator is outperforming the denominator. If the price is below the D Smart Line, the numerator is underperforming the denominator.
 
-![](./images/Image-7_36-Reliance-Nifty-500-0_25-x-3-daily-Point-Figure.jpg)
+![](images/Image-7_36-Reliance-Nifty-500-0_25-x-3-daily-Point-Figure.jpg)
 
 Image 7.36: Reliance / Nifty 500 0.25% x 3 daily Point & Figure relative strength chart with D Smart (6) indicator
 
@@ -575,7 +575,7 @@ When the cloud is bullish, the numerator is outperforming. When the cloud is bea
 
 Image 7.37 illustrates the D Smart line on the Nifty-to-Gold Renko Relative Strength chart.
 
-![](./images/Image-7_37-Nifty-Gold-0_25-brick-value-daily-Renko.jpg)
+![](images/Image-7_37-Nifty-Gold-0_25-brick-value-daily-Renko.jpg)
 
 Image 7.37: Nifty / Gold 0.25% brick value daily Renko relative strength chart with 40-brick D Smart indicator.
 
@@ -597,7 +597,7 @@ For the momentum-investing portfolio, we consider a 3% box value for stocks. Thi
 
 See Image 7.38.
 
-![](./images/Image-7_38-IFCI-3-x-3-daily-Point-Figure-chart.jpg)
+![](images/Image-7_38-IFCI-3-x-3-daily-Point-Figure-chart.jpg)
 
 Image 7.38: IFCI 3% x 3 daily Point & Figure chart with 10-column D Smart indicator.
 
@@ -632,7 +632,7 @@ Below are the strategy details:
 
 Table 7.2: Month- and Year-wise Total P&L Data for Strategy MIP-31, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-7_2-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-7_2-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -678,7 +678,7 @@ Below are the strategy details:
 
 Table 7.7: Month- and Year-wise Total P&L Data for Strategy MIP-32, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-7_7-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-7_7-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -721,7 +721,7 @@ The slow filter is an 80-brick D Smart indicator applied to a 1% Renko chart. Th
 
 See image 7.39.
 
-![](./images/Image-7_39-Nifty-500-1-brick-value.jpg)
+![](images/Image-7_39-Nifty-500-1-brick-value.jpg)
 
 Image 7.39: Nifty 500 1% brick value daily Renko chart with 80-brick D Smart indicator.
 
@@ -753,7 +753,7 @@ Below are the strategy details:
 
 Table 7.3: Month- and Year-wise Total P&L Data for Strategy MIP-33, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-7_3-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-7_3-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -786,7 +786,7 @@ The Nifty 500 index versus the Nifty GS composite index Renko chart on 0.25% bri
 
 Image 7.40 is a 0.25% brick-value Nifty 500 / Nifty GS Composite Renko Relative strength chart plotted with a 120-brick D Smart line.
 
-![](./images/Image-7_40-Nifty-500-Nifty-GS-composite-0_25-brick-value.png)
+![](images/Image-7_40-Nifty-500-Nifty-GS-composite-0_25-brick-value.png)
 
 Image 7.40: Nifty 500 / Nifty GS composite 0.25% brick value daily Renko RS chart with 120-brick D Smart indicator.
 
@@ -810,7 +810,7 @@ Below are the strategy details:
 
 Table 7.4: Month- and Year-wise Total P&L Data for Strategy MIP-34, Backtested on the Nifty 500 Universe from 1st January 2017 to 30th September 2024.
 
-![](./images/Table-7_4-Month-and-Year-wise-Total-PL-Data.png)
+![](images/Table-7_4-Month-and-Year-wise-Total-PL-Data.png)
 
 Below are the statistics:
 
@@ -849,7 +849,7 @@ Below are the strategy details:
 - Number of stocks: 20
 - Exit Rank: 40
 
-Table 7.6: Month- and Year-wise Total P&L Data for Strategy MIP-35, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024. ![](./images/Table-7_6-Month-and-Year-wise-Total-PL-Data.jpg)
+Table 7.6: Month- and Year-wise Total P&L Data for Strategy MIP-35, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024. ![](images/Table-7_6-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -895,7 +895,7 @@ Below are the strategy details:
 - Number of stocks: 20
 - Exit Rank: 40
 
-Table 7.5: Month- and Year-wise Total P&L Data for Strategy MIP-36, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024. ![](./images/Table-7_5-Month-and-Year-wise-Total.jpg)
+Table 7.5: Month- and Year-wise Total P&L Data for Strategy MIP-36, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024. ![](images/Table-7_5-Month-and-Year-wise-Total.jpg)
 
 Below are the statistics:
 
@@ -951,7 +951,7 @@ Below are the strategy details:
 
 Table 7.5: Month- and Year-wise Total P&L Data for Strategy MIP-37, Backtested on the Nifty 500 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-7_5-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-7_5-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Below are the statistics:
 
@@ -988,7 +988,7 @@ In this chapter, I have only discussed noiseless chart points relevant to the mo
 
 Many people often ask me, 'Why P&F and Renko?' I have studied and tracked these concepts daily for over 15 years. Through this extensive experience, I have witnessed the effectiveness of these charting methods in every aspect of trading and analysis. When a method has a distinct edge and remains largely unknown, it is essential to highlight its value. Many fail to see the uniqueness of such methods, often due to misconceptions or a lack of in-depth understanding. However, practitioners who delve deeper and grasp the significance of these approaches can gain a substantial advantage in their trading and investing strategies.
 
-![](./images/image-9.png)
+![](images/image-9.png)
 
 Me: Noiseless charts are also used to identify trends. Why aren’t patterns used?
 
@@ -1008,13 +1008,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_08p9e3.jpg)
+![Meenalochani .](images/img_08p9e3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -1056,7 +1056,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -23,11 +23,11 @@ Now that we have a clear definition of all reversal patterns that can occur in t
 
 Below is a pie chart that shows the percentage of occurrence of Bullish reversal patterns.
 
-![19](./images/19_LB_20Patterns_Bullish_20pie.png)
+![19](images/19_LB_20Patterns_Bullish_20pie.png)
 
 Below is a pie chart that shows percentage of occurrence of Bearish reversal patterns.
 
-![20](./images/20_LB_20Patterns_Bearish_20pie.png)
+![20](images/20_LB_20Patterns_Bearish_20pie.png)
 
 It shows that Trend reversal pattern occurs the most. Occurrence of Expanding pattern is relatively less. Around 70% of occurrences are of trend reversal pattern. That means, most of the time reversal occurs after previous three lines are of same colour. It would be interesting to see how these patterns performed.
 
@@ -35,13 +35,13 @@ Considering above setups as entry point it is required to define exit points. Le
 
 Below is a backtested data that shows how these patterns performed when exit is upon bearish change of line.
 
-![4](./images/4_Bullish_20Four_20line_20patterns_change_20of_20line.png)
+![4](images/4_Bullish_20Four_20line_20patterns_change_20of_20line.png)
 
 Based on this information, one can plan trading specific patterns on a group of stocks. Specific patterns with less or moderate occurrence ratio can be traded on a large set of groups.
 
 Below is the data for bearish patterns when method of exit is bullish change of line.
 
-![5](./images/5_Bearish_20Four_20line_20patterns_change_20of_20line.png)
+![5](images/5_Bearish_20Four_20line_20patterns_change_20of_20line.png)
 
 Bifurcation seems to be helpful here. Expectancy improved especially for patterns other than trend reversal. Does that mean bearish patterns need aggressive exit? We will explore this point.
 
@@ -49,7 +49,7 @@ Let us change the method of exit to swing breakout instead of change of line.
 
 Below is data of bullish patterns with exit method as swing low breakout.
 
-![6](./images/6_Bullish_20Four_20line_20patterns_swing_20breakout.png)
+![6](images/6_Bullish_20Four_20line_20patterns_swing_20breakout.png)
 
 The expectancy and average return for Bullish shakeout patterns improved significantly.
 
@@ -57,7 +57,7 @@ The expectancy, risk-reward ratio and average return increased significantly but
 
 Below is a table for bearish patterns with exit method as swing high breakout.
 
-![7](./images/7_Bearish_20Four_20line_20patterns_swing_20breakout.png)
+![7](images/7_Bearish_20Four_20line_20patterns_swing_20breakout.png)
 
 The exit based on bullish swing breakout does not prove rewarding for bearish patterns.
 
@@ -65,13 +65,13 @@ We have discussed two exit patterns: Change of line and swing breakout patterns.
 
 Below is a table that shows data of all patterns we have discussed above if exit is made when three consecutive lines occur against the trade or swing breakout whichever occurs first.
 
-![8](./images/8_All_20patterns_bullish_3LB_20exit.png)![9](./images/9_All_20patterns_bearish_3LB_20exit.png)
+![8](images/8_All_20patterns_bullish_3LB_20exit.png)![9](images/9_All_20patterns_bearish_3LB_20exit.png)
 
 It seems that increasing the timeframe improves the results for the long only approach in the bull run. The exit pattern should not be aggressive so that trends can be ridden. There is a possibility to design trade strategies on higher timeframes such as weekly and monthly.
 
 Below is a back-tested data of trading based on change of line patterns on weekly and monthly time frame.
 
-![Weekly Monthly BT](./images/10_Weekly_20Monthly_New.png)
+![Weekly Monthly BT](images/10_Weekly_20Monthly_New.png)
 
 In above table, closing price of last day of week for Weekly timeframe and last day of month for Monthly timeframe is considered for back-testing because pattern gets locked on that day. It makes the numbers more practical.
 
@@ -117,13 +117,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_jn3rd4.jpg)
+![Meenalochani .](images/img_jn3rd4.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -165,7 +165,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

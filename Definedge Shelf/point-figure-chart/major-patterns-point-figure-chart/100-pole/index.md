@@ -30,7 +30,7 @@ We discussed pole formation in the previous chapter. A pole is formed when a col
 
 High Pole is formed when column of 'O' retraces previous long column of 'X' by 50%. If same column of 'O' continues the down move and retraces the prior move entirely to generate Double Bottom Sell pattern in the same column, then it is a bearish 100% Pole. Similarly, after forming Low Pole, if 'X' continues to rise and generate Double Top Buy formation in the same column, then it is a bullish 100% Pole (see below Image).
 
-![](./images/image-132.png)
+![](images/image-132.png)
 
 Understand that a 100% Pole pattern is a usual Pole formation as well and prior conditions about the pole pattern remain the same. There should be at least a five-box move after the breakout, and retracement column should happen immediately. The difference is that the retracement is deep enough to go up to 100%. You might have noticed this pattern while reading poles. I segregated 100% Pole from usual pole because it provides indication of more bullishness or bearishness than 50% Pole. It shows a steep reversal that has retraced prior move completely. In this instance, the prior move by itself was a strong move, representing a breakout of at least five boxes or more. A strong move after breakout that gets completely retraced would come as a shock to the traders.
 
@@ -40,13 +40,13 @@ Have you observed that a 100% Pole is a trap formation as well? In fact it is a 
 
 Below Figure is a 0.25% x 3 daily P&F chart of Reliance Infra.
 
-![](./images/image-133.png)
+![](images/image-133.png)
 
 There are several 100% Poles in the above chart. Pattern A and B are bearish 100% Pole followed by lower prices. Pattern C is bullish 100% Pole that failed but followed by bearish 100% Pole at pattern D, which was a timely occurrence. Pattern D is also a Bearish Broadening formation if looked at carefully. Pattern E is Low Pole and not 100% Pole. Pattern F is a bullish 100% pole followed by bearish 100% pole at pattern G that failed. Patterns H and I are bullish 100% Poles that was followed by a sharp spike in price.
 
 Below Figure is the intraday time interval chart of Nifty, plotted using 5 x 3 parameters with closing prices of every minute. Vertical lines are day-separating lines.
 
-![](./images/image-134.png)
+![](images/image-134.png)
 
 Patterns A and B are bullish 100% Poles that occurred around same levels, which resulted in a steady upswing. Pattern C is bearish 100% Pole that occurred as shock to the bulls who were riding the trend smoothly. The price follow-through was significant. Low Pole formation that failed subsequently can be seen at the end of the chart.
 
@@ -54,13 +54,13 @@ So, a Pole can turn out to be the 100% Pole. Below Table shows occurrences of Po
 
 **Number of occurrences of Poles and 100% Pole patterns in Nifty 500 stocks from 1-1-1996 to 31- 12-2015**
 
-![](./images/image-135.png)
+![](images/image-135.png)
 
 Ratio of Low Poles becoming bullish 100% pole is quite high; hence, exit based in Low Pole seems a sensible approach. For entry, waiting for 100% Pole helps in filtering poles. The ratio of pole becoming 100% Pole gets reduced as box-value is increased.
 
 Bullish 100% Pole fails when bottom of the pattern is broken and bearish 100% Pole fails when top of the pattern gets broken, as shown in below Image.
 
-![](./images/image-136.png)
+![](images/image-136.png)
 
 While I said that High Poles and Low Poles can be good exit patterns, 100% Poles are entry patterns. The problem, however, is that the initial risk is very high with an entry using 100% Poles. Section 2.3 on Follow-through will help in dealing with it.
 
@@ -68,7 +68,7 @@ If 100% Pole fails in immediate column, it will become a Broadening formation. W
 
 **Number of occurrences of 100% Pole and Broadening after Pole patterns in Nifty 500 stocks from 1-1-1996 to 31-12-2015**
 
-![](./images/image-137.png)
+![](images/image-137.png)
 
 The ratio of 100% Poles that fail immediately has been very low. The 100% Poles do not typically offer an affordable trade. A subsequent entry based on a Follow-through can be a rewarding trading opportunity.
 
@@ -88,13 +88,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_k1v4jj.jpg)
+![Meenalochani .](images/img_k1v4jj.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -136,7 +136,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

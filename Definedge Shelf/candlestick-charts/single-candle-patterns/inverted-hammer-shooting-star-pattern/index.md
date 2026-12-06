@@ -27,31 +27,31 @@ Type: Weak
 
 This pattern is opposite of Hammer pattern. It is a single candle pattern with no or a very little lower shadow.
 
-![](./images/image-116.png)
+![](images/image-116.png)
 
 The major feature of this pattern is the long upper shadow. Longer the upper shadow, stronger the pattern. Like Hammer pattern, the upper shadow should be at least 2 times of the body.
 
 The color of this candlestick pattern is not very important.
 
-![](./images/3.jpg)
+![](images/3.jpg)
 
 The price went up after the opening but bears manage to strike back and evaporate all gains. If the close higher than the open, the color of the candle is green. If they close lower than the open, the color is red. Therefore, the color is not very important, size of the body is important. Lower the size of the body and higher the upper shadow, stronger the pattern.
 
-![](./images/image-119.png)
+![](images/image-119.png)
 
 When this pattern appears in the downtrend, it is known as Inverted Hammer.
 
-![](./images/image-120.png)
+![](images/image-120.png)
 
 When this pattern appears in uptrend, it is known as Shooting Star.
 
-![](./images/image-121.png)
+![](images/image-121.png)
 
 So, the Inverted Hammer is a bullish reversal pattern and the Shooting Star is a bearish reversal pattern.
 
 Next day’s open would provide confirmation to the pattern. Price going above the high of the pattern is a bullish breakout. Shooting Star gets negated when price goes above the high of a pattern and Inverted Hammer gets negated when price goes below low of the pattern.
 
-![](./images/image-122.png)
+![](images/image-122.png)
 
 The stop-loss for the bullish trade can be placed at the bottom of the pattern. The failure of the Shooting Star pattern is a bullish event and the failure of the Inverted Hammer pattern is a bearish event.
 
@@ -75,11 +75,11 @@ Below are charts showing Inverted hammer & Shooting star pattern.
 
 Below are examples of Inverted Hammer.
 
-![](./images/Inverted-hammer-1024x515.png)![](./images/image-125.png)
+![](images/Inverted-hammer-1024x515.png)![](images/image-125.png)
 
 Below is an example of Shooting star.
 
-![](./images/Shooting-star-1024x543.png)
+![](images/Shooting-star-1024x543.png)
 
 [Previous](../hammer-hanging-man-pattern/index.md)
 
@@ -91,13 +91,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_jlw592.jpg)
+![Meenalochani .](images/img_jlw592.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -139,7 +139,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

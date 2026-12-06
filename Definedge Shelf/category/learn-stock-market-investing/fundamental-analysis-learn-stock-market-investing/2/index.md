@@ -38,7 +38,7 @@ What Is Sector Analysis? We all know that a well-diversified portfolio is the ke
 
 by **PRASHANT SHAH** \-
 
-Ratio Analysis Ratio analysis is a quantitative method of gaining insight into a company’s liquidity, operational efficiency, and profitability by studying its financial statements such as the balance sheet and income statement. Ratio analysis is a cornerstone of fundamental equity analysis. KEY TAKEAWAYS Investors and analysts employ ratio analysis to evaluate the financial health of companies ... [Read more](../../../../learn-stock-market-investing/ratio-analysis-definition-and-types/%20%22Ratio%20Analysis:%20Definition%20and%20Types%22.md)
+Ratio Analysis Ratio analysis is a quantitative method of gaining insight into a company’s liquidity, operational efficiency, and profitability by studying its financial statements such as the balance sheet and income statement. Ratio analysis is a cornerstone of fundamental equity analysis. KEY TAKEAWAYS Investors and analysts employ ratio analysis to evaluate the financial health of companies ... [Read more](../../../../learn-stock-market-investing/ratio-analysis-definition-and-types/%20%22Ratio%20Analysis%3A%20Definition%20and%20Types%22.md)
 
 [Facebook](../../../../index.md) [LinkedIn](../../../../index.md) [WhatsApp](../../../../index.md) [Twitter](../../../../index.md)
 
@@ -64,7 +64,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

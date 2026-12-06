@@ -23,7 +23,7 @@
 
 by **PRASHANT SHAH** \-
 
-P&F and Candles P&F techniques can be traded along with your current methods and systems. Candlestick formations are very popular and widely followed patterns. Point & Figure and Candlestick charts can be analyzed simultaneously to embrace the strength of each other. Below are some ideas. Long P&F columns Long P&F column display trend, there could ... [Read more](../../../multi-chart-studies/setups-on-multi-charting-methods/dynamic-point-figure/%20%22Trade%20setups:%20P&F%20and%20Candlestick%22.md)
+P&F and Candles P&F techniques can be traded along with your current methods and systems. Candlestick formations are very popular and widely followed patterns. Point & Figure and Candlestick charts can be analyzed simultaneously to embrace the strength of each other. Below are some ideas. Long P&F columns Long P&F column display trend, there could ... [Read more](../../../multi-chart-studies/setups-on-multi-charting-methods/dynamic-point-figure/%20%22Trade%20setups%3A%20P%26F%20and%20Candlestick%22.md)
 
 ## [Engulfing Swing Price Pattern](../../../multi-chart-studies/setups-on-multi-charting-methods/engulfing-price-pattern/index.md)
 
@@ -41,7 +41,7 @@ A method of identifying trades using properties of two charting techniques. 1) L
 
 by **PRASHANT SHAH** \-
 
-P&F and Candles P&F techniques can be traded along with your current methods and systems. Candlestick formations are very popular and widely followed patterns. Point & Figure and Candlestick charts can be analyzed simultaneously to embrace the strength of each other. Below are some ideas. Long P&F columns Long P&F column display trend, there could ... [Read more](../../../multi-chart-studies/setups-on-multi-charting-methods/dynamic-point-figure/%20%22Trade%20setups:%20P&F%20and%20Candlestick%22.md)
+P&F and Candles P&F techniques can be traded along with your current methods and systems. Candlestick formations are very popular and widely followed patterns. Point & Figure and Candlestick charts can be analyzed simultaneously to embrace the strength of each other. Below are some ideas. Long P&F columns Long P&F column display trend, there could ... [Read more](../../../multi-chart-studies/setups-on-multi-charting-methods/dynamic-point-figure/%20%22Trade%20setups%3A%20P%26F%20and%20Candlestick%22.md)
 
 ## [Engulfing Swing Price Pattern](../../../multi-chart-studies/setups-on-multi-charting-methods/engulfing-price-pattern/index.md)
 
@@ -79,7 +79,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -30,19 +30,19 @@ Charts were given for exercise after every discussion in the previous section. A
 
 Triple top-bottom section chart
 
-![](./images/image-118.png)
+![](images/image-118.png)
 
 Trap Pattern section chart
 
-![](./images/image-119.png)
+![](images/image-119.png)
 
 Pole Section pattern chart
 
-![](./images/image-120.png)
+![](images/image-120.png)
 
 Triangle Pattern section chart
 
-![](./images/image-122.png)
+![](images/image-122.png)
 
 The rest will be a cakewalk if you have been able to spot these patterns correctly. Read the section on patterns again if you face problems in identifying any of the formations. Eventually you will realize the importance of all these exercises.
 
@@ -50,7 +50,7 @@ The major patterns discussed in this chapter along with basic signals are the mo
 
 Refer below Image to understand the same.
 
-![](./images/image-115.png)
+![](images/image-115.png)
 
 Every other pattern apart from pole is also a basic Buy-Sell pattern. We don’t know about top or bottom when they are being formed and not every occurrence of these formations indicates that. But knowing this may help in evaluating and to analyse the significance of these patterns occurring at particular price level / zone.
 
@@ -73,7 +73,7 @@ The focus has been more on understanding of the patterns so far. The practical a
 - Triangle is a converging formation; there are three-column Triangles, and multi-column Triangles. It is an objective P&F formation that offers a trade with attractive risk–reward ratio.
 - The pattern that has not failed becomes a reference area for future trends.
 
-![](./images/image-117.png)
+![](images/image-117.png)
 
 [Previous](../triangle-patterns/index.md)
 
@@ -85,13 +85,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_xzn7kr.jpg)
+![Meenalochani .](images/img_xzn7kr.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -133,7 +133,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

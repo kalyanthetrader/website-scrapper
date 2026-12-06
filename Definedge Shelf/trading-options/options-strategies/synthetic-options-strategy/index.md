@@ -26,7 +26,7 @@ Risk is unlimited and profit is unlimited.
 
 Below is a payoff graph of future contact for a long position.
 
-![Synthetic Option Strategy](./images/image-50.png)
+![Synthetic Option Strategy](images/image-50.png)
 
 Options are dynamic instruments.
 
@@ -48,7 +48,7 @@ Net premium received is 5.55 (195.55 – 190).
 
 Below is how a payoff graph would look.
 
-![Future Contract Image](./images/image-51.png)
+![Future Contract Image](images/image-51.png)
 
 It is exactly like buying a future contract.
 
@@ -64,19 +64,19 @@ From a payoff perspective, you can achieve the same payoff as buying the future 
 
 Below is a payoff for the Long Future.
 
-![Payoff of Short Future ](./images/image-54.png)
+![Payoff of Short Future ](images/image-54.png)
 
 We can achieve the same payoff by buying a Call and writing a Put. See the below image.
 
-![Call and Writing Put Pay Off](./images/image-53.png)
+![Call and Writing Put Pay Off](images/image-53.png)
 
 Below is a payoff of Short Future
 
-![Long Future Image](./images/image-52.png)
+![Long Future Image](images/image-52.png)
 
 We can achieve the same payoff by buying a Put and writing a Call. See the below image.
 
-![Put and Writing Call Payoff](./images/image-55.png)
+![Put and Writing Call Payoff](images/image-55.png)
 
 This has the advantage of reducing your investment. However, some options may not be liquid enough. Check that before executing the strategy.
 
@@ -96,7 +96,7 @@ We buy Nifty future trading at 15403 and buy Nifty 15400 Put Option at 191.15.
 
 Below is how the pay-off graph looks.
 
-![Synthetic Call](./images/image-56.png)
+![Synthetic Call](images/image-56.png)
 
 Profit potential is unlimited since we have a long position in future contracts. Due to the Put option, the risk is limited.
 
@@ -136,7 +136,7 @@ Short Nifty future at 15403.40. Buy 15400 Call Option at 191.95.
 
 Below is a payoff graph.
 
-![Synthetic Put](./images/image-57.png)
+![Synthetic Put](images/image-57.png)
 
 Breakeven price is = Sell price of underlying – premium paid
 
@@ -182,7 +182,7 @@ We buy ITC Future at 288.80 and sell 297.50 Call Option (30 Delta) at 2.85.
 
 Below is a payoff graph.
 
-![Covered Call ](./images/image-58.png)
+![Covered Call ](images/image-58.png)
 
 Lot size of ITC is 3200. We have received a premium of 9120 (2.85 x 3200).
 
@@ -225,13 +225,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_s5b0q0.jpg)
+![Meenalochani .](images/img_s5b0q0.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -273,7 +273,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -40,7 +40,7 @@ It is required to identify horizontal formation before taking the count from it.
 
 Entry and exit columns need to be defined while determining a horizontal pattern. Entry column is entry into the pattern (not trade) and exit column is exit from the pattern. Exit column must rise above highest 'X' in the pattern so that there is clear setup of price consolidation between entry and exit columns. (See below Image)
 
-![](./images/image-233.png)
+![](images/image-233.png)
 
 There are many methods of taking horizontal counts and some brilliant research has happened around this. Below is the calculation which is common and more useful.
 
@@ -56,7 +56,7 @@ Bottom box-price of bullish formation is box-price of lowest 'O' of the pattern 
 
 Image below explains the calculation of horizontal count from a consolidating pattern.
 
-![](./images/image-234.png)
+![](images/image-234.png)
 
 Image above shows a bullish and bearish horizontal formation with width size of eight columns. Box- value of the chart is 10 and reversal value is 3. The Bottom of the first chart in the image is 1000 and the Top of the second chart in the image is 1000. Below is the calculation of both the counts as per method discussed above.
 
@@ -76,17 +76,17 @@ A bullish count of 1240 and bearish count of 760 arrived as per above calculatio
 
 Below is the 30 x 3 P&F chart of daily prices of Nifty. There is a 16-column horizontal formation with clear entry and exit columns. The Bottom box-price of the formation is 2550. The target of 3990 shown in the chart can be calculated as per formula shown above.
 
-![](./images/image-235.png)
+![](images/image-235.png)
 
 There can be a smaller horizontal formation within a larger one. If chart shown above is observed carefully, a 16-column formation has an 8-column consolidation formation within the larger 20- column consolidation. They are also valid patterns and qualify for applying horizontal counts. Hence, multiple counts can be taken from the same pattern that can be considered as count 1, count 2 and so on.
 
 Below chart shows the same Nifty chart with multiple horizontal formations. There are patterns within patterns with different widths, but they all qualify for counts. Horizontal counts from each of them are shown on the chart.
 
-![](./images/image-236.png)
+![](images/image-236.png)
 
 Below is a daily 1% x 3 P&F chart of JP Associates. There is a larger horizontal formation shown with entry and exit columns, within which there are smaller horizontal formations as well. The multiple downside counts arrived with such kind of method can become the significant reference points in future.
 
-![](./images/image-237.png)
+![](images/image-237.png)
 
 The larger width horizontal formation shown in the chart above looks like Head & Shoulders pattern. Horizontal patterns are often H&S, Cup-handle or rounding patterns like accumulation–distribution patterns from which horizontal count can be calculated. These Western price formations are clearly visible on P&F charts as well. Noiseless manner of plotting is the added advantage of finding them on these charts. Horizontal counts can be applied to them to derive their P&F targets.
 
@@ -104,11 +104,11 @@ The logic behind adding it to breakout level is that the thrust can result in qu
 
 Below is the chart of daily prices of Financial Technology plotted with 1% x 3 parameters.
 
-![](./images/image-238.png)
+![](images/image-238.png)
 
 Horizontal count – aggressive is applied on both the patterns shown in the chart. The horizontal pattern shown in the chat is significant. But, the breakout from the pattern is too far away from the Top or Bottom. The usual horizontal count target will not be useful or significant in such cases.
 
-![](./images/image-239.png)
+![](images/image-239.png)
 
 Below is a 1% x 3 chart of ACC. Aggressive horizontal method of counting is applied to small formations that occurred above bullish trend line.
 
@@ -126,13 +126,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_gvkojn.jpg)
+![Meenalochani .](images/img_gvkojn.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -148,7 +148,7 @@ Inline Feedbacks
 
 View all comments
 
-![GUNENDRA ROY](./images/img_2ws1xi.jpg)
+![GUNENDRA ROY](images/img_2ws1xi.jpg)
 
 Member
 
@@ -158,13 +158,13 @@ GUNENDRA ROY
 
 calculation is not correct, I think.
 
-![cal.PNG](./images/cal-1695189938_2645.png)
+![cal.PNG](images/cal-1695189938_2645.png)
 
 1
 
 Reply
 
-![SUBED SATYAL](./images/img_frpqv8.jpg)
+![SUBED SATYAL](images/img_frpqv8.jpg)
 
 Member
 
@@ -181,7 +181,7 @@ Your view is correct
 
 Reply
 
-![PRASHANT SHAH](./images/img_sy9m1k.jpg)
+![PRASHANT SHAH](images/img_sy9m1k.jpg)
 
 Author
 
@@ -202,7 +202,7 @@ Prashant
 
 Reply
 
-![SUMANTRA BAGCHI](./images/img_p2jd2s.jpg)
+![SUMANTRA BAGCHI](images/img_p2jd2s.jpg)
 
 Member
 
@@ -218,7 +218,7 @@ Thanks.
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -239,7 +239,7 @@ Prashant
 
 Reply
 
-![PRITESH PRAKASH TIRLOTKAR](./images/img_vhc9d0.jpg)
+![PRITESH PRAKASH TIRLOTKAR](images/img_vhc9d0.jpg)
 
 Member
 
@@ -253,7 +253,7 @@ Is it possible to explain the calcualtion of Horizontal count – Agrresive of c
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -300,7 +300,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

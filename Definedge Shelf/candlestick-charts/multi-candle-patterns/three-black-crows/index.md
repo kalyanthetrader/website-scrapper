@@ -29,31 +29,31 @@ Three Black Crows is a three-candle bearish continuation pattern.
 
 The first candle of the pattern is a strong bearish candle. The open price of the next candle is within the body of the previous bearish candle. It closes lower than the previous candle low and turns out to be another bearish candle. The next candle also opens within the body of its previous candle and closes lower than the previous candle low. This formation is known as a Three Black Crows candlestick pattern.
 
-![](./images/image-281.png)
+![](images/image-281.png)
 
 Therefore, the Three Black Crows is a series of three bearish candlestick pattern. The Middle and last candle opens withing the bearish body of the previous candle and closes lower than the low price of previous candle.
 
-![](./images/image-282.png)
+![](images/image-282.png)
 
 This formation is bearish and shows the strength of the bears.  But at the same time, it also shows indicates exhaustion because price has been going down in last three sessions. There is a possibility of at least a pause. If this pattern is followed by a price consolidation or sideways and price corrects to the body or high of middle candle, then it provides a bearish pullback trade opportunity of selling at retracement when the price pattern is bearish. The stop-loss for the trade can be placed at the high of first candle of the pattern.
 
-![](./images/image-283.png)
+![](images/image-283.png)
 
 In real life, you may not get the same size bearish candles in the Black Crows pattern. The body of the bearish candles shouldn’t be narrow to qualify for this pattern. If the body of the third candle is narrow, it indicates the possibility of the exhaustion. The chances of sideways of consolidation are more in such cases.
 
-![](./images/image-284.png)
+![](images/image-284.png)
 
 If volume is increasing in last two candles, it is more bearish because it shows that the bears are gaining the strength.
 
-![](./images/image-285.png)
+![](images/image-285.png)
 
 Below is an example of three black crows.
 
-![](./images/Three-black-crows-1024x481.png)
+![](images/Three-black-crows-1024x481.png)
 
-![](./images/image-167.png)
+![](images/image-167.png)
 
-![](./images/image-168.png)
+![](images/image-168.png)
 
 [Previous](../three-advancing-soldiers/index.md)
 
@@ -65,13 +65,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_copzsn.jpg)
+![Meenalochani .](images/img_copzsn.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -113,7 +113,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

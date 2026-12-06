@@ -44,13 +44,13 @@ Below is 0.25% x 3 P&F chart of Bank Nifty plotted using daily closing prices sh
 
 **Figure 6.1.1: Bank Nifty daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-944.png)
+![](images/image-944.png)
 
 Below is the same chart plotted with two-box reversal value.
 
 **Figure 6.1.2: Bank Nifty daily 0.25% x 2 cl Point & Figure chart**
 
-![](./images/image-945.png)
+![](images/image-945.png)
 
 Observe the trend lines, counts and patterns in the above chart. The counts are more effective and patterns offer a relatively lower-risk trade entry. Most of the patterns seen on three-box charts are
 
@@ -64,7 +64,7 @@ Below is 1% x 2 P&F chart of Bata India plotted with daily closing prices.
 
 **Figure 6.1.3: Bata India daily 1% x 2 cl Point & Figure chart**
 
-![](./images/image-946.png)
+![](images/image-946.png)
 
 Pattern A is a four-column Triangle followed by a Double Top Buy signal at point B. Pattern C is a Triangle followed by negative breakout. Pattern D is a Buy signal after support and also a bullish Double pattern. Pattern E is a Triple Top Buy; it is a two-box Buy signal as well, meaning prior column is of two boxes and hence offers a low-risk entry. Understand that pattern E would not be visible in three-box chart because any reversal below three-box will not get plotted there. Pattern F is a Triangle with two-box Sell signal; hence, this pattern would not be visible on three-box charts. Pattern G is a High Pole formation and also a bearish Double pattern confirming the supply zone. Pattern H is a two-box Sell signal and also a Triangle breakout. Pattern I is a Triangle having Low Pole within that, followed by bullish breakout. Pattern J is a Triple Bottom Sell signal that failed. Pattern K is a two-box Buy signal following a Bear Trap.
 
@@ -78,13 +78,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_q6ic8w.jpg)
+![Meenalochani .](images/img_q6ic8w.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -126,7 +126,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

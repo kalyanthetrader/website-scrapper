@@ -72,7 +72,7 @@ There will be multiple strike prices trading at a time for all instruments and e
 
 Below is screenshot example from Opstra platform.
 
-![](./images/image-278.png)
+![](images/image-278.png)
 
 You need to select Expiry (Contract), Strike price and Type (Call or Put) before buying or selling the option.
 
@@ -132,7 +132,7 @@ Hence, the premium price depends on the chance of price expiring in-the-money. I
 
 See below image.
 
-![](./images/image-279.png)
+![](images/image-279.png)
 
 The premium for ITM Call options would be high because price is already trading above the strike price. The chances of expiry above that price are high.
 
@@ -144,7 +144,7 @@ In above example, chances appear to be less that SSK will go to 110 before expir
 
 The call option for each strike price will increase and decrease based on the movement in the price of underlying instrument which is SSK in this case. If price increases, the ATM options turn into ITM options and OTM option becomes ATM options. The options premium price will change accordingly.
 
-![](./images/image-280.png)
+![](images/image-280.png)
 
 OTM options are interesting instruments. If the price moves in sync with your expectations, you end up making money. If it doesn’t, the maximum loss is the premium you paid and investment is also relatively less compared to the cash or futures segment.
 
@@ -164,7 +164,7 @@ For each strike price, there will be a call option as well as put option that wo
 
 Have a look at the image below.
 
-![](./images/image-281.png)
+![](images/image-281.png)
 
 If the price is trading at 100, the strike price 105 and above are In-the-Money (ITM) Put strike prices. The strike price at 95 or below are Out of-the-money (OTM) Put strike prices. The strike price of 100 is the At-the-money Put strike price.
 
@@ -186,11 +186,11 @@ We will discuss more about it.
 
 Before reading further, please fill this table, that calculates price of Calls and Puts on the expiry day.
 
-![](./images/image-282.png)
+![](images/image-282.png)
 
 Below are right calculations. If your answers were wrong, please read the above explanation again.
 
-![](./images/image-283.png)
+![](images/image-283.png)
 
 If answers were right, you have understood the basics of this subject well.
 
@@ -241,13 +241,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8e7djp.jpg)
+![Meenalochani .](images/img_8e7djp.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -289,7 +289,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

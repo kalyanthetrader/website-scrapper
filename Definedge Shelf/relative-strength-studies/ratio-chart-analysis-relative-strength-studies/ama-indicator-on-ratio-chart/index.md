@@ -43,7 +43,7 @@ See the image given below. It captures the daily fluctuation of a stock over the
 
 Image 5.3: Hypothetical prices of 10 candles.
 
-![](./images/image-625.png)
+![](images/image-625.png)
 
 In image 5.3, the total daily movement of the stock is 100 points.
 
@@ -73,7 +73,7 @@ AMA rises at a rapid pace when the ER is rising (Trend > Noise) and slows down w
 
 Figure 5.10: Daily candlestick chart of Nifty with 20-period AMA and 20-period Efficiency Ratio Indicator.
 
-![](./images/image-626.png)
+![](images/image-626.png)
 
 Kaufman used Fast (FSC = 2) and Slow Smoothing Constant (SSC = 30) to make the average line adapt to ER. It gives less weightage to change in price if ER is falling and more weight if ER is increasing.
 
@@ -81,7 +81,7 @@ Image 5.4 explains the concept of the AMA indicator.
 
 Image 5.4: Chart explaining Adaptive Moving Average calculation.
 
-![](./images/image-627.png)
+![](images/image-627.png)
 
 From image 5.4, it should be apparent that a rising AMA line and falling AMA line are excellent signals to focus on.
 
@@ -94,7 +94,7 @@ All other logic or interpretation of moving averages apply to AMA too.
 
 Figure 5.11: Daily candlestick chart of Nifty with 20-period AMA.
 
-![](./images/image-628.png)
+![](images/image-628.png)
 
 The distinct feature of AMA is that it reduces the number of trades in a volatile environment because it remains relatively flat. This is an important aspect of this indicator. It might be a slightly lagging indicator but effective all the same.
 
@@ -104,7 +104,7 @@ Below is the 40-period AMA applied on the ratio chart of the Nifty Pharma index 
 
 Figure 5.11: Daily Ratio chart of Nifty Pharma to Nifty 50 with 40-period AMA indicator.
 
-![](./images/image-629.png)
+![](images/image-629.png)
 
 At Pattern A and C, the AMA line and ratio line were falling. It indicates strong underperformance. Pattern B and D is when the AMA line was relatively flat. It is a phase where the Pharma and Nifty performance was almost at par. Pattern E is where AMA and ratio line both were rising. When AMA and the ratio line are rising, it indicates strong outperformance of the numerator. When the ratio line is falling but remaining above the AMA line, we can treat it like an eagle pattern. Pattern F is a buying opportunity in the numerator. Moving average at this juncture was telling us that overall performance is bullish and that the falling ratio line can be a temporary pullback.
 
@@ -112,7 +112,7 @@ Given below is a daily ratio chart of Dabur to Nifty with a 40-period Adaptive M
 
 Figure 5.12: Daily ratio chart of DABUR to Nifty 50 with 40-period AMA indicator.
 
-![](./images/image-630.png)
+![](images/image-630.png)
 
 Observe how the moving average went flat during periods A, C and E when the trend was not strong, and there was more range-bound price action. This moving average becomes more aggressive and moves when the trend is strong like in periods B and F in the above chart.
 
@@ -135,13 +135,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_sda9nr.jpg)
+![Meenalochani .](images/img_sda9nr.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -183,7 +183,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

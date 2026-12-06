@@ -31,7 +31,7 @@ Rule of thumb is, 0.25% box size based off daily close data is a proxy for viewi
 
 Based on the above discussion, we can broadly conclude that the price in a given box size can either be in a buy mode or sell mode (there is a third possibility but more about that later) and it can either be in a column of X or O. Have a look at the simple matrix which forms the basis for assigning scores in the Relative Strength Performance Matrix table (discussed later in this post).
 
-![RS Performance Matrix](./images/Matrix-Scores.jpg)
+![RS Performance Matrix](images/Matrix-Scores.jpg)
 
 If you notice from the above table, the maximum score of 2 is assigned to an instrument when the price in a given box size is in a column of X and the last generated signal is a buy signal. Similarly, a maximum negative score of -2 is assigned when the price in a given box size is a column of O and the last generated signal is a sell signal.
 
@@ -39,7 +39,7 @@ The third configuration is a neutral set up where price is congesting in a trian
 
 With this backdrop, have a look at the Relative Strength Performance Matrix featured below. This table is as on June 2, 2017. **This table captures the relative performance of various NSE Indices in relation to the benchmark which is Nifty 50 index in this example.**
 
-![RS Performance Matrix ](./images/RS_20Matrix_20New.html)
+![RS Performance Matrix ](images/RS_20Matrix_20New.html)
 
 **We have four different box sizes, and the best possible score is 8 and the worst is -8. A score of 8 means the price is bullish across all box sizes or time-frames. As the above table represents relative strength, a score of 8 would mean that the given sectoral index is outperforming the benchmark (Nifty 50 index in this example) across all box sizes. Similarly, a score of -8 means that the sectoral index is underperforming the benchmark across all box sizes.**
 
@@ -63,13 +63,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_5o52y0.jpg)
+![Meenalochani .](images/img_5o52y0.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -111,7 +111,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

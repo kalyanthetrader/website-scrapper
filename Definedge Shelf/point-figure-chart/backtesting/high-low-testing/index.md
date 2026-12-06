@@ -34,11 +34,11 @@ Tables 9.2.1 and 9.2.2 show the performance of the pattern with the exit rule of
 
 **Table 9.2.1: Back-tested numbers of bullish P&F patterns on Nifty 500 stocks over 20 years of daily High–Low prices with 10-box profit or pattern negation as exit criteria**
 
-![](./images/image-179.png)
+![](images/image-179.png)
 
 **Table 9.2.2: Back-tested numbers of bearish P&F patterns on Nifty 500 stocks over 20 years of High–Low prices with 10-box profit or pattern negation as exit criteria**
 
-![](./images/image-180.png)
+![](images/image-180.png)
 
 Success ratio is better but risk–reward and expectancy are not very encouraging for bullish trades. Returns on bearish trades are negative. Let's see if there is any improvement when exit based on risk–reward ratio is implemented.
 
@@ -46,11 +46,11 @@ Tables 9.2.3 and 9.2.4 show the performance of patterns when risk–reward of 1:
 
 **Table 9.2.3: Back-tested numbers of bullish P&F patterns on Nifty 500 stocks over 20 years of daily High–Low prices with 1:2 risk–reward or pattern negation as exit criteria**
 
-![](./images/image-181.png)
+![](images/image-181.png)
 
 **Table 9.2.4: Back-tested numbers of bearish P&F patterns on Nifty 500 stocks over 20 years of daily High– Low prices with 1:2 risk–reward or pattern negation as exit criteria**
 
-![](./images/image-182.png)
+![](images/image-182.png)
 
 The results of the bullish trades are much better, but the performance of bearish patterns is not encouraging; hence, they should be avoided on these charts. It is an important takeaway that back- testing must also throw up ideas about what should not be done.
 
@@ -60,7 +60,7 @@ Notice performance of bullish multi-column breakout formations in the table abov
 
 **Table 9.2.5: Summary of back-tested numbers of bullish P&F multi-column patterns on 1.50%, 2%, 3% and 5% box-value charts of Nifty 500 group of stocks over 20 years of daily High–Low prices**
 
-![](./images/image-183.png)
+![](images/image-183.png)
 
 Their performance is better than the usual patterns; hence if one wants to develop strategies on High–Low charts, they better be based on multi-column breakout setups. Subjective analysis and indicators can improve the performance of the setups in the High–Low charts. Methods such as moving average crossovers, convergence, etc., with an indicator-filter will improve the outcome rather than simple P&F formations on them.
 
@@ -74,13 +74,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_dashmm.jpg)
+![Meenalochani .](images/img_dashmm.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -122,7 +122,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

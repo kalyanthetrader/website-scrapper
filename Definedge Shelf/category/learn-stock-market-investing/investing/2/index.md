@@ -20,7 +20,7 @@
 
 by **PRASHANT SHAH** \-
 
-The world of financial markets is wide and for a novice investor, it can be difficult to decide the best option. Fortunately, we are here to help you. This blog is a comprehensive investing guide for anyone seeking to invest in the Indian stock market. Investment Options For ease of your understanding, let us start ... [Read more](../../../../learn-stock-market-investing/investing-where-do-people-go/%20%22Investing:%20Where%20Do%20People%20Go.md)
+The world of financial markets is wide and for a novice investor, it can be difficult to decide the best option. Fortunately, we are here to help you. This blog is a comprehensive investing guide for anyone seeking to invest in the Indian stock market. Investment Options For ease of your understanding, let us start ... [Read more](../../../../learn-stock-market-investing/investing-where-do-people-go/%20%22Investing%3A%20Where%20Do%20People%20Go.md)
 
 ## [The value of setting investment goals](../../../../learn-stock-market-investing/the-value-of-setting-investment-goals/index.md)
 
@@ -38,7 +38,7 @@ A Random Trading is trading with no degree of predictability in the movement of 
 
 by **PRASHANT SHAH** \-
 
-The major difference between the two trading styles depends on investment, time, and commitment. Different traders select different trading methods depending on time, capital availability, and psychology. Active traders often group themselves into two camps: Day Traders or swing traders. Both seek to profit from short-term stock movements as opposed to holding securities for long-term growth. The primary ... [Read more](../../../../learn-stock-market-investing/day-trading-vs-swing-trading-whats-the-difference/%20%22Day%20Trading%20vs.%20Swing%20Trading:%20What%E2%80%99s%20the%20Difference)
+The major difference between the two trading styles depends on investment, time, and commitment. Different traders select different trading methods depending on time, capital availability, and psychology. Active traders often group themselves into two camps: Day Traders or swing traders. Both seek to profit from short-term stock movements as opposed to holding securities for long-term growth. The primary ... [Read more](../../../../learn-stock-market-investing/day-trading-vs-swing-trading-whats-the-difference/%20%22Day%20Trading%20vs.%20Swing%20Trading%3A%20What%E2%80%99s%20the%20Difference)
 
 [Facebook](../../../../index.md) [LinkedIn](../../../../index.md) [WhatsApp](../../../../index.md) [Twitter](../../../../index.md)
 
@@ -64,7 +64,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

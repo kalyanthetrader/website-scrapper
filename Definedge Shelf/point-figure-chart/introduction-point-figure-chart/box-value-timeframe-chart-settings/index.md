@@ -32,13 +32,13 @@ It must be now clear that the P&F chart moves only when price moves. There were 
 
 Below chart shows the 10 x 3 chart of Bajaj Auto that we constructed in the exercise using Excel sheet.
 
-![](./images/image-23.png)
+![](images/image-23.png)
 
 We plotted the above chart using 10 boxes. It can be plotted using any other box-value in a similar manner. The look of the chart will be different when box-value is changed.
 
 Below are the charts that shows the same period P&F charts plotted using 5 and 20 box-values, respectively.
 
-![](./images/image-24.png)![](./images/image-25.png)
+![](images/image-24.png)![](images/image-25.png)
 
 Notice that the chart plotted with box-value 5 has more columns than the chart with box-value 20. The number of columns can be increased or decreased further by changing the box-value. I am sure most of you will be thinking about which box-value is appropriate and how does one determine it. We will discuss this at length. By now, it must be clear that changing the box-value alters the amount of information captured in the chart.
 
@@ -50,7 +50,7 @@ P&F charts can also be plotted on a log scale where box-value will be defined as
 
 Log charts should be used when analyzing a medium-term or long-term picture. Below chart depicts the 1% x 3 P&F chart of Nifty.
 
-![](./images/image-26.png)
+![](images/image-26.png)
 
 Continuation box requires 1% move in the chart shown above, and price needs to be reversed by 3% to qualify for change of column.
 
@@ -104,13 +104,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_kmpjii.jpg)
+![Meenalochani .](images/img_kmpjii.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -126,7 +126,7 @@ Inline Feedbacks
 
 View all comments
 
-![BADARI NARAYANA KAMBHALURU](./images/img_3ep8xc.jpg)
+![BADARI NARAYANA KAMBHALURU](images/img_3ep8xc.jpg)
 
 Guest
 
@@ -142,7 +142,7 @@ Last edited 2 years ago by BADARI NARAYANA KAMBHALURU
 
 Reply
 
-![PRASHANT SHAH](./images/img_xd7qxj.jpg)
+![PRASHANT SHAH](images/img_xd7qxj.jpg)
 
 Author
 
@@ -189,7 +189,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

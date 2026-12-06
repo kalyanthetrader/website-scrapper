@@ -26,7 +26,7 @@
 
 by **PRASHANT SHAH** \-
 
-The ratio chart that we discussed is a tool to perform relative strength analysis. Some other techniques may also be used to plot the relationship between two instruments. Relative Strength –Alpha The relative strength indicator (not RSI) is another widely followed indicator to study relative strength. Unlike ratio charts, we need to define the look-back ... [Read more](../../../relative-strength-studies/relative-strength-indicators/relative-strength-indicators/%20%22Relative%20Strength%20Indicator%20(Alpha.md)")
+The ratio chart that we discussed is a tool to perform relative strength analysis. Some other techniques may also be used to plot the relationship between two instruments. Relative Strength –Alpha The relative strength indicator (not RSI) is another widely followed indicator to study relative strength. Unlike ratio charts, we need to define the look-back ... [Read more](../../../relative-strength-studies/relative-strength-indicators/relative-strength-indicators/%20%22Relative%20Strength%20Indicator%20%28Alpha.md)")
 
 ## [Relative Strength-Alpha Volatility](../../../relative-strength-studies/relative-strength-indicators/relative-strength-alpha-volatility/index.md)
 
@@ -44,7 +44,7 @@ Many analysts use a normalised ratio chart. This is nothing but a ratio chart th
 
 by **PRASHANT SHAH** \-
 
-The ratio chart that we discussed is a tool to perform relative strength analysis. Some other techniques may also be used to plot the relationship between two instruments. Relative Strength –Alpha The relative strength indicator (not RSI) is another widely followed indicator to study relative strength. Unlike ratio charts, we need to define the look-back ... [Read more](../../../relative-strength-studies/relative-strength-indicators/relative-strength-indicators/%20%22Relative%20Strength%20Indicator%20(Alpha.md)")
+The ratio chart that we discussed is a tool to perform relative strength analysis. Some other techniques may also be used to plot the relationship between two instruments. Relative Strength –Alpha The relative strength indicator (not RSI) is another widely followed indicator to study relative strength. Unlike ratio charts, we need to define the look-back ... [Read more](../../../relative-strength-studies/relative-strength-indicators/relative-strength-indicators/%20%22Relative%20Strength%20Indicator%20%28Alpha.md)")
 
 ## [Relative Strength-Alpha Volatility](../../../relative-strength-studies/relative-strength-indicators/relative-strength-alpha-volatility/index.md)
 
@@ -82,7 +82,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

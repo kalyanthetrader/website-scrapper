@@ -24,27 +24,27 @@ Let me tell you a fun story before we discuss it in detail.
 
 See the below picture. The name of that tall guy is Dora Nifty.
 
-![](./images/image-252.png)
+![](images/image-252.png)
 
 The three small guys are his kids. They are going to run a race. Others are spectators.
 
-![](./images/image-253.png)
+![](images/image-253.png)
 
 The race begins and they start running.
 
-![](./images/image-254.png)
+![](images/image-254.png)
 
 Dora Nifty reaches 100 and the race is stopped.
 
-![](./images/image-255.png)
+![](images/image-255.png)
 
 First kid reached 80, second reached 50 and third lasted to 30.
 
-![](./images/image-256.png)
+![](images/image-256.png)
 
 This is the concept of Delta.
 
-![](./images/image-257.png)
+![](images/image-257.png)
 
 The tall guy named Dora Nifty is Nifty Future. First kid which reached till 80 is In-the-money strike price option, second kid which reached 50 is at-the-money strike price option and third kid which reached till 30 is out-of-the-money strike price option.
 
@@ -76,7 +76,7 @@ Delta is a first derivative of option price. Let’s discuss how it behaves with
 - It is always a positive number
 - It increases when the price climbs up
 
-![](./images/Call-Options_Delta.png)
+![](images/Call-Options_Delta.png)
 
 **Put Option**
 
@@ -84,11 +84,11 @@ Delta is a first derivative of option price. Let’s discuss how it behaves with
 - It is always a negative number
 - It increases when the price moves down
 
-![](./images/Put-Options_Delta.png)
+![](images/Put-Options_Delta.png)
 
 In nutshell, delta moves in a range from -1 to 1 or -100 to 100.
 
-![](./images/image-260.png)![](./images/image-261.png)
+![](images/image-260.png)![](images/image-261.png)
 
 0 to -100 for put options and 0 to 100 for call options.
 
@@ -100,7 +100,7 @@ For the Call Option Delta,
 - ITM Options have Delta from 50 to 100 (Deeper ITM, higher the Delta)
 - OTM Options have Delta from 0 to 50 (Higher the strike, lower the Delta)
 
-![](./images/image-6.png)
+![](images/image-6.png)
 
 As expiry approaches, OTM Call options move towards 0 and ITM Call options towards 1.
 
@@ -110,7 +110,7 @@ For the Put Option Delta,
 - ITM Options have a Delta from -50 to -100
 - OTM Options have a Delta from 0 to -50
 
-![](./images/image-263.png)
+![](images/image-263.png)
 
 When expiry approaches, OTM Put options move towards 0 and ITM Put options move towards -1.
 
@@ -128,7 +128,7 @@ Using this knowledge, it is possible to determine the moneyness of any option st
 
 See below Option chain table from Opstra ( [https://opstra.definedge.com/optionchain](https://opstra.definedge.com/optionchain)).
 
-![](./images/image-264.png)
+![](images/image-264.png)
 
 Middle column is strike price. Horizontal yellow background strike price is the at-the-money strike price. The call delta of that strike price is near 50 and the put delta of that strike price is near -50.
 
@@ -148,15 +148,15 @@ Let’s check the below example.
 
 Nifty is trading near 15845. The option of 15850 CE has been added. That's the ATM option.
 
-![](./images/image-265.png)
+![](images/image-265.png)
 
 You can see the positional Delta below the payoff graph shown at A below.
 
-![](./images/image-266.png)
+![](images/image-266.png)
 
 You can see all Greeks for each option strike price when you click on the Greeks.
 
-![](./images/image-267.png)
+![](images/image-267.png)
 
 As expected, Delta of 15850 is near 50.
 
@@ -166,11 +166,11 @@ You can check in the box and see Greeks in decimals and well as rupees.
 
 Greeks in decimals.
 
-![](./images/image-268.png)
+![](images/image-268.png)
 
 Greeks in rupees.
 
-![](./images/image-269.png)
+![](images/image-269.png)
 
 25 in rupees since there is a 50% delta for each change in the Nifty. The lot size of Nifty is 50. Delta of 25 shows that your position will grow by ₹25 for every 1 rupee increase in Nifty.
 
@@ -178,11 +178,11 @@ Observe the positional Greeks in the above image. You can see the Delta of each 
 
 I will add the Nifty 15850 Put option to the same position. Below is a payoff graph.
 
-![](./images/image-270.png)
+![](images/image-270.png)
 
 It is a long straddle strategy that we discussed. Check the positional delta. It is 1.64.
 
-![](./images/image-271.png)Positional delta is 1.64 in this case (50.82 + (– 49.18)).
+![](images/image-271.png)Positional delta is 1.64 in this case (50.82 + (– 49.18)).
 
 Hence, the delta is additive in nature. You can add the delta of all your positions and arrive at the total delta of your positions.
 
@@ -197,7 +197,7 @@ Always remember, the delta of the position is
 - Negative when we sell a call option (bearish)
 - Positive when we sell a put option (bullish)
 
-![](./images/image-272.png)
+![](images/image-272.png)
 
 So, when the total delta of your position shows a positive number, your strategy has a bullish bias. How much is bullish? The percentage that the delta shows. When the total delta of your position is negative, your strategy has a bearish bias.
 
@@ -235,7 +235,7 @@ Because Delta is additive, the total delta of your positions can go above 100 or
 
 If the net positional delta of an options strategy is +50 delta, it means the strategy is equivalent to half of the futures contract value. If a trader owns 10 option contracts with a +50 delta, then his net position is +500 delta which is equivalent to holding 5 futures contracts.
 
-![](./images/image-273.png)
+![](images/image-273.png)
 
 You can create strategies based on a Delta target as well. As an example, you can set a rule that the delta of your position cannot exceed 25% or cannot fall below -25%. This can be tracked in a live market environment, and if an option leg moves, you can exit it and add another option to move back into the delta bracket.
 
@@ -247,11 +247,11 @@ Delta neutral is keeping the delta near zero. It’s a non-directional and neutr
 
 For example, Nifty is trading near 15900 and I have sold the straddle strategy. I have sold 15900 CE and 15900 PE.
 
-![](./images/image-274.png)
+![](images/image-274.png)
 
 Positional Delta is -2.69, near zero.
 
-![](./images/image-275.png)
+![](images/image-275.png)
 
 Assume that your strategy is to keep the total delta between 15 and -15.
 
@@ -263,7 +263,7 @@ I am long Nifty futures. The Delta would be 100. If I write OTM strike price opt
 
 See the below table.
 
-![](./images/image-276.png)
+![](images/image-276.png)
 
 There is a Long Nifty Future. Delta is 100. I have shorted 16200 CE. With that option, you know the position is -35 delta, even though you don't know the price. Total Delta is around 65. Thus, you have 65% exposure with a covered call strategy versus 100% when you are only long the future.
 
@@ -279,7 +279,7 @@ Remember, Delta shows you the probability of an option expiring in the money. It
 
 Implied volatility (IV) affects the Deltas of the options. The effect of IV on Deltas is more on far ITM and OTM options than near or ATM options. An ITM option with a 75 delta when volatility is low (low IV) will have a relatively lower delta when volatility increases (increased IV). An OTM option with a 25 delta will have a relatively higher delta with increased IV.
 
-![](./images/image-277.png)
+![](images/image-277.png)
 
 High IV decreases the delta of ITM options and increases the delta of OTM options. In the case of shorter-dated options, such as weekly options, ITM and OTM options have delta close to 100 and 0 respectively.
 
@@ -289,7 +289,7 @@ In a nutshell, a positive delta indicates bullishness, while a negative delta in
 
 [Previous](../../options-strategies/call-and-put/index.md)
 
-[Next](../gamma-%ce%b3/index.md)
+[Next](../gamma-%CE%B3/index.md)
 
 Subscribe
 
@@ -297,13 +297,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_urjox0.jpg)
+![Meenalochani .](images/img_urjox0.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -319,7 +319,7 @@ Inline Feedbacks
 
 View all comments
 
-![PRABHABEN NAROTTAM PATEL](./images/img_uju7ta.jpg)
+![PRABHABEN NAROTTAM PATEL](images/img_uju7ta.jpg)
 
 Member
 
@@ -359,7 +359,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

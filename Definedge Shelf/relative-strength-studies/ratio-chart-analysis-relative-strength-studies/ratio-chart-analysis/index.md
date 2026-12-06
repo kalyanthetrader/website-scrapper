@@ -33,7 +33,7 @@ Let us study an example here. Take a look at the daily candlestick chart of Bhar
 
 Figure 5.1: Daily candlestick chart of Bharti Airtel with ratio chart of Bharti Airtel to Nifty 50 index.
 
-![](./images/image-613.png)
+![](images/image-613.png)
 
 The Bharti Airtel stock was in a downtrend in period A and the ratio chart was also falling. A look at the top and bottom panes suggest that the stock was underperforming and the price was also in a downtrend. The price went up during period B but the ratio line was confined in a range. This suggests that though the price is rising it is not outperforming the benchmark. Breakout in the price chart and the ratio chart occurred in period C, indicating outperformance and bullish price trend.
 
@@ -50,7 +50,7 @@ Given below is a daily candlestick chart of DIVIS LAB along with a ratio chart a
 
 Figure 5.2: Daily candlestick chart of DIVIS LAB with ratio chart of DIVIS LAB to Nifty 50 index.
 
-![](./images/image-614.png)
+![](images/image-614.png)
 
 Price made a new low at A, but the ratio chart was rising, it is a bullish divergence pattern that shows outperformance. It indicates the relative strength of the bullish camp. There was a breakout in the price and ratio chart at B. Both charts were rising at C, suggesting a bullish trend and outperformance.
 
@@ -62,7 +62,7 @@ The chart given below shows an interesting formation in the same chart of Divis 
 
 Figure 5.3: Daily candlestick chart of Bharti Airtel with ratio chart of Bharti Airtel to Nifty 50 index.
 
-![](./images/image-615.png)
+![](images/image-615.png)
 
 The price and ratio charts were bullish at A. The price fell at point B, but the ratio chart was rising. The Nifty 50 index and Divis Lab were falling but the ratio chart was rising, suggesting Divis was not falling as much as Nifty 50.
 
@@ -78,7 +78,7 @@ We can also plot other indicators on the price chart and use it along with the r
 
 Figure 5.4: Daily candlestick chart of AMARAJABAT with 40-period moving average and ratio chart of AMARAJABAT to Nifty 50 index.
 
-![](./images/image-616.png)
+![](images/image-616.png)
 
 The price moved above the moving average at point A. The price and ratio line was rising during period B. The price made a new high and was trading above the moving average at C but the ratio chart was falling. This indicated that though the stock was rising, it was underperforming the benchmark index. Eventually, the stock dropped below the moving average and the price and ratio line turned down at point D.
 
@@ -92,7 +92,7 @@ Other tools like trend lines, channel lines and chart patterns are applicable an
 
 Figure 5.5: Daily ratio chart of Bank Nifty to Nifty 50 index.
 
-![](./images/image-617.png)
+![](images/image-617.png)
 
 Point A shows area of multiple resistances.  There was a breach of a bullish upsloping trendline at Point B. The breach of the trend line occurred after the resistance indicated by the previous double top pattern. The resistance and the trend line breach indicated that Bank Nifty may underperform Nifty. Point C shows the pattern of support which was followed by a breakout above the resistance from the horizontal trendline at point D.
 
@@ -108,13 +108,13 @@ The relative strength chart coming out of a prolonged consolidation, or period o
 
 Image 5.1: Consolidation and triangle breakout.
 
-![](./images/image-618.png)
+![](images/image-618.png)
 
 Shown below is a daily ratio chart of Grasim against Nifty 50.
 
 Figure 5.6: Daily ratio chart of GRASIM to Nifty 50 index.
 
-![](./images/image-620.png)
+![](images/image-620.png)
 
 The price formed multiple bottoms at point A. The ratio chart was in a range between February and September 2020. The breakout from this range during September 2020 indicated the possibility of outperformance by Grasim. There was a test of the previous breakout at point B. The concept of breakout-retest or change of polarity principle that is popular in price charts is relevant in the ratio chart as well. At C, the ratio chart came out of an even larger range consolidation.
 
@@ -130,13 +130,13 @@ A strong trend followed by a shallow correction or retracement, followed by anot
 
 Image 5.2: Strong trend, retracement and follow-through breakout.
 
-![](./images/image-621.png)
+![](images/image-621.png)
 
 Below is a daily ratio chart of M&M to Nifty 50.
 
 Figure 5.7: Daily ratio chart of M&M to Nifty 50 index.
 
-![](./images/image-622.png)
+![](images/image-622.png)
 
 A strong rise in ratio chart at A indicated strong momentum and outperformance of the stock. It also indicates the possibility of a major bottom being put in place at the low of A. Though there was a correction at B, the ratio chart stayed above the prior low. The strong rise at C followed a shallow retracement and consolidation at D and a subsequent breakout at E indicated that the momentum is strong, and stock can outperform the benchmark.
 
@@ -160,13 +160,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_4ifm00.jpg)
+![Meenalochani .](images/img_4ifm00.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -208,7 +208,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

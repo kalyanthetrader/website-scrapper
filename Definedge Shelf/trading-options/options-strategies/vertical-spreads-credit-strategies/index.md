@@ -44,7 +44,7 @@ This is a credit spread. Maximum profit would be the premium that we received.
 
 Study the table below to understand the P&L in various scenarios during expiry.
 
-![](./images/image-1.png)
+![](images/image-1.png)
 
 Maximum profit would be the total premium received Rs. 14295/-.
 
@@ -64,7 +64,7 @@ The formula for the break-even calculation is: Lower strike price + Net premium 
 
 Below is the payoff graph.
 
-![Reverse Bull Call Spread](./images/image-61.png)
+![Reverse Bull Call Spread](images/image-61.png)
 
 The shape of the payoff graph is the reverse of a bull call spread.
 
@@ -96,7 +96,7 @@ Therefore, the maximum loss would be 19630 (50 x 392.60).
 
 See the below table.
 
-![](./images/image-2.png)
+![](images/image-2.png)
 
 Maximum loss is 19630 if Nifty expires at 15500.
 
@@ -106,7 +106,7 @@ No.
 
 See the full table below.
 
-![](./images/image-4.png)
+![](images/image-4.png)
 
 As soon as Nifty moves above 15892, profits will begin to rise, and the potential is unlimited. Because the OTM Call premium that we bought will start outperforming the ITM Call premium that we have sold. Because we bought two lots of OTM Call and sold one lot of ITM Call.
 
@@ -124,7 +124,7 @@ So, there are two breakeven points for this strategy.
 
 See the payoff graph for this strategy below:
 
-![Two Breakeven Point](./images/image-64.png)
+![Two Breakeven Point](images/image-64.png)
 
 The investment in this strategy is also relatively low.
 
@@ -172,7 +172,7 @@ Breakeven price would be: Lower strike price + Net premium received.
 
 See below the pay-off graph:
 
-![Bull Put Spread Credit](./images/image-65.png)
+![Bull Put Spread Credit](images/image-65.png)
 
 If you notice, the pay-off graph of Credit put spread is the same as Debit call spread.
 
@@ -210,7 +210,7 @@ In the same way, there will be a maximum profit of 2287.50 (Net premium received
 
 See the pay-off graph for this strategy below:
 
-![Bear Put Ratio Spread Strategy](./images/image-66.png)
+![Bear Put Ratio Spread Strategy](images/image-66.png)
 
 The strategy is favourable if your view is bearish.
 
@@ -226,7 +226,7 @@ We discussed spreads in this chapter.
 
 The payoff diagram for vertical spreads shows limited profit and limited loss.
 
-![Ratio Spread Payoff Diagram](./images/image-67.png)
+![Ratio Spread Payoff Diagram](images/image-67.png)
 
 Spreads have horizontal lines on the chart.
 
@@ -239,7 +239,7 @@ Basically, when we purchase the debit spread, the strategy is to buy the strike 
 
 Below is a summary.
 
-![Strategy Summary Table](./images/image-68.png)
+![Strategy Summary Table](images/image-68.png)
 
 When your outlook is bullish, you can trade bull call spreads or bull put spreads. Bull call spread is a debit strategy whereas bull put spread is a credit strategy. Bull put spread has a limited profit but a higher hit ratio. The reward for a bull call spread is higher, but the hit rate is lower.
 
@@ -257,13 +257,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_6bbzgm.jpg)
+![Meenalochani .](images/img_6bbzgm.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -279,7 +279,7 @@ Inline Feedbacks
 
 View all comments
 
-![ASHISH ANIL SHAH](./images/img_t3pyoe.jpg)
+![ASHISH ANIL SHAH](images/img_t3pyoe.jpg)
 
 Member
 
@@ -293,7 +293,7 @@ SIR MORE NARROW WILL BE THE SPREAD LESS WILL BE THE LOSS BUT SPREAD WILL DEPEND 
 
 Reply
 
-![PRASHANT SHAH](./images/img_432x6w.jpg)
+![PRASHANT SHAH](images/img_432x6w.jpg)
 
 Author
 
@@ -340,7 +340,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

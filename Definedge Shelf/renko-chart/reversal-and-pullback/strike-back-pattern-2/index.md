@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Strike-Back Pattern
@@ -26,11 +26,11 @@ We discussed the swing breakout pattern earlier. In the case of reversal pattern
 
 Bullish strike-back is a pattern that takes the price back above the level from where the bearish swing breakout pattern was triggered ( _see_ below image).
 
-![](./images/image-403.png)
+![](images/image-403.png)
 
 Bullish strike-back pattern: Point A shows the bearish swing breakout; Point B, the bullish brick reversal that forms the swing low; and Point C shows the price moving back above Point A, the level at which the bearish swing breakout pattern was completed.
 
-![](./images/image-404.png)
+![](images/image-404.png)
 
 Bearish strike-back pattern: Point A is the bullish swing breakout; Point B is the bearish brick reversal that forms the swing high; and Point C  kicks off the price moving back below Point A, the level where the prior bullish swing breakout pattern was completed.
 
@@ -40,11 +40,11 @@ It is important to grasp that only a follow through activates the strike-back pa
 
 The follow through requirement ensures that there is strength behind the strike-back pattern. The correction that holds the low of the brick at Point B in Figure 4.4 results in a higher low pattern (Point D) and indicates that bulls have wrested control to strike back and a potential price reversal setup is in place.
 
-![](./images/image-405.png)
+![](images/image-405.png)
 
 Follow-through to a bullish strike-back: Bearish swing breakout is at Point A; bullish strike-back gets formed at Point C; Point D is a correction that doesn’t go below the low of Point B; and Point E is the bullish swing breakout at Point E. One can buy at Point E with stop loss placed below the brick at Point D.
 
-![](./images/image-406.png)
+![](images/image-406.png)
 
 Follow-through to a bearish strike-back:  Bullish swing breakout is at Point A;  s bearish strike-back gets formed at Point C; 3. Point D is a correction that doesn’t go above the high of Point B;  bearish swing breakout at Point E. You can sell at Point E with the stop placed above the brick at Point D.
 
@@ -54,13 +54,13 @@ The follow through rule for trading strike-backs comes with two distinct advanta
 
 Below is a 1% brick-value chart of M&M Finance.
 
-![](./images/image-1157.png)
+![](images/image-1157.png)
 
 Follow through to a bullish strike-back in  a 1% brick value daily Renko chart of M&M Finance. The bullish strike-back was completed at Point B when the price moved above the previous low of Point A. The follow through to the strike-back occurred at Point C, when the price went back above Point B after a correction. The price went much higher thereafter.
 
 Let’s now have a look at below chart.
 
-![](./images/image-407.png)
+![](images/image-407.png)
 
 Follow through to bearish strike-back in  a 1% brick value daily Renko chart of NIIT Technology. Point B is where the price fell below the previous swing high of Point A. Point C triggered the follow through to the bearish strike-back. The price fell significantly thereafter.
 
@@ -70,7 +70,7 @@ The follow throughs illustrated in Figure 4.6 and Figure 4.7 were both triggered
 
 A strike-back pattern indicates a possible trend reversal. If there is strength in the potential reversal move, the price is expected to travel the distance that is at least equal to the length of the first wave.
 
-![](./images/image-408.png)
+![](images/image-408.png)
 
 Bearish swing breakout is at Point A;  the first wave is marked from Point B to Point C upon the formation of a bearish reversal brick at Point D; the correction doesn’t go below the low of first wave; Point E is the swing low above Point B; 4. Bullish swing breakout at Point F; 5. Extension can be plotted from Point C.
 
@@ -86,7 +86,7 @@ The extension gets negated if the price doesn’t achieve the extension target p
 
 The bearish extension has similar rules and can be plotted from a bearish strike-back pattern.
 
-![](./images/image-409.png)
+![](images/image-409.png)
 
 1\. Bullish swing breakout at Point A;
 
@@ -110,15 +110,15 @@ The charts of M&M Finance and NIIT Technologies shown earlier, respectively, sho
 
 Strike-back bullish extension in  a 1% daily brick value Renko chart of M&M Finance
 
-![](./images/image-1158.png)
+![](images/image-1158.png)
 
 Extension from a bearish strike-back in  a 1% daily brick value Renko chart of NIIT Technologies
 
-![](./images/image-410.png)
+![](images/image-410.png)
 
 Swing extension and strike-back extension in  a 1% daily brick value Renko chart of L&T Finance Holdings Ltd
 
-![](./images/image-411.png)
+![](images/image-411.png)
 
 By now you would have understood that two extensions can always be plotted from every strike-back follow through. One is a strike-back extension and another is a swing breakout extension, which you can _see_ in above chart.
 
@@ -130,7 +130,7 @@ A reversal pattern that occurs in the direction of the major trend is known as a
 
 Bullish strike-back patterns in an uptrend in  a 1% brick value daily chart of Jubilant Foods
 
-![](./images/image-413.png)
+![](images/image-413.png)
 
 We will discuss trend identification indicators in Chapter 7, but an uptrend with higher lows is visible in the chart in above chart. Point A and Point B in Figure 4.13 are the bullish strike-back follow through patterns. Observe that the bullish strike-back pattern shown at Point A was followed by a series of bullish continuation one-back and two-back patterns.
 
@@ -144,13 +144,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_n9a0fs.jpg)
+![Meenalochani .](images/img_n9a0fs.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -166,7 +166,7 @@ Inline Feedbacks
 
 View all comments
 
-![VARINDER SINGH ROOPRA](./images/img_gg41dj.jpg)
+![VARINDER SINGH ROOPRA](images/img_gg41dj.jpg)
 
 Member
 
@@ -180,7 +180,7 @@ hello sir, would not it effect the decision, suppose earlier the price was at 10
 
 Reply
 
-![PRASHANT SHAH](./images/img_sjm9py.jpg)
+![PRASHANT SHAH](images/img_sjm9py.jpg)
 
 Author
 
@@ -227,7 +227,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

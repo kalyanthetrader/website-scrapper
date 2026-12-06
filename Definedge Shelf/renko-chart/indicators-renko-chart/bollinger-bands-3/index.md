@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Bollinger Bands
@@ -36,7 +36,7 @@ Another important observation is with regard to narrow bands or band squeeze. Th
 
 40, 2 Bollinger bands on a 0.50% brick value daily Renko chart of Hindalco.
 
-![](./images/image-483.png)
+![](images/image-483.png)
 
 Zone A is when the distance between the bands was narrowing and the price was in a horizontal range. Points B and C are bullish swing breakouts at the upper band, while Point D is a bearish swing breakout at the lower band.
 
@@ -44,7 +44,7 @@ The squeeze between the bands is a very interesting setup. On a Renko chart, a s
 
 40, 2 Bollinger bands on a 1% brick value daily Renko chart of Maruti.
 
-![](./images/image-484.png)
+![](images/image-484.png)
 
 Points A, C and D are swing breakouts subsequent to a band squeeze. Points B and E are continuation breakouts near the rising upper band.
 
@@ -56,7 +56,7 @@ Below is a chart of JSW Steel along with Bollinger bands and also Bollinger band
 
 40, 2 Bollinger bands and Bollinger bandwidth plotted on a 1% brick value daily Renko chart of JSW Steel.
 
-![](./images/image-485.png)
+![](images/image-485.png)
 
 Bollinger bandwidth is plotted alongwith the average line to read in the lower panel in order to the crossover of the two lines. A crossover of average line and the bandwidth line should be coupled with Renko pattern for trade confirmation. The flat Bollinger bandwidth line towards the rightend of the lower panel indicates the squeeze in price. Points A and B in the upper panel are narrow band patterns that can be read using Bollinger bandwidth indicator.
 
@@ -66,7 +66,7 @@ Below is a 1% chart of Just Dial plotted along with Bollinger bandwidth.
 
 40, 2 Bollinger bands and Bollinger bandwidth (lower panel) on a 1% brick value daily Renko chart of Just Dial.
 
-![](./images/image-486.png)
+![](images/image-486.png)
 
 At Point A (upper panel), the price generated a bearish swing breakout post flat bands. The crossover suggested either band expansion or an impending trending move.
 
@@ -82,13 +82,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_bpis7b.jpg)
+![Meenalochani .](images/img_bpis7b.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -130,7 +130,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

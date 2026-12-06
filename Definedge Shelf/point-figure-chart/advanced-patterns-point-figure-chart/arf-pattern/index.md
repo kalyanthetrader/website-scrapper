@@ -28,7 +28,7 @@ by **PRASHANT SHAH** -
 
 Have a look at below chart pattern:
 
-![](./images/ARFP_0.png)
+![](images/ARFP_0.png)
 
 A = Strong trend
 
@@ -38,7 +38,7 @@ C = Continuation breakout
 
 Below is a chart image showing this pattern:
 
-![](./images/ARFP_1.jpg)
+![](images/ARFP_1.jpg)
 
 We have talked about Super pattern, T20 etc patterns which was an attempt to make this observation objective and scannable.
 
@@ -48,7 +48,7 @@ But from price pattern perspective, strong trend followed by shallow retracement
 
 Shallow retracement restricting to absolute number such as 4-box or 8-box may not help always. Have a look at patterns X, Y and Z in below chart.
 
-![](./images/ARFP_2.jpg)
+![](images/ARFP_2.jpg)
 
 The length of retracement is different in terms of number of boxes. But size of retracement is less compared to length of previous column of X. All these patterns qualify for:
 
@@ -66,7 +66,7 @@ F = Follow-through
 
 **1 – Breakout**
 
-![](./images/ARFP_3.png)
+![](images/ARFP_3.png)
 
 Bullish Breakout = Double-top buy
 
@@ -74,7 +74,7 @@ Length of column is important there. Let us keep it 9 keeping lower time fram
 
 **2- Retracement**
 
-![](./images/ARFP_4.png)
+![](images/ARFP_4.png)
 
 Let us calculate retracement in percentage terms for this pattern.
 
@@ -84,13 +84,13 @@ Therefore, Retracement percentage = 33.33% (3 / 9).
 
 **3 – Follow-through breakout**
 
-![](./images/ARFP_5.png)
+![](images/ARFP_5.png)
 
 Follow-through = Immediate Double-top buy
 
 You will be asked for below mentioned information in dialogue box of ARF pattern
 
-![](./images/ARFP_6.jpg)
+![](images/ARFP_6.jpg)
 
 CL is Column length.
 
@@ -114,13 +114,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ozdkty.jpg)
+![Meenalochani .](images/img_ozdkty.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -162,7 +162,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

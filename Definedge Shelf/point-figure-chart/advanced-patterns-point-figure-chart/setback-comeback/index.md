@@ -30,15 +30,15 @@ I am seriously impressed by recent advertisement of Kaun Banega Crorepati progra
 
 We can see those patterns in stocks also. Below are some examples of stocks where there was a strong setback to bulls (strong bearish anchor columns) but they bounced back (Equally strong bullish columns).
 
-![](./images/CTFTC_3.png)
+![](images/CTFTC_3.png)
 
-![](./images/CTFTC_4.png)
+![](images/CTFTC_4.png)
 
-![](./images/CTFTC_5.png)![](./images/CTFTC_6.png)
+![](images/CTFTC_5.png)![](images/CTFTC_6.png)
 
-![](./images/CTFTC_7.png)
+![](images/CTFTC_7.png)
 
-![](./images/CTFTC_8_.jpg)![](./images/CTFTC_9_.jpg)
+![](images/CTFTC_8_.jpg)![](images/CTFTC_9_.jpg)
 
 Above charts include past and current examples.
 
@@ -54,13 +54,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_a09y3v.jpg)
+![Meenalochani .](images/img_a09y3v.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -102,7 +102,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

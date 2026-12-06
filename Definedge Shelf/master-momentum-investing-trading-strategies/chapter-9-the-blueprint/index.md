@@ -227,7 +227,7 @@ The following is a table based on the components discussed.
 
 Table 9.1: Momentum Strategy Engine components.
 
-![](./images/Table-9_1-Momentum-Strategy-Engine-components.jpg)
+![](images/Table-9_1-Momentum-Strategy-Engine-components.jpg)
 
 The above recommendations are based on my research, observations, and data analysis. However, different people may have different preferences. The backtest results differed significantly when the period was changed. Things can change drastically with changes in the market dynamics. I have attempted to study various data samples and present the results of my study.
 
@@ -322,19 +322,19 @@ The list of stocks can be found as per the momentum investing engine using the R
 
 The conditions can be selected, and the list of stocks can be obtained at a click in RZone. The parameters can be changed according to your preferences.
 
-![](./images/Image-9_1-Momentum-Investing-Scanner-in-RZone.jpg)
+![](images/Image-9_1-Momentum-Investing-Scanner-in-RZone.jpg)
 
 Image 9.1: Momentum Investing Scanner in RZone.
 
 One can also build a strategy for the momentum-investing engine in the Definedge Momentify platform. Your portfolio will be rebalanced on your chosen date according to your strategy at a single click. You just need to have a demat account with Definedge Securities; you can become your own fund manager using this feature.
 
-![](./images/Image-9_2-Momentum-Investing-Strategy-Engine.jpg)
+![](images/Image-9_2-Momentum-Investing-Strategy-Engine.jpg)
 
 Image 9.2: Momentum Investing Strategy Engine.
 
 Now that we have covered the momentum investing engine, it’s time to delve deeper into the strategy and backtesting aspects. We will explore these in the next chapter.
 
-![](./images/image-11.png)
+![](images/image-11.png)
 
 Me: This blueprint brings clarity. I have finally found the strategy to start exploring.
 
@@ -362,13 +362,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ye5zqv.jpg)
+![Meenalochani .](images/img_ye5zqv.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -410,7 +410,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

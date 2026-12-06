@@ -29,13 +29,13 @@
 
 by **PRASHANT SHAH** \-
 
-I was of the opinion initially that indicators are not required on Point & Figure charts. Price is a leading indicator and there is already a noise removal mechanism that is in-built in P&F charts. My thought was that more lines or indicators on P&F charts will only complicate the issue. But, I soon realized ... [Read more](../../../point-figure-chart/indicators-on-pf/indicators-pf/%20%22Indicators%20on%20P&F%22.md)
+I was of the opinion initially that indicators are not required on Point & Figure charts. Price is a leading indicator and there is already a noise removal mechanism that is in-built in P&F charts. My thought was that more lines or indicators on P&F charts will only complicate the issue. But, I soon realized ... [Read more](../../../point-figure-chart/indicators-on-pf/indicators-pf/%20%22Indicators%20on%20P%26F%22.md)
 
 ## [Volume on P&F](../../../point-figure-chart/indicators-on-pf/volume-on-pf/index.md)
 
 by **PRASHANT SHAH** \-
 
-It is also possible to plot volume on P&F charts, but the method of plotting them is different. Volume is shown as a histogram below the P&F charts but they are calculated only when a box is printed in the P&F column. So, volume during insignificant price moves will be ignored. Usual method of reading ... [Read more](../../../point-figure-chart/indicators-on-pf/volume-on-pf/%20%22Volume%20on%20P&F%22.md)
+It is also possible to plot volume on P&F charts, but the method of plotting them is different. Volume is shown as a histogram below the P&F charts but they are calculated only when a box is printed in the P&F column. So, volume during insignificant price moves will be ignored. Usual method of reading ... [Read more](../../../point-figure-chart/indicators-on-pf/volume-on-pf/%20%22Volume%20on%20P%26F%22.md)
 
 ## [Moving Average](../../../point-figure-chart/indicators-on-pf/moving-average/index.md)
 
@@ -47,13 +47,13 @@ Kenneth Tower introduced moving averages based on Point & Figure charts that pro
 
 by **PRASHANT SHAH** \-
 
-I was of the opinion initially that indicators are not required on Point & Figure charts. Price is a leading indicator and there is already a noise removal mechanism that is in-built in P&F charts. My thought was that more lines or indicators on P&F charts will only complicate the issue. But, I soon realized ... [Read more](../../../point-figure-chart/indicators-on-pf/indicators-pf/%20%22Indicators%20on%20P&F%22.md)
+I was of the opinion initially that indicators are not required on Point & Figure charts. Price is a leading indicator and there is already a noise removal mechanism that is in-built in P&F charts. My thought was that more lines or indicators on P&F charts will only complicate the issue. But, I soon realized ... [Read more](../../../point-figure-chart/indicators-on-pf/indicators-pf/%20%22Indicators%20on%20P%26F%22.md)
 
 ## [Volume on P&F](../../../point-figure-chart/indicators-on-pf/volume-on-pf/index.md)
 
 by **PRASHANT SHAH** \-
 
-It is also possible to plot volume on P&F charts, but the method of plotting them is different. Volume is shown as a histogram below the P&F charts but they are calculated only when a box is printed in the P&F column. So, volume during insignificant price moves will be ignored. Usual method of reading ... [Read more](../../../point-figure-chart/indicators-on-pf/volume-on-pf/%20%22Volume%20on%20P&F%22.md)
+It is also possible to plot volume on P&F charts, but the method of plotting them is different. Volume is shown as a histogram below the P&F charts but they are calculated only when a box is printed in the P&F column. So, volume during insignificant price moves will be ignored. Usual method of reading ... [Read more](../../../point-figure-chart/indicators-on-pf/volume-on-pf/%20%22Volume%20on%20P%26F%22.md)
 
 ## [Moving Average](../../../point-figure-chart/indicators-on-pf/moving-average/index.md)
 
@@ -85,7 +85,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

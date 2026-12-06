@@ -55,7 +55,7 @@ P&F and Renko chart methods are objective in nature, if you want to develop scan
 
 See below image – Will you want to buy this for Anchor column follow-through?
 
-![](./images/COCCP_3.png)
+![](images/COCCP_3.png)
 
 It is a double-top buy followed after Anchor column and box-price is above moving average. So, it qualifies for A FAST.
 
@@ -63,7 +63,7 @@ To know breakout level in advance, you can look for stocks in column of ‘X’ 
 
 Check below image.
 
-![](./images/COCCP_4.png)
+![](images/COCCP_4.png)
 
 You can define column number for any query in TradePoint System Builder. Numbering starts from recent column to the left. Column number of recent column is 0, previous column is 1 and so on.
 
@@ -75,7 +75,7 @@ Anchor column Follow-through can be triggered on subsequent columns also. You ca
 
 Check below image.
 
-![](./images/COCCP_5.png)
+![](images/COCCP_5.png)
 
 Even above pattern qualifies for Anchor column follow-through. There is no limit for number of columns for follow-through and it is difficult to define Anchor column follow-though in system builder because of that. But our attempt is to make it objective as far as possible so that we can run the scanner and get the list of stocks to analyse.
 
@@ -95,11 +95,11 @@ Condition number 4 can be removed from above list if you are also looking for st
 
 We can go further:
 
-![](./images/COCCP_6.png)
+![](images/COCCP_6.png)
 
 Even above image qualifies for it.
 
-![](./images/COCCP_7.png)
+![](images/COCCP_7.png)
 
 Below are the conditions to define above scenario:
 
@@ -114,9 +114,9 @@ Below are the conditions to define above scenario:
 
 Go to TradePoint -> Backtesting -> Sytem Builder –> P&F -> Add
 
-![](./images/COCCP_8.jpg)
+![](images/COCCP_8.jpg)
 
-![](./images/COCCP_9.jpg)
+![](images/COCCP_9.jpg)
 
 **Can you give it as a ready-made system in TradePoint?**
 
@@ -142,13 +142,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_axu79q.jpg)
+![Meenalochani .](images/img_axu79q.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -164,7 +164,7 @@ Inline Feedbacks
 
 View all comments
 
-![PRASAD UDGIRKAR](./images/img_llakda.jpg)
+![PRASAD UDGIRKAR](images/img_llakda.jpg)
 
 Member
 
@@ -204,7 +204,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

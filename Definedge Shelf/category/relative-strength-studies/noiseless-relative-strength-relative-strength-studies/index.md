@@ -32,7 +32,7 @@ Until now, we discussed the ratio chart and relative strength indicators that ar
 
 by **PRASHANT SHAH** \-
 
-Point & Figure Point & Figure charts are considered as one of the oldest charting methods. The plotting and nature of these charts are different from bar or candlestick charts. It does not consider time and only the price action is considered to plot the chart. Hence, they are also known as one-dimensional charts. But ... [Read more](../../../relative-strength-studies/noiseless-relative-strength-relative-strength-studies/point-figure-relative-strength/%20%22P&F%20Relative%20Strength%22.md)
+Point & Figure Point & Figure charts are considered as one of the oldest charting methods. The plotting and nature of these charts are different from bar or candlestick charts. It does not consider time and only the price action is considered to plot the chart. Hence, they are also known as one-dimensional charts. But ... [Read more](../../../relative-strength-studies/noiseless-relative-strength-relative-strength-studies/point-figure-relative-strength/%20%22P%26F%20Relative%20Strength%22.md)
 
 ## [Fusion Matrix](../../../relative-strength-studies/noiseless-relative-strength-relative-strength-studies/fusion-matrix/index.md)
 
@@ -50,7 +50,7 @@ Until now, we discussed the ratio chart and relative strength indicators that ar
 
 by **PRASHANT SHAH** \-
 
-Point & Figure Point & Figure charts are considered as one of the oldest charting methods. The plotting and nature of these charts are different from bar or candlestick charts. It does not consider time and only the price action is considered to plot the chart. Hence, they are also known as one-dimensional charts. But ... [Read more](../../../relative-strength-studies/noiseless-relative-strength-relative-strength-studies/point-figure-relative-strength/%20%22P&F%20Relative%20Strength%22.md)
+Point & Figure Point & Figure charts are considered as one of the oldest charting methods. The plotting and nature of these charts are different from bar or candlestick charts. It does not consider time and only the price action is considered to plot the chart. Hence, they are also known as one-dimensional charts. But ... [Read more](../../../relative-strength-studies/noiseless-relative-strength-relative-strength-studies/point-figure-relative-strength/%20%22P%26F%20Relative%20Strength%22.md)
 
 ## [Fusion Matrix](../../../relative-strength-studies/noiseless-relative-strength-relative-strength-studies/fusion-matrix/index.md)
 
@@ -82,7 +82,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -60,25 +60,25 @@ Look at the chart shown below of Axis bank plotted with 0.25% box-value. A few s
 
 **Figure 5.1.1: Axis bank daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-910.png)
+![](images/image-910.png)
 
 The setups are more about combination of patterns. Same chart and setups are shown in the chart below plotted with 0.50% box-value.
 
 **Figure 5.1.2: Axis bank daily 0.50% x 3 cl Point & Figure chart**
 
-![](./images/image-911.png)
+![](images/image-911.png)
 
 You must have noticed that when the box-value is higher, the number of columns gets reduced in the chart. Also notice that similar types of setups are visible in both charts. The combination of patterns portrays a detailed view of the price behavior in a lower box-value chart. Below is the same chart plotted with 1% box-value.
 
 **Figure 5.1.3: Axis bank daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-912.png)
+![](images/image-912.png)
 
 Notice that there are far fewer columns in this 1% box-value chart. A few of the setups that were visible in the lower box-value charts are not seen in this chart as the number of columns are compressed because of the bigger box-size. It would be interesting to see what happens when box- value is increased further. Below are the charts for the same period plotted with 1.5%, 2%, 3% and 5% box-values, respectively.
 
 **Figure 5.1.4: Axis bank daily Point & Figure charts**
 
-![](./images/image-913.png)
+![](images/image-913.png)
 
 It is apparent that the columns get compressed even further as the box-size increases. The patterns visible in 1.5% and 2% box-value charts span across 3-5 columns at best. These patterns, however, morph into a basic sell signals in the 3% box-value chart. And, the number of columns gets reduced more drastically in the 5% box-value chart where just a High Pole pattern or falling column of 'O' is visible.
 
@@ -124,17 +124,17 @@ Have a look at the Tata Motor charts plotted with 1% and 0.25% box-values featur
 
 **Figure 5.1.5: Tata Motors daily Point & Figure charts**
 
-![](./images/image-914.png)
+![](images/image-914.png)
 
 There are patterns inside patterns, which is popularly known as market fractals. For example, 'X' or 'O' at same level, or weak breakouts can come across as pattern retest in lower box-value charts. Look at P&F charts shown below of PNB plotted using 0.25% and 3%, respectively.
 
 **Figure 5.1.6: PNB daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-915.png)
+![](images/image-915.png)
 
 **Figure 5.1.7: PNB daily 3% x 3 cl Point & Figure chart**
 
-![](./images/image-916.png)
+![](images/image-916.png)
 
 Point A is multi-column breakout bearish formation in 0.25% box-value chart shown in Figure 5.1.6. This pattern is compressed and morphs as a Triple Bottom Sell pattern in the higher box-value chart displayed in Figure 5.1.7.
 
@@ -146,7 +146,7 @@ It may surprise you but even very high box-values like 8–10% are effective. We
 
 **Figure 5.1.8: Wock Pharma daily 10% x 3 cl Point & Figure chart**
 
-![](./images/image-917.png)
+![](images/image-917.png)
 
 The chart captures more than 4 years of price action. What is of relevance here is that the entire price action is compressed into a few columns of ‘X’ & ‘O’ in the above chart. This falls into slot-4 box-value category chart where column reversal and every single column of ‘X’ or ‘O’ are extremely important. Notice that in the last column, the ‘X’ is at the same level as the previous one, indicating resistance. It is also at a zone where the column flipped from ‘X’ to 'O' frequently. Realize that it takes a 30% move to trigger a column reversal in this chart. A study of the lower box-value charts will provide confirmation on whether the’ X’ at the same level does in fact indicate resistance.
 
@@ -154,7 +154,7 @@ Below is 3% x 3 chart of Wock Pharma of the same period.
 
 **Figure 5.1.9: Wock Pharma daily 3% x 3 cl Point & Figure chart**
 
-![](./images/image-918.png)
+![](images/image-918.png)
 
 The same time period covered in the previous 10% chart is displayed in the above 3% box-value chart. The arrow in the chart indicates a negative column reversal after the Bull Trap pattern. The column reversal is a Follow-through pattern after the Bear Trap pattern which has bearish implications. Recall that column reversals are an important piece of information to take note of in the charts falling in this category.
 
@@ -162,7 +162,7 @@ Figure 5.1.10 is the Wock Pharma chart plotted with 1% box-value.
 
 **Figure 5.1.10: Wock pharma daily 1% x 3 cl Point & Figure chart**
 
-![](./images/image-919.png)
+![](images/image-919.png)
 
 Setup on this chart is negative because of a Sell signal below the trend line and bearish counts that were active. Bearish double pattern and a Follow-through to it are also visible in this chart. The Follow-through to High Pole is also active.
 
@@ -170,7 +170,7 @@ Figure 5.1.11 is the 0.25% x 3 P&F chart of the same stock.
 
 **Figure 5.1.11: Wock Pharma daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-920.png)
+![](images/image-920.png)
 
 Bearish formations such as Traps and Poles are seen around the same level. Bearish pattern retest, and bearish counts are active and the recent formation is a Bull Trap and a bearish Triangle failure pattern below the bearish trend line. Interestingly, all counts shown in the chart were achieved later.
 
@@ -182,13 +182,13 @@ Have a look at 0.25% x 3 chart of Bajaj Auto shown in Figure 5.1.12. Observe the
 
 **Figure 5.1.12: Bajaj Auto daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-921.png)
+![](images/image-921.png)
 
 Figure 5.1.13 is the chart of 3% box-value of the same period. A triangle or series of inside columns can be seen.
 
 **Figure 5.1.13: Bajaj Auto daily 3% x 3 cl Point & Figure chart**
 
-![](./images/image-922.png)
+![](images/image-922.png)
 
 It could work the other way around too. If you come across a triangular formation on the higher box- value charts, then you can visualize the setup in lower box-value chart. Am sure you are familiar with how to deal with triangles from a trading perspective. Knowledge of converging formation on higher degree helps in trading the setups in at lower time frame or lower box-value charts. With practice, it would be possible to visualize setups on other slot charts by looking at a pattern in any given chart. And eventually a formation seen in one or two box-values will tell you the overall story.
 
@@ -212,7 +212,7 @@ Reading of slots remains the same with index as well. Figure 5.1.14 presents 2% 
 
 **Figure 5.1.14: Nifty daily Point & Figure charts**
 
-![](./images/image-923.png)
+![](images/image-923.png)
 
 Last column is of 'X' in 2% chart suggesting that the trend is bullish. Question might arise if it is at resistance when we look at left. This is when a look at the lower box-size charts will provide more clarity. There is clear bullish Double Top Buy signal after support in 1% box-value chart; hence, the undertone is bullish.
 
@@ -220,7 +220,7 @@ Figure 5.1.15 is the chart plotted with 0.25% box-value
 
 **Figure 5.1.15: Nifty daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-924.png)
+![](images/image-924.png)
 
 Price is trading above the bullish 45-degree line and there is also a breakout above the bearish 45- degree line drawn from an important top. The bullish vertical counts are open, and the last signal is bullish Double Top Buy.
 
@@ -228,7 +228,7 @@ Figure 5.1.16 is the chart plotted with 0.10% box-value along with XO zone indic
 
 **Figure 5.1.16: Nifty daily 0.10% x 3 cl Point & Figure chart**
 
-![](./images/image-925.png)
+![](images/image-925.png)
 
 One can easily spot the bullish XO zone, price trading well above bullish 45-degree lines, Mini Bottom is in place and bullish vertical counts are open. The arrow in the chart highlights the bullish Triple Top pattern along with a Bear Trap pattern.
 
@@ -244,7 +244,7 @@ Figure 5.1.17 is the 10 x 3 P&F chart of Nifty plotted with daily closing prices
 
 **Figure 5.1.17: Nifty daily 10 x 3 cl Point & Figure chart**
 
-![](./images/image-926.png)
+![](images/image-926.png)
 
 Pattern A is a Bull Trap followed by Triangle at pattern B. Pattern C is Bearish Broadening formation followed by sell signal. Pattern D is Follow-through sell signal to the High Pole, which was invalidated in the next column. Pattern F and G are bearish 100% Poles and Mini Tops. Pattern H is a Triangle that failed at pattern I with a pole formation. Pattern J is Double Bottom Sell signal after a High Pole.
 
@@ -276,13 +276,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_0n1sqz.jpg)
+![Meenalochani .](images/img_0n1sqz.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -324,7 +324,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

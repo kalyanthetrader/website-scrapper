@@ -30,25 +30,25 @@ by **PRASHANT SHAH** -
 
 See below image.
 
-![](./images/SPB_0.png)
+![](images/SPB_0.png)
 
 Price went below its previous swing low. It is a bearish breakout.
 
 Price going below previous low is a double bottom sell pattern in P&F charts.
 
-![](./images/SPB_1.png)
+![](images/SPB_1.png)
 
 Pattern is bearish. People who were looking at previous low as support are in trouble. Their stops have got hit; bears are dominating.
 
 Imagine, bulls strike back and take price above previous low. See below image.
 
-![](./images/SPB_2.png)
+![](images/SPB_2.png)
 
 Price above bearish breakout level. Bears are in a difficult situation now, they seem trapped. The breakout was temporary, if that demand level at the swing low was strong, there is a possibility of strong bullish move from here.
 
 In P&F, ‘X’ is back!
 
-![](./images/SPB_3.png)
+![](images/SPB_3.png)
 
 This is bullish, but we need more confirmation. There is a tussle between bulls and bears at this point. If demand is not strong around current levels, price will fall and break previous low.
 
@@ -56,31 +56,31 @@ Previous low is a test of bulls.
 
 Imagine price corrects from there. If bulls hold previous bottom, they are here to stay.
 
-![](./images/SPB_4.png)
+![](images/SPB_4.png)
 
 In P&F terminology, there shouldn’t be a double bottom sell.
 
-![](./images/SPB_5.png)
+![](images/SPB_5.png)
 
 If price maintains the bottom and goes above the previous high, it is a bullish strike-back pattern.
 
 See below image.
 
-![](./images/SPB_6.png)
+![](images/SPB_6.png)
 
 We can make it completely objective using P&F, see below image of Bullish strike-back pattern.
 
-![](./images/SPB_7.png)
+![](images/SPB_7.png)
 
 Opposite is bearish strike-back pattern. Below image explains it.
 
-![](./images/SPB_8.png)
+![](images/SPB_8.png)
 
 You will find this pattern in the list of P&F and Renko charts in TradePoint. You can create systems, back- test and run scanner for this pattern.
 
 If I run a scanner in EOD segment today on 0.25% box-value, SBILIFE is one of the candidates.
 
-![](./images/SPB_9.png)
+![](images/SPB_9.png)
 
 A = bearish breakout. B = bulls managed to bounce. C = bottom of A was protected. D = bullish strike- back.
 
@@ -90,7 +90,7 @@ Hope concept is clear.
 
 See below image.
 
-![](./images/SPB_10.png)
+![](images/SPB_10.png)
 
 Sorry for the bad drawing
 
@@ -106,13 +106,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_yrflm3.jpg)
+![Meenalochani .](images/img_yrflm3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -128,7 +128,7 @@ Inline Feedbacks
 
 View all comments
 
-![TIRTH THAKKAR](./images/img_nvdxz5.jpg)
+![TIRTH THAKKAR](images/img_nvdxz5.jpg)
 
 Member
 
@@ -168,7 +168,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

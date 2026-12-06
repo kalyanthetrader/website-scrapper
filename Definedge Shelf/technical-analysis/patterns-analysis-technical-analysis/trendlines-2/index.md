@@ -33,13 +33,13 @@ There are three types of trendlines.
 
 Upward slopping trendline is bullish trendline. It is drawn by connecting at least two bottoms.
 
-![](./images/image-95.png)
+![](images/image-95.png)
 
 **Down**
 
 Downward sloping trendline is a bearish trendline. It is drawn by connecting at least two tops.
 
-![](./images/image-96.png)
+![](images/image-96.png)
 
 **Horizontal**
 
@@ -49,7 +49,7 @@ When it is drawn by connecting two tops, it shows strong supply (resistance) at 
 
 When it is drawn by connecting two bottoms, it shows strong demand (support) at the price level of trendline.
 
-![](./images/image-97.png)
+![](images/image-97.png)
 
 If trendline has respected more than two top or bottom, it is a strong trendline. Trendline drawn by connecting three tops or bottoms is a reliable trendline.
 
@@ -64,23 +64,23 @@ If price comes near the bullish trendline, first assumption is that it will be r
 
 See below chart image.
 
-![](./images/image-98.png)
+![](images/image-98.png)
 
 Similarly, a bullish trade can be taken when price approaches falling bearish trendline with stop-loss above the trendline.
 
 Check below chart image.
 
-![](./images/image-99.png)
+![](images/image-99.png)
 
 **Breakout**
 
 If price goes above upper trendline, it is a bullish breakout.
 
-![](./images/image-100.png)
+![](images/image-100.png)
 
 If price falls below the lower trendline, it is a bearish breakout.
 
-![](./images/image-101.png)
+![](images/image-101.png)
 
 **Rejection**
 
@@ -100,7 +100,7 @@ When tops or bottoms are around same levels, the trendlines drawn by connecting 
 
 Avoid plotting too steep trendlines.
 
-![](./images/image-102.png)
+![](images/image-102.png)
 
 **Channel lines**
 
@@ -112,7 +112,7 @@ Bullish channel lines are two parallel lines trending upwards.
 
 See below image
 
-![](./images/image-103.png)
+![](images/image-103.png)
 
 The correct technique of drawing the bullish channel lines is as follows:
 
@@ -121,13 +121,13 @@ The correct technique of drawing the bullish channel lines is as follows:
 
 See below chart.
 
-![](./images/image-104.png)
+![](images/image-104.png)
 
 **Bearish channel**
 
 See below image.
 
-![](./images/image-105.png)
+![](images/image-105.png)
 
 The correct technique of drawing the bearish channel lines is as follows:
 
@@ -136,7 +136,7 @@ The correct technique of drawing the bearish channel lines is as follows:
 
 See below chart.
 
-![](./images/image-106.png)
+![](images/image-106.png)
 
 **Horizontal channel**
 
@@ -144,7 +144,7 @@ Horizontal channel lines are two flat trendlines.
 
 See below chart.
 
-![](./images/image-107.png)
+![](images/image-107.png)
 
 Draw trendline by connecting point 1 and 3 shown in above image. In image A, they are the tops, draw parallel line to it from bottom at 2. In image B, draw parallel line to trendline drawn from bottoms 1 and 3 from peak at point 2.
 
@@ -152,7 +152,7 @@ The horizontal channel line shows sideways trend or bracket market.
 
 See below chart.
 
-![](./images/image-108.png)
+![](images/image-108.png)
 
 For all three types of channel lines:
 
@@ -170,7 +170,7 @@ Price can hover around trendline, there is also a possibility of false breakout.
 
 Have a look at below chart of M&M
 
-![](./images/image-109.png)
+![](images/image-109.png)
 
 I drew a trendline by connecting tops at point 1 and 2. Observe candles at A, B and C. Price was attempting the breakout but mostly there was a higher upper shadow. Price went above trendline during the day but closed below the trendline. There was a close above trendline at B but it did not sustain. The candles at breakout were not very bullish.
 
@@ -188,13 +188,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_wdjzil.jpg)
+![Meenalochani .](images/img_wdjzil.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -236,7 +236,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

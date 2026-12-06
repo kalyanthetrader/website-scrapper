@@ -32,7 +32,7 @@ BIBLIOGRAPHY — Aby, Carroll D. J. Point & Figure Charting: The Complete Guide.
 
 by **PRASHANT SHAH** \-
 
-Asset class analysis Let us consider a scenario to understand the role of overall market mood or sentiment. Suppose say you are not in a good mood or feeling low and depressed. If someone were to ask you to participate in a sport or a game, what will be your response? The typical response will ... [Read more](../../relative-strength-studies/asset-sector-stock-selection-relative-strength-studies/asset-sector-and-stock-selection/%20%22Asset,%20Sector%20and%20Stock%20Selection%22.md)
+Asset class analysis Let us consider a scenario to understand the role of overall market mood or sentiment. Suppose say you are not in a good mood or feeling low and depressed. If someone were to ask you to participate in a sport or a game, what will be your response? The typical response will ... [Read more](../../relative-strength-studies/asset-sector-stock-selection-relative-strength-studies/asset-sector-and-stock-selection/%20%22Asset%2C%20Sector%20and%20Stock%20Selection%22.md)
 
 ## [Sector analysis](../../relative-strength-studies/asset-sector-stock-selection-relative-strength-studies/sector-analysis/index.md)
 
@@ -50,7 +50,7 @@ BIBLIOGRAPHY — Aby, Carroll D. J. Point & Figure Charting: The Complete Guide.
 
 by **PRASHANT SHAH** \-
 
-Asset class analysis Let us consider a scenario to understand the role of overall market mood or sentiment. Suppose say you are not in a good mood or feeling low and depressed. If someone were to ask you to participate in a sport or a game, what will be your response? The typical response will ... [Read more](../../relative-strength-studies/asset-sector-stock-selection-relative-strength-studies/asset-sector-and-stock-selection/%20%22Asset,%20Sector%20and%20Stock%20Selection%22.md)
+Asset class analysis Let us consider a scenario to understand the role of overall market mood or sentiment. Suppose say you are not in a good mood or feeling low and depressed. If someone were to ask you to participate in a sport or a game, what will be your response? The typical response will ... [Read more](../../relative-strength-studies/asset-sector-stock-selection-relative-strength-studies/asset-sector-and-stock-selection/%20%22Asset%2C%20Sector%20and%20Stock%20Selection%22.md)
 
 ## [Sector analysis](../../relative-strength-studies/asset-sector-stock-selection-relative-strength-studies/sector-analysis/index.md)
 
@@ -82,7 +82,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

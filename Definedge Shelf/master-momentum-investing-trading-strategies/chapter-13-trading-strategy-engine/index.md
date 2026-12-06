@@ -174,7 +174,7 @@ Each method ensures a systematic and disciplined approach to stock selection wit
 
 Table 13.1: Momentum Trading Strategy Engine.
 
-![](./images/Table-13_1-Momentum-Trading-Strategy-Engine.jpg)
+![](images/Table-13_1-Momentum-Trading-Strategy-Engine.jpg)
 
 The momentum trading engine incorporates absolute momentum, relative momentum, and index wide filters. It also includes rules for trend analysis, breakouts, and pullbacks, along with a ranking method for stock selection.
 
@@ -242,7 +242,7 @@ The entry and exit rules for your momentum trading strategy depends on your core
 
 We will first explore bullish momentum trading strategies, with bearish strategies covered separately in later chapters.
 
-![](./images/image-25.png)
+![](images/image-25.png)
 
 Me: Do I have to use all the rules in the momentum trading engine?
 
@@ -262,13 +262,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_0idwhx.jpg)
+![Meenalochani .](images/img_0idwhx.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -310,7 +310,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

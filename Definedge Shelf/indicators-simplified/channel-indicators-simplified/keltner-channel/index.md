@@ -32,13 +32,13 @@ I will use 10-day period to explain the indicator. It can be calculated using an
 
 Typical price = (High + Low + Close) / 3
 
-![RD](./images/1A_Keltner_TP.png)
+![RD](images/1A_Keltner_TP.png)
 
 Average of Typical price of last 10 days is Average Typical Price (ATP). ATP is a Middle band of the indicator.
 
 Range of any candle is a difference between the High and Low price.
 
-![BB](./images/1B_Keltner_Range.png)
+![BB](images/1B_Keltner_Range.png)
 
 We can calculate average of last 10 bar’s range.
 
@@ -53,7 +53,7 @@ Upper band = 11100 (ATP + Average range)
 
 Lower band = 10900 (ATP – Average range)
 
-![BB](./images/1_Keltner.png)
+![BB](images/1_Keltner.png)
 
 Range is volatility. So, we can call them volatility bands.  The indicator was modified by Linda Raschke in 1980s.
 
@@ -71,7 +71,7 @@ Average True Range (ATR) is a popular indicator devised by J. Welles Wilder.
 
 True Range = Maximum of (Current High – Current Low, Current Low – Prev Close, Current High – Prev Close).
 
-![BB](./images/2A_Keltner_ATR.png)
+![BB](images/2A_Keltner_ATR.png)
 
 Calculate Average True range of last 10 bars. Multiply this value by ATR Multiplier to calculate the bands. Default ATR multiplier value is 2.
 
@@ -87,7 +87,7 @@ Upper band = 11200 (EMA + (ATR \* Multiplier))
 
 Lower band = 10800 (EMA + (ATR \* Multiplier))
 
-![BB](./images/2_Keltner.png)
+![BB](images/2_Keltner.png)
 
 Clear about both the versions of Keltner channel? Most of the software plot this new version of indicator as Keltner channel indicator. We plot both the versions in TradePoint.
 
@@ -109,7 +109,7 @@ Moving average is a basic indicator we plot on the chart to identify the trend. 
 
 Remember, Keltner channels are calculated using the middle band. We calculate middle band first in this case. So, rising channel mean EMA is rising (uptrend), and falling channel means EMA is falling (downtrend). ATR Multiplier decides the range or width of  bands.
 
-![BB](./images/3_Keltner.png)
+![BB](images/3_Keltner.png)
 
 - When price is above middle band & both bands are rising = Price is above MA & it is rising
 - When price is below middle band & both bands are falling = Price is below MA & it is falling
@@ -118,7 +118,7 @@ Remember, Keltner channels are calculated using the middle band. We calculate mi
 
 In simple words, implement bullish strategies when price is above upper band and bands are expanding. And vice versa.
 
-![BB](./images/4_Keltner.png)
+![BB](images/4_Keltner.png)
 
 Price closing above upper band is bullish because it shows volatility range breakout. This Band breakout strategy is useful but narrow bands when volatility is low and moving average is hovering around price can result in whipsaws. Behaviour of band changes as per the ATR multiplier used. I recommend strategy A when ATR multiplier is 1 and strategy B when ATR multiplier is 2 or more.
 
@@ -127,26 +127,26 @@ Price closing above upper band is bullish because it shows volatility range brea
 - Buy when price closes above upper band and follow the stop-loss of lower band.
 - Sell when price closes below lower band and follow the stop-loss of upper band.
 
-![BB](./images/5_Keltner.png)
+![BB](images/5_Keltner.png)
 
 **Strategy B: When ATR multiplier is 2 or more.**
 
 - Buy when price closes above upper band and follow the stop-loss of middle band.
 - Sell when price closes below lower band and follow the stop-loss of middle band.
 
-![BB](./images/6_Keltner.png)
+![BB](images/6_Keltner.png)
 
 Strategy A is a SAR method. These are just to give idea about possibilities and explain the logic of indicator. Some other indicator can be used in combination with Keltner bands.
 
 It is applicable on all types of charts and it can be traded with confirmation of price patterns as well – I personally like this type of setup. Continuation and reversal price patterns near band extremes are useful
 
-![BB](./images/7_Keltner.png)
+![BB](images/7_Keltner.png)
 
-![Kel](./images/8_Keltner.png)
+![Kel](images/8_Keltner.png)
 
-![kel](./images/9_Keltner.png)
+![kel](images/9_Keltner.png)
 
-![kel](./images/10_Keltner.png)
+![kel](images/10_Keltner.png)
 
 If you are following ATR, then you should explore this indicator. Experiment with parameters. Someone did that and indicator is modified. Logic of indicator remains same, volatility bands from average price. Formula was adapted to new possibilities.
 
@@ -158,13 +158,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_a0ro8t.jpg)
+![Meenalochani .](images/img_a0ro8t.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -206,7 +206,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

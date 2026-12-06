@@ -17,7 +17,7 @@
 
 by **PRASHANT SHAH** -
 
-![](./images/Things-to-know-before-opening-a-demat-account.png)
+![](images/Things-to-know-before-opening-a-demat-account.png)
 
 The term derivative refers to a type of financial contract whose value is dependent on an [underlying asset](https://www.investopedia.com/terms/u/underlying-asset.asp), group of assets, or benchmark. A derivative is set between two or more parties that can trade on an exchange or [over-the-counter](https://www.investopedia.com/terms/o/otc.asp) (OTC).
 
@@ -153,13 +153,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_nl92rf.jpg)
+![Meenalochani .](images/img_nl92rf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -201,7 +201,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

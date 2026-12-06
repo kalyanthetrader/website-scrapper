@@ -53,13 +53,13 @@ Broadly there are two ways of using the ranking:
 
 Image 8.1: Buy top slot, Sell bottom slot - Continuation.
 
-![](./images/image-763.png)
+![](images/image-763.png)
 
 2 - Buy what is at the bottom slot: The stock and sector rotation keep happening in the market, and the ones at the bottom slot could see a mean reversion or buying interest. Stocks go through a trend and corrective cycle and hence what is at the bottom can reverse and might perform better.
 
 Image 8.2: Sell top slot, buy bottom slot - Reversal.
 
-![](./images/image-764.png)
+![](images/image-764.png)
 
 Both approaches come across as viable options. But in the second approach, trading a potential reversal may sound exciting but if it is a weak stock, you might end up catching the falling knife which can be extremely dangerous.
 
@@ -76,7 +76,7 @@ There is a third approach as well wherein the focus is on trading the stock with
 
 Image 8.3: Trading moderate score stocks
 
-![](./images/image-765.png)
+![](images/image-765.png)
 
 In the journey from zero to hundred, the stock has to cross the 50-Mark sometime. It has the potential because it has already recovered from the lows and may have the potential to reach the top.
 
@@ -104,13 +104,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_14b4ao.jpg)
+![Meenalochani .](images/img_14b4ao.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -152,7 +152,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

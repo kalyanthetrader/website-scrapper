@@ -33,7 +33,7 @@ Take a look at the matrix table displayed below.
 
 Table 7.4: Group Matrix table
 
-![](./images/image-758.png)
+![](images/image-758.png)
 
 The same set of stocks are listed in the rows and columns. Stock A is divided by B, C, D, E and F and the result is captured in the first row. Similarly, each stock is divided by every other stock in subsequent rows.
 
@@ -49,7 +49,7 @@ Let us look at the same matrix table again with additional information.
 
 Table 7.5: Group matrix table with more information
 
-![](./images/image-759.png)
+![](images/image-759.png)
 
 This is called the Ultimate Matrix table. We calculated the performance of each stock against others. The total score for each stock may be calculated and the stocks can be ranked based on the total score. This is a very useful tool for reviewing the performance of all sectors or groups of stocks at a glance. If the performance of all sectors needs to be analysed, then just divide the price of each sector with that of every other sector. We get to study the relative performance of every sector against every other sector. We can then check its price and relative strength charts for further analysis.
 
@@ -57,7 +57,7 @@ Below is an example of the Ultimate Matrix of six major indices.
 
 Table 7.6: Ultimate matrix table of six major indices
 
-![](./images/image-760.png)
+![](images/image-760.png)
 
 A score of one means outperformance of the numerator and zero indicates underperformance. In this manner, we can analyse the performance of different sectors or a set of stocks from a chosen sector. The total score helps analyse the performance of the sectors or stocks at a glance. A score of one indicates that the RS chart is in a column of ‘X’. The score will be 0 if the last column is of ‘O’.
 
@@ -67,7 +67,7 @@ If we run it on a group of all sectors, we can identify outperforming and underp
 
 Table 7.7: Ultimate matrix table of bank sector
 
-![](./images/image-761.png)
+![](images/image-761.png)
 
 Each stock in the above matrix is compared with every other stock in the group and stocks are sorted based on the total score. BANDHANBNK, KOTAKBANK, FEDRALBNK are outperformers and RBBANK, IDFCFIRSTB and PNB are underperformers.
 
@@ -91,7 +91,7 @@ Take a look at the multi-timeframe ultimate matrix table of bank indexes.
 
 Table 7.8: Multi-timeframe ultimate matrix table of the banking sector
 
-![](./images/image-762.png)
+![](images/image-762.png)
 
 In the table shown above, the constituents of the Bank Index are analysed in the Ultimate Matrix on three different box-values of 0.25%, 1% and 3%. The stocks are ranked based on the total score across these three box sizes. This is a method through which we compare each instrument with every other instrument of the group on multiple timeframes and rank them accordingly.
 
@@ -115,13 +115,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ejqvkj.jpg)
+![Meenalochani .](images/img_ejqvkj.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -137,7 +137,7 @@ Inline Feedbacks
 
 View all comments
 
-![Sonu Acharya](./images/img_i9imy9.jpg)
+![Sonu Acharya](images/img_i9imy9.jpg)
 
 Member
 
@@ -163,7 +163,7 @@ I want to learn practical application of identifying candidates, for breakout, p
 
 Reply
 
-![PRASHANT SHAH](./images/img_nzcg8i.jpg)
+![PRASHANT SHAH](images/img_nzcg8i.jpg)
 
 Author
 
@@ -210,7 +210,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

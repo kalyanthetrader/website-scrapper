@@ -34,7 +34,7 @@ The box-value of OBV should be kept between 0.15% and 0.25% even for long-term a
 
 **Figure 11.2.1: Coal India daily price and OBV 0.25% x 3 cl P&F chart.**
 
-![](./images/image-1026.png)
+![](images/image-1026.png)
 
 Point A in price chart shows weakness while OBV indicator chart at the same time displayed multi- column breakout. Point B is where price witnesses large bearish column but OBV chart at the same time indicated lack of supply during the fall and showed continuation breakout columns.
 
@@ -46,7 +46,7 @@ Positive column reversals, pullback setups and bullish price patterns when OBV c
 
 **Figure 11.2.2: IIFL daily price and OBV 0.25% x 3 cl P&F chart.**
 
-![](./images/image-1027.png)
+![](images/image-1027.png)
 
 Circled area on the chart shows that price corrected significantly but OBV chart was resilient and triggered Bear Trap. Arrows on the chart show that rise in price was accompanied by volume that translated into an Anchor column on OBV chart.
 
@@ -60,13 +60,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_f838oa.jpg)
+![Meenalochani .](images/img_f838oa.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -108,7 +108,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

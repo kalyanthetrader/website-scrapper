@@ -22,7 +22,7 @@ In this book, we will delve into the concept of 'Momentum,' exploring it in dept
 
 To begin this journey, I will start with a discussion on key studies, historical insights, and significant contributions to the field. Understanding where we come from is invaluable in grasping the methods and principles behind momentum strategies. Studying the history of the subject provides wisdom and context. As David McCullough aptly said, _"History is who we are and why we are the way we are."_
 
-![](./images/image.jpg)
+![](images/image.jpg)
 
 In order to enhance your comprehension, it's essential to delve into some historical events. The significance of this approach lies in the fact that stock markets, along with trading and investing strategies, have undergone centuries of development. Understanding our origins, the subject matter at hand, and the reason behind our discussion is crucial. This historical context provides valuable insights into the evolution of financial markets and the techniques that we use today.
 
@@ -36,7 +36,7 @@ Let us begin.
 
 The idea of trading in stocks led to the establishment of stock exchanges. Founded in 1602, considered the Amsterdam Stock Exchange is considered to be the first stock exchange established by the Dutch East India Company. The Amsterdam Stock Exchange laid the foundation for the stock exchanges that followed and the global development of the financial markets.
 
-![](./images/image-52-1024x809.png)
+![](images/image-52-1024x809.png)
 
 _Engraving depicting the Amsterdam Stock Exchange, built by Hendrik de Keyser circa 1612. Source: Wikimedia Commons._
 
@@ -46,7 +46,7 @@ People shared learning and experiences that helped the other participants.
 
 **Joseph de la Vega** wrote one of the earliest books on stock trading titled "Confusión de Confusiones," published in the year 1688. The book offers a detailed account of the Amsterdam Stock Exchange and provides insights into the speculative and often chaotic nature of the market at that time.
 
-![](./images/image-28.png)
+![](images/image-28.png)
 
 _Title page of "Confusión de confusiones" by Joseph de la Vega. Source: New York Public Library Digital Collections._
 
@@ -56,13 +56,13 @@ This book is considered a seminal work in the history of finance and is often ci
 
 Established in 1697 in Osaka, Japan, the Dojima Rice Exchange is widely acknowledged as the first organised futures market. This exchange was created primarily to trade rice futures contracts. Rice was a crucial commodity in Japan, not only as a staple food but also as a measure of wealth and a medium of exchange. Rice was hence considered a significant crop at that time for the Japanese economy.
 
-![](./images/image-29-1024x440.png)
+![](images/image-29-1024x440.png)
 
 _"Dōjima Rice Exchange" by Yoshimitsu Sasaki. Public domain, via Wikimedia Commons_.
 
 This early futures market introduced a lot of concepts fundamental to modern futures trading, such as the standardization of contracts and centralised trading.
 
-![](./images/image-51.png)
+![](images/image-51.png)
 
 **Homma Munehisa** who is regarded as the “father” of candlestick charting, was a prominent Japanese rice trader from the 18th century in Japan. Born in Sakata, Japan, Homma made significant contributions to the development of financial markets through his trading strategies and analysis techniques. The candlestick charting method is still a popular and widely used in modern technical analysis. In Japan, candlestick charts are known as Sakata charts, which is named after Homma’s native place.
 
@@ -70,7 +70,7 @@ Homma Munehisa in his in book titled The Fountain of Gold – The Three Monkey R
 
 Even after the sustained technological advancement, what these traders wrote centuries ago is still relevant in the present-day markets. This explains the importance of trading psychology and behavioural finance.
 
-![](./images/image-31.png)
+![](images/image-31.png)
 
 Established in 1875, the Bombay Stock Exchange (BSE) is Asia’s first stock exchange and the 10th global stock exchange. It was started by a group of 22 stockbrokers in Mumbai during the mid-19th century. This group initially conducted their trading activities under a banyan tree at Dalal Street in Mumbai. They were known as the "Native Share and Stockbrokers’ Association," which eventually evolved into the formal BSE in 1875.
 
@@ -88,7 +88,7 @@ His Golden rules were, “Let your profits run” and “Cut your losses short�
 
 The above advice is still being commonly used today. These rules were the foundation of the trend following, breakout and momentum trading strategies.
 
-![](./images/image-30-1024x1024.png)
+![](images/image-30-1024x1024.png)
 
 _"Charles Henry Dow." Public domain, via Wikimedia Commons._
 
@@ -106,7 +106,7 @@ Dow emphasised that the industrial and transportation (railroad) averages must c
 
 There is evidence that Charles Dow used early versions of the Point & Figure charts.
 
-![](./images/image-32-1020x1024.png)
+![](images/image-32-1020x1024.png)
 
 **Jesse Livermore** (1877–1940) was an influential American stock trader and speculator. Known for his trading prowess and market insights, he became a prominent figure in early 20th century financial markets. His life and career were punctuated by significant successes and dramatic failures, making him a legendary figure in financial history.
 
@@ -128,7 +128,7 @@ He also spoke about pyramiding. He added to winning positions as they continued 
 
 Trade with the trend and cut your losses short, the rules of David Ricardo were around the similar lines.
 
-![](./images/image-33-1024x1021.png)
+![](images/image-33-1024x1021.png)
 
 Around the same time, **Richard Wyckoff** (1873 – 1934) mentioned the tendency of stocks to trend together. He was said to have been highly successful in his personal trading and said to have owned large properties.
 
@@ -140,7 +140,7 @@ He talked about trading in the direction of broad market trends. Trade long in a
 
 Trend following, risk management, breakouts, and support resistance techniques were popularised and practiced by Wyckoff.
 
-![](./images/image-34-1024x1021.png)
+![](images/image-34-1024x1021.png)
 
 When we discuss trend-following, we cannot miss **Richard Donchian** (1905–1993).
 
@@ -168,7 +168,7 @@ His breakout strategy, trend-following approach, and rule-based trading methods 
 
 It is important to mention one more trader who influenced many others during the 1960s and the 1970s.
 
-![](./images/image-35-1024x538.png)
+![](images/image-35-1024x538.png)
 
 **Nicolas Darvas** (1920 – 1977) was a Hungarian-born dancer, a self-taught investor, and author, known for developing the Darvas Box Theory. The Darvas Box theory is a unique trading strategy that combined technical analysis with momentum investing. His remarkable success in the stock market, despite having no formal financial training, made him a legendary figure in the world of investing.
 
@@ -184,7 +184,7 @@ One of his most famous quotes captures this philosophy: _"I made up my mind that
 
 A rule-based trader at heart, Darvas strongly believed in trend-following and breakout strategies. I would describe his approach of identifying strong sectors as an early form of relative strength analysis.
 
-![](./images/image-36.png)
+![](images/image-36.png)
 
 **Jack Dreyfus** (1913–2009) was a market legend and one of the most influential money managers of the 20th century. He founded the Dreyfus Corporation, which launched the highly successful Dreyfus Fund in 1951. Known for his innovative approach to investing and marketing, Dreyfus is often credited with popularizing mutual funds as an accessible investment vehicle for the average American. He is remembered as a pioneer in modern mutual fund management and marketing.
 
@@ -204,7 +204,7 @@ In 1965, the Dreyfus Fund went public and later merged with Mellon Bank Corporat
 
 Dreyfus's success was rooted in his focus on high-quality growth stocks, disciplined risk management, and a momentum-driven investment philosophy. He was a momentum trader with an unwavering commitment to risk control, which was a cornerstone of his legacy.
 
-![](./images/image-37.png)
+![](images/image-37.png)
 
 **J. Welles Wilder Jr.** created groundbreaking indicators that remain popular and widely followed even today. Wilder was a renowned American mechanical engineer who subsequently became a technical analyst and trader. He is famous for developing several technical indicators that have become staples in technical analysis. His contributions have profoundly influenced how traders and investors analyse market data, particularly in understanding market trends, volatility, and strength.
 
@@ -222,7 +222,7 @@ His quote that was very popular was: “Success in trading requires an edge, and
 
 Similar to the Donchian Channel breakout rule and incorporating ATR as a component, the method developed by Richard Dennis and William Eckhardt is widely known as the Turtle Trading Method.
 
-![](./images/image-40.png)![](./images/image-39-1024x1014.png)
+![](images/image-40.png)![](images/image-39-1024x1014.png)
 
 During 1983, **Richard Dennis**, a successful and popular trader, argued with his friend **William Eckhardt** about this subject–whether great traders were born or made. Therefore, they decided to conduct an experiment. They published an advertisement in the newspaper stating that they would train a group of people in their proprietary system and also give them the capital to trade the system.
 
@@ -250,7 +250,7 @@ Thus far, we have discussed the development of trading methods using technical a
 
 **Fundamental analysis**
 
-![](./images/image-45-1024x1010.png)
+![](images/image-45-1024x1010.png)
 
 **Benjamin Graham** (1894–1976) was a prominent American economist, investor, and professor, widely known as the "father of value investing."
 
@@ -276,7 +276,7 @@ The concept of value investing states that it buys what is available at a discou
 
 Price to earnings (P/E) is one of the most widely used indicators in fundamental analysis. Usually, low PE stocks are considered to be ones available at a discount (I am avoiding the word ‘cheap’), and high PE stocks are considered expensive.
 
-![](./images/image-42.png)
+![](images/image-42.png)
 
 **Warren Buffett** is one of the world's most successful investors, known for his long-term value-based investing strategy.
 
@@ -298,7 +298,7 @@ There is third camp are the ones that believe in the Efficient Market Hypothesis
 
 **Efficient Markey Hypothesis (EMH)**
 
-![](./images/image-43.png)
+![](images/image-43.png)
 
 **Eugene Fama** considered the father of the efficient market hypothesis (EMH). Fama's work in the 1960s and 1970s laid the groundwork for the EMH theory.
 
@@ -352,7 +352,7 @@ Random Walk Theory aligns with the Efficient Market Hypothesis (EMH), which stat
 
 Random Walk Theory is a financial concept that suggests stock prices move unpredictably, following a random path similar to a "drunkard's walk."
 
-![](./images/image-44-1024x1021.png)
+![](images/image-44-1024x1021.png)
 
 Developed by French mathematician Louis Bachelier in 1900 and later popularised by economist **Burton Malkiel** in his 1973 book _"A Random Walk Down Wall Street,"_ the theory asserts that stock prices are determined by news and information, which are random and unpredictable. Therefore, price changes are random and cannot be forecast consistently.
 
@@ -366,7 +366,7 @@ Quote by Burton Malkiel - “A blindfolded monkey throwing darts at a newspaper'
 
 The Random Walk Theory, MPT or EMH support the case of passive investing strategies, such as buying and holding a diversified portfolio or index funds. These strategies aim to match market returns rather than outperform them, because beating the market consistently is considered improbable.
 
-![](./images/image-46.png)
+![](images/image-46.png)
 
 Around 2008, I remember reading a wonderful book by **Nassim Nicholas Taleb**, _"Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets"_. The book is about how people often mistake luck for skill, especially in areas such as investing and business. Taleb explained that many successes are actually due to random events, not because someone is particularly talented or smart. This means that we often give too much credit to people when they succeed, and do not realise the role of chance. The book encourages us to be cautious about believing in predictions and recognizing that life and markets are more unpredictable than they seem.
 
@@ -378,7 +378,7 @@ I believe that understanding randomness has helped me become a better person and
 
 The theory of EMH or Random Walk describes the normal distribution, also known as the Gaussian distribution or "bell curve.” It is a symmetrical bell-shaped curve that represents the distribution of many data types.
 
-![](./images/image-1.png)
+![](images/image-1.png)
 
 The bell curve is defined by the mean (μ), that is, the average value and standard deviation (σ) of the data.
 
@@ -442,7 +442,7 @@ Behavioural finance is a field of study that examines how psychological factors,
 
 Understanding these biases helps develop strategies to mitigate their effects, leading to more rational investing and better financial planning.
 
-![](./images/image-47-1024x772.png)
+![](images/image-47-1024x772.png)
 
 **Daniel Kahneman** is pioneer in integrating psychological research with economic decision-making.
 
@@ -507,7 +507,7 @@ In the academic field, this paper is considered the first influential work on th
 
 Levy used historical price data to identify stocks that outperformed the market over a specific look-back period, providing evidence that such stocks often continued to outperform in the near future. Levy found that the top stocks with high momentum appreciated more than the bottom stocks in the subsequent six months.
 
-![](./images/image-48.png)
+![](images/image-48.png)
 
 **William O'Neil**, founder of Investor's Business Daily and creator of the CANSLIM investing strategy, emphasised the importance of relative strength in stock selection. O'Neil's strategy involves looking for stocks with strong relative strength, which he believed indicated leadership in the market. O'Neil developed a popular Relative Strength Rating score, a proprietary measure that ranks stocks based on their price performance relative to the overall market over a specified period.
 
@@ -551,7 +551,7 @@ Momentum strategies have a long history. However, this has long been ignored by 
 
 We discussed that many successful practitioners talked about breakout, riding the trend, adding to winners, cutting losses short and riding the profits, buying growth stocks, investing in outperforming stocks and so on. These techniques are inherently aligned with momentum investing and trading principles.
 
-![](./images/image-49.png)
+![](images/image-49.png)
 
 **Michael Covel** has made a significant contribution to promoting trend-following trading strategies. He is best known for his book _Trend Following: Learn to Make Millions in Up or Down Markets_, which has become a foundational resource for traders and investors interested in systematic trading approaches.
 
@@ -573,7 +573,7 @@ This paper is considered one of the foundational studies in the area of momentum
 
 It laid the groundwork for future research on momentum investing, which was later expanded upon by academics like Jegadeesh and Titman.
 
-![](./images/image-50.png)
+![](images/image-50.png)
 
 An influential paper by **Narasimhan Jegadeesh** and **Sheridan Titman** titled "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency" was published in the _Journal of Finance_ in 1993. [\[5\]](https://shelf.definedgesecurities.com/master-momentum-investing-trading-strategies/understanding-momentum/chapter-1-the-roots/#_ftn5)
 
@@ -655,7 +655,7 @@ Is price following, trend following, and momentum trading the same? What are the
 
 We will explore these concepts in detail in the next section.
 
-![](./images/image-2.png)
+![](images/image-2.png)
 
 Me: So, are all momentum methods similar in nature? Is buying at highs considered a momentum method?
 
@@ -697,13 +697,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_vic1d2.jpg)
+![Meenalochani .](images/img_vic1d2.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -745,7 +745,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

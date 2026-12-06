@@ -2,7 +2,7 @@
 
 # About Author
 
-![](./images/Prashant-Shah-_-Author-Definedge-Shelf-677x1024.jpg)
+![](images/Prashant-Shah-_-Author-Definedge-Shelf-677x1024.jpg)
 
 ## Prashant Shah
 
@@ -42,7 +42,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

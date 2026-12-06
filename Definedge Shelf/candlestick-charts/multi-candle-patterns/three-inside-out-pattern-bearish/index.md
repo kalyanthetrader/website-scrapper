@@ -29,25 +29,25 @@ Three Inside Out is a three-candle bearish trend reversal pattern.
 
 A bullish candlestick pattern is followed by a bearish candlestick pattern that opens below the closing price and closes above the opening price of its previous candlestick pattern. In other words, the body of the second bearish candlestick pattern is within the body of its previous bullish candle stick pattern. It is an Inside candle, or the Bearish Harami pattern that we discussed earlier.
 
-![](./images/image-316.png)
+![](images/image-316.png)
 
 Above pattern is followed by a bearish candlestick pattern which closes lower than the body of the first bullish candlestick pattern.
 
-![](./images/image-317.png)
+![](images/image-317.png)
 
 It is a bearish breakout pattern and known as a Bearish Three Inside Out pattern. It is a bearish trend reversal formation.
 
-![](./images/image-318.png)
+![](images/image-318.png)
 
 The pattern remains bearish as long as price is trading below the high price of the third candle of the pattern. If there are evidence of the supply near the high price of the third candle, the bearish trades can be planned in case of price retracement to that level or the price consolidation.
 
-![](./images/image-319.png)
+![](images/image-319.png)
 
 More volume in the third & bearish candle in the pattern indicates that the bearish breakout is strong. Bearish Three Inside Out pattern is basically a Bearish Harami pattern breakout in the next candle itself. This pattern is stronger than the Bearish Harami pattern.
 
 Below is a chart example of Three inside out pattern.
 
-![](./images/Three-inside-down-bearish-1024x479.png)![](./images/image-179.png)
+![](images/Three-inside-down-bearish-1024x479.png)![](images/image-179.png)
 
 [Previous](../three-inside-out-pattern-bullish/index.md)
 
@@ -59,13 +59,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_4njd8c.jpg)
+![Meenalochani .](images/img_4njd8c.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -107,7 +107,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

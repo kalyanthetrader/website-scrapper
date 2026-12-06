@@ -32,27 +32,27 @@ Trap should be a familiar word to market participants. We fall prey to it often.
 
 Double Top Buy is a bullish swing breakout formation. A column of 'O' may occur after such breakout which represents correction, but if the same column keeps extending lower and falls below the low box-price of previous column of 'O', then Double Bottom Sell signal gets generated and a buy pattern that was triggered in the prior column gets reversed immediately. It's a kind of shock to bulls. This setup represents trapped bulls, hence the name. In other words, when a sell pattern occurs immediately after a buy pattern, it is a Bull Trap formation. See below Image.
 
-![](./images/image-81.png)
+![](images/image-81.png)
 
 Similarly, it is a Bear Trap pattern if Double Top Buy signal is triggered immediately after Double Bottom Sell signal.
 
-![](./images/image-82.png)
+![](images/image-82.png)
 
 The reverse signal comes immediately after the breakout column; hence, these are strictly four- column patterns. Bull Trap is a bearish pattern that gets qualified at fourth column at box-price that forms Double Bottom Sell pattern and Bear Trap is a bullish pattern that gets qualified at fourth column box-price when Double Top Buy pattern gets formed. See below Image that explains the same.
 
-![](./images/image-83.png)
+![](images/image-83.png)
 
 Bull Trap in above Image is formed at fourth column when 'O' appears at box-price 60 and Bear Trap is formed at fourth column when 'X' is formed at box-price 110.
 
 We often use words like trap or whipsaws in conventional pattern analysis. By that we usually mean pattern failures or false breakouts, but it is difficult to define the rules to figure it out. Objectivity of Point & Figure patterns helps us in defining this kind of structure. Observe the formations in 1% x3 chart of Bata India, shown below.
 
-![](./images/image-84.png)
+![](images/image-84.png)
 
 Pattern A is a Bear Trap because Double Top Buy pattern has formed immediately after Double Bottom Sell. Pattern B is a Bull Trap because Double Bottom Sell has occurred immediately after Double Top Buy. The last pattern in the chart is Triple Top Buy.
 
 Figure below shows occurrences of traps shown in the Reliance capital chart.
 
-![](./images/image-85.png)
+![](images/image-85.png)
 
 Points A, C and E are Bear traps, while B and D are Bull traps. A little practice is required to train the eyes to find such formations but objectivity makes the job easy for us. A trap is a trap, irrespective of what happens subsequently and a discussion over occurrence is pointless.
 
@@ -62,11 +62,11 @@ Moreover, if one is not looking at simple basic formations, one may not have a p
 
 An interesting aspect of trap formation is shown in the following charts. Below is a 0.25% x 3 P&F chart of Maruti marked with only Bear traps.
 
-![](./images/image-86.png)
+![](images/image-86.png)
 
 Observe it carefully and make sure that you were able to identify the formations. Bear traps in this chart look interesting, don’t they? Price seems to be coming in favor more often than not after the Bear Trap pattern being formed. Have a look at the 0.25% x 3 P&F chart of Tata Steel shown in Figure 2.1.18, marked with only Bull traps.
 
-![](./images/image-87.png)
+![](images/image-87.png)
 
 They look yummy in the above chart and price seems to be waiting for them to record sharp falls. Bear traps in chart of Maruti and Bull traps in the chart of Tata Steel look like profitable formations for a simple reason which you may have noticed. There is an important difference in both the charts: price was in an Uptrend in the first chart and in a Downtrend in the second. You got the idea then. Bear traps in Uptrend and Bull traps in Downtrend are effective setups and nice opportunity for traders.
 
@@ -80,7 +80,7 @@ If price reverses immediately after Bear Trap and generates Double Bottom Sell s
 
 Below is a 1% x 3 Point & Figure chart of DLF. Mark Bear Trap and Bull Trap formations in the same. Correct markings are shown in the exercise section of this chapter.
 
-![](./images/image-88.png)
+![](images/image-88.png)
 
 [Previous](../triple-top-triple-bottom-pattern/index.md)
 
@@ -92,13 +92,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_csi2u0.jpg)
+![Meenalochani .](images/img_csi2u0.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -114,7 +114,7 @@ Inline Feedbacks
 
 View all comments
 
-![Deepak PitamberChhabria .](./images/img_2nx91g.jpg)
+![Deepak PitamberChhabria .](images/img_2nx91g.jpg)
 
 Member
 
@@ -128,7 +128,7 @@ Very well explained with suitable examples, it is clear that if we fall prey to 
 
 Reply
 
-![PRASHANT SHAH](./images/img_ek1p92.jpg)
+![PRASHANT SHAH](images/img_ek1p92.jpg)
 
 Author
 
@@ -149,7 +149,7 @@ Prashant
 
 Reply
 
-![DINESH KUMAR](./images/img_fs9duh.jpg)
+![DINESH KUMAR](images/img_fs9duh.jpg)
 
 Member
 
@@ -163,7 +163,7 @@ Day by day i am getting idea of trade the pattern by your explanation of pattern
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -184,7 +184,7 @@ Prashant
 
 Reply
 
-![DEVENDRA BHAGWANDAS DEVIDASANI](./images/img_zw45pb.jpg)
+![DEVENDRA BHAGWANDAS DEVIDASANI](images/img_zw45pb.jpg)
 
 Member
 
@@ -198,7 +198,7 @@ You may want to look for bear trap in the chart of uptrend and bull trap in the 
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -219,7 +219,7 @@ Prashant
 
 Reply
 
-![DEEPENDRA KUMAWAT](./images/img_2pp04h.jpg)
+![DEEPENDRA KUMAWAT](images/img_2pp04h.jpg)
 
 Member
 
@@ -233,7 +233,7 @@ Dear prashant sir aapse ek request hai aap study material ko Hindi me bhi provid
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -284,7 +284,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

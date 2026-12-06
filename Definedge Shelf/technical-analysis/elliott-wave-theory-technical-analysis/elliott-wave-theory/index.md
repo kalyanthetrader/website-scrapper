@@ -21,7 +21,7 @@ by **PRASHANT SHAH** -
 
 Ralph Nelson Elliott (1871 - 1948) is a creator of Elliott wave theory.
 
-![](./images/image-10.png)
+![](images/image-10.png)
 
 Elliott wave is an established theory and a popular branch of analysis today. But there is one more side of his life which many are not aware of.
 
@@ -49,19 +49,19 @@ Impulse is a strong trend and the correction is a move in the opposite direction
 
 If impulse is a bullish move, corrective is bearish. If impulse is a bearish move, corrective is bullish.
 
-![](./images/image-11.png)
+![](images/image-11.png)
 
 So, first thing to learn is to divide and price move into impulse or corrective.
 
 See below chart of Nifty.
 
-![](./images/image-12.png)
+![](images/image-12.png)
 
 All moves marked A are bullish Impulse. Moves marked B are correctives. Because trend is up and the corrective moves are smaller than the impulsive moves.
 
 The strong uptrend or bullish impulsive move will not happen in straight line. There will be corrective moves in between.
 
-![](./images/image-13.png)
+![](images/image-13.png)
 
 If recognise the impulse and nature of corrective moves, we can identify trading opportunities using it.
 
@@ -85,7 +85,7 @@ The impulse move is in the same direction of the next higher degree trend.
 
 The impulse is divided into five sub-waves. Marked as 1, 2, 3, 4 and 5.
 
-![](./images/image-14.png)
+![](images/image-14.png)
 
 1,3 and 5 waves are wave in direction of the impulse wave. 2 and 4 are corrective waves.
 
@@ -97,17 +97,17 @@ Before making an important top and begin the correction, the security would comp
 
 Five impulse waves followed by three corrective waves looks like the image shown below.
 
-![](./images/image-15.png)
+![](images/image-15.png)
 
 The correction to the impulse is divided into three waves. Marked as A, B and C.
 
 So, impulse, and corrective waves are divided into 8 sub-waves.
 
-![](./images/image-16.png)
+![](images/image-16.png)
 
 5 Impulse (Marked as 1,2,3,4 and 5) and 3 correctives (Marked as ABC).
 
-![](./images/image-17.png)
+![](images/image-17.png)
 
 This pattern is analysed on various timeframes and instruments.
 
@@ -127,19 +127,19 @@ Remember three very important rules while marking the Elliott waves on any given
 
 Wave 2 will always be shorter than wave 1.
 
-![](./images/image-18.png)
+![](images/image-18.png)
 
 - Wave 3 can never be shortest
 
 Wave 3 is normally a strong impulsive move. It is the strongest and longest wave and shows powerful acceleration of prices. But in any case, it can never be the shortest among 5 waves.
 
-![](./images/image-19.png)
+![](images/image-19.png)
 
 - Wave 4 can’t overlap termination point of wave 1
 
 The corrective wave 4 can never go below the high point of wave 1.
 
-![](./images/image-20.png)
+![](images/image-20.png)
 
 Stick to above rules while marking the Elliott wave on the chart. Your counts are wrong if any of the above rules is violated.
 
@@ -155,25 +155,25 @@ Below is an explanation to each type of corrective wave explained in the Elliott
 
 Below is an image that shows how Zigzag corrective pattern looks.
 
-![](./images/image-21.png)
+![](images/image-21.png)
 
 It’s a normal corrective pattern where A is an impulse, B is a corrective and C is an impulse.
 
 Above image is a Zigzag corrective pattern to the bullish impulse. If the impulse is bearish same Zigzag corrective pattern would look like below.
 
-![](./images/image-22.png)
+![](images/image-22.png)
 
 It is known as inverted Zigzag. A is impulse, B is corrective and C is impulse.
 
 After completing ABC corrective, the price is expected to continue to move in the direction of the prior impulse.
 
-![](./images/image-23.png)
+![](images/image-23.png)
 
 ABC Zigzag is a three-wave corrective pattern, but each wave will be further divided into the sub-waves. The A and C are impulsive moves hence they will have 5 sub-waves. The B is corrective hence it will have 3 sub-waves.
 
 Hence, these ABC Zigzag corrective patterns are further divided into sub-waves. They are known as 5-3-5 sub-waves. Meaning, 5 sub-waves of A, 3 sub-waves of B and 5 sub-waves of C. See below image.
 
-![](./images/image-24.png)
+![](images/image-24.png)
 
 Now think of it, there 5 sub-waves in an impulse. Waves 2 and 4 are correctives having 2 sub-waves. One of those corrective patterns can be a Zigzag.
 
@@ -187,19 +187,19 @@ Flat is another three-wave corrective pattern but different in nature from Zigza
 
 Below an image to flat corrective pattern to bullish impulse.
 
-![](./images/image-25.png)
+![](images/image-25.png)
 
 A and B waves in the Flat corrective patterns are almost of equal size and C remains above the wave A.
 
 Below an image to flat corrective pattern to bearish impulse. Known as an Inverted flat.
 
-![](./images/image-26.png)
+![](images/image-26.png)
 
 Flat corrective moves are further divided into sub-waves. There are 3 sub-waves to wave A, 3 sub-waves to wave B and 5 sub-waves to wave 5. Hence, this pattern is also known as 3-3-5 corrective pattern.
 
 Below is an image explaining it.
 
-![](./images/image-27.png)
+![](images/image-27.png)
 
 Wave A and B are corrective waves in nature (3 waves).  In this type of correction, wave A generally make all the price correction but time correction is important which is taken care by wave B and wave C.
 
@@ -219,27 +219,27 @@ In the regular Flat correction, wave B remains within wave A and C falls short o
 
 In irregular flat pattern, wave B exceeds wave A ad wave C falls below wave B.
 
-![](./images/image-28.png)
+![](images/image-28.png)
 
 In the corrective move to a bearish impulse move, the wave B falls below wave A and wave C exceeds wave B in the irregular flat pattern.
 
 See below image.
 
-![](./images/image-29.png)
+![](images/image-29.png)
 
 Irregular flat is also known as an expanding flat.
 
 The irregular flat is also a 3-3-5 pattern. Wave A has 3 sub-waves, wave B has 3 sub-waves and wave C has 5 sub-waves.
 
-![](./images/image-30.png)
+![](images/image-30.png)
 
 There is one more variation of Irregular flat. There is a possibility that wave C will fall significantly short of the bottom of wave A. Even when wave C significantly fall short of the bottom of wave A, it is known as an irregular flat corrective pattern. It is also known as a running flat.
 
-![](./images/image-31.png)
+![](images/image-31.png)
 
 There is also another possibility in irregular flat. Wave B will fall short of wave A instead of exceeding and wave C will also fall short of wave B.
 
-![](./images/image-32.png)
+![](images/image-32.png)
 
 Irregular correction can occur after any impulse wave. Irregular corrections are rarely seen in bear trends
 
@@ -277,27 +277,27 @@ The sub-waves or lower (minute) degree waves are written as ((i)), ((ii)), ((iii
 
 Have a look at below image that shows the five-wave impulse followed by 3 wave Zigzag correction.
 
-![](./images/image-33.png)
+![](images/image-33.png)
 
 Below image that shows same five-wave impulse followed by 3 wave Flat correction.
 
-![](./images/image-34.png)
+![](images/image-34.png)
 
 Now, think.
 
 The first five wave impulse is a strong impulse. We can call it one strong wave having five sub-waves. Similarly, the ABC three waves are part of a corrective wave.
 
-![](./images/image-35.png)
+![](images/image-35.png)
 
 This picture would be on the higher degree. The lower degree of the same would like the below image.
 
-![](./images/image-36.png)
+![](images/image-36.png)
 
 This way, you can check your wave markings on higher timeframe, known as higher degree, as well as lower degree.
 
 There are three types of trends: Major, Intermediate, Minor
 
-![](./images/image-37.png)
+![](images/image-37.png)
 
 Major trend is seen on higher degree charts and minor on lower degree charts.
 
@@ -306,11 +306,11 @@ Remember, you should stick to the rules we discussed about marking.
 1. Wave 2 can’t go below wave 1
 2. Wave 3 can never be shortest
 
-![](./images/image-38.png)
+![](images/image-38.png)
 
 - Wave 4 can’t overlap termination point of wave 1
 
-![](./images/image-39.png)
+![](images/image-39.png)
 
 These rules will always help you to ensure that your markings are correct.
 
@@ -320,13 +320,13 @@ Now See below image.
 
 Assume that there are 3 waves in A and 5-waves in B. It is a 3-3-5 Irregular flat correction.
 
-![](./images/image-40.png)
+![](images/image-40.png)
 
 Wave B is a 3-wave pattern having 5-3-5 structure. Hence, it is a Zig zag pattern in 3rd of 3-3-5 Irregular flat corrective pattern. Now you will get the idea when you find Elliott wave practitioners talking like this.
 
 See below picture
 
-![](./images/image-41.png)
+![](images/image-41.png)
 
 It is a 5-wave impulse move.
 
@@ -340,7 +340,7 @@ Many of times, corrective waves are mistaken with new bull market.
 
 See below chart. It is a bearish 5-wave impulse followed by 5-3-5 Irregular correction. Wave A and C composed of 5 waves may be mistaken with new bull markets.
 
-![](./images/image-42.png)
+![](images/image-42.png)
 
 Let's discuss more about Elliott wave theory in the next post.
 
@@ -352,13 +352,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_io6m6y.jpg)
+![Meenalochani .](images/img_io6m6y.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -374,7 +374,7 @@ Inline Feedbacks
 
 View all comments
 
-![Manoj VirendraBagul](./images/img_qc8xex.png)
+![Manoj VirendraBagul](images/img_qc8xex.png)
 
 Member
 
@@ -414,7 +414,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

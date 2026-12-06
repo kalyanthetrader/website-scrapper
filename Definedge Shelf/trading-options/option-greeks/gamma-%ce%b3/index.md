@@ -20,17 +20,17 @@ by **PRASHANT SHAH** -
 
 We discussed Dora Nifty and her children's participation in a race. Let’s continue with that example.
 
-![](./images/image-242.png)
+![](images/image-242.png)
 
 They ran a second phase of the race.
 
 The Dora Nifty moves from 100 to 200.
 
-![](./images/image-243.png)
+![](images/image-243.png)
 
 But other kids could not run at the same speed.
 
-![](./images/image-244.png)
+![](images/image-244.png)
 
 The second kid jumped from 50 to 120. He took an energy drink, and he ran faster. Earlier, he was 50%; now he is 60%.
 
@@ -58,7 +58,7 @@ Calculate what will be the delta for a 100-point move in that case?
 
 Therefore, the delta will be 55 for a 100-point move.
 
-![](./images/image-245.png)
+![](images/image-245.png)
 
 If you think about it, the change in delta affects the option strike price. In the above case, the 15000 CE option had a delta of 50 hence it will increase by 50% for a 1-point move in Nifty. After a 100-point move, it will increase by 55% for every 1-point move in Nifty because the new delta is 55.
 
@@ -74,13 +74,13 @@ The delta with ITM options close to 100 (Deep ITM) and delta with OTM options cl
 
 Gamma is highest when the strike price of the option is at-the-money. The delta of ATM options will be near 50. With a change in price, it can easily become ITM or OTM. Even a small change in price can cause a significant change in the delta of ATM options.
 
-![](./images/gamma-cahrt.png)
+![](images/gamma-cahrt.png)
 
 When the strike price is far OTM, the delta is low and changes in the underlying will not result in significant changes in delta. Usually, in ITM options, the delta is close to 1 or -1, requiring a dramatic change in price to change the delta significantly. Therefore, ATM options have the highest Gamma.
 
 Check Gamma for ITM, ATM and OTM options in the below option chain table.
 
-![](./images/image-247.png)
+![](images/image-247.png)
 
 **Time and Volatility**
 
@@ -102,11 +102,11 @@ Gamma value is always positive and theoretically there is no upper limit.
 
 All options have positive Gamma. If you have bought the options, you are positive on Gamma. If you shorted options, you are negative on Gamma. So, all long positions have positive Gamma and all short positions have negative Gamma.
 
-![](./images/image-248.png)
+![](images/image-248.png)
 
 Besides Delta, you can check Gamma of your position in Opstra in strategy builder chart.
 
-![](./images/image-249.png)
+![](images/image-249.png)
 
 Gamma is also additive in nature, so you can calculate the total position for yourself.
 
@@ -118,11 +118,11 @@ To continue with the example of a straddle that we discussed while discussing de
 
 Below is a long straddle setup.
 
-![](./images/image-250.png)
+![](images/image-250.png)
 
 Total delta is 1.64 (near zero) and total Gamma is 0.24. Below is a breakup:
 
-![](./images/image-251.png)
+![](images/image-251.png)
 
 Gamma of each leg is 0.12.
 
@@ -158,9 +158,9 @@ Therefore, options sellers should roll over their positions before the last week
 
 Option buyers can take advantage of Gamma. If you have a strategy that captures strong momentum and price action in the underlying when Gamma is favourable, you can take advantage of high gamma. We will discuss more about this in later chapters. For now, the clarity of Gamma is more important.
 
-[Previous](../delta-%e2%88%86/index.md)
+[Previous](../delta-%E2%88%86/index.md)
 
-[Next](../theta-%ce%b8/index.md)
+[Next](../theta-%CE%B8/index.md)
 
 Subscribe
 
@@ -168,13 +168,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_y8dlzn.jpg)
+![Meenalochani .](images/img_y8dlzn.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -216,7 +216,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

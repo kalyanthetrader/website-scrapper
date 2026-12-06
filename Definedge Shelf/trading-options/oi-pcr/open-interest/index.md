@@ -30,7 +30,7 @@ The Open Interest (OI) numbers can be seen on the screen, but they are often mis
 
 Every seller has a buyer, and every buyer has a seller. These days it's all done online, so we don't even know who bought what we sold and who sold what we bought on the terminal. However, there is a counterparty to each transaction.
 
-![](./images/image.png)
+![](images/image.png)
 
 It was discussed that a derivative contract is formed when the terms of the contract are agreed upon by the buyer and seller.
 
@@ -44,33 +44,33 @@ Assume that there are five traders in the market.
 
 Blue, Orange, Purple, Green and Red. All these guys are interested in trading Nifty.
 
-![](./images/image-1.png)
+![](images/image-1.png)
 
 The Green wants to purchase one lot of Nifty at the start of expiration, and he is seeking a seller. He found that Red is bearish, and he is ready to sell.
 
-![](./images/image-2.png)
+![](images/image-2.png)
 
 Transaction happens. Green buys one lot of Nifty from Red. Red sells one lot of Nifty to Green.
 
 Now there are two interested parties in this market. Green has a buy position; Red has a sell position. The number of open contracts is one. Hence, the Open interest is 1 in this case.
 
-![](./images/image-3.png)
+![](images/image-3.png)
 
 Blue, Orange, and Purple are just watching. They do not yet hold a position in the market.
 
 Price of Nifty moves up. Green wants to sell his contract. Purple believes the price will move up further. He wants to buy it.
 
-![](./images/image-4.png)
+![](images/image-4.png)
 
 Green places offer. Purple bids.
 
 There is a transaction between Green and Purple. Green sells his existing contract to purple, who buys it.
 
-![](./images/image-5.png)
+![](images/image-5.png)
 
 A new transaction occurs, but open interest remains the same. Because only the party of the existing contract shifted from Green to purple.
 
-![](./images/image-6.png)
+![](images/image-6.png)
 
 Volume increases, but open interest remains the same.
 
@@ -82,11 +82,11 @@ Now there is a new transaction between Blue and Orange. Price went up, so Blue w
 
 Blue buys 2 contracts and Orange sells 2 contracts of Nifty to him.
 
-![](./images/image-7.png)
+![](images/image-7.png)
 
 These are fresh transactions. 2 contracts are added to the Open interest and now total open interests increases to 3.
 
-![](./images/image-8.png)
+![](images/image-8.png)
 
 In this case, price went up, volume and open interest both increases since fresh parties participated in the transaction.
 
@@ -94,7 +94,7 @@ Purple, Red, Blue and Orange are parties having open positions.
 
 Price goes down a bit. Orange wants to cover his short positions (buy). He is looking for the seller.
 
-![](./images/image-9.png)
+![](images/image-9.png)
 
 Green thinks markets have started going down and it will fall more. He decides to short sell them.
 
@@ -104,25 +104,25 @@ Orange buys two contracts and Green shorts 2 contracts. Party of existing contra
 
 Open Interest remains same.
 
-![](./images/image-10.png)
+![](images/image-10.png)
 
 In this case, price went down, volume increased but Open interest remained same since existing contracts were shifted.
 
-![](./images/image-11.png)
+![](images/image-11.png)
 
 Orange moves back to bench. Purple, Red, Blue and Green are interested parties.
 
 Price goes down. Blue wants to sell his two contracts.
 
-![](./images/image-12.png)
+![](images/image-12.png)
 
 Red wants to cover his short position so he came forward to buy. Green also wants to cover one of his two contracts.
 
-![](./images/image-13.png)
+![](images/image-13.png)
 
 Transaction happened for two contracts, but existing contracts got closed. Open Interest declines to 1 in this case.
 
-![](./images/A15-1024x608.png)
+![](images/A15-1024x608.png)
 
 In this case, the price decreased and the open interest decreased.
 
@@ -142,23 +142,23 @@ Below is a table that broadly captures how open interest is interpreted.
 
 Price and open interest analysis
 
-![](./images/image-15.png)
+![](images/image-15.png)
 
 When price and open interest are increasing, it shows new bullish contracts are being opened as the price rises. It is a long build-up.
 
-![](./images/image-16.png)
+![](images/image-16.png)
 
 When the price is declining but open interest is increasing, it means new bearish contracts are being opened. it is a short build-up.
 
-![](./images/image-17.png)
+![](images/image-17.png)
 
 When the price is increasing but open interest is decreasing, it means that current bearish contracts are being closed. It is short covering.
 
-![](./images/image-18.png)
+![](images/image-18.png)
 
 If price is reducing and open interest is also reducing, it means that current bullish contracts are being closed, it is a long unwinding.
 
-![](./images/image-19.png)
+![](images/image-19.png)
 
 This is the basic interpretation of price and OI data. In addition to the above criteria, we may be able to perform other types of analysis on instruments filtered accordingly.
 
@@ -200,13 +200,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_j14ftd.jpg)
+![Meenalochani .](images/img_j14ftd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -222,7 +222,7 @@ Inline Feedbacks
 
 View all comments
 
-![Sumit KantiDas .](./images/img_9gi3bj.jpg)
+![Sumit KantiDas .](images/img_9gi3bj.jpg)
 
 Member
 
@@ -236,7 +236,7 @@ Hi Prashant, You are a Great Teacher and asset of of our Trading/Investing Commu
 
 Reply
 
-![PRASHANT SHAH](./images/img_z0wny9.jpg)
+![PRASHANT SHAH](images/img_z0wny9.jpg)
 
 Author
 
@@ -259,7 +259,7 @@ Prashant
 
 Reply
 
-![BALABHADRUNI RAMA SESHU NARAYANA RAO](./images/img_bz4p6k.jpg)
+![BALABHADRUNI RAMA SESHU NARAYANA RAO](images/img_bz4p6k.jpg)
 
 Member
 
@@ -301,7 +301,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

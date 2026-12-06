@@ -40,7 +40,7 @@ Introduction The Fibonacci sequence is named after Italian Mathematician Leonard
 
 by **PRASHANT SHAH** \-
 
-Swing Failure This is my most favourite trading setup hence a separate discussion on this. It’s a mean reversion as well as a pull back setup. Meaning, we can trade it with the trend or against the trend as well. It can complement your price breakout trading system. The setup shows that there is a ... [Read more](../../../../technical-analysis/patterns-analysis-technical-analysis/swing-failure-bmr-setup/%20%22Swing%20Failure:%20BMR%20Setup%22.md)
+Swing Failure This is my most favourite trading setup hence a separate discussion on this. It’s a mean reversion as well as a pull back setup. Meaning, we can trade it with the trend or against the trend as well. It can complement your price breakout trading system. The setup shows that there is a ... [Read more](../../../../technical-analysis/patterns-analysis-technical-analysis/swing-failure-bmr-setup/%20%22Swing%20Failure%3A%20BMR%20Setup%22.md)
 
 [Facebook](../../../../index.md) [LinkedIn](../../../../index.md) [WhatsApp](../../../../index.md) [Twitter](../../../../index.md)
 
@@ -66,7 +66,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

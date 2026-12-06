@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Brick Count Indicator
@@ -28,7 +28,7 @@ It is possible to calculate the number of bullish and bearish bricks over a give
 
 40-brick count indicator in a 1% brick value daily Renko chart of KSCL.
 
-![](./images/image-490.png)
+![](images/image-490.png)
 
 The two lines in the lower panel show the number of bullish bricks and the number of bearish bricks, respectively. It is very logical to interpret that when the black line is above the red line, it means that the number of bullish bricks is greater than the number of bearish bricks. The logical interpretation is that the bulls are creating more bricks than are the bears. The circled areas in the chart show crossovers where the bullish, or the bearish, brick prints started taking over the other side.
 
@@ -50,7 +50,7 @@ Before I explain that, let me explain Brick count counter.
 
 I recommend 40-brick period to plot this indicator on chats. It counts number of bullish and bearish bricks over last 40 bricks and plot it below the chart. See below image.
 
-![](./images/bci0.png)
+![](images/bci0.png)
 
 The two lines in the lower panel show the number of bullish bricks and the number of bearish bricks, respectively. Black line shows number of bullish bricks over last 40-period and red line shows number of bearish bricks.
 
@@ -60,7 +60,7 @@ It is very logical to interpret that when the black line is above the red line, 
 
 When difference between both lines is wide, it shows a strong trend.
 
-![](./images/bci1.png)
+![](images/bci1.png)
 
 When red line is higher than the black line and difference between both lines is more, it shows a strong and bearish trend. Similarly, when black line is higher than the red line and difference between both the lines is wide, it shows a strong bearish trend.
 
@@ -70,11 +70,11 @@ When difference between both lines is narrow, it shows that the trend is not str
 
 Below is a current chart of APOLLOHOSP.
 
-![](./images/BCI_0.png)
+![](images/BCI_0.png)
 
 40-brick brick count indicator tells us about the pattern over last 40-bricks. Bullish and bearish bricks are equal in above chart, observe the pattern in the above chart.
 
-![](./images/BCI_1.png)
+![](images/BCI_1.png)
 
 Neither bulls are strong nor bears have control. When difference between both the lines is narrow, it shows that trend is not strong.
 
@@ -92,17 +92,17 @@ Because the total of both lines will always be equal to indicator parameter read
 
 Indicator makes three types of shapes that can help us in defining state of the trend:
 
-![](./images/BCI_2.png)
+![](images/BCI_2.png)
 
 When bullish line is above bearish line, the trend is bullish. When bearish line is above the bullish line, trend is bearish.
 
 Below are the shapes for bullish phase:
 
-![](./images/BCI_3.png)
+![](images/BCI_3.png)
 
 **Below are the shapes for bearish phase:**
 
-![](./images/BCI_4.png)
+![](images/BCI_4.png)
 
 Above shapes also depends on the difference between the lines. If difference is wide, horizontal lines would indicate strong trend. When difference between the lines is narrow, horizontal lines would indicate a sideways market.
 
@@ -116,17 +116,17 @@ Total of both lines will be 40, right? So, if bullish line reading is 25, bearis
 
 Let us define the phase of market using the indicator reading and shapes. See below table for Bullish readings:
 
-![](./images/BCI_5.png)
+![](images/BCI_5.png)
 
 When difference between lines is more than 25 – 15, meaning bullish line reading is more than 25 and shape of indicator lines are bullish (bullish line is rising or both lines are horizontal) market phase is bullish. Higher the reading better it is.
 
-![](./images/BCI_6.png)
+![](images/BCI_6.png)
 
 When difference between lines is more than 15 – 25, meaning bearish line reading is more than 25 and shape of indicator lines are bearish (bearish line is falling or both lines are horizontal) market phase is bearish.
 
 This also helps us to define the sideways or neutral market phase. See below table
 
-![](./images/BCI_7.png)
+![](images/BCI_7.png)
 
 **Patterns:**
 
@@ -156,7 +156,7 @@ Alternatively, you can run the scanner for Bullish and Bearish Swing breakouts i
 
 Below are the current chart examples. We get four candidates in F&O universe when we run the scanner today:
 
-![](./images/BCI_8.png)
+![](images/BCI_8.png)
 
 Bullish swing breakout: Yes
 
@@ -166,7 +166,7 @@ Shape: Flat (Qualified)
 
 Status: Qualified
 
-![](./images/BCI_9.png)
+![](images/BCI_9.png)
 
 Bullish swing breakout: Yes (Bullish One-back as well)
 
@@ -176,7 +176,7 @@ Shape: Flat (Qualified)
 
 Status: Qualified (Partial quantity). Stop is more affordable due to One-back.
 
-![](./images/BCI_10.png)
+![](images/BCI_10.png)
 
 Bullish swing breakout: Yes Brick readings: 13 – 27 (Bearish)
 
@@ -184,7 +184,7 @@ Shape: Reversal
 
 Status: Not qualified
 
-![](./images/BCI_11.png)
+![](images/BCI_11.png)
 
 Bullish swing breakout: Yes (Also bullish Two-back)
 
@@ -206,13 +206,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_hydb1t.jpg)
+![Meenalochani .](images/img_hydb1t.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -254,7 +254,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

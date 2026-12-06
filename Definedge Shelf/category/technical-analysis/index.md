@@ -2,7 +2,7 @@
 
 [Back to Home](../../index.md)
 
-![](./images/Technical-Analysis-1.png)
+![](images/Technical-Analysis-1.png)
 
 - Categories :    (8)
 - Language :    English
@@ -100,7 +100,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

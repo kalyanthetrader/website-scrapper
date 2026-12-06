@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Invalidation or Pattern Failure
@@ -40,7 +40,7 @@ We discussed price levels where a particular pattern gets negated or fails. Irre
 
 Let’s consider below chart. Renko patterns in a 1% brick value daily Renko chart of Adani Enterprises.
 
-![](./images/image-453.png)
+![](images/image-453.png)
 
 Point A is a bullish swing breakout and a higher bottom formation. Point B is where the price went above — and thus invalidated — the previous bearish swing breakout pattern. Point C is a bullish weak breakout, and Point D is a bullish two-back breakout pattern. Point E is where the price went above the previous bearish one-back pattern, and is followed by bullish continuation patterns at points F and G.
 
@@ -50,7 +50,7 @@ Along with the bearish breakout, the invalidation of previous bullish breakouts 
 
 Renko patterns in a 1% brick value daily Renko chart of M&M Finance.
 
-![](./images/image-454.png)
+![](images/image-454.png)
 
 Pattern A is a failure of the bearish zigzag pattern. The price witnessed support at a previous resistance and bounced from the same levels at Point B, which is a 123 pullback, followed by multi-swing breakout at Point C. There is a bullish weak breakout in up trend at Point D, which is followed by a multi-swing breakout at Point E. The bearish swing breakout at Point D got negated at Point F and the price witnessed support at the same levels at Point G. Point I tested the multi-swing breakout of Point H and the price bounced back from those levels. The multi-swing breakout got invalidated at Point J, which also marked a bearish swing engulfing and was followed by a continuation bearish two-back pattern at Point K.
 
@@ -70,13 +70,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ecuiyt.jpg)
+![Meenalochani .](images/img_ecuiyt.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -118,7 +118,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

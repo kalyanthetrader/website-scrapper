@@ -29,29 +29,29 @@ Three Advancing Soldiers is a three-candle bullish continuation pattern.
 
 The first candle of the pattern is a strong bullish candle. The open price of the next candle is within the body of the previous bullish candle. It closes higher than the previous candle high and turns out to be another bullish candle. The next candle also opens within the body of its previous candle and closes higher than the previous candle high. This formation is known as a Three Advancing soldier candlestick pattern.
 
-![](./images/image-276.png)
+![](images/image-276.png)
 
 Therefore, the Three Advancing Solider is a series of three bullish candlestick pattern. The Middle and last candle opens withing the bullish body of the previous candle and closes higher than the high price of previous candle.
 
-![](./images/image-277.png)
+![](images/image-277.png)
 
 This formation is bullish and shows the strength of the bulls.  But at the same time, it also shows indicates exhaustion because price has been going up in last three sessions. There is a possibility of at least a pause. If this pattern is followed by a price consolidation or sideways and price corrects to the body or low of middle candle, then it provides a bullish pullback trade opportunity of buying at retracement when the price pattern is bullish. The stop-loss for the trade can be placed at the low of first candle of the pattern.
 
-![](./images/image-278.png)
+![](images/image-278.png)
 
 In real life, you may not get the same size bullish candles in the advancing soldier pattern. The body of the bullish candles shouldn’t be narrow to qualify for this pattern. If the body of the third candle is narrow, it indicates the possibility of the exhaustion. The chances of sideways of consolidation are more in such cases.
 
-![](./images/image-279.png)
+![](images/image-279.png)
 
 If volume is increasing in last two candles, it is more bullish because it shows that the bulls are gaining the strength.
 
-![](./images/image-280.png)
+![](images/image-280.png)
 
 Below is an example of Advancing soldiers pattern.
 
-![](./images/Advancing-soldier-1024x488.png)
+![](images/Advancing-soldier-1024x488.png)
 
-![](./images/image-165.png)![](./images/image-166.png)
+![](images/image-165.png)![](images/image-166.png)
 
 [Previous](../side-by-side-green-lines-bullish/index.md)
 
@@ -63,13 +63,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_qv8ucm.jpg)
+![Meenalochani .](images/img_qv8ucm.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -111,7 +111,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -22,7 +22,7 @@ Thus far, we have discussed different momentum investment strategy and their bac
 
 Have a look at Image 11.1. Let’s assume it’s a chart of broader market index.
 
-![](./images/image-2.jpg)
+![](images/image-2.jpg)
 
 Image: 11.1: Market index chart.
 
@@ -60,7 +60,7 @@ Instead of this, if you invest in stocks performing well at all these stages, yo
 
 Have a look at the image 10.2 featured below. It is the same chart shared earlier, but have a look at it again, and imagine instead of random stocks, we invest in stocks that are in momentum at each of these circles.
 
-![](./images/Image-11_2-Market-index-chart.jpg)
+![](images/Image-11_2-Market-index-chart.jpg)
 
 Image: 11.2: Market index chart.
 
@@ -124,7 +124,7 @@ The momentum investing strategy has an inbuilt mechanism to weed out underperfor
 
 Have a look at Image 11.3.
 
-![](./images/Image-11_3-VENKEYS-weekly-candlestick-chart.jpg)
+![](images/Image-11_3-VENKEYS-weekly-candlestick-chart.jpg)
 
 Image 11.3: VENKEYS weekly candlestick chart.
 
@@ -148,7 +148,7 @@ By following the momentum investment strategy rules, we discussed—without focu
 
 The strategy takes time to perform, and you tend to book the losses at the beginning. Your equity curve will typically look like a ‘J’ curve.
 
-![](./images/Image-11_4-_E2_80_98J-curve.jpg)
+![](images/Image-11_4-_E2_80_98J-curve.jpg)
 
 Image: 11.4: ‘J’ curve.
 
@@ -438,7 +438,7 @@ The reason behind covering the momentum investing and momentum trading as separa
 
 We shall now discuss momentum trading in the second part of this book.
 
-![](./images/image-13.png)
+![](images/image-13.png)
 
 Me: So, can I hedge my momentum portfolio if the markets turn volatile?
 
@@ -466,13 +466,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8fg0qb.jpg)
+![Meenalochani .](images/img_8fg0qb.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -514,7 +514,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

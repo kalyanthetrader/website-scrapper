@@ -33,7 +33,7 @@ The ratio of the two instruments may remain in a range over a period of time. Me
 
 Relative strength can be a great tool for stock picking if you know what to look for. First of all, let’s understand how a ratio chart behaves.
 
-![](./images/image-500.png)
+![](images/image-500.png)
 
 **Renko Relative Strength**
 
@@ -41,7 +41,7 @@ The ratio chart shown above can be plotted using the Renko construction method a
 
 Bank Nifty _versus_ Nity daily 0.50% brick value Renko relative strength chart.
 
-![](./images/image-501.png)
+![](images/image-501.png)
 
 This is a ratio chart converted to Renko. The arrows at A show that Bank Nifty (the numerator) was underperforming the Nifty (the denominator) during these two periods, while the two arrows at B show where the Bank Nifty was outperforming Nifty.
 
@@ -68,7 +68,7 @@ Take a look at below chart which is a relative strength chart of TCS price (nume
 
 TCS vs Wipro 0.50% brick value daily Renko relative strength chart.
 
-![](./images/image-502.png)
+![](images/image-502.png)
 
 The multi-brick breakout at Point A indicates the outperformance of TCS vis-à-vis Wipro. From a pair trading perspective, a long position may be considered in TCS (numerator) and a short positions in Wipro (denominator) whenever there is a bullish breakout in this relative strength chart. There is a bearish swing breakout at Point B, where TCS should be sold and Wipro should be bought.
 
@@ -110,7 +110,7 @@ Sector performance can be compared against the broader market index to assess it
 
 40-brick exponential moving average on Nifty Metal _versus_ Nifty 1% brick value daily Renko relative strength chart.
 
-![](./images/image-503.png)
+![](images/image-503.png)
 
 It is apparent that the Metal index started outperforming Nifty from February 2016.
 
@@ -118,13 +118,13 @@ Now check out below chart, which is the ratio chart, of Vedanta Limited against 
 
 40-brick exponential moving average on Vedanta _versus_ Nifty Metal Index daily 1% brick value Renko relative strength chart.
 
-![](./images/image-504.png)
+![](images/image-504.png)
 
 As the above chart shows, Vedanta was outperforming the Nifty Metal index during the same period. It was one of the leading stocks of the index which, in turn, was outperforming Nifty.
 
 Below is a 1% brick Renko chart of Vedanta.
 
-![](./images/image-505.png)
+![](images/image-505.png)
 
 40-brick exponential moving average with extensions in a 1% brick value daily Renko chart of Vedanta. Continuation patterns in the stock could have been traded throughout this period.
 
@@ -214,7 +214,7 @@ Though we have talked and discussed a lot about the importance of using relative
 
 Let us consider the case of Nifty Metals which has been popping up at the top of the heap in the Total RS Ranking Score. Nifty Metals has been appearing in the Top 5 or 6 candidates since early November 2020. Here is the RS chart of Nifty Metals versus Nifty 50 in 1% Renko chart.
 
-![Four things](./images/POFRS_0.jpg)
+![Four things](images/POFRS_0.jpg)
 
 If you notice, the metals sector has displayed relative strength for a while now. The weak breakout and reversal happened way back in April 2020. The ratio chart has since been trending up with higher swing highs and higher swing lows. There was a multi brick breakout in early November 2020 and the price has also managed to get above the Super Trend. By the way, am a big fan of multi brick breakout in Renko, especially for RS charts. I run this scanner in RS charts regularly across brick sizes to identify breakouts in RS chart.
 
@@ -222,11 +222,11 @@ To appreciate the importance of the outperformance, let us look at the Performan
 
 If you notice in the table below, quite a few large names have delivered handsome returns in this one- month period. Tatasteel tops the table with a return of 46.4% which is not bad for a large cap stock. Many of us (including yours truly) are guilty of chasing multi baggers and ignore the low hanging fruits. This post is an effort to change the perspective for you and for me as well.
 
-![](./images/POFRS_6_jpg.png)
+![](images/POFRS_6_jpg.png)
 
 Nifty metals is still an outperformer and tops the Total RS Ranking table. Have a look at the latest RS Ranking score of NSE All Indices versus Nifty 50. The table is sorted in the descending order of the Total RS Ranking Score.
 
-![](./images/POFRS_2_jpg.png)
+![](images/POFRS_2_jpg.png)
 
 If you notice, Nifty Metals is still at the top of the table suggesting that it is an outperformer. You can do further chart analysis and short list candidates from the Metals sector. But what I find interesting is the Nifty PSU Bank & Nifty Private Banks that have popped up in the list for quite some time now. Also of interest is the Nifty CPSE & Midcap 50 index.
 
@@ -234,11 +234,11 @@ I had a look at the volume signature to identify stocks where there is a pickup 
 
 Here is the output of the “Volume Scanner” which is available under the Smart Scanner menu. I have used Nifty PSU Banks as the universe here. Remember, the idea is to identify stocks where the volume is increasing.
 
-![](./images/POFRS_3_jpg.png)
+![](images/POFRS_3_jpg.png)
 
 Canara Bank which is the second stock in the above table is something that interests me. It is one of the bigger banks from the PSU sector. I ignore MAHABANK as it is one of those relatively smaller banks. Let us study CANBK chart further and check if we have an opportunity now.
 
-![](./images/POFRS_4.jpg)![](./images/POFRS_5.jpg)
+![](images/POFRS_4.jpg)![](images/POFRS_5.jpg)
 
 The daily candlestick chart indicates massive consolidation in CANBK for several months. The regular Friday webinar attendees would recognize that I am a big fan of consolidation breakout in daily and/or weekly candlestick charts. So, CANBK is an interesting choice for me. As highlighted, volumes are picking up which is positive sign.
 
@@ -258,13 +258,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_umvp7p.jpg)
+![Meenalochani .](images/img_umvp7p.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -280,7 +280,7 @@ Inline Feedbacks
 
 View all comments
 
-![SWAPNIL PRAKASH MISHRA](./images/img_0yz6ri.jpg)
+![SWAPNIL PRAKASH MISHRA](images/img_0yz6ri.jpg)
 
 Member
 
@@ -320,7 +320,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

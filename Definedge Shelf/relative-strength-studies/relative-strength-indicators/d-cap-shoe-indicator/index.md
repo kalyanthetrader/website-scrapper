@@ -31,13 +31,13 @@ A cap is a box drawn above the candle while the shoe is a box plotted below the 
 
 Image 6.1: Cap and shoebox
 
-![](./images/image-666.png)
+![](images/image-666.png)
 
 Take a look at the candle below. A strong green candle and a big box of outperformance. It shows that the price went up during the session and outperformed the denominator.
 
 Image 6.2: Large D-Cap on a bullish candle
 
-![](./images/image-667.png)
+![](images/image-667.png)
 
 Price candle = Bullish
 
@@ -47,7 +47,7 @@ See the chart given below. It shows that the price moved up during the session a
 
 Image 6.3: Small D-Cap on a bullish candle.
 
-![](./images/image-668.png)
+![](images/image-668.png)
 
 Price candle = Bullish
 
@@ -57,7 +57,7 @@ The chart displayed below is more interesting. Price rallied during the session,
 
 Image 6.4: Large D-Shoe on a bullish candle.
 
-![](./images/image-669.png)
+![](images/image-669.png)
 
 Price candle = Bullish
 
@@ -67,7 +67,7 @@ The opposite of outperforming candles are the underperforming candles.
 
 Image 6.5: D-Cap and shoe on a bearish candle.
 
-![](./images/image-670.png)
+![](images/image-670.png)
 
 These boxes on candlestick charts help up analyze the trend of the ratio chart. Remember, a ratio chart trend comprises the trend of numerator and denominator. The height of the box captures the degree of outperformance or underperformance.  A large height box shows a strong trend of the ratio chart.
 
@@ -77,7 +77,7 @@ Below is a daily candlestick chart of Tata Steel plotted with a 50-day moving av
 
 Figure 6.16: Daily candlestick chart of Tata Steel plotted with 50-day moving average and D-Cap shoe indicator.
 
-![](./images/image-671.png)
+![](images/image-671.png)
 
 Candles during period A are bearish and underperforming but the underperformance was not significant, and the price was trading above moving average. The price remained above the moving average and started outperforming. Large caps printed above candles during B indicate strong bullish outperformance. Have a look at the candles at C during the uptrend. There were bearish candles but with a cap suggesting that the price session was bearish, but the performance was better than the denominator. It is a typical sign of a strong uptrend. There was a price correction at D, but the underperformance was not significant. During period E, the price was going up, but the size of the cap was shrinking, suggesting weakening momentum.
 
@@ -85,7 +85,7 @@ Below is a daily candlestick chart of GRASIM with the D Cap-Shoe indicator. Obse
 
 Figure 6.17: Daily candlestick chart of GRASIM with D Cap-Shoe indicator.
 
-![](./images/image-672-1024x505.png)
+![](images/image-672-1024x505.png)
 
 The significant size of the ratio box at A is a sign of strong outperformance. When such type of large box is marked, the stock needs to be analysed and monitored further. If the RS indicator is also in favour, a favourable candlestick pattern that offers affordable trade opportunities should be looked for. Take a look at the small boxes during bearish candles at B. It shows that the price candle is not bullish, but the stock is not underperforming. Look at the number of bullish boxes till that period. There were more bullish boxes than bearish, and the chart was dominated by blue indicating outperformance.
 
@@ -103,13 +103,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_rghxgs.jpg)
+![Meenalochani .](images/img_rghxgs.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -151,7 +151,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

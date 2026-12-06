@@ -17,37 +17,37 @@
 
 by **PRASHANT SHAH** \-
 
-“Give me six hours to chop down a tree and I will spend the first four sharpening the axe.” – Abraham Lincoln. In this section, we begin our journey toward developing a momentum investment strategy. I call this journey because it is a stepwise explanation of the entire strategy and is backed by data and ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-3-investing-strategy-engine/%20%22Chapter%203:%20Investing%20Strategy%20Engine%22.md)
+“Give me six hours to chop down a tree and I will spend the first four sharpening the axe.” – Abraham Lincoln. In this section, we begin our journey toward developing a momentum investment strategy. I call this journey because it is a stepwise explanation of the entire strategy and is backed by data and ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-3-investing-strategy-engine/%20%22Chapter%203%3A%20Investing%20Strategy%20Engine%22.md)
 
 ## [Chapter 4: Relative Momentum](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-4-relative-momentum/index.md)
 
 by **PRASHANT SHAH** \-
 
-“While standard economics assumes that we are rational, making logical & sensible decisions, the fact is we are far less rational, and our irrational behaviours are systematic and predictable.” – Dan Ariely Relative strength is a very interesting and useful subject. I have a firm belief that it can change the way you trade and ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-4-relative-momentum/%20%22Chapter%204:%20Relative%20Momentum%22.md)
+“While standard economics assumes that we are rational, making logical & sensible decisions, the fact is we are far less rational, and our irrational behaviours are systematic and predictable.” – Dan Ariely Relative strength is a very interesting and useful subject. I have a firm belief that it can change the way you trade and ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-4-relative-momentum/%20%22Chapter%204%3A%20Relative%20Momentum%22.md)
 
 ## [Chapter 5: Improvements](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-5-improvements/index.md)
 
 by **PRASHANT SHAH** \-
 
-“Don’t worry about what the markets are going to do, worry about what you are going to do in response to the markets.” – Michael Carr We now have a decent strategy in place. While practicing the strategy and observing how stocks perform, I explored many other possibilities. There is no perfect strategy that works ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-5-improvements/%20%22Chapter%205:%20Improvements%22.md)
+“Don’t worry about what the markets are going to do, worry about what you are going to do in response to the markets.” – Michael Carr We now have a decent strategy in place. While practicing the strategy and observing how stocks perform, I explored many other possibilities. There is no perfect strategy that works ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-5-improvements/%20%22Chapter%205%3A%20Improvements%22.md)
 
 ## [Chapter 3: Investing Strategy Engine](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-3-investing-strategy-engine/index.md)
 
 by **PRASHANT SHAH** \-
 
-“Give me six hours to chop down a tree and I will spend the first four sharpening the axe.” – Abraham Lincoln. In this section, we begin our journey toward developing a momentum investment strategy. I call this journey because it is a stepwise explanation of the entire strategy and is backed by data and ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-3-investing-strategy-engine/%20%22Chapter%203:%20Investing%20Strategy%20Engine%22.md)
+“Give me six hours to chop down a tree and I will spend the first four sharpening the axe.” – Abraham Lincoln. In this section, we begin our journey toward developing a momentum investment strategy. I call this journey because it is a stepwise explanation of the entire strategy and is backed by data and ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-3-investing-strategy-engine/%20%22Chapter%203%3A%20Investing%20Strategy%20Engine%22.md)
 
 ## [Chapter 4: Relative Momentum](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-4-relative-momentum/index.md)
 
 by **PRASHANT SHAH** \-
 
-“While standard economics assumes that we are rational, making logical & sensible decisions, the fact is we are far less rational, and our irrational behaviours are systematic and predictable.” – Dan Ariely Relative strength is a very interesting and useful subject. I have a firm belief that it can change the way you trade and ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-4-relative-momentum/%20%22Chapter%204:%20Relative%20Momentum%22.md)
+“While standard economics assumes that we are rational, making logical & sensible decisions, the fact is we are far less rational, and our irrational behaviours are systematic and predictable.” – Dan Ariely Relative strength is a very interesting and useful subject. I have a firm belief that it can change the way you trade and ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-4-relative-momentum/%20%22Chapter%204%3A%20Relative%20Momentum%22.md)
 
 ## [Chapter 5: Improvements](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-5-improvements/index.md)
 
 by **PRASHANT SHAH** \-
 
-“Don’t worry about what the markets are going to do, worry about what you are going to do in response to the markets.” – Michael Carr We now have a decent strategy in place. While practicing the strategy and observing how stocks perform, I explored many other possibilities. There is no perfect strategy that works ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-5-improvements/%20%22Chapter%205:%20Improvements%22.md)
+“Don’t worry about what the markets are going to do, worry about what you are going to do in response to the markets.” – Michael Carr We now have a decent strategy in place. While practicing the strategy and observing how stocks perform, I explored many other possibilities. There is no perfect strategy that works ... [Read more](../../../master-momentum-investing-trading-strategies/part-i-investing-strategies/chapter-5-improvements/%20%22Chapter%205%3A%20Improvements%22.md)
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -73,7 +73,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

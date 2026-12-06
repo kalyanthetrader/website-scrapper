@@ -29,35 +29,35 @@ Upside Gap 2 crows is a bearish Japanese candlestick reversal pattern explained 
 
 There is a strong bullish candlestick pattern in the uptrend followed by a gap-up opening. The trend is up and price pattern is bullish.
 
-![](./images/image-153.png)
+![](images/image-153.png)
 
 The bulls could not continue to the momentum in the current session and price closed lower. It turns out to be a bearish candlestick pattern. Body of this pattern is relatively smaller but it is higher than the body of the previous bullish candlestick pattern. Hence, it is a bearish star pattern with second candle having bearish body.
 
-![](./images/image-154.png)
+![](images/image-154.png)
 
 In the next session, price gaps up above the previous session. So now, the bulls are back in action after a pause in the second candle. There is an opportunity for bulls to trade a bullish continuation pattern.
 
-![](./images/image-155.png)
+![](images/image-155.png)
 
 But the price closes lower in that session as well and it turns out to be a bearish candlestick pattern. The bearish body of this third candle engulfs the body of the middle bearish candlestick pattern. This formation is known as Upside Gap Two Crows pattern.
 
-![](./images/image-157.png)
+![](images/image-157.png)
 
 It shows that the bulls failed to take the prices further even after attempting it. The continuation pattern bulls are stuck in the trade. There is a possibility of a trend reversal.
 
-![](./images/image-159.png)
+![](images/image-159.png)
 
 The pattern remains valid as long as price remains below the high of the third candle in the pattern. The stop-loss of this pattern will trigger a multi-candle bullish pattern.
 
-![](./images/image-160.png)
+![](images/image-160.png)
 
 Below is a chart example of Upside Gap two crows.
 
-![](./images/Upside-gap-two-crows-1024x523.png)
+![](images/Upside-gap-two-crows-1024x523.png)
 
 If price goes and close above this high of the third candle, then it will be a failure of this bearish pattern and it will trigger a bullish continuation Candlestick pattern known as a Mat-hold pattern.
 
-![](./images/image-160.png)
+![](images/image-160.png)
 
 [Previous](../side-by-side-green-lines-bearish/index.md)
 
@@ -69,13 +69,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_q8v6wl.jpg)
+![Meenalochani .](images/img_q8v6wl.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -117,7 +117,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -32,15 +32,15 @@ Feel free to share your ideas of how to use this tool more effectively. First up
 
 Here is how you access this feature.
 
-![Four things](./images/PC_0.png)
+![Four things](images/PC_0.png)
 
 Let us proceed to the scoring logic now. Let us take the example of Page Industries for this case study. Featured below is the 3% chart of Page Industries.
 
-![](./images/PC_1_png.jpg)
+![](images/PC_1_png.jpg)
 
 Look at the screener output based on 3% box size on Nifty 500 universe.
 
-![](./images/PC_2.png)
+![](images/PC_2.png)
 
 If you notice, there are three major outputs or scores in the table which are Strength score, Range Score & Trend Ratio. Let us understand the scoring logic for these three outputs.
 
@@ -80,7 +80,7 @@ This is a wonderful concept and use your creativity to identify candidates based
 
 I can filter out the Consolidation candidates from the scanner output column and focus on the ones where the Trend Ratio is high. The objective here is to identify consolidation candidates with a bullish undertone. I exported the scanner output to excel and filtered out Consolidation candidates and sorted the result in descending order of Trend Ratio. Here is the screenshot of the output.
 
-![](./images/PC_3.png)
+![](images/PC_3.png)
 
 The candidates listed above are the ones where the Trend Ratio is above 50% and price is in a consolidation in the bigger box size, 3% in this case.
 
@@ -88,13 +88,13 @@ Let us consider Escorts as an example here. Have a look at the individual sc
 
 Let us examine the chart of Escorts in 3% box size.
 
-![](./images/PC_4_png.jpg)
+![](images/PC_4_png.jpg)
 
 If you notice price is in a strong trend and there was a major breakout and anchor column followed by a shallow pull back in 3% box size. Things are looks undeniably bullish here.
 
 Let us drill down and look at the lower time frame chart to assess the status. Here is the 0.25% chart for your reference.
 
-![](./images/PC_5_png.jpg)
+![](images/PC_5_png.jpg)
 
 The smaller box size looks interesting in Escorts. There is failure of bearish patterns along with a potential bullish ABC pattern.
 
@@ -113,7 +113,7 @@ This is the sequence of steps followed to short list interesting candidates in 0
 
 Here is the snapshot of the top few candidates from the consolidated table.
 
-![Four things](./images/PCOUNTER_01.jpg)
+![Four things](images/PCOUNTER_01.jpg)
 
 Let us understand the logic of the above exercise. The objective here is to focus on those stocks that have triggered a breakout in the 3% box size and where the Trend Ratio is high. This combination will help us focus on high momentum bullish stocks in the bigger time frame.
 
@@ -123,13 +123,13 @@ I also want a high Trend Ratio in 0.25% box size so that we focus on bullish sto
 
 You can now do further analysis and incorporate relative strength study if you wish short list candidates for trading. Let us look at Adani Enterprises. Have a look at the chart in 0.25% box featured below.
 
-![](./images/PCOUNTER_02.jpg)
+![](images/PCOUNTER_02.jpg)
 
 A series of bullish anchor columns is visible in the chart indicating bullishness. A bullish ABC pattern was completed recently. Price is in a retracement now and a close above 410 would trigger a double top buy with an affordable stop loss.
 
 Let us also quickly look at Granules which is the second stock from the list. Here is the 0.25% box size chart. If you notice, there was a big breakout from a trading range and this breakout happened via a bullish anchor column. The price is in a retracement now. A close above 419 would trigger a DTB.
 
-![](./images/PCOUNTER_03.jpg)
+![](images/PCOUNTER_03.jpg)
 
 What I have detailed is just one of the ways to short list candidates using Pattern Counter and multi time frame analysis. You can obviously chalk out a plan that suits your trading style. You can also use the same logic to short list weak candidates for shorting opportunities.
 
@@ -145,27 +145,27 @@ How do we use the Pattern Counter feature to achieve this?
 
 Before addressing the above question, let us understand a few scenarios and how the Strength & Range scores will behave under those scenarios. Have a look at the image below.
 
-![](./images/PBS_-0.png)
+![](images/PBS_-0.png)
 
 In this article, we will focus on Scenario 1 featured above. We are looking for a breakout from a consolidation. Ask yourself what should be filters or conditions required to identify such candidates. I used a 3% box size to identify such candidates and we shall look at a few interesting names now. You can of course use the same logic to identify bearish candidates too or try this in other box sizes too.
 
 Let us look at the scanner output of 3%-box size candidates where there has been a bullish breakout and after a consolidation. Remember, am not interested in super bullish breakout candidates.
 
-![](./images/PBS_-1.png)
+![](images/PBS_-1.png)
 
 Let us take Tata Motors as a potential case study from the above table. Here is the 3% chart of Tata Motors.
 
-![](./images/PBS_-2_png.jpg)
+![](images/PBS_-2_png.jpg)
 
 In the above chart, there is a breakout from a consolidation and the overall chart looks bullish with a series of strong columns of X. Let us shift the focus to 0.25% box size for more details.
 
-![](./images/PBS_-3_png.jpg)
+![](images/PBS_-3_png.jpg)
 
 You may wonder why use the Pattern Counter feature and will a simple double top buy scanner or a multi column breakout scanner in 3% box size capture these candidates. The advantage with Pattern Counter feature is we can capture any pattern breakout using the Pattern Counter and the biggest advantage is that the single output table can help us identify variety of candidates.
 
 I have outlined bullish consolidation candidates that could offer bullish opportunities last week. This week, the focus was on identifying candidates where the breakout has happened from a consolidation pattern. You can use this for other purposes too which we will discuss in forthcoming weeks.
 
-![](./images/PBS_-4.png)
+![](images/PBS_-4.png)
 
 Before we wind up, here is a bonus tip.
 
@@ -184,13 +184,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_sxvke9.jpg)
+![Meenalochani .](images/img_sxvke9.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -206,7 +206,7 @@ Inline Feedbacks
 
 View all comments
 
-![KRISHNANKUTTY NALINI](./images/img_6s5bdc.jpg)
+![KRISHNANKUTTY NALINI](images/img_6s5bdc.jpg)
 
 Member
 
@@ -220,7 +220,7 @@ Images not visible
 
 Reply
 
-![PRASHANT SHAH](./images/img_327w86.jpg)
+![PRASHANT SHAH](images/img_327w86.jpg)
 
 Author
 
@@ -267,7 +267,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

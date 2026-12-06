@@ -35,7 +35,7 @@ Key Features of the D Momentum Score
 
 The D Momentum Score is a powerful tool for identifying and evaluating momentum, offering a robust, multi-dimensional perspective for traders.
 
-![](./images/Image-22_1-D-Momentum-score.jpg)
+![](images/Image-22_1-D-Momentum-score.jpg)
 
 Image 22.1: D Momentum score.
 
@@ -76,7 +76,7 @@ Unique Advantages of DeMAP
 
 The following section provides a step-by-step explanation of how to interpret the DeMAP chart.
 
-![](./images/Image-22_2-DeMAP-Sky-and-water-zone.jpg)
+![](images/Image-22_2-DeMAP-Sky-and-water-zone.jpg)
 
 Image 22.2: DeMAP Sky and water zone.
 
@@ -104,7 +104,7 @@ X-axis represents the performance of the instrument. Y-axis measures the momentu
 
 The DeMAP chart provides a clear and visual representation of performance and momentum, allowing for quick identification of bullish and bearish trends.
 
-![](./images/Image-22.jpg)
+![](images/Image-22.jpg)
 
 Image 22.3: DeMAP Momentum and Performance.
 
@@ -126,7 +126,7 @@ In the Water Zone (Bearish Zone)
 
 This framework provides a clear understanding of how a stock’s performance and momentum evolve within the DeMAP chart zones.
 
-![](./images/Image-22_4-DeMAP-Bullish-and-Bearish-Patterns.jpg)
+![](images/Image-22_4-DeMAP-Bullish-and-Bearish-Patterns.jpg)
 
 Image 22.4: DeMAP Bullish and Bearish Patterns.
 
@@ -150,7 +150,7 @@ When a stock moves downward and leftward, it indicates declining performance and
 
 These patterns are key signals to observe on the DeMAP chart.
 
-![](./images/Image-22_5-DeMAP-Bullish-and-Bearish-Patterns.jpg)
+![](images/Image-22_5-DeMAP-Bullish-and-Bearish-Patterns.jpg)
 
 Image 22.5: DeMAP Bullish and Bearish Patterns.
 
@@ -203,7 +203,7 @@ Key DeMAP Patterns to Focus:
 
 The DeMAP chart provides these six key patterns at various points, along with additional observations to aid in comprehensive market analysis.
 
-![](./images/Image-22_6-DeMAP-Breakout-patterns.jpg)
+![](images/Image-22_6-DeMAP-Breakout-patterns.jpg)
 
 Image 22.6: DeMAP Breakout patterns.
 
@@ -237,7 +237,7 @@ If a larger number of stocks are in the sky zone, the sector is likely bullish. 
 
 There is one more integral component of the DeMAP chart that enhances its analytical capabilities.
 
-![](./images/Image-22_7-DeMAP-Sun-Moon-patterns.jpg)
+![](images/Image-22_7-DeMAP-Sun-Moon-patterns.jpg)
 
 Image 22.7: DeMAP Sun-Moon patterns.
 
@@ -269,7 +269,7 @@ You can plot a DeMAP chart for:
 
 Refer to the Image 22.8 of NSE All Sectors DeMAP chart for an example.
 
-![](./images/Image-22_8-NSE-Sectors-DeMAP-chart.jpg)
+![](images/Image-22_8-NSE-Sectors-DeMAP-chart.jpg)
 
 Image 22.8: NSE Sectors DeMAP chart.
 
@@ -277,7 +277,7 @@ By closely examining the chart, you can identify the patterns we have discussed.
 
 Refer to Image 22.9.
 
-![](./images/Image-22_9-NSE-Sectors-DeMAP-chart.jpg)
+![](images/Image-22_9-NSE-Sectors-DeMAP-chart.jpg)
 
 Image 22.9: NSE Sectors DeMAP chart.
 
@@ -292,7 +292,7 @@ In Image 22.9:
 
 You can zoom in on the chart for a closer analysis of sector trends and patterns.
 
-![](./images/Image-22_10-NSE-Sectors-DeMAP-chart.jpg)
+![](images/Image-22_10-NSE-Sectors-DeMAP-chart.jpg)
 
 Image 22.10: NSE Sectors DeMAP chart.
 
@@ -300,13 +300,13 @@ After identifying a sector pattern, you can analyse the DeMAP chart of the const
 
 In the example above, the Nifty Financial Services sector exhibits a Rising M & P pattern, indicating gaining momentum and a bullish performance trend.
 
-![](./images/Image-22_11-NSE-Fin-Service-trajectory.jpg)
+![](images/Image-22_11-NSE-Fin-Service-trajectory.jpg)
 
 Image 22.11: NSE Fin Service trajectory.
 
 Image 22.12 displays the DeMAP chart of the constituents of the Nifty Financial Services sector.
 
-![](./images/Image-22_12-Nifty-Fin-service-DeMAP-chart.jpg)
+![](images/Image-22_12-Nifty-Fin-service-DeMAP-chart.jpg)
 
 Image 22.12: Nifty Fin service DeMAP chart.
 
@@ -316,7 +316,7 @@ By clicking on the stock symbol, you can open either the candlestick chart or an
 
 Image 22.13 shows the MCX candlestick chart, supplemented with RSI and Bollinger Band indicators, providing deeper insights.
 
-![](./images/Image-22_13-MCX-Daily-Candlestick-chart.jpg)
+![](images/Image-22_13-MCX-Daily-Candlestick-chart.jpg)
 
 Image 22.13: MCX Daily Candlestick chart (DeMAP candidate) with RSI (14,9) indicator.
 
@@ -326,7 +326,7 @@ Remember, bullish candidates identified in the DeMAP chart are bullish on multip
 
 Image 21.14 displays the Point & Figure chart for MCX during the same period, offering additional perspectives.
 
-![](./images/Image-22_14-MCX-0_25-x-3-Daily-Point-Figure-chart.png)
+![](images/Image-22_14-MCX-0_25-x-3-Daily-Point-Figure-chart.png)
 
 Image 22.14: MCX 0.25% x 3 Daily Point & Figure chart (DeMAP candidate) with D Smart (6) indicator.
 
@@ -336,7 +336,7 @@ Stocks with a rising M & P pattern, indicating bullish stocks gaining momentum, 
 
 Among these stocks, Muthoot Finance is identified as part of the Rising M & P pattern. Featured below is the Point & Figure (P&F) chart from that period.
 
-![](./images/Image-22_15-MUTHOOTFIN-0_25-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-22_15-MUTHOOTFIN-0_25-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 22.15: MUTHOOTFIN 0.25% x 3 Daily Point & Figure chart (DeMAP candidate) with D Smart (6) indicator.
 
@@ -356,7 +356,7 @@ DeMAP offers comprehensive Relative Strength Analysis, assessing both: Relative 
 
 The DeMAP chart structure was meticulously refined through extensive iterations, resulting in a powerful tool for analysing momentum and performance trends. In many ways, it serves as an all-in-one chart. The DeMAP chart is a unique and powerful tool that provides an all-in-one solution for analysing stock momentum and performance trends. It facilitates effective decision-making by integrating multiple dimensions of market analysis into a single framework.
 
-![](./images/image-15.png)
+![](images/image-15.png)
 
 Me: So, the D Score can be considered a momentum criterion since it takes all important studies into account. The higher the score, the better. Stocks with a higher D Score can be part of the trading universe, right?
 
@@ -376,13 +376,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_h1cxtx.jpg)
+![Meenalochani .](images/img_h1cxtx.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -424,7 +424,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

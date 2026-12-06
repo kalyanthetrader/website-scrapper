@@ -21,23 +21,23 @@ by **PRASHANT SHAH** -
 
 A candle for a particular time period is built using four prices: Open, High, Low and Close. If Close is higher than Open, it is a bullish candle (green). If Close is lower than the Open, the candle is bearish (red).
 
-**![Candlestick Patterns](./images/Basic_201.png)**
+**![Candlestick Patterns](images/Basic_201.png)**
 
 The price area between Open and Close is known as body. the wicks are known as shadows.
 
-**![Candlestick Patterns](./images/Basic_202.png)**
+**![Candlestick Patterns](images/Basic_202.png)**
 
 Below are most of the candlestick pattern explained via images:
 
 **Bullish Engulfing**
 
-**![Candlestick patterns](./images/c1_Bullish_20Engulfing.png)**
+**![Candlestick patterns](images/c1_Bullish_20Engulfing.png)**
 
 Two-candle Reversal pattern: In a downtrend, when a candle with a large green body engulfs previous red body candle.
 
 **Bearish Engulfing**
 
-![Candlestick patterns](./images/c2_Bearish_20Engulfing.png)
+![Candlestick patterns](images/c2_Bearish_20Engulfing.png)
 
 Two-candle Reversal pattern: In an uptrend, when a large red body candle engulfs previous green body candle.
 
@@ -49,13 +49,13 @@ The Colour of the second candle should opposite of the previous candle unless bo
 
 **Bullish Harami**
 
-![Candlestick patterns](./images/c3_Bullish_20Harami.png)
+![Candlestick patterns](images/c3_Bullish_20Harami.png)
 
 Two-candle Reversal pattern: A small green body candle contained within a prior relatively long red body candle.
 
 **Bearish Harami**
 
-**![Candlestick patterns](./images/c4_Bearish_20Harami.png)**
+**![Candlestick patterns](images/c4_Bearish_20Harami.png)**
 
 Two-candle Reversal pattern: A small red body candle contained within a prior relatively long green body candle.
 
@@ -63,13 +63,13 @@ Two-candle Reversal pattern: A small red body candle contained within a prior re
 
 **Piercing pattern**
 
-![Candlestick patterns](./images/Pircing_20pattern.png)
+![Candlestick patterns](images/Pircing_20pattern.png)
 
 Two-candle reversal pattern: Second candle opens lower and closes above the mid-point of prior day body.
 
 **Dark cloud cover**
 
-![Candlestick patterns](./images/Dark_20clourd_20cover.png)
+![Candlestick patterns](images/Dark_20clourd_20cover.png)
 
 Two-candle reversal pattern: Second candle opens higher and closes below the mid-point of prior day body.
 
@@ -77,7 +77,7 @@ Degree of flexibility should be less with piercing pattern; it should close more
 
 **Hammer or Hanging Man**
 
-![Candlestick patterns](./images/Hammer_20or_20Hanging_20Man.png)
+![Candlestick patterns](images/Hammer_20or_20Hanging_20Man.png)
 
 It is a single candle pattern with no or a very little upper shadow. Lower shadow should be more than twice the height of the body.
 
@@ -87,7 +87,7 @@ Longer the shadow, more potent it is, especially in case of Hanging man patterns
 
 **Inverted Hammer or Shooting Star**
 
-![Candlestick patterns](./images/Inverted_20Hammer_20or_20Shooting_20Star.png)
+![Candlestick patterns](images/Inverted_20Hammer_20or_20Shooting_20Star.png)
 
 It is a single candle pattern with no or a very little lower shadow. Lower (Think it should be upper pls check) shadow should be more than twice the height of the body.
 
@@ -97,7 +97,7 @@ Hammer and Shooting star are considered as strong signals than Inverted hammer a
 
 **Doji**
 
-![Candlestick patterns](./images/Doji.png)
+![Candlestick patterns](images/Doji.png)
 
 Doji is a one candle pattern, in which the opening and closing prices are the same.
 
@@ -107,31 +107,31 @@ A Doji represents indecision. It can be a significant warning of reversal. Confi
 
 **Doji Star**
 
-![Candlestick patterns](./images/Doji_20Star.png)
+![Candlestick patterns](images/Doji_20Star.png)
 
 Doji star is a Doji candle that gaps away from the large body preceding it.
 
 **Long-legged Doji**
 
-![Candlestick patterns](./images/Long_20legged_20doji.png)
+![Candlestick patterns](images/Long_20legged_20doji.png)
 
 Doji candlestick pattern with long upper and lower shadows
 
 **Rickshaw Man Doji**
 
-![Candlestick patterns](./images/Rickshaw_20man_20doji.png)
+![Candlestick patterns](images/Rickshaw_20man_20doji.png)
 
 Doji candlestick pattern where close is at the centre point of the candle.
 
 **High-wave line**
 
-![Candlestick patterns](./images/High_20Wave_20line.png)
+![Candlestick patterns](images/High_20Wave_20line.png)
 
 Non-doji candlestick pattern with very long upper and lower shadows.
 
 **The Gravestone Doji**
 
-![Candlestick patterns](./images/Gravestone_20doji.png)
+![Candlestick patterns](images/Gravestone_20doji.png)
 
 Doji formation where opening and closing prices are the bottom of the day.
 
@@ -139,7 +139,7 @@ Longer the upper shadow, more bearish it is. Grave stone Doji is more bearish th
 
 **Butterfly / Dragonfly / Umbrella Doji**
 
-![Candlestick patterns](./images/Butterfly_20doji.png)
+![Candlestick patterns](images/Butterfly_20doji.png)
 
 Doji formation where opening and closing prices are the top of the day.
 
@@ -147,37 +147,37 @@ Butterfly Dojis are considered as very bullish sign when appears in downtrend, c
 
 **Bullish Window / Gap**
 
-![Candlestick patterns](./images/bullish_20gap.png)
+![Candlestick patterns](images/bullish_20gap.png)
 
 Low of current candle is higher than high of the previous candle.
 
 **Bearish Window / Gap**
 
-![Candlestick patterns](./images/bearish_20gap.png)
+![Candlestick patterns](images/bearish_20gap.png)
 
 High of current candle is lower than low of previous candle.
 
 **3 session Unclosed Bullish Window**
 
-![Candlestick patterns](./images/Three_20candle_20unclosed_20bullish_20window.png)
+![Candlestick patterns](images/Three_20candle_20unclosed_20bullish_20window.png)
 
 It is a very bullish sign if a bullish window is not closed within 3 days.
 
 **3 session Unclosed Bearish Window**
 
-![Candlestick patterns](./images/Three_20candle_20unclosed_20bearish_20window.png)
+![Candlestick patterns](images/Three_20candle_20unclosed_20bearish_20window.png)
 
 Bearish window is not closed in last three candles. It is a very bearish sign if a bearish window is not closed within 3 days.
 
 **The Morning Star**
 
-![Candlestick patterns](./images/Three_20morning_20star.png)
+![Candlestick patterns](images/Three_20morning_20star.png)
 
 Three-candle Reversal pattern: First red candle followed by gapped down star pattern, followed by green real body pattern.
 
 **The Evening Star**
 
-![Candlestick patterns](./images/The_20evening_20star.png)
+![Candlestick patterns](images/The_20evening_20star.png)
 
 Three-candle Reversal pattern: First green candle followed by gapped up star pattern, followed by red real body pattern.
 
@@ -185,25 +185,25 @@ Gap or window between the candles is better. Larger the body of third candlestic
 
 **Abandoned baby top**
 
-![Candlestick pattern](./images/Abandoned_20baby_20top1.png)
+![Candlestick pattern](images/Abandoned_20baby_20top1.png)
 
 Three-candle Reversal pattern: Doji star followed by gapped down bearish candle.
 
 **Abandoned baby bottom**
 
-![Candlestick pattern](./images/Abandoned_20baby_20bottom1.png)
+![Candlestick pattern](images/Abandoned_20baby_20bottom1.png)
 
 Three-candle Reversal pattern: Doji star followed by gapped up bullish candle.
 
 **Bullish Harami Cross**
 
-![Candlestick patterns](./images/bullish_20harami_20cross.png)
+![Candlestick patterns](images/bullish_20harami_20cross.png)
 
 Two-candle Reversal pattern: If second candle is Doji in bullish harami pattern, it is known as Bullish Harami cross.
 
 **Bearish Harrami Cross**
 
-![Candlestick patterns](./images/bearish_20harami_20cross.png)
+![Candlestick patterns](images/bearish_20harami_20cross.png)
 
 Two-candle Reversal pattern: If second candle is Doji in bullish harami pattern, it is known as Bullish Harami cross.
 
@@ -215,49 +215,49 @@ A strong green real body candle with no or very little shadows.
 
 **Bearish Belt-Hold line (Yorikiri)**
 
-![Candlestick patterns](./images/Bearish_20belt-hold.png)
+![Candlestick patterns](images/Bearish_20belt-hold.png)
 
 A long red real body candle with no or very little shadows.
 
 **Upside Gap Two Crows**
 
-![Candlestick pattern](./images/upsidegap2crows.png)
+![Candlestick pattern](images/upsidegap2crows.png)
 
 Three-candle bearish reversal pattern: Two red candles after a green candlestick pattern, post gap up (body gap). Last candle engulfs the previous candle body.
 
 **Bullish Kicker**
 
-![Candlestick patterns](./images/Bullish_20Kicker.png)
+![Candlestick patterns](images/Bullish_20Kicker.png)
 
 Two-candle Reversal pattern: After long bearish candle in downtrend, price opens up and closes higher that results in a long green candle.
 
 **Bearish Kicker**
 
-![Candlestick patterns](./images/Bearish_20Kicker.png)
+![Candlestick patterns](images/Bearish_20Kicker.png)
 
 Two-candle Reversal pattern: After a long bullish candle in uptrend, price opens down and closes lower, resulting in a long red candle.
 
 **Rain drop**
 
-![Candlestick patterns](./images/Raindrop.png)
+![Candlestick patterns](images/Raindrop.png)
 
 Two-candle Reversal pattern: After bearish candle in downtrend, price gaps down and forms Doji candlestick pattern.
 
 **Bullish Mat-Hold Pattern**
 
-![Candlestick patterns](./images/Bullish_20Mat-hold.png)
+![Candlestick patterns](images/Bullish_20Mat-hold.png)
 
 Multi-candle pattern: Upside gap two crows, followed by a strong green candlestick pattern that closes above highest high of the pattern.
 
 **Three Advancing Soldiers**
 
-![Candlestick patterns](./images/Three_20advancing_20soldiers.png)
+![Candlestick patterns](images/Three_20advancing_20soldiers.png)
 
 Three rising consecutive green candles are known as Three Advancing Soldiers. Each opening should be within the prior candle body. The ideal scenario is open at or near prior close.
 
 **Three Black Crows**
 
-![Candlestick patterns](./images/Three_20black_20crows.png)
+![Candlestick patterns](images/Three_20black_20crows.png)
 
 Three declining consecutive red candles are known as Three black crows.
 
@@ -265,61 +265,61 @@ Three lines should close at or near their lows. And each opening should be withi
 
 **Bullish Counter Attack line**
 
-![Candlestick patterns](./images/Bulllish_20counter_20attack_20line.png)
+![Candlestick patterns](images/Bulllish_20counter_20attack_20line.png)
 
 Two-candle pattern: In downtrend, red candle followed by green candle that closes at the same level.
 
 **Bearish Counter Attack line**
 
-![Candlestick patterns](./images/Bearish_20counter_20attack_20line.png)
+![Candlestick patterns](images/Bearish_20counter_20attack_20line.png)
 
 Two-candle pattern: In uptrend, green candle followed by red candle that closes at the same level.
 
 **Three River Bottom**
 
-![Candlestick pattern](./images/Three_20river_20bottom1.png)
+![Candlestick pattern](images/Three_20river_20bottom1.png)
 
 Three-candle pattern: A consecutive bearish candle followed by bullish candle, close of the middle candle is higher than the first candle.
 
 **Upward Gap Tasuki**
 
-![Candlestick patterns](./images/upwardgaptasuki.png)
+![Candlestick patterns](images/upwardgaptasuki.png)
 
 Three-candle continuation pattern: Bullish pattern gets formed at a closing price of last red candle, pattern gets negated if price closes below second green candle close.
 
 **Downward Gap Tasuki**
 
-![Candlestick patterns](./images/downwardgaptasuki.png)
+![Candlestick patterns](images/downwardgaptasuki.png)
 
 Three-candle continuation pattern: Bearish pattern gets formed at a closing price of last green candle, the pattern gets negated if price closes above second red candle close.
 
 **Bullish Separating lines**
 
-![Candlestick patterns](./images/Bullish_20separating_20lines.png)
+![Candlestick patterns](images/Bullish_20separating_20lines.png)
 
 Two-candle pattern: Two opposite colour candles with similar close. Second candle should be bullish belt-hold line.
 
 **Bearish Separating lines**
 
-![Candlestick patterns](./images/Bearish_20separating_20lines.png)
+![Candlestick patterns](images/Bearish_20separating_20lines.png)
 
 Two-candle pattern: Two opposite colour candles with similar close. Second candle should be bearish belt-hold line.
 
 **Up Gap Side-by-side Green lines**
 
-![Candlestick patterns](./images/Up_20gap_20side_20by_20side_20green_20lines.png)
+![Candlestick patterns](images/Up_20gap_20side_20by_20side_20green_20lines.png)
 
 Three-candle formation with two consecutive green candles followed after a gap. It is a bullish continuation candlestick pattern.
 
 **Down Gap Side-by-side Green lines**
 
-![Candlestick patterns](./images/Down_20gap_20side_20by_20side_20green_20lines.png)
+![Candlestick patterns](images/Down_20gap_20side_20by_20side_20green_20lines.png)
 
 Three-candle formation with two consecutive green candles after a bearish gap. It is a bearish continuation candlestick pattern.
 
 **Bullish Rising Three**
 
-![Candlestick patterns](./images/Rising_20three.png)
+![Candlestick patterns](images/Rising_20three.png)
 
 Multi-candle pattern where group of small candlestick patterns falls within the range of first candle. And last candle closes above the closing price of first candle.
 
@@ -333,97 +333,97 @@ Higher the volume on last candlestick pattern compared to small candlestick patt
 
 **Bullish Tri- Star**
 
-![v](./images/Bullish_20Tri_20Star.png)
+![v](images/Bullish_20Tri_20Star.png)
 
 Similar to the morning star candlestick pattern, but all candlesticks are Doji candlestick pattern.
 
 **Bearish Tri-Star**
 
-![Candlestick patterns](./images/Bearish_20Tri_20Star.png)
+![Candlestick patterns](images/Bearish_20Tri_20Star.png)
 
 Similar to evening star candlestick pattern, but all candlesticks are Doji candlestick pattern.
 
 **Three Inside up**
 
-![Candlestick patterns](./images/Three_20inside_20up.png)
+![Candlestick patterns](images/Three_20inside_20up.png)
 
 Bullish candlestick pattern that closes above bullish harami pattern.
 
 **Three Inside down**
 
-![Candlestick patterns](./images/Three_20inside_20down.png)
+![Candlestick patterns](images/Three_20inside_20down.png)
 
 Bearish candlestick pattern that closes below bearish harami pattern.
 
 **Three Outside up**
 
-![Candlestick patterns](./images/Three_20outside_20up.png)
+![Candlestick patterns](images/Three_20outside_20up.png)
 
 Bullish candlestick pattern that closes above bullish engulfing pattern.
 
 **Three Outside down**
 
-![Candlestick patterns](./images/Three_20outside_20down.png)
+![Candlestick patterns](images/Three_20outside_20down.png)
 
 Bearish candlestick pattern that closes below bearish engulfing pattern.
 
 **Ladder Bottom**
 
-![Candlestick patterns](./images/Ladder_20Bottom.png)
+![Candlestick patterns](images/Ladder_20Bottom.png)
 
 Bullish candlestick pattern with strong green body that closes higher after a series of bearish candlesticks.
 
 **Ladder Top**
 
-![Candlestick patterns](./images/Ladder_20top.png)
+![Candlestick patterns](images/Ladder_20top.png)
 
 Bearish candlestick pattern with strong red body that closes lower post series of bullish candlestick patterns.
 
 **Bullish Three line strike**
 
-![Candlestick patterns](./images/Bullish_20three_20line_20strike.png)
+![Candlestick patterns](images/Bullish_20three_20line_20strike.png)
 
 A green real body candle that engulfs series of three consecutive bearish candles.
 
 **Bearish Three line strike**
 
-![Candlestick patterns](./images/Bearish_20three_20line_20strike.png)
+![Candlestick patterns](images/Bearish_20three_20line_20strike.png)
 
 A red real body candle that engulfs series of three consecutive bullish candles.
 
 **Bullish In Neck line**
 
-![Candlestick patterns](./images/Bullish_20in_20neck_20line.png)
+![Candlestick patterns](images/Bullish_20in_20neck_20line.png)
 
 Price opens lower and closes slightly into the body of prior pattern.
 
 **Bearish In Neck line**
 
-![Candlestick patterns](./images/Bearish_20in_20neckline.png)
+![Candlestick patterns](images/Bearish_20in_20neckline.png)
 
 Price opens higher and closes slightly into the body of prior pattern.
 
 **Bullish On Neck line**
 
-![Candlestick patterns](./images/Bullish_20on_20neck_20line.png)
+![Candlestick patterns](images/Bullish_20on_20neck_20line.png)
 
 Price opens lower and closes near the low of prior session.
 
 **Bearish On Neck line**
 
-![Candlestick patterns](./images/Bearish_20on_20neck_20line.png)
+![Candlestick patterns](images/Bearish_20on_20neck_20line.png)
 
 Price opens higher and closes near the high of prior session.
 
 **Bullish sandwich**
 
-![Candlestick patterns](./images/Bullish_20Sandwich.png)
+![Candlestick patterns](images/Bullish_20Sandwich.png)
 
 Three-candle reversal pattern: Green candle between the two red candlesticks with similar close.
 
 **Bearish sandwich**
 
-![Candlestick patterns](./images/Bearish_20sandwich.png)
+![Candlestick patterns](images/Bearish_20sandwich.png)
 
 Three-candle reversal pattern: Rd candle between the two green candlestick pattern with similar close.
 
@@ -437,13 +437,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_scye5w.jpg)
+![Meenalochani .](images/img_scye5w.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -485,7 +485,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

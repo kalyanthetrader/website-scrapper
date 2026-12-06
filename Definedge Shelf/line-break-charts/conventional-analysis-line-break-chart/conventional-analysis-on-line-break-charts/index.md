@@ -25,17 +25,17 @@ The popular price patterns such as Head and Shoulders, Cup and Handle, expanding
 
 See the chart below of Reliance showing bullish breakout pattern. It seems like Inverted H&S or Cup-handle pattern.
 
-![1](./images/Reliance_NEW.png)
+![1](images/Reliance_NEW.png)
 
 Below is Line-break chart of Apollo Hospital.
 
-![Apollo Hosp](./images/Apollohosp_LB.png)
+![Apollo Hosp](images/Apollohosp_LB.png)
 
 Point B in above chart is bullish trend line breakout followed after Double-bottom pattern at point A. Pattern C is bullish triangle breakout and Pattern D is a bullish trend line plotted from bottoms.
 
 Below is a chart of BHEL showing the patterns on the Three Line break chart.
 
-![4](./images/BHEL.png)
+![4](images/BHEL.png)
 
 Pattern A and B are bearish trend line breakout. Pattern B is also a pattern of convergence. Pattern C is expanding triangle pattern.
 
@@ -43,13 +43,13 @@ Traditional tools such as price patterns, trend lines, channel lines, support-re
 
 Have a look at Candlestick chart of HDFC shown below.
 
-![1](./images/HDFC_Candlestick.png)
+![1](images/HDFC_Candlestick.png)
 
 Observe the marking on the chart. Downtrend is followed by Double-bottom and consolidation. Observe the behaviour of trend lines on the chart. Observe the small consolidation happened over multiple candles shown in circle A.
 
 Below is a Three-Line break chart of HDFC for the same period.
 
-![2](./images/HDFC_LB.png)
+![2](images/HDFC_LB.png)
 
 Observe same patterns and behaviour of trend line on the above chart. Downtrend followed by double-bottom. Price pattern is clearly visible on the chart. The consolidation seen on candlestick chart is not visible on this chart. Observe the consolidation in circle A. The price pattern over multiple candles were series of narrow lines trading around same level.
 
@@ -61,15 +61,15 @@ I found trend-lines on the Line-break charts to be a highly effective tool. Tool
 
 For example, below is a chart of PVR showing price turning to bullish line on the Line-break chart from Fibonacci retracement levels
 
-![1](./images/PVR_NEW.png)
+![1](images/PVR_NEW.png)
 
 Below is a chart showing Harmonic pattern plotted on the Line-break chart
 
-![1](./images/harmonic_20pattern.png)
+![1](images/harmonic_20pattern.png)
 
 See below Line-break chart of Bharat Forge. Lower High followed by smooth trends. Let’s try and explore how we can read them and build trading systems using combination of lines.
 
-![1](./images/Bharatforg.png)
+![1](images/Bharatforg.png)
 
 The objective nature of Line-break charts gives us opportunity to study and analyse price patterns. The whole discussion on patterns will be based on the data analysis.
 
@@ -83,13 +83,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_m3fpiv.jpg)
+![Meenalochani .](images/img_m3fpiv.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -105,7 +105,7 @@ Inline Feedbacks
 
 View all comments
 
-![RUCHIKA BAJAJ](./images/img_nt7gr3.jpg)
+![RUCHIKA BAJAJ](images/img_nt7gr3.jpg)
 
 Member
 
@@ -145,7 +145,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

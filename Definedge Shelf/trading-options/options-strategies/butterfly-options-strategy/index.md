@@ -20,7 +20,7 @@ by **PRASHANT SHAH** -
 
 **Butterfly**
 
-![Butterfly Option Strategy](./images/image-43.png)
+![Butterfly Option Strategy](images/image-43.png)
 
 We discussed both bull and bear spread strategies. We do them when we have a strong or moderate bullish or bearish view of the market price. If we don’t have the view and we want to consider multiple scenarios, and design the strategy, we can combine the spreads.
 
@@ -40,11 +40,11 @@ Long Butterfly strategy is designed using all three types of call options.
 
 If we buy one ITM Call (Higher premium) and Sell one ATM call (Lower premium), it would be like a Bull Call spread because the ITM call premium will be higher than the ATM call premium. ITM option premium will be high so it will be a net debit strategy. The payoff diagram will look like below.
 
-![Bull Call Payoff Diagram](./images/image-44.png)
+![Bull Call Payoff Diagram](images/image-44.png)
 
 If we buy one OTM call (lower premium) and Sell one ATM call (higher premium), it would be like a Bull Put spread. ATM option premium will be high so it will be a net credit strategy. The payoff diagram will look like the one below.
 
-![Bull Put Pay-Off Diagram](./images/image-45.png)
+![Bull Put Pay-Off Diagram](images/image-45.png)
 
 Profit and risk are limited in both cases.
 
@@ -62,7 +62,7 @@ For this strategy, all strike prices need to be of the same instrument and expir
 
 The payoff graph will look like below.
 
-![Payoff Graph](./images/image-46.png)![Body and Wing Image](./images/image-47.png)
+![Payoff Graph](images/image-46.png)![Body and Wing Image](images/image-47.png)
 
 Let’s discuss it with an example.
 
@@ -86,7 +86,7 @@ Total premium paid will be a maximum loss in this strategy.
 
 Below is a payoff chart for the above strategy.
 
-![Payoff Chart](./images/image-48.png)
+![Payoff Chart](images/image-48.png)
 
 The graph shows that the strategy will be profitable if it remains within a particular range, otherwise there will be a limited loss.
 
@@ -94,7 +94,7 @@ Let’s understand the calculation of breakeven levels and maximum profit.
 
 See the below table that shows the P&L of each option price in the above strategy at various expiry levels.
 
-![P&L Table](./images/image-49.png)
+![P&L Table](images/image-49.png)
 
 Below is an explanation of each column in the above table:
 
@@ -178,13 +178,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_rh2uj1.jpg)
+![Meenalochani .](images/img_rh2uj1.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -226,7 +226,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -101,7 +101,7 @@ Becoming a fund house, treating yourself as a fund manager and having policies i
 
 Keep encouraging yourself for following the process and becoming a good practitioner. Don’t celebrate the outcomes, celebrate the practice.
 
-![](./images/image-41.png)
+![](images/image-41.png)
 
 **Me:** Practicing the method after learning needs sincere efforts. I think most of the people lack the willingness to that.
 
@@ -165,13 +165,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_tla3pg.jpg)
+![Meenalochani .](images/img_tla3pg.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -213,7 +213,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

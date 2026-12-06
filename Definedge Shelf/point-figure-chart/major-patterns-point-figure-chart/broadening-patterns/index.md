@@ -32,7 +32,7 @@ This section deals with patterns which are derivatives or extensions of major pa
 
 Trap formation was discussed in the previous section. Recollect and revise them before going ahead. We discussed that Double Top Buy pattern immediately followed by Double Bottom Sell pattern is a Bull Trap. What if Bull Trap fails immediately and forms another buy pattern? Or Bear Trap is immediately followed by a Sell pattern? It will look like Image shown below.
 
-![](./images/image-123.png)
+![](images/image-123.png)
 
 So, it traps the smart guy who entered assuming that the other side is trapped! The formation represents widening swing and is known as a Broadening pattern. A buy pattern immediately formed after Bull Trap is a five-column pattern with consecutive Buy-Sell–Buy patterns known as Bullish Broadening formation. And a Sell pattern, immediately after a Bear Trap pattern, would be a five- column pattern with consecutive Sell-Buy-Sell patterns known as Bearish Broadening pattern.
 
@@ -40,7 +40,7 @@ Broadening pattern is like a megaphone or expanding formation where every swing 
 
 Figure below is a daily 0.25% x 3 P&F chart of LT. Two occurrences of Bullish and Bearish Broadening formations between May and November 2015 are marked on the chart.
 
-![](./images/image-124.png)
+![](images/image-124.png)
 
 Bullish Broadening formation is a failed Bull Trap and it is also a Bull Trap formation immediately followed by a Bear Trap. Similarly, Bearish Broadening pattern is a failed Bear Trap and also a Bear Trap immediately followed by a Bull Trap. The last three columns of both the patterns are basic signals. Do not get confused with the multitude of patterns being described. The idea is to explain the concept of patterns within a pattern. A multi-column formation is a combination of patterns and knowing it in this manner will help you understand price structure and design your own observations going further.
 
@@ -48,23 +48,23 @@ Bullish Broadening pattern is formed when Buy signal is generated in the fifth c
 
 Broadening pattern failure happens when the price either falls below the lowest ‘O’ of Bullish Broadening pattern or rises above the highest ‘X’ of Bearish Broadening pattern. See below Image.
 
-![](./images/image-125.png)
+![](images/image-125.png)
 
 If Broadening formations are failed traps, then it would be interesting to know the ratio of traps that fail immediately; in other words, how many times a Trap formation becomes a Broadening formation. The table featured below details the number of occurrences of all Traps and Broadening patterns in stocks from the Nifty 500 index (defined by the National Stock Exchange ). The calculation is based on the 20-year price data from 1st January 1996 to 31st March 2015. They are derived from a total of 8 box-values starting from 0.25% up to 2%. Belo Table shows the number of occurrences and the ratio.
 
 **Number of occurrences of Trap and Broadening patterns in Nifty 500 stocks from 1-1-1996 to 31- 12-2015**
 
-![](./images/image-126.png)
+![](images/image-126.png)
 
 Roughly about 20% of Traps have become Broadening formation in the past. In other words, 80% of Traps don't fail immediately.
 
 Below Figure is a P&F chart of Jindal Steel. Two occurrences of Bullish and Bearish Broadening formations between August and December 2015 are marked on the chart.
 
-![](./images/image-127.png)
+![](images/image-127.png)
 
 Below Figure is a 1% x 3 P&F chart of daily closing prices of Bata India between May 2011 and July 2014. Bullish Broadening pattern was formed during April 2013 around the same levels where Bearish Broadening pattern was formed during late 2011. It locked major swing bottom then, and price surged till box-price 740 during early 2015.
 
-![](./images/image-128.png)
+![](images/image-128.png)
 
 The Broadening pattern is just an inverse of the Triangle pattern. Converging formations like triangles display dull and consolidation phase but swing traders are fine with it because not much trade signals are generated during that phase. The advantage of a noiseless chart is that the plotting is reduced during such phases and the patterns restrict a lot of trading signals; hence, those phases can be nicely dealt with using these charts. Broadening phases, however, produce wild and volatile moves, which is a difficult period to deal with. The one who is trading the instrument regularly may witness whipsaws during this phase, but it is an important information to others sitting on the sidelines. Normal expectation is that such difficult phases would be followed by a trending phase.
 
@@ -76,13 +76,13 @@ Even Broadening formations can fail in the immediate column. This may happen whe
 
 Bullish Broadening pattern when fails in immediate column generates Bearish Double Broadening formation. Similarly, Bearish Broadening pattern that immediately fails triggers Bullish Double Broadening pattern. It is a typical case of back-to-back Broadening formations, which are known as Double Broadening patterns (see below Image).
 
-![](./images/image-129.png)
+![](images/image-129.png)
 
 In nutshell, Bullish Double Broadening formation is a consecutive Sell-Buy-Sell-Buy pattern where Bearish Broadening pattern is immediately followed by Bullish Broadening pattern. Same way, Bearish Double Broadening formation is a consecutive Buy-Sell-Buy-Sell pattern where Bullish Broadening pattern is immediately followed by Bearish Broadening pattern. So they are six-column patterns with Buy or Sell signal in each column. This type of formation is quite rare.
 
 Look at below chart of Reliance Infra.
 
-![](./images/image-130.png)
+![](images/image-130.png)
 
 Pattern A and Pattern B are Bearish Double Broadening formations where sixth column produced Double Bottom Sell pattern to fail the Bullish Broadening pattern immediately. Pattern C is a five- column Bullish Broadening pattern.
 
@@ -90,7 +90,7 @@ It is quite rare to see the Broadening formation failing at the sixth column its
 
 **Number of occurrences of Broadening and Double Broadening patterns in Nifty 500 stocks from 1-1-1996 to 31-12-2015**
 
-![](./images/image-131.png)
+![](images/image-131.png)
 
 Hence, Broadening patterns don't often fail immediately and the ratio goes down further as box- value increases. Double Broadening is extended Broadening which has lower failure ratio.
 
@@ -110,13 +110,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_jqknlt.jpg)
+![Meenalochani .](images/img_jqknlt.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -132,7 +132,7 @@ Inline Feedbacks
 
 View all comments
 
-![PILLAI MANISH MANIKANTAN](./images/img_v80gj2.jpg)
+![PILLAI MANISH MANIKANTAN](images/img_v80gj2.jpg)
 
 Member
 
@@ -172,7 +172,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

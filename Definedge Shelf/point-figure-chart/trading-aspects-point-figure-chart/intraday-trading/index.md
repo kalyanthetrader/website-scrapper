@@ -30,13 +30,13 @@ Very short-term trading such as intraday trading requires a special skill set. T
 
 Figure shown below is a P&F chart of Nifty showing Mini Tops and Bottoms, trend lines and vertical counts. Bullish formations in such cases should be traded.
 
-![](./images/image-1066.png)
+![](images/image-1066.png)
 
 Have a look at the time interval chart of Jet Airways shown below.
 
 **Figure 12.3.2: Jet Airways-I futures 1 min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-1065.png)
+![](images/image-1065.png)
 
 Above chart of Jet Airways is shown along with volume on 1 min time frame. Point A is Triple Top Buy pattern with bullish count. Point B is where price achieved bearish downside count and also invalidated the bullish count. Point C is where diagonal Triple Bottom Sell pattern was formed. Point D is selling volume climax followed by four-column Triangle breakout at point E that also activated bullish counts till 580. Point F is Bull Trap and Triangle failure formation with significant volume bar reiterating bearish open counts on the chart. Notice volume picture during Uptrend and Downtrend days on the chart.
 
@@ -44,7 +44,7 @@ This way, subjective analysis can be performed for intraday and momentum trading
 
 **Figure 12.3.3: Nifty-I futures one min interval 5 x 3 cl Point & Figure chart**
 
-![](./images/image-1067.png)
+![](images/image-1067.png)
 
 Triple Top pattern is an example. There can be any other pattern. Opt for one you are most comfortable with.
 
@@ -54,13 +54,13 @@ If trend is strong, pull-backs will be brief, and price will bounce soon to new 
 
 **Figure 12.3.4: Grasim-I futures 1 min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-1068.png)
+![](images/image-1068.png)
 
 Below are 1 min time interval charts of MRPL and Bank India showing super pattern breakouts.
 
 **Figure 12.3.5: MRPL-I & Bank India-I futures 1 min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-1069.png)
+![](images/image-1069.png)
 
 Gap ups and gap downs are not in our control and we can't do much about those. But Continuation moves thereafter can prove very beneficial. Even during the day after a significant move, trading Continuation signals is a sensible approach. Super pattern is an objective method to identify candidates where there is a momentum which is the basic requirement of intraday trading. I
 
@@ -72,7 +72,7 @@ Anchor points and Bollinger band are great tools to deal with trendless days. We
 
 **Figure 12.3.6: Nifty-I futures 1 min interval 5 x 3 cl Point & Figure chart**
 
-![](./images/image-1070.png)
+![](images/image-1070.png)
 
 The Anchor point drawn on 12th of February worked as support when price gapped down on 17th February. Patterns at Anchor point level help in taking the trading decisions.
 
@@ -80,7 +80,7 @@ Below is an SKS micro P&F chart that shows bullish pattern near Anchor point on 
 
 **Figure 12.3.7: SKS micro-I futures one min interval 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-1071.png)
+![](images/image-1071.png)
 
 Buying on a bullish pattern near lower band when markets are not in bearish mode is a profitable strategy. Follow-through or Double Pattern coming along makes it a great setup and helps in short listing momentum picks.
 
@@ -88,7 +88,7 @@ Figure 12.3.8 is the 10 x 3 P&F chart of Bank Nifty showing the Anchor point, Bo
 
 **Figure 12.3.8: Bank Nifty-I futures 1 min interval 10 x 3 cl Point & Figure chart**
 
-![](./images/image-1072.png)
+![](images/image-1072.png)
 
 On 18th February, price tested the Anchor point drawn across the columns recorded on 16th February and this happened when price was flirting with the upper Bollinger band. In the same session, lower band near the 45-degree line from important Bottom will act as a reliable support . They played the role to tackle 19th February session as well.
 
@@ -114,13 +114,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ftlymk.jpg)
+![Meenalochani .](images/img_ftlymk.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -162,7 +162,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

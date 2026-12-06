@@ -37,7 +37,7 @@ Below is a method explaining how to seek confirmation from Noiseless charts to t
 
 Below image explains Bullish Divergence and Bullish Hidden Divergence patterns.
 
-![](./images/ATR_5.png)
+![](images/ATR_5.png)
 
 Go to OHLC Divergence scanner in TradePoint.
 
@@ -49,23 +49,23 @@ Select 14-day RSI indicator and High – Low price. It will calculate divergence
 
 Below is a list of stocks showing positive divergence between RSI and price.
 
-![](./images/ATR_6.jpg)
+![](images/ATR_6.jpg)
 
 Let’s take NATIONALUM as an example from above list. There is 5-bar divergence between price and indicator.
 
-![](./images/ATR_7.jpg)
+![](images/ATR_7.jpg)
 
 On P&F chart, bullish double-top buy pattern will get triggered above 29.1 but it will trade above moving average line above 30. On the other hand, bearish ABC pattern will get formed below 27 which will also negate the positive divergence. Failure of bullish patterns are effective bearish setups.
 
 **Bullish Hidden Divergence**
 
-![](./images/ATR_8.jpg)
+![](images/ATR_8.jpg)
 
 All are 3-bar divergences, we have seen they prove very effective at times. Let’s take a look at DRREDDY
 
 from the above list.
 
-![](./images/ATR_9.jpg)
+![](images/ATR_9.jpg)
 
 Hidden divergence indicate possibility of continuation move. There will be a double-top buy pattern above moving average with affordable stop-loss followed after bullish 100%-pole follow-through pattern above 2951 in P&F chart.
 
@@ -73,33 +73,33 @@ Hidden divergence indicate possibility of continuation move. There will be a dou
 
 Below image explains Bearish Divergence and Bearish Hidden Divergence patterns.
 
-![](./images/ATR_10.png)
+![](images/ATR_10.png)
 
 **Negative Divergence**
 
-![](./images/ATR_11.jpg)
+![](images/ATR_11.jpg)
 
 Let’s have a look at L&TFH from the above list.
 
-![](./images/ATR_12.png)
+![](images/ATR_12.png)
 
 3-bar bearish divergence and upper shadows at higher levels indicating pattern of supply. In P&F chart, the bearish column in strong downtrend is offering opportunity to participate in the trend with affordable stop- loss. The setup remains bearish as long as price is trading below 55.30.
 
 **Bearish Hidden Divergence**
 
-**![](./images/ATR_13.jpg)**
+**![](images/ATR_13.jpg)**
 
 During strong downtrend, bearish hidden divergence pattern indicating continuation trend is more reliable.
 
 Let’s have a look at PIDILITEIND and EXIDEIND from the above list.
 
-![](./images/ATR_14.jpg)
+![](images/ATR_14.jpg)
 
 Bearish continuation pattern will get formed after bearish anchor column below 1265 levels. This stock should be tracked to check if current setup turns out to be T20, bearish ABC or Low Pole. Setup remains bearish as long as price is trading below 1385.
 
 Below are EXIDEIND candlestick and Renko charts.
 
-![](./images/ATR_15.png)
+![](images/ATR_15.png)
 
 Multiple supports on candlestick chart and bearish one-back setup on Renko chart will get formed below 125.95. Pattern remains bearish as long as it is trading below 136.
 
@@ -121,13 +121,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_xnkzhi.jpg)
+![Meenalochani .](images/img_xnkzhi.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -169,7 +169,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

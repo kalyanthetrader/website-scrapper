@@ -33,7 +33,7 @@ Below is a chart of Siemens with a 250-period high-dow Momentum Index with a 10 
 
 Figure 10.12: Siemens daily candlestick chart with 250-period high-low momentum index with 10 percent band.
 
-![](./images/image-796.png)
+![](images/image-796.png)
 
 The lower band is falling at A that shows price slipping to new 250-day lows. If the price is in between the red and yellow bands, it indicates that the price is in a bearish extreme zone. At C, the price was between the green and blue upper band indicating that it was trading near high and in a bullish extreme zone. The upper band is rising at D indicating that the price is marking a new 250-day high.
 
@@ -41,7 +41,7 @@ The chart below captures the percentage of stocks in a bullish zone using the 12
 
 Figure 10.13: Nifty daily candlestick chart with the percentage of stocks in a bullish zone using the 120-period high-low momentum index breadth indicator.
 
-![](./images/image-797.png)
+![](images/image-797.png)
 
 Price and breadth indicators, both were in a strong uptrend at A. Price went up, but the breadth indicator was declining at B indicating that more stocks were sliding to the bearish zone. It was followed by a range-bound market during the C period.
 
@@ -49,7 +49,7 @@ Featured below is a chart that displaying the Nifty daily candlestick chart alon
 
 Figure 10.14: Nifty daily candlestick chart along with HLMI breadth indicator.
 
-![](./images/image-798.png)
+![](images/image-798.png)
 
 The above breadth indicator chart is a 120-period and 10% bullish momentum index chart of HLMI. It shows the percentage of stocks trading within 10% of their 120-period high.
 
@@ -61,7 +61,7 @@ It would be interesting to see the bearish momentum breadth indicator chart of H
 
 Figure 10.15: Nifty daily candlestick chart along with HLMI bearish momentum breadth indicator.
 
-![](./images/image-799.png)
+![](images/image-799.png)
 
 Period A is when the price was increasing but there was a lack of momentum. Bullish momentum stocks and bearish momentum, both were increasing during the period suggesting more of a range bound and stock-specific market. At A1, the price fell but stocks in bearish momentum also fell. It was followed by rising prices and a falling bearish breadth indicator. At B, the price was rising, but the bearish momentum breadth indicator was also rising while the bullish momentum indicator was falling. This is a classic negative divergence and suggests underlying weakness in the market. At C, the price was falling while the bearish momentum indicator was also rising, and the bullish momentum indicator was falling. This was a clear indication of bearish sentiment.
 
@@ -78,7 +78,7 @@ Below is an example of high-low momentum index breadth numbers on different sect
 
 Table 10.1: High-low momentum index breadth numbers on different sectors.
 
-![](./images/image-800.png)
+![](images/image-800.png)
 
 The table shown above is sorted based on the high momentum stock breadth reading. All stocks in the Energy index are trading in the bullish zone and within 10% from their-250day high. 30% stocks are at a 250-day high. The sector is in strong momentum. Followed by the CPSE index. With this table, we get all the important information about how stocks in the group are behaving.
 
@@ -86,7 +86,7 @@ Below is an example of the high-low momentum breadth index for all major average
 
 Table 10.2: High-low momentum breadth index on all major averages.
 
-![](./images/image-801.png)
+![](images/image-801.png)
 
 The table is sorted based on a percentage of stocks in high momentum. If you pay attention, it should be easy to assess how each index is behaving. Nifty 50 stocks are closer to their 250-day high than other groups. Large caps are outperforming. However, the whole market is bullish because no stock in any group is trading at a 250-day low.
 
@@ -104,13 +104,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_hlmj7l.jpg)
+![Meenalochani .](images/img_hlmj7l.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -152,7 +152,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

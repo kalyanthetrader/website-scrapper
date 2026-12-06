@@ -29,7 +29,7 @@
 
 by **PRASHANT SHAH** \-
 
-P&F Setup P&F setup is a very simple method designed using unique, simple yet smart features of P&F charts. It is applicable on all charts and all time frames. P&F setup consists of two components: Pattern and Trend. Patterns Patterns in Point& Figure chart can be clearly defined as bullish or bearish. All major patterns ... [Read more](../../../point-figure-chart/strategies/pf-setup/%20%22P&F%20Setup%22.md)
+P&F Setup P&F setup is a very simple method designed using unique, simple yet smart features of P&F charts. It is applicable on all charts and all time frames. P&F setup consists of two components: Pattern and Trend. Patterns Patterns in Point& Figure chart can be clearly defined as bullish or bearish. All major patterns ... [Read more](../../../point-figure-chart/strategies/pf-setup/%20%22P%26F%20Setup%22.md)
 
 ## [Pattern Cluster](../../../point-figure-chart/strategies/pattern-cluster/index.md)
 
@@ -47,7 +47,7 @@ Failure It may be recalled that the conditions that trigger a pattern failure we
 
 by **PRASHANT SHAH** \-
 
-P&F Setup P&F setup is a very simple method designed using unique, simple yet smart features of P&F charts. It is applicable on all charts and all time frames. P&F setup consists of two components: Pattern and Trend. Patterns Patterns in Point& Figure chart can be clearly defined as bullish or bearish. All major patterns ... [Read more](../../../point-figure-chart/strategies/pf-setup/%20%22P&F%20Setup%22.md)
+P&F Setup P&F setup is a very simple method designed using unique, simple yet smart features of P&F charts. It is applicable on all charts and all time frames. P&F setup consists of two components: Pattern and Trend. Patterns Patterns in Point& Figure chart can be clearly defined as bullish or bearish. All major patterns ... [Read more](../../../point-figure-chart/strategies/pf-setup/%20%22P%26F%20Setup%22.md)
 
 ## [Pattern Cluster](../../../point-figure-chart/strategies/pattern-cluster/index.md)
 
@@ -85,7 +85,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

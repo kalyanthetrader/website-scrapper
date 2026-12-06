@@ -29,25 +29,25 @@ As the name suggest, Bearish counter-attack lines is a Bearish trend reversal pa
 
 Imagine a bullish candle appearing in a strong uptrend. The trend is up and price action is bullish. Scenario is bullish.
 
-![](./images/image-252.png)
+![](images/image-252.png)
 
 Price gaps up in the next session as well. The trend, price and opening of the current candle is in favour of bulls. The bulls are in control.
 
-![](./images/image-253.png)
+![](images/image-253.png)
 
 After opening higher, imagine bulls give up all gains in the current session and closes near the closing price of the previous session. Therefore, even after opening higher, price remains same on the closing basis. This pattern is known as a Bearish counter-attack lines.
 
-![](./images/image-254.png)
+![](images/image-254.png)
 
 Bearish Counter-attack lines is a two-candle pattern that appears in the uptrend. The first candle is a bullish candlestick pattern and the second candle is a bearish candlestick formation. The closing price of both the candlestick patterns are same.
 
-![](./images/image-255.png)
+![](images/image-255.png)
 
 Theoretically, the closing price of both the candlestick formations should be the same in this pattern. Practically, we must allow the marginal difference between both and focus on the essence of the pattern.
 
 Bearish counter-attack lines is a bearish trend reversal pattern.
 
-![](./images/image-256.png)
+![](images/image-256.png)
 
 Higher volume in the second candle of the pattern indicates more bearishness. The trend is expected to reverse to bearish trend after forming the Bearish counter-attack lines pattern.  The pattern needs more technical confirmation. Price remaining below the body of the second candle of the pattern indicates more bearishness.
 
@@ -55,7 +55,7 @@ The high price marked by the second candle of Bearish counter-attack lines is an
 
 The Bearish counter-attack lines pattern gets negated when price goes above the high of the first candle of the pattern.
 
-![](./images/image-257.png)
+![](images/image-257.png)
 
 Larger the size of the candles, more reliable this pattern is. It is very bearish if the second candle of counter-attack lines has large upper shadow.
 
@@ -63,7 +63,7 @@ Counter-attack lines is a relatively rare pattern. Practically, I have found eve
 
 Below is a chart example of Bearish counter-attack lines.
 
-![](./images/Bearish-Counter-attack-lines-1024x487.png)![](./images/image-22.png)
+![](images/Bearish-Counter-attack-lines-1024x487.png)![](images/image-22.png)
 
 [Previous](../bullish-counter-attack-lines/index.md)
 
@@ -75,13 +75,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_14cwfg.jpg)
+![Meenalochani .](images/img_14cwfg.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -123,7 +123,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -27,7 +27,7 @@ Payoff graphs We discussed that the initial investment is less when we buy optio
 
 by **PRASHANT SHAH** \-
 
-You must now have a clear understanding of the pros and cons of buying and selling options. But they can complement each other. We can define strategies by trading them together. When we buy options, we have to pay the premium. It’s a debit position. When we sell options, we receive the premium, it’s a ... [Read more](../../../trading-options/options-strategies/straddles-strangles-options-strategies/%20%22Straddles%20&%20Strangles%20Options%20Strategies%22.md)
+You must now have a clear understanding of the pros and cons of buying and selling options. But they can complement each other. We can define strategies by trading them together. When we buy options, we have to pay the premium. It’s a debit position. When we sell options, we receive the premium, it’s a ... [Read more](../../../trading-options/options-strategies/straddles-strangles-options-strategies/%20%22Straddles%20%26%20Strangles%20Options%20Strategies%22.md)
 
 ## [Options Payoff Analysis](../../../trading-options/options-strategies/payoff-analysis/index.md)
 
@@ -45,7 +45,7 @@ Payoff graphs We discussed that the initial investment is less when we buy optio
 
 by **PRASHANT SHAH** \-
 
-You must now have a clear understanding of the pros and cons of buying and selling options. But they can complement each other. We can define strategies by trading them together. When we buy options, we have to pay the premium. It’s a debit position. When we sell options, we receive the premium, it’s a ... [Read more](../../../trading-options/options-strategies/straddles-strangles-options-strategies/%20%22Straddles%20&%20Strangles%20Options%20Strategies%22.md)
+You must now have a clear understanding of the pros and cons of buying and selling options. But they can complement each other. We can define strategies by trading them together. When we buy options, we have to pay the premium. It’s a debit position. When we sell options, we receive the premium, it’s a ... [Read more](../../../trading-options/options-strategies/straddles-strangles-options-strategies/%20%22Straddles%20%26%20Strangles%20Options%20Strategies%22.md)
 
 ## [Options Payoff Analysis](../../../trading-options/options-strategies/payoff-analysis/index.md)
 
@@ -77,7 +77,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

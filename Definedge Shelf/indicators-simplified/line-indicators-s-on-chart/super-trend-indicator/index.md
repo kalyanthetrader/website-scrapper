@@ -32,7 +32,7 @@ This is also referred to as the **Average Price** or **Mid-Price**.
 
 The **ATR** calculates the **True Range** of each bar, which helps measure the **volatility** of an instrument over the past several periods.
 
-![CMO](./images/0B_ST_ATR.png)
+![CMO](images/0B_ST_ATR.png)
 
 For example, if 10-day ATR of Reliance is 40 points, the average range of Reliance price over last 10 candles is 40 points.
 
@@ -46,7 +46,7 @@ The Trend indicator = Price minus ATR.
 
 The price in the above formula is the Median price. So, we will calculate Trend indicator using the Median price. See below image.
 
-![ATR](./images/4_1ATR.png)
+![ATR](images/4_1ATR.png)
 
 If ATR is 40, and the median price is 1545 then Trend indicator value would be 1545-40 = 1505.
 
@@ -62,7 +62,7 @@ So, if 1-ATR is 40 points, 3-ATR is 3 x 40 = 120 points.
 
 So, the Trend indicator value will be Range-price minus 3 x ATR value or 1545 – 120 = 1425.
 
-![ATR](./images/5_3ATR.png)
+![ATR](images/5_3ATR.png)
 
 You have to define two variables in the calculation - the **Trend** & **Multiplier**. Recommended values are 10 and 3. We take a look at the ATR of last 10 bars and multiply it by 3.
 
@@ -80,11 +80,11 @@ But there is a catch here!! What if the trend is up and the volatility increases
 
 If we allow this to happen, the trend indicator line will be very volatile and have little value from practical trading perspective as the stop loss can theoretically move below previous level.
 
-![ATR](./images/6_ATR-stop.png)
+![ATR](images/6_ATR-stop.png)
 
 The Solution to this problem is to make this line go flat when volatility rises. See below image.
 
-![ATR](./images/7_ATR-stop.png)
+![ATR](images/7_ATR-stop.png)
 
 This adjusted line or indicator is known as the **Super trend indicator**.
 
@@ -94,7 +94,7 @@ If the **Range Price** is bullish, the **Super Trend** line will be **rising**.
 
 If **recent volatility** is **high**, the **Super Trend** line will remain **flat**. Conversely, if the price is trading **below** the **Super Trend** line, the trend is **bearish**.
 
-![ATR](./images/8_ATR-stop.png)
+![ATR](images/8_ATR-stop.png)
 
 What are we trying to achieve here? Super Trend is a volatility-based trend indicator. Remember, super trend line increases when range price is bullish, and volatility does not expand. Similarly, super trend line falls when the range is bearish and the volatility has not expanded. In other instances, it remains flat.
 
@@ -102,7 +102,7 @@ A rising line Super Trend line is bullish and a falling line is bearish. Flat li
 
 Trend is bullish as long as price is trading above super trend indicator, and bearish as long as it is trading below the indicator.
 
-![ATR](./images/9_ST_Closing-prices-connected-Copy.png)
+![ATR](images/9_ST_Closing-prices-connected-Copy.png)
 
 The indicator can be useful for identifying trend, or trailing stop-loss etc. It considers volatility and goes flat are its important features.
 
@@ -114,11 +114,11 @@ Super trend is also applicable on Point & Figure and Renko charts.
 
 Below image explains how ATR is calculated on P&F charts. It measures length of the column.
 
-![STONPF](./images/1_STOPF.png)
+![STONPF](images/1_STOPF.png)
 
 Super trend is indicator is placed 3 ATR from Mid-price of the column.
 
-![STONPF](./images/2_STOPF.png)
+![STONPF](images/2_STOPF.png)
 
 A column represents swing move. Recommended parameters are 10, 3 on P&F as well. You can also experiment with 10, 2.
 
@@ -130,11 +130,11 @@ Remember, a closing price of a bullish brick is its high price and a closing pri
 
 Below is a calculation of ATR on Renko bricks when price is in uptrend
 
-![STONR](./images/1_STOR.png)
+![STONR](images/1_STOR.png)
 
 But below is a method of calculation when brick is reversed.
 
-![STONR](./images/2_STOR.png)
+![STONR](images/2_STOR.png)
 
 Vice versa for bearish continuation and reversal bricks.
 
@@ -142,7 +142,7 @@ In simple words, ATR is equal to box-size during continuation trend and double o
 
 How is it placed from range-price? See below image.
 
-![STONR](./images/3_STOR.png)
+![STONR](images/3_STOR.png)
 
 Every time we get new brick, we get new super trend parameter. If trend is strong, super trend line will be rising, otherwise it will go flat.
 
@@ -160,13 +160,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_yyc05j.jpg)
+![Meenalochani .](images/img_yyc05j.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -208,7 +208,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

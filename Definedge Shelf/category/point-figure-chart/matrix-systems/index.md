@@ -29,7 +29,7 @@
 
 by **PRASHANT SHAH** \-
 
-We have discussed basic P&F patterns. It is possible to run the scanner to shortlist stocks which have generated Double Top Buy or Double Bottom Sell signal on a given day. But, how about scanning for a pattern on multiple box-values and ranking them based on some scoring methodology? The Point & Figure performance matrix ... [Read more](../../../point-figure-chart/matrix-systems/matrix-and-systems/%20%22P&F%20Matrix%22.md)
+We have discussed basic P&F patterns. It is possible to run the scanner to shortlist stocks which have generated Double Top Buy or Double Bottom Sell signal on a given day. But, how about scanning for a pattern on multiple box-values and ranking them based on some scoring methodology? The Point & Figure performance matrix ... [Read more](../../../point-figure-chart/matrix-systems/matrix-and-systems/%20%22P%26F%20Matrix%22.md)
 
 ## [System Design](../../../point-figure-chart/matrix-systems/system-design/index.md)
 
@@ -41,13 +41,13 @@ The discussion in this section will be of interest particularly to the people wh
 
 by **PRASHANT SHAH** \-
 
-This week, I wanted to discuss about the P&F Pattern Counter feature introduced in TradePoint recently. This is an interesting concept and can be used in multiple ways. I am still trying to experiment with this tool and am sharing my initial thoughts on it. Feel free to share your ideas of how to use this ... [Read more](../../../point-figure-chart/matrix-systems/pattern-counter-multiple-time-frame-analysis/%20%22Pattern%20Counter%20&%20Multiple%20Time%20Frame%20Analysis%22.md)
+This week, I wanted to discuss about the P&F Pattern Counter feature introduced in TradePoint recently. This is an interesting concept and can be used in multiple ways. I am still trying to experiment with this tool and am sharing my initial thoughts on it. Feel free to share your ideas of how to use this ... [Read more](../../../point-figure-chart/matrix-systems/pattern-counter-multiple-time-frame-analysis/%20%22Pattern%20Counter%20%26%20Multiple%20Time%20Frame%20Analysis%22.md)
 
 ## [P&F Matrix](../../../point-figure-chart/matrix-systems/matrix-and-systems/index.md)
 
 by **PRASHANT SHAH** \-
 
-We have discussed basic P&F patterns. It is possible to run the scanner to shortlist stocks which have generated Double Top Buy or Double Bottom Sell signal on a given day. But, how about scanning for a pattern on multiple box-values and ranking them based on some scoring methodology? The Point & Figure performance matrix ... [Read more](../../../point-figure-chart/matrix-systems/matrix-and-systems/%20%22P&F%20Matrix%22.md)
+We have discussed basic P&F patterns. It is possible to run the scanner to shortlist stocks which have generated Double Top Buy or Double Bottom Sell signal on a given day. But, how about scanning for a pattern on multiple box-values and ranking them based on some scoring methodology? The Point & Figure performance matrix ... [Read more](../../../point-figure-chart/matrix-systems/matrix-and-systems/%20%22P%26F%20Matrix%22.md)
 
 ## [System Design](../../../point-figure-chart/matrix-systems/system-design/index.md)
 
@@ -59,7 +59,7 @@ The discussion in this section will be of interest particularly to the people wh
 
 by **PRASHANT SHAH** \-
 
-This week, I wanted to discuss about the P&F Pattern Counter feature introduced in TradePoint recently. This is an interesting concept and can be used in multiple ways. I am still trying to experiment with this tool and am sharing my initial thoughts on it. Feel free to share your ideas of how to use this ... [Read more](../../../point-figure-chart/matrix-systems/pattern-counter-multiple-time-frame-analysis/%20%22Pattern%20Counter%20&%20Multiple%20Time%20Frame%20Analysis%22.md)
+This week, I wanted to discuss about the P&F Pattern Counter feature introduced in TradePoint recently. This is an interesting concept and can be used in multiple ways. I am still trying to experiment with this tool and am sharing my initial thoughts on it. Feel free to share your ideas of how to use this ... [Read more](../../../point-figure-chart/matrix-systems/pattern-counter-multiple-time-frame-analysis/%20%22Pattern%20Counter%20%26%20Multiple%20Time%20Frame%20Analysis%22.md)
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -85,7 +85,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

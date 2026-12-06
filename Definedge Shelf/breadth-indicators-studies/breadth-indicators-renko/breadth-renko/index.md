@@ -27,7 +27,7 @@ Below is the bullish brick percent indicator of Nifty’s group of fifty stocks 
 
 Bullish brick percent indicator of Nifty’s group of fifty stocks that calculates the percentage of Nifty stocks trading on the bullish brick in a 1% brick value Renko chart.
 
-![](./images/image-495.png)
+![](images/image-495.png)
 
 The breadth indicator in the chart in Figure 7.30 is plotted with a 1% brick value Renko chart. Thus, it calculates the percentage of stocks trading in the bullish brick on 1% brick individual Renko charts of Nifty’s constituent stocks. This indicator oscillates between 0 and 100. A reading of 50 means that an equal number of stocks are trading with bullish and bearish bricks, thus suggesting a balanced market. The indicator scans all the stocks in the group and portrays the health of the overall market and the state of the trend. When the indicator shows a reading of 80%, it means that 40 stocks out of the Nifty’s universe of 50 are in a bullish brick. Correspondingly, when the indicator drops below 20%, it suggests that 40 out of the 50 stocks forming the Nifty index are in bearish bricks.
 
@@ -47,7 +47,7 @@ Below is a 1% breadth indicator chart of Nifty.
 
 Bullish brick-percent indicator of Nifty’s group of 50 stocks that calculates the percentage of stocks trading in the bullish brick on a 1% brick value Renko chart.
 
-![](./images/image-496.png)
+![](images/image-496.png)
 
 The chart shows overbought and oversold zones of breadth. Interestingly, Nifty went from Rs. 10,400 to Rs. 11,400 price levels during this period. The price was going up when the breadth indicator was not in the extreme zone.
 
@@ -57,7 +57,7 @@ In the same way, oversold breadth suggests that the risk–reward ratio for fres
 
 Bullish brick percent indicator of Nifty’s group of 50 stocks that calculates the percentage of stocks trading in the bullish brick on a 1% brick value Renko chart.
 
-![](./images/image-497.png)
+![](images/image-497.png)
 
 Remember, overbought or oversold breadth is not a proxy for market tops and bottoms. The breadth can remain in overbought zones for a long time while the price is in a strong uptrend — and equally so at oversold zones during a strong downtrend. Rather, they represent strong trends that can produce continuation patterns, which is why your current positions should be ridden as per the signals. There is no reason to exit existing trades or investments when breadth reaches an extreme zone. It is just that fresh trades should be curbed until the breadth returns to the neutral zone, namely between 75 and 25. Price pattern confirmation is the most important for a trade and one should never pre-empt or trade in its anticipation. You can profitably trade price reversal setups when the breadth is in extreme zones.
 
@@ -110,13 +110,13 @@ If Nifty is rising but the breadth is falling, that means there isn’t enough p
 
 Below is a daily bar price chart of Nifty Index.
 
-![](./images/image-498.png)
+![](images/image-498.png)
 
 Nifty was going up during January 2018. Figure 7.34 is a breadth chart of the same period.
 
 Bullish brick percent indicator of Nifty’s group of 50 stocks that calculates the percentage of stocks trading in the bullish brick on a 1% brick value Renko chart.
 
-![](./images/image-499.png)
+![](images/image-499.png)
 
 The breadth was falling indicating that the rally was fuelled by only a handful of stocks. The other logical inference is that Renko charts in most stocks were turning into bearish bricks while Nifty was going up. Thereafter, Nifty witnessed a significant fall in prices in February 2018.
 
@@ -136,13 +136,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_nn3qmq.jpg)
+![Meenalochani .](images/img_nn3qmq.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -184,7 +184,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

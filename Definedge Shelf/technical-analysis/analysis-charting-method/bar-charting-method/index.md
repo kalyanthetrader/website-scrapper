@@ -27,13 +27,13 @@ Instead of only considering closing price of a particular session, all prices of
 
 See the below image.
 
-![](./images/image-84.png)
+![](images/image-84.png)
 
 This is how we can plot the information of the entire session instead of plotting just the closing price.
 
 Sell the below image.
 
-![](./images/image-85.png)
+![](images/image-85.png)
 
 **Remember, in a bar chart, the left tick is the opening price and the right tick the closing price.**
 
@@ -45,11 +45,11 @@ Similar to the line chart, we can plot the Bar chart of any instrument in any ti
 
 Usually, the price bar is color coded green for the bullish bar and red for the bearish bar. Green or red are the typical colour setting, but it can be changed as per the user preference.
 
-![](./images/image-86.png)
+![](images/image-86.png)
 
 Featured below is the daily Bar chart of the Nifty 50 index.
 
-![](./images/image-87.png)
+![](images/image-87.png)
 
 **Timeframe**
 
@@ -67,11 +67,11 @@ Yearly: First price of the year is considered as open, highest price of the year
 
 Have a look at the Daily bar chart of Nifty from Monday to Friday during Jan 2022.
 
-![](./images/image-88.png)
+![](images/image-88.png)
 
 Featured below is the weekly bar chart of the above price action
 
-![](./images/image-89.png)
+![](images/image-89.png)
 
 We can also plot bar chart of intraday timeframe. If we plot a five-minute bar chart, the first price of the five-minute period is considered as the open, the highest price is the high, the lowest price is the low and last price is the closing price. Similarly, we can plot the bar chart of any intraday time-interval chart.
 
@@ -95,25 +95,25 @@ Size or length of the bar is very important from the analysis perspective.
 
 Have a look at below image.
 
-![](./images/image-90.png)
+![](images/image-90.png)
 
 If the size or length of the bar is short, it is a narrow session. If size is longer, there was more action during the day.
 
 Have a look at the images displayed below.
 
-![](./images/image-91.png)
+![](images/image-91.png)
 
 In both the cases above, the closing price is higher than the previous bar and hence the bar is bullish. The line chart will also be bullish. But the length and the bar pattern give us more information about the recent session. In the case of image B, price opened lower and moved up during the day resulting in a higher close. It was a strong trending day, apparent from the length of the bar. In case of A, the price gapped up and closed higher. There was no significant action during the day.
 
 With Bar chart, we can also observe the gaps in between the bars.
 
-![](./images/image-92.png)
+![](images/image-92.png)
 
 We will discuss more about the concept and theory of gaps.
 
 When the price bar is wide, there are two possibilities: It could represent either trend or volatility. See the below image.
 
-![](./images/image-93.png)
+![](images/image-93.png)
 
 If the length of the bar is big and the closing price of the bar is higher than the opening price and the distance between these two prices are wide, then it would be a case of a strong trend day. If the length of the bar is big but the distance between the opening and closing price is not wide, it would typically qualify as a volatile session. Recall our discussion on volatility.
 
@@ -123,7 +123,7 @@ Of course, there are moderate bars as well, where the size of the bar is moderat
 
 Have a look at below weekly bar chart of Nifty.
 
-![](./images/image-94.png)
+![](images/image-94.png)
 
 There are multiple lows in circle A. It shows that the price was frequently bouncing back from the same area over multiple sessions. It is sign of demand at that price for the instrument. B is a strong bullish trending bar followed by more bullish bars. Area C is a series of narrow and trendless sessions. At bar D, price opened lower but there was a strong bounce back by bulls. The low of bar B was protected at bar D making it an important low. There are frequent highs at areas E indicating that there is a strong supply at that price zone. The bar at F is wide and bearish. The close was below the multiple lows of area C and E. It is a case of a bearish breakout. G was also a strong bearish bar closing below the low of bar D. It is another bearish indication.
 
@@ -156,13 +156,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_7yxfgp.jpg)
+![Meenalochani .](images/img_7yxfgp.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -204,7 +204,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

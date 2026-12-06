@@ -23,7 +23,7 @@ by **PRASHANT SHAH** -
 
 Engulfing is a very popular candlestick pattern. Below is an image explaining it.
 
-![eng](./images/0_Engulfing_20pattern.png)
+![eng](images/0_Engulfing_20pattern.png)
 
 For an engulfing pattern, it is important that body of the second candle engulfs body of previous candle. Shadows need not be engulfed.
 
@@ -33,7 +33,7 @@ For testing, it is important to decide the exit strategy. There can typically be
 
 Below is a condition of pattern failure.
 
-![Eng](./images/0_Engulfing_20pattern.png)
+![Eng](images/0_Engulfing_20pattern.png)
 
 In simple words, Bullish engulfing gets negated if the price falls below the lowest price of two candles that form the Bullish engulfing pattern. Similarly, a bearish engulfing pattern gets negated when price moves above the highest price of two candles forming part of the bearish engulfing pattern.
 
@@ -75,7 +75,7 @@ Entry criterion: Engulfing pattern
 
 Exit criterion: pattern failure or 1.50% move in favour to book profit.
 
-![1](./images/1_1_50_25.png)
+![1](images/1_1_50_25.png)
 
 Table says, 55% - 57% is a hit ratio of the pattern for above mentioned conditions. But Risk-reward is not very encouraging. Meaning, the losses that are booked when pattern gets failed are high. Expectancy is not too encouraging either.
 
@@ -97,7 +97,7 @@ Entry criterion: Engulfing pattern
 
 Exit criterion: pattern failure or 0.50% move in favour to book profit.
 
-![2](./images/2_0_50_25.png)
+![2](images/2_0_50_25.png)
 
 Table shows huge improvement in the success ratio, but hardly any improvement in the risk reward or expectancy. Meaning, there is better probability with 0.50% exit rule, but you are unlikely to make any significant money.
 
@@ -115,7 +115,7 @@ Entry criterion: Engulfing pattern
 
 Exit criterion: pattern failure or 1:3 RR criterion to book profit.
 
-![3](./images/3_1to3.png)
+![3](images/3_1to3.png)
 
 Success rate is low, but Risk reward ratio is much better and expectancy is positive. Let’s test the pattern with a 1:2 risk-reward criteria.
 
@@ -131,7 +131,7 @@ Entry criterion: Engulfing pattern
 
 Exit criterion: pattern failure or 1:2 RR criterion to book profit.
 
-![4](./images/4_1to2.png)
+![4](images/4_1to2.png)
 
 Overall Risk-reward and expectancy improved.
 
@@ -149,7 +149,7 @@ Entry criterion: Bullish engulfing pattern above SMA and bearish engulfing patte
 
 Exit criterion: pattern failure or 1:1.50 RR criterion to book profit.
 
-![5](./images/5_with_2010_20sma_Nifty_20bank_20nifty.png)
+![5](images/5_with_2010_20sma_Nifty_20bank_20nifty.png)
 
 Numbers are improved when pattern is seen in direction of the trend. Let’s see how it looks against the trend. Below is a table showing performance of pattern when it is occurred against the average line.
 
@@ -165,7 +165,7 @@ Entry criterion: Bullish engulfing pattern below SMA and bearish engulfing patte
 
 Exit criterion: pattern failure or 1:1.50 RR criterion to book profit.
 
-![6](./images/6_agnst_2010_20sma_Nifty_20bank_20nifty.png)
+![6](images/6_agnst_2010_20sma_Nifty_20bank_20nifty.png)
 
 How about testing this pattern on individual stocks? Below is a table showing the results of engulfing pattern in the universe of 500 stocks forming part of the Nifty-500 index. It is the largest group available in National Stock Exchange and includes stocks from a variety of groups. It offers a sufficiently large and diverse sample size. Resulting numbers are average of all the occurrences.
 
@@ -181,7 +181,7 @@ Entry criterion: Engulfing pattern
 
 Exit criterion: pattern failure or 1:2 RR criteria to book profit.
 
-![7](./images/7_Stocks.png)
+![7](images/7_Stocks.png)
 
 Below are the tables showing performance of pattern when tested in direction or against the trend.
 
@@ -197,7 +197,7 @@ Entry criterion: Bullish engulfing pattern above SMA and bearish engulfing patte
 
 Exit criterion: pattern failure or 1:2 RR criterion to book profit.
 
-![8](./images/8_Stocks_20with_2010_20sma.png)
+![8](images/8_Stocks_20with_2010_20sma.png)
 
 **Table 9:**
 
@@ -211,7 +211,7 @@ Entry criterion: Bullish engulfing pattern below SMA and bearish engulfing patte
 
 Exit criterion: pattern failure or 1:2 RR criterion to book profit.
 
-![9](./images/9_Stocks_20against_2010_20sma.png)
+![9](images/9_Stocks_20against_2010_20sma.png)
 
 Note that while calculating average of RR, I have calculated total profit and loss which is a correct method to calculate average numbers. The exercise here is to test the performance of patterns. These are not trading systems per se; hence, slippages or any other charges are not considered while testing, so the numbers are gross.
 
@@ -243,13 +243,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_4sxtfz.jpg)
+![Meenalochani .](images/img_4sxtfz.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -291,7 +291,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

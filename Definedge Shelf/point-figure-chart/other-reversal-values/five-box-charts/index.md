@@ -34,13 +34,13 @@ Below is same chart of Bank Nifty that we discussed earlier, plotted with five-b
 
 **Figure 6.1.4: Bank Nifty daily 0.25% x 5 cl Point & Figure chart**
 
-![](./images/image-947.png)
+![](images/image-947.png)
 
 Notice that there are far fewer signals compared to the other charts. Conservative vertical counts look effective and practical. Below is the same chart where usual vertical counts are applied.
 
 **Figure 6.1.5: Bank Nifty daily 0.25% x 5 cl Point & Figure chart**
 
-![](./images/image-948.png)
+![](images/image-948.png)
 
 The above chart is to demonstrate that usual counts are not relevant on these charts. They are fancy to plot and might help one get some attention in the social media. But it is of no relevance when it comes to trading.
 
@@ -52,7 +52,7 @@ Figure below is a 5 x 5 P&F chart of Nifty plotted on closing prices of every mi
 
 **Figure 6.1.6: Nifty-I futures 1 min interval 5 x 5 cl Point & Figure chart**
 
-![](./images/image-949.png)
+![](images/image-949.png)
 
 The above chart shows 20 column XO zone indicator, 45-degree trend lines and Fresh basic signals. Fewer Fresh signals offer far less trading opportunities than other charts, though the initial risk is higher.
 
@@ -73,13 +73,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ghjkgn.jpg)
+![Meenalochani .](images/img_ghjkgn.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -121,7 +121,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

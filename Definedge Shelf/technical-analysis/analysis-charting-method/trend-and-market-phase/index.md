@@ -39,7 +39,7 @@ So broadly, there are three types of trends:
 - Downtrend (bearish) – price falling
 - Sideways (flat) – price confined in a range
 
-![](./images/image-51.png)
+![](images/image-51.png)
 
 If we can recognise the trend, we can focus on buying the stocks in an uptrend. We can exit the stocks that is turning down. We can choose to avoid the stocks in a sideways trend.
 
@@ -53,29 +53,29 @@ Things are not that clear and easy in real world. But they are not as complex as
 
 Have a look at below image:
 
-![](./images/image-52.png)
+![](images/image-52.png)
 
 When price is an uptrend, price doesn’t keep going up. There are down ticks in between making the price to fluctuate.
 
 Hence, definition of an uptrend is simple words could be price is going up more than it is falling.
 
-![](./images/image-53.png)
+![](images/image-53.png)
 
 **Downtrend**
 
-![](./images/image-54.png)
+![](images/image-54.png)
 
 Same way, downtrend can be defined as price falling more than it is rising.
 
-![](./images/image-55.png)
+![](images/image-55.png)
 
 **Sideways**
 
-![](./images/image-56.png)
+![](images/image-56.png)
 
 Price remains in a range during sideways trend. It keeps fluctuating around same levels. This is a difficult market to trade because neither buying nor selling will yield profits as the price is stuck in a sideways phase.
 
-![](./images/image-57.png)
+![](images/image-57.png)
 
 Price goes through these trend phases on different timeframes. The uptrend is changed to downtrend or sideways, downtrend is changed to uptrend or sideways and so on.
 
@@ -104,7 +104,7 @@ Many traders use the methods of technical analysis to identify the reversals of 
 
 **Top - bottom**
 
-![](./images/image-58.png)
+![](images/image-58.png)
 
 Top is the point from which trend has reversed from up to down. The bottom is price from which the trend has reversed from down to up.
 
@@ -118,7 +118,7 @@ A simple observation on the price chart will help you decide top and bottom.
 
 See below chart of Nifty.
 
-![](./images/image-59.png)
+![](images/image-59.png)
 
 The point A is a top formed in Jan 2020 before the outbreak of Covid Pandemic and point B is the subsequent bottom formed in March 2020.
 
@@ -134,7 +134,7 @@ When price is in an uptrend, it forms bottoms while fluctuating. When price is i
 
 Have a look at the image displayed below.
 
-![](./images/image-60.png)
+![](images/image-60.png)
 
 Point A to B is uptrend and point B to C is downtrend. Price reversed to uptrend after point C. Hence, Point A and C are bottoms.
 
@@ -142,13 +142,13 @@ Bottom at C is higher than the bottom at A. It therefore qualifies as a higher b
 
 Observe the point A, B and C in the chart of Nifty during April 2020.
 
-![](./images/image-61.png)
+![](images/image-61.png)
 
 **Higher High (Bullish breakout)**
 
 See below image
 
-![](./images/image-62.png)
+![](images/image-62.png)
 
 As discussed earlier, point A and C are bottoms and C is a higher low. The top or high at point B is crossed at point D. In the process, a new high is formed. When the price exceeded the previous high at point D, the crossover is called as a bullish breakout.
 
@@ -158,7 +158,7 @@ Formation of higher high is a bullish breakout since price has crossed previous 
 
 See below image
 
-![](./images/image-63.png)
+![](images/image-63.png)
 
 Point A and C are Top.
 
@@ -166,13 +166,13 @@ Top at C is lower than the top at A. It therefore qualifies as a lower-high.
 
 Below is an image capturing real life example of this concept.
 
-![](./images/image-64.png)
+![](images/image-64.png)
 
 **Lower Low (Bearish breakout)**
 
 See below image
 
-![](./images/image-65.png)
+![](images/image-65.png)
 
 Point C is a lower high. At point D, price falls below the previous low point B. This is known as bearish breakout. Price fell below the low of previous bottom.
 
@@ -184,11 +184,11 @@ Using this knowledge, the uptrend can be defined as a series of higher low and h
 
 Have a look at the image displayed below.
 
-![](./images/image-66.png)
+![](images/image-66.png)
 
 Now, have a look at the image of Nifty 50 displayed below. It captures the price action in April 2020.
 
-![](./images/image-67.png)
+![](images/image-67.png)
 
 Price formed a low at point A. All Cs in above chart are higher bottoms. All Bs is the chart are higher highs.
 
@@ -202,7 +202,7 @@ Series of lower high and lower low can be defined as downtrend.
 
 See below chart of Nifty covering the price action in January – March 2020 period.
 
-![](./images/image-68.png)
+![](images/image-68.png)
 
 Price made a high at point A. All points marked C are lower highs and the price point marked B are lower low.
 
@@ -222,11 +222,11 @@ There are many ways to define the stop-loss in the trading system.
 
 We discussed that uptrend remains intact as long as the series of higher-high and higher-low remains intact. That means if the price falls below the prior low and makes a new low, we should not remain in the bullish trade. So, the prior low price can be used as a stop-loss for the bullish trade.
 
-![](./images/image-69.png)
+![](images/image-69.png)
 
 Similarly, previous top in the downtrend can become your stop-loss price in the trade.
 
-![](./images/image-70.png)
+![](images/image-70.png)
 
 These are logical stop-loss levels because the trend reverses when previous bottom is breached in the uptrend or when previous top is breached in the downtrend.
 
@@ -238,11 +238,11 @@ A trend in price from bottom to top is known as a bullish swing move. A trend in
 
 There are large, small and moderate swings. Large swing shows strength of the trend.
 
-![](./images/image-71.png)
+![](images/image-71.png)
 
 **The pattern of higher high is a bullish swing breakout because second swing goes above the high of the previous swing move. Similarly, the pattern of lower low is a bearish swing breakout.**
 
-![](./images/image-72.png)
+![](images/image-72.png)
 
 Now that we have discussed concepts such as high, low and trend identification based on it, let’s quickly discuss Impulse and corrective price action.
 
@@ -250,7 +250,7 @@ Now that we have discussed concepts such as high, low and trend identification b
 
 See below image.
 
-![](./images/image-73.png)
+![](images/image-73.png)
 
 The Trend is up and bullish. Price however dropped from A to B during the course of this uptrend. It would be inappropriate to call it a downtrend because the overall trend is bullish.
 
@@ -264,7 +264,7 @@ To simplify, the up move in an overall uptrend is known as impulse. Down move in
 
 The same principle is applicable in a downtrend too. Check the below image.
 
-![](./images/image-74.png)
+![](images/image-74.png)
 
 Overall trend is down or bearish.
 
@@ -298,27 +298,27 @@ Volatility in simple words means fluctuation in price. When the price swings are
 
 See below image
 
-![](./images/image-75.png)
+![](images/image-75.png)
 
 The price in the above chart is in a smooth uptrend. The price is rising more than it is falling. The corrections are shallow.
 
 Contrast the above image with the one featured below.
 
-![](./images/image-76.png)
+![](images/image-76.png)
 
 The above image also captures an uptrend but have a look at the length of the swings. Practically, it is difficult to remain in a trade when you see such large corrections highlighted at point A and B above. But it is still tolerable if you consider the chart displayed below.
 
-![](./images/image-77.png)
+![](images/image-77.png)
 
 Price eventually moved up, but the moves were really wild. The price move below the low at point A and back above previous high at B were very wide. This is because of the increased volatility in the instrument.
 
 See below image of normal sideways trend. It is also known as rangebound market.
 
-![](./images/image-78.png)
+![](images/image-78.png)
 
 Here is another chart capturing a sideways move.
 
-![](./images/image-79.png)
+![](images/image-79.png)
 
 The chart above captures a sideways but volatile price action.
 
@@ -338,11 +338,11 @@ Broadly there are two types of volatility trends:
 
 Expanding volatility: Increase in magnitude of price swings
 
-![](./images/image-80.png)
+![](images/image-80.png)
 
 Converging volatility: Contracting price swing
 
-![](./images/image-81.png)
+![](images/image-81.png)
 
 In simple words, expansion means high volatility and convergence means low volatility.
 
@@ -358,7 +358,7 @@ The Trend cycle may either be Up, down, or sideways. These trends keep alternati
 
 Volatility cycle: Volatility typically expands and then contracts. This cycle of expansion and contraction again happens across different time periods.
 
-![](./images/image-82.png)
+![](images/image-82.png)
 
 These cycles relating to trend and volatility are always at work.
 
@@ -377,7 +377,7 @@ The above-mentioned market phases appear in every instrument and timeframe and i
 
 The higher volatility expansion is known as expanding or broadening phase. Hence, because of volatility, there are four types of trends shown below.
 
-![](./images/image-83.png)
+![](images/image-83.png)
 
 We have discussed first three types of trends. Broadening trend is a volatile market trend which results in large swings.
 
@@ -399,13 +399,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_e8f1t0.jpg)
+![Meenalochani .](images/img_e8f1t0.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -447,7 +447,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

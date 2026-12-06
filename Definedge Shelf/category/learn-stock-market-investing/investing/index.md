@@ -20,7 +20,7 @@
 
 by **PRASHANT SHAH** \-
 
-The world of financial markets is wide and for a novice investor, it can be difficult to decide the best option. Fortunately, we are here to help you. This blog is a comprehensive investing guide for anyone seeking to invest in the Indian stock market. Investment Options For ease of your understanding, let us start ... [Read more](../../../learn-stock-market-investing/investing-where-do-people-go/%20%22Investing:%20Where%20Do%20People%20Go.md)
+The world of financial markets is wide and for a novice investor, it can be difficult to decide the best option. Fortunately, we are here to help you. This blog is a comprehensive investing guide for anyone seeking to invest in the Indian stock market. Investment Options For ease of your understanding, let us start ... [Read more](../../../learn-stock-market-investing/investing-where-do-people-go/%20%22Investing%3A%20Where%20Do%20People%20Go.md)
 
 ## [The value of setting investment goals](../../../learn-stock-market-investing/the-value-of-setting-investment-goals/index.md)
 
@@ -38,7 +38,7 @@ A Random Trading is trading with no degree of predictability in the movement of 
 
 by **PRASHANT SHAH** \-
 
-The world of financial markets is wide and for a novice investor, it can be difficult to decide the best option. Fortunately, we are here to help you. This blog is a comprehensive investing guide for anyone seeking to invest in the Indian stock market. Investment Options For ease of your understanding, let us start ... [Read more](../../../learn-stock-market-investing/investing-where-do-people-go/%20%22Investing:%20Where%20Do%20People%20Go.md)
+The world of financial markets is wide and for a novice investor, it can be difficult to decide the best option. Fortunately, we are here to help you. This blog is a comprehensive investing guide for anyone seeking to invest in the Indian stock market. Investment Options For ease of your understanding, let us start ... [Read more](../../../learn-stock-market-investing/investing-where-do-people-go/%20%22Investing%3A%20Where%20Do%20People%20Go.md)
 
 ## [The value of setting investment goals](../../../learn-stock-market-investing/the-value-of-setting-investment-goals/index.md)
 
@@ -76,7 +76,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -48,7 +48,7 @@ There are many natural things where this ratio is not found, and even if found, 
 
 If one number of the series is divided by the number that follows it, the ratio will be 61.8%, which is also referred to as the Golden ratio. If one number in the series is divided by the number after the next one in the sequence, the ratio we get is 38.20%. Similarly, every number in the sequence is 23.60% of the number after the next two numbers in the sequence. Have a look at the excel sheet shown in Image below.
 
-![](./images/image-269.png)
+![](images/image-269.png)
 
 Generally, 23.60%, 38.20%, 50%, 61.80% and 78.60% are treated as key Fibonacci ratios.
 
@@ -78,11 +78,11 @@ All ratios are calculated in a similar manner. For the bearish retracement, pric
 
 Below image is a picture showing retracement to bullish price move from point A to B.
 
-![](./images/image-270.png)
+![](images/image-270.png)
 
 Below Image shows retracement to bearish price move from point A to B.
 
-![](./images/image-271.png)
+![](images/image-271.png)
 
 Price correction to the strong move is the logical scenario to enter the trade. The risk is usually low and there is a sense of comfort of not buying at high or selling at low price points.
 
@@ -94,7 +94,7 @@ We can apply Fibonacci retracement to P&F charts as well – by connecting Top a
 
 Knowledge of Point and Figure formations can be very helpful for those interested in taking trades off those retracement levels. It can help in eliminating guesswork about which retracement level will be respected by the price. Have a look at the daily 0.25% x 3 SBI chart in Figure 3.5.4, which shows the Fibonacci price retracement to the bullish move from point A to B.
 
-![](./images/image-272.png)
+![](images/image-272.png)
 
 Fibonacci retracement is drawn from the low at point A to the high at point B to look for bullish trades at the retracement levels. Price did not generate any bullish pattern at points C, D, E and F which were 23.6%, 38.2% and 50% retracement of the A-B swing. A Low Pole pattern occurred at point G, which coincides with the 61.8% retracement of A-B swing. The Low Pole turned out to be a bullish 100% Pole at point H.
 
@@ -102,19 +102,19 @@ Using P&F patterns along with Fibonacci ratios is a more objective way to initia
 
 Below is a daily 0.25% x 3 P&F chart of Reliance Capital.
 
-![](./images/image-273.png)
+![](images/image-273.png)
 
 Price did not generate bullish trades at Fibonacci retracement levels at points A, B and C. It triggered Double Top Buy pattern at price D after correcting up to 61.80% retracement. It was eventually followed by Double Bottom Sell signal. A low Pole pattern was completed at point E that was followed by an affordable Double Top Buy pattern at the 78.60% retracement at point F. Incidentally, Point F is also a bullish Double pattern!
 
 Below is a chart of Tata Motors showing retracement drawn from top to bottom to look for bearish trades.
 
-![](./images/image-274.png)
+![](images/image-274.png)
 
 Price did not generate any bearish pattern while it was a correction to the previous bearish move until point A. Thus, we come to know that 38.20% retracement level is being respected by the price. Note that it generated bull trap formation while falling below 23.60% retracement level at point B.
 
 Have a look at an interesting chart of Tata Steel (see below chart).
 
-![](./images/image-275.png)
+![](images/image-275.png)
 
 There were no bearish patterns at points A, B, C & D in the above chart. The use of P&F patterns in conjunction with Fibonacci retracement levels will help eliminate a lot of unproductive trades, which is after all one of the key ingredients to achieve higher returns in trading. The underlying strength of P&F methodology is objectiveness and elimination of noise. These two are key ingredients that determine the profitability of a trader.
 
@@ -128,11 +128,11 @@ Knowledge of Point and Figure formations can help making it a sensible business.
 
 Double top and Double Bottom are basic P&F formations. [Click here](https://www.definedge.com/point-figure/) to read more about them.
 
-![Fibonacci](./images/4_20Fib_Basic_20signals_p_26f.png)
+![Fibonacci](images/4_20Fib_Basic_20signals_p_26f.png)
 
 Look for these basic price signals at retracement or when price exceeds or falls below mid-value of previous column as shown in the picture below.
 
-![Fibonacci](./images/5_20Fib_Mid-value_p_26f.png)
+![Fibonacci](images/5_20Fib_Mid-value_p_26f.png)
 
 Basically, mid-value of any pattern can be calculated as (high box price of the column + low box price of the column) / 2.
 
@@ -140,7 +140,7 @@ Mid value of every pattern can be seen at right hand side in TradePoint by putti
 
 Have a look at same SBI P&F chart again.
 
-![Fibonacci](./images/8_20Fib_Fib_SBI.png)
+![Fibonacci](images/8_20Fib_Fib_SBI.png)
 
 Fibonacci retracement is drawn from point A (bottom) to point B (top) to look for bullish trades.
 
@@ -162,27 +162,27 @@ Let us look at few more examples.
 
 Below is a P&F chart of Reliance capital
 
-![Fibonacci](./images/9_20Fib_Fib_Rel_20cap.png)
+![Fibonacci](images/9_20Fib_Fib_Rel_20cap.png)
 
 Price did not generate bullish trade at point A, B and C. It triggered double top buy pattern at price D after correcting up to 61.80% retracement which was eventually followed by double bottom sell signal. Price again generated bullish pattern at point E when it moved above mid-value of previous column. And a beautiful affordable double top buy pattern occurred at 78.60% retracement at point F that did well.
 
 Below is a chart of Tata motors showing retracement drawn from top to bottom to look for bearish trades.
 
-![Fibonacci](./images/10_20Fib_Fib_TaMo.png)
+![Fibonacci](images/10_20Fib_Fib_TaMo.png)
 
 Price did not generate any bearish pattern while correcting to the previous bearish move until point A. Hence we come to know 38.20 retracement level is being respected by the price. It generated bearish bull trap formation while falling below 23.60% retracement level at point B.
 
-![Fibonacci](./images/11_20Fib_Fib_CESC.png)
+![Fibonacci](images/11_20Fib_Fib_CESC.png)
 
 Above chart is of CESC. It generated a pattern at 23.60% retracement at point A which was followed by bearish double bottom sell signal. Interestingly, price formed major Triple top buy pattern after correcting to 38.20% retracement at point B. [Click here](https://www.definedge.com/importance-of-pf-multi-column-breakout/) to read about bullish triple top formation.
 
 You may like to observe the markings on chart of Dr Reddy shown below
 
-![Fibonacci](./images/12_20Fib_Fib_Dr_20Reddy.png)
+![Fibonacci](images/12_20Fib_Fib_Dr_20Reddy.png)
 
 Have a look at an interesting chart of Tata steel..
 
-![Fibonacci](./images/13_20Fib_Fib_tata_20steel.png)
+![Fibonacci](images/13_20Fib_Fib_tata_20steel.png)
 
 Point A, B, C and D - No retracement level saw bearish formation!! It could save lot of trades - isn't it?
 
@@ -208,7 +208,7 @@ We typically draw a bearish 45-degree line from the top of a column of 'X'. A pa
 
 Look at 1% x 3 P&F chart of Hind Petro shown below.
 
-![](./images/image-276.png)
+![](images/image-276.png)
 
 Bearish 45-degree line is drawn from point A. Down-sloping 45-degree line is drawn parallel to it from the Mini Bottom at point B. It creates a 45-degree channel and price is typically expected to take support at the lower channel line. Bullish 45-degree trend line is drawn from point C once price breaches the downward channel. An up sloping 45-degree line parallel to trend line C, is drawn from point D, which creates a trend channel. This parallel line is expected to act as a point of resistance going forward.
 
@@ -240,13 +240,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8891r7.jpg)
+![Meenalochani .](images/img_8891r7.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -288,7 +288,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

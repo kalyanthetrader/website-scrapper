@@ -2,7 +2,7 @@
 
 [Back to Home](../../../index.md)
 
-![](./images/MI.png)
+![](images/MI.png)
 
 - Categories :    (4)
 - Language :    English
@@ -117,7 +117,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

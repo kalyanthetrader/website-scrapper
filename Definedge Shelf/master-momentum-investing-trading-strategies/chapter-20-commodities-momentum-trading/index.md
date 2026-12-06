@@ -40,7 +40,7 @@ Let us delve into a momentum trading setup for Gold.
 
 Refer to Image 20.1.
 
-![](./images/Image-20_1-Daily-Gold-to-Nifty-Relative-strength-and-Gold-0_10-x-3-PF-chart.jpg)
+![](images/Image-20_1-Daily-Gold-to-Nifty-Relative-strength-and-Gold-0_10-x-3-PF-chart.jpg)
 
 Image 20.1: Daily Gold to Nifty Relative strength and Gold 0.10% x 3 P&F chart on with D Smart (6) indicator.
 
@@ -54,7 +54,7 @@ This approach emphasises identifying asset classes that demonstrate outperforman
 
 The Gold-to-Nifty RS chart can also serve as a standalone strategy. Refer to Image 20.2.
 
-![](./images/Image-20_2-GOLDBEES-to-NIFTYBEES-0_10-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-20_2-GOLDBEES-to-NIFTYBEES-0_10-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 20.2: GOLDBEES to NIFTYBEES 0.10% x 3 Daily Point & Figure chart with D Smart (6) indicator.
 
@@ -66,7 +66,7 @@ Moreover, the combination of RS and price analysis can be a powerful tool for id
 
 Refer to Image 20.3 for further insights.
 
-![](./images/Image-20_3-Daily-Gold-to-Nifty-Relative-strength-and-Gold-0_10-x-3-PF-chart.jpg)
+![](images/Image-20_3-Daily-Gold-to-Nifty-Relative-strength-and-Gold-0_10-x-3-PF-chart.jpg)
 
 Image 20.3: Daily Gold to Nifty Relative strength and Gold 0.10% x 3 P&F chart.
 
@@ -80,7 +80,7 @@ At point D, the Gold price chart shows a bullish IFT pattern, coinciding with th
 
 As an alternative to the P&F relative strength chart, you can also plot a ratio chart of Gold to Nifty. Refer to Image 20.4.
 
-![](./images/Image-20_4-Daily-Gold-to-Nifty-Ratio-chart-with-200-period-moving-average.jpg)
+![](images/Image-20_4-Daily-Gold-to-Nifty-Ratio-chart-with-200-period-moving-average.jpg)
 
 Image 20.4: Daily Gold to Nifty Ratio chart with 200-period moving average.
 
@@ -94,7 +94,7 @@ While the daily timeframe is helpful for identifying Gold's price trend, trading
 
 Refer to Image 20.5 for further insights.
 
-![](./images/Image-20_5-Gold-I-0_05-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-20_5-Gold-I-0_05-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 20.5: Gold-I 0.05% x 3 One-min Point & Figure chart with D Smart (6) indicator.
 
@@ -112,7 +112,7 @@ Image 20.5 demonstrates the effectiveness and significance of using commodities 
 
 Refer to Image 20.6 for further analysis.
 
-![](./images/Image-20_6-Gold-I-0_05-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-20_6-Gold-I-0_05-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 20.6: Gold-I 0.05% x 3 One-min Point & Figure chart with D Smart (6) indicator.
 
@@ -149,7 +149,7 @@ Using indicators such as RSI, TSI, or King Oscillator to time your exit. For exa
 
 Refer to Image 20.7.
 
-![](./images/Image-20_7-GOLD-I-0_05-X-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-20_7-GOLD-I-0_05-X-3-One-min-Point-Figure-chart.jpg)
 
 Image 20.7: GOLD-I 0.05% X 3 One-min Point & Figure chart with D Smart (6) with RSI (14,9) indicator.
 
@@ -169,7 +169,7 @@ If Gold is outperforming Nifty, and another commodity is outperforming Gold, it 
 
 Refer to Image 20.8.
 
-![](./images/Image-20_8-Silver-to-Gold-0_10-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-20_8-Silver-to-Gold-0_10-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 20.8: Silver to Gold 0.10% x 3 One-min Point & Figure chart with D Smart (6) indicator.
 
@@ -179,7 +179,7 @@ During such periods, traders can focus on identifying bullish patterns in the Si
 
 Refer to Image 20.9 for the price chart of Silver during this timeframe.
 
-![](./images/Image-20_9-SILVER-I-0_05-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-20_9-SILVER-I-0_05-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 20.9: SILVER-I 0.05% x 3 One-min Point & Figure chart with D Smart (6) indicator.
 
@@ -189,7 +189,7 @@ Image 20.9 illustrates when to focus on bullish patterns in commodities and emph
 
 This approach can also be adapted for intraday trades using similar setups. Refer to Image 20.10.
 
-![](./images/Image-20_10-SILVER-I-0_05-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-20_10-SILVER-I-0_05-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 20.10: SILVER-I 0.05% x 3 One-min Point & Figure chart with D Smart (6) indicator and D Pivot lines.
 
@@ -199,7 +199,7 @@ Renko charts can also be used to analyse commodity price trends.
 
 Refer to Image 20.11.
 
-![](./images/Image-20_11-SILVER-I-0_25-brick-One-min-Renko-chart.jpg)
+![](images/Image-20_11-SILVER-I-0_25-brick-One-min-Renko-chart.jpg)
 
 Image 20.11: SILVER-I 0.25% brick One-min Renko chart with D Smart (40) and Intra brick zone indicators.
 
@@ -211,7 +211,7 @@ This chart highlights swing trading opportunities in Natural Gas using the Renko
 
 Refer to Image 20.12.
 
-![](./images/Image-20_12-NATURALGAS-I-0_25-brick-One-min-Renko-chart.jpg)
+![](images/Image-20_12-NATURALGAS-I-0_25-brick-One-min-Renko-chart.jpg)
 
 Image 20.12: NATURALGAS-I 0.25% brick One-min Renko chart with D Smart (40) indicator.
 
@@ -227,7 +227,7 @@ For relative strength charts of commodities, the denominator can be either Gold 
 
 Image 20.13 presents a chart template designed for commodities.
 
-![](./images/Image-20_13-CRUDEOIL-I-momentum-template.jpg)
+![](images/Image-20_13-CRUDEOIL-I-momentum-template.jpg)
 
 Image 20.13: CRUDEOIL-I momentum template.
 
@@ -240,7 +240,7 @@ In Image 20.13:
 
 When all charts in Image 20.13 align as bullish, the next prominent pattern on the P&F or Renko chart could present a strong bullish trading opportunity.
 
-![](./images/Image-20_14-NATURALGAS-I-momentum-template.jpg)
+![](images/Image-20_14-NATURALGAS-I-momentum-template.jpg)
 
 Image 20.14: NATURALGAS-I momentum template.
 
@@ -258,7 +258,7 @@ You can replace the Renko chart with a one-minute timeframe relative strength ch
 
 Refer to Image 20.15 for additional insights.
 
-![](./images/Image-20_15-CRUDEOIL-I-momentum-template.jpg)
+![](images/Image-20_15-CRUDEOIL-I-momentum-template.jpg)
 
 Image 20.15: CRUDEOIL-I momentum template.
 
@@ -268,7 +268,7 @@ While Crude Oil is used as an example, this format can be applied to any commodi
 
 Additionally, you can implement an aggressive exit strategy using RSI or a similar indicator. Refer to Image 20.16.
 
-![](./images/Image-20_16-SILVER-I-0_05-X-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-20_16-SILVER-I-0_05-X-3-One-min-Point-Figure-chart.jpg)
 
 Image 20.16: SILVER-I 0.05% X 3 One-min Point & Figure chart with D Smart (6) with RSI (14,9) indicator.
 
@@ -301,7 +301,7 @@ For intraday trades, additional tools such as the intra-brick zone, D Pivot, and
 
 You can determine your exit strategy based on either a pre-defined target or indicator-based signals. P&F counts are also highly effective tools for analysing commodities. We will delve deeper into exit strategies in the next chapter. Focus on the core principles of the strategy we have discussed. I have explained how to identify momentum using relative strength and noiseless charts, a combination I have found to be highly effective and reliable over time. While this setup has been thoroughly tested, I recommend tweaking the strategy and incorporating the tools and indicators you are most comfortable with into this framework for optimal results.
 
-![](./images/image-18.png)
+![](images/image-18.png)
 
 Me: Commodities trends seem interesting. They are quite different from equities. I guess they can be traded alongside equities, right?
 
@@ -327,13 +327,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_0fcbx1.jpg)
+![Meenalochani .](images/img_0fcbx1.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -375,7 +375,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

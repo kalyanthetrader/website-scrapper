@@ -23,7 +23,7 @@ by **PRASHANT SHAH** -
 
 The basic structure suggests that fifth wave will exceed the third wave. But there is a possibility that fifth will fall short and it will not go above the end of third wave. This is known as a failure or truncation.
 
-![](./images/image-43.png)
+![](images/image-43.png)
 
 Bullish fifth wave falling short of third wave is known as a bull failure, it is a sign of a weakness. Deep price corrections are expected after it. Bearish fifth wave falling short of third wave is known as a bear failure. Sharp bounce in price is expected to follow it.
 
@@ -33,7 +33,7 @@ There is also a possibility that fifth wave will get extended.
 
 An extended wave which is further divided in 5 sub-waves is known as an Extension.
 
-![](./images/image-44.png)
+![](images/image-44.png)
 
 Extensions indicate a very strong trend in place.
 
@@ -73,13 +73,13 @@ Hence, extensions are followed by irregular correction.
 
 For the first retracement, corrective move travels approximately to the beginning of the extension. The extension move begins at wave 2 of the extension. Because we come to know at wave 2 about its possibility.
 
-![](./images/image-45.png)
+![](images/image-45.png)
 
 Double retracement is correction followed by resumption of the trend.
 
 The first retracement is expected to move till wave 2 of the extension. The ABC irregular correction is expected to come till wave 2 of the impulse.
 
-![](./images/image-46.png)
+![](images/image-46.png)
 
 Elliott called this formation as double retracement principle.
 
@@ -91,7 +91,7 @@ We discussed Zigzag, Flat and Irregular corrective patterns.
 
 Triangles are another corrective pattern. Triangles are 5-wave patterns each wave is composed of 3 waves.
 
-![](./images/image-47.png)
+![](images/image-47.png)
 
 First wave of (A) a triangle is always counter trend to previous impulse wave. Hence bull mkt triangle begins with down wave as A and bear mkt triangle begins with up wave as A. Breakouts in triangle are expected in the direction of 2 and 4.
 
@@ -105,7 +105,7 @@ Rally after triangle is generally very swift and fast hence it is called thrust.
 
 Triangle breakouts tend to move by an amount equal to the widest part of the triangle and to change trend in line with the apex of the triangle. Triangle targets are difference between widest part added to the breakout.
 
-![](./images/image-48.png)
+![](images/image-48.png)
 
 Triangle breakouts suggests that volatility can increase going further. Something that option trader can take benefit of.
 
@@ -119,7 +119,7 @@ There is a variation of the contracting triangle. If wave B goes above wave A in
 
 The triangles can be converging as well as expanding in nature.
 
-![](./images/image-49.png)
+![](images/image-49.png)
 
 Direction of the wave 2 of the triangle is a direction of the breakout.
 
@@ -153,7 +153,7 @@ Let’s discuss more about Diagonal triangles.
 
 **Diagonal triangle**
 
-![](./images/image-50.png)
+![](images/image-50.png)
 
 Sometimes the fifth wave turns out to be a diagonally sloping triangular formation.
 
@@ -197,7 +197,7 @@ Channelling or drawing channel lines is tool used in Elliott wave theory to proj
 
 A bullish trend line can be drawn by connecting wave 2 and 4 after formation of wave 4. The parallel line to it is drawn from the peak of wave 1. It becomes a reference point for the expectation of length of wave 5.
 
-![](./images/image-51.png)
+![](images/image-51.png)
 
 Failure to touch the channel line depicts weakness of the wave trend, and ushers in sever reaction immediately.
 
@@ -293,7 +293,7 @@ Rule of alternation is not applicable to diagonal triangles.
 
 Irregular corrections make new top in the pattern but it is not the actual top in terms of Elliott waves.
 
-![](./images/image-52.png)
+![](images/image-52.png)
 
 Orthodox top is actual bull market top from where correction has occurred. B wave is a part of the corrective pattern. The top marked by the price is Irregular correction pattern top.
 
@@ -303,7 +303,7 @@ This point is discussed just for the clarity of concept.
 
 When fifth wave of any degree fails to penetrate or throw over its upper channel line & decline occurs, it is a warning of weakness.
 
-![](./images/image-53.png)
+![](images/image-53.png)
 
 The sharp decline is expected after the point of throw over. The extent of weakness depends on the degree of the wave.
 
@@ -444,13 +444,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_kzec5x.jpg)
+![Meenalochani .](images/img_kzec5x.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -492,7 +492,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

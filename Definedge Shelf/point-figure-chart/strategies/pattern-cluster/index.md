@@ -34,7 +34,7 @@ Look at P&F charts of Engineers India shown below.
 
 **Figure 12.2.6: Engineers India daily Point & Figure charts**
 
-![](./images/image-1057.png)
+![](images/image-1057.png)
 
 There was Triple Top Buy formation on 1% box-value formation and Triangle failure formation on 0.25% box-value followed by another Buy pattern. It is discernible that the attempts by bears in lower box-value failed when the price managed a significant breakout on the higher box-value is a significant information. Price witnessed 15% jump over the next few sessions.
 
@@ -42,7 +42,7 @@ Below is LIC housing finance P&F chart.
 
 **Figure 12.2.7: LIC housing finance daily Point & Figure charts**
 
-![](./images/image-1058.png)
+![](images/image-1058.png)
 
 There was a Triple Top Buy formation on 1% chart and super pattern on 0.25% chart that offered a low-risk trade. It is better to know about larger degree setup while trading such breakout patterns on lower box-value charts and it helps in filtering out setups and increases the chances of success.
 
@@ -50,7 +50,7 @@ Below figure shows interesting setup in Canara bank.
 
 **Figure 12.2.8: Canara bank daiy Point & Figure charts**
 
-![](./images/image-1059.png)
+![](images/image-1059.png)
 
 It happened to be Triple Top Buy formation across box-values at the same time. It may not be the case all the time but breakout in multiple box-values or appearance of major patterns on different box-values at a same time present a good trading opportunity. Price went up by over 20% over next few trading sessions.
 
@@ -66,13 +66,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ipziiz.jpg)
+![Meenalochani .](images/img_ipziiz.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -114,7 +114,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

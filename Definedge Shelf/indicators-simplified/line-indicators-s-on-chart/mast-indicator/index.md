@@ -20,11 +20,11 @@ Moving average is a basic and popular indicator. Let us do a case study with a s
 
 This a simple average of 5 prices.
 
-![MAST](./images/1_MASTINDI.png)
+![MAST](images/1_MASTINDI.png)
 
 When the next price is printed, we drop the first price and the average is calculated for last 5 prices that includes the newly printed price. Hence, this is known as a moving average.
 
-![MAST](./images/2_MASTINDI.png)
+![MAST](images/2_MASTINDI.png)
 
 In the above example, a new price is printed at 25. We drop the first price that is 10 and calculate the average of last 5 prices. The average of the last five prices is at 18 now.
 
@@ -32,7 +32,7 @@ Have a look at the next example below. The price remains at 25 but the moving av
 
 Why?
 
-![MAST](./images/3_MASTINDI.png)
+![MAST](images/3_MASTINDI.png)
 
 Because the first price was dropped from the calculation and the last five or the most recent 5 prices are taken for calculation. The second price which is 10 was dropped, and the last or new price of 25 added. This is known as a drop-off impact and applicable to all indicators.
 
@@ -42,7 +42,7 @@ Moving average plots average of price while the supertrend is volatility based a
 
 Did you ever wonder what would it show, if we plot both on the charts?
 
-![MAST](./images/4_MASTINDI.png)
+![MAST](images/4_MASTINDI.png)
 
 If
 
@@ -52,11 +52,11 @@ If
 
 Price above super trend = Bullish
 
-![MAST](./images/5_MASTINDI.png)
+![MAST](images/5_MASTINDI.png)
 
 When the price is trading below moving average, but above the super trend, it is highly likely that the super trend will be flat in that scenario. Because there is a correction in the short-term as indicated by the price dropping below moving average and with rising volatility against the trend which is reflected by the flat trend in the Supertrend.
 
-![MAST](./images/6_MASTINDI.png)
+![MAST](images/6_MASTINDI.png)
 
 During strong trends, price tend to stay afloat above or below the super trend line.
 
@@ -64,9 +64,9 @@ Let’s amalgamate the moving average indicator with supertrend to develop a new
 
 We combine both these indicators and plot them together on the chart. Default parameters are 10 for Moving average and 10, 3 for Super trend. Both the indicators plotted together creates a band.
 
-![MAST](./images/7_MASTINDI.png)
+![MAST](images/7_MASTINDI.png)
 
-![MAST](./images/8_MASTINDI.png)
+![MAST](images/8_MASTINDI.png)
 
 Band is coloured green when price is above super trend and turns red when price is below super trend. When the price is within the green band, it means price is below the moving average but above the super trend. When price is within the red band, it means it is trading above the moving average but below super trend.
 
@@ -81,13 +81,13 @@ Study both the indicators and you will discover many possibilities from a tradin
 
 MAST Indicator can be plotted on all charts and above rules are applicable to all types charts.
 
-![MAST](./images/9_MASTINDI.png)
+![MAST](images/9_MASTINDI.png)
 
-![MAST](./images/10_MASTINDI.png)
+![MAST](images/10_MASTINDI.png)
 
-![MAST](./images/11_MASTINDI.png)
+![MAST](images/11_MASTINDI.png)
 
-![MAST](./images/12_MASTINDI.png)
+![MAST](images/12_MASTINDI.png)
 
 Because of the unique basis of plotting Renko charts (diagonal plotting), I think MAST indicator is a potent force in Renko charts.
 
@@ -109,13 +109,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_8yki5s.jpg)
+![Meenalochani .](images/img_8yki5s.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -131,7 +131,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Super Trend Indicator - Definedge Shelf
 
@@ -143,7 +143,7 @@ Super Trend Indicator - Definedge Shelf
 
 Reply
 
-![SAJU RAJ](./images/img_rpduz9.jpg)
+![SAJU RAJ](images/img_rpduz9.jpg)
 
 Member
 
@@ -183,7 +183,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -2,7 +2,7 @@
 
 [Back to Home](../../index.md)
 
-![](./images/Breadth-analysis.png)
+![](images/Breadth-analysis.png)
 
 - Categories :    (5)
 - Language :    English
@@ -78,7 +78,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

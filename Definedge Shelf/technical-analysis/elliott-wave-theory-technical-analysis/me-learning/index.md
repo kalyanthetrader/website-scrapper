@@ -35,15 +35,15 @@ Impulse and corrective waves are useful concepts. If we divide the price between
 
 When price exceeds the previous wave high, it is an impulsive move unless it is an irregular correction. Most of the times the breakouts indicate strength of the next impulsive move. Important swing high breakouts are useful.
 
-![](./images/image-223.png)
+![](images/image-223.png)
 
 Below is a picture of swing breakout pattern on Renko chart. Objective and it can be used on various timeframes, brick-values or degrees.
 
-![](./images/image-224.png)
+![](images/image-224.png)
 
 Below is a chart that shows swing breakout pattern in P&F chart.
 
-![](./images/image-225.png)
+![](images/image-225.png)
 
 It is known as a double-top buy pattern. Swing breakouts from important high and on the higher box-value can be a useful tool. We can then check at the left if prior moves are impulsive or motive waves in nature.
 
@@ -59,7 +59,7 @@ A corrective wave will not retrace the previous move by 100%. If there is a 100%
 
 See picture below.
 
-![](./images/image-226.png)
+![](images/image-226.png)
 
 P&F columns represents price swing moves. The 100% retracement column shows that price has completely retraced the previous column. It doesn’t remain corrective then, it becomes impulse.
 
@@ -75,13 +75,13 @@ In the P&F chart, each box represents bullish or bearish print. Box of ‘X’ r
 
 Below is a chart shows a single long column of ‘X’ (bullish column) in the P&F chart.
 
-![](./images/image-227.png)
+![](images/image-227.png)
 
 The column shows that the price is in strong trend and there is not even a column of ‘O’ in between. I call them Anchor column. An anchor column or series of anchor columns represents strong dynamic moves.
 
 This is applicable on the Renko chart as well. See below image.
 
-![](./images/image-228.png)
+![](images/image-228.png)
 
 The series of bullish bricks shows that the bullish prints are more than the bearish prints. There is also a swing breakout followed by more prints of bullish bricks. Indicates strong motive wave in place.
 
@@ -93,7 +93,7 @@ Triangles patterns are converging patterns and popular in technical analysis. It
 
 It can be made objective in the P&F charts. See below image.
 
-![](./images/image-229.png)
+![](images/image-229.png)
 
 The triangle breakouts are well defined in P&F charts, and they are particularly on the higher box-values indicate that an impulsive move is a possibility.
 
@@ -107,7 +107,7 @@ There are some complex corrections in Elliott wave theory. In simple words, if s
 
 Below is a chart showing it.
 
-![](./images/image-230.png)
+![](images/image-230.png)
 
 If columns are not overlapping and there is a clear trend, breakouts are trade able. If columns are overlapping, it’s a corrective trend the breakouts should be avoided. We can look for overbought and oversold levels in oscillator in that kind of market scenario and wait for the breakout.
 
@@ -115,11 +115,11 @@ If columns are not overlapping and there is a clear trend, breakouts are trade a
 
 When swings are overlapping, the breakout can turn false and trap the trader. It can be a part of the corrective trend only. Hence, the breakouts from overlapping column pattern needs a follow-through. For trading, wait for the follow-through after breakout from such patterns.
 
-![](./images/image-231.png)
+![](images/image-231.png)
 
 See below chart.
 
-![](./images/image-232.png)
+![](images/image-232.png)
 
 A and C are bullish breakout that did not witness follow-through price action. B and D are bearish breakouts that did not see follow-through. Bullish breakout at E is following by a follow-through breakout at F that indicates that price has come out from corrective or overlapping trend.
 
@@ -135,13 +135,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_52f0v6.jpg)
+![Meenalochani .](images/img_52f0v6.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -183,7 +183,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

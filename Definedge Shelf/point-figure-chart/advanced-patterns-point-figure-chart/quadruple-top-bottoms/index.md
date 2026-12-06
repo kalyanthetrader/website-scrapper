@@ -28,7 +28,7 @@ by **PRASHANT SHAH** -
 
 If a there is a Double Top Buy signal after three 'X's at similar level instead of two, then it is known as Quadruple Top Buy signal. It displays the successful breakout above a stiff resistance on the fourth attempt. Quadruple Buy and Sell signals are shown in below Image.
 
-![](./images/image-178.png)
+![](images/image-178.png)
 
 These are very rare formations but relatively stronger when found. Strength of the bulls or bears defending the level gets exhausted and results in catastrophic move when they start giving up.
 
@@ -36,11 +36,11 @@ These are very rare formations but relatively stronger when found. Strength of t
 
 Bull Trap and Bear Trap are basically four-column formations. A Buy signal is required immediately after Sell signal to call it a Bear Trap. But it is possible that a Buy signal may not happen immediately and there is a column of 'X' in between. Core of the pattern, however, remains the same. It can still be a Trap formation with variation, as shown in below Image.
 
-![](./images/image-179.png)
+![](images/image-179.png)
 
 It can be called a six-column Trap instead of four. It is probably more tradable than actual traps due to lower risk, making them an affordable setup. If I draw a line through the six columns connecting the high of column of 'X' with low of the subsequent column of 'O', then it looks like Image shown below.
 
-![](./images/image-180.png)
+![](images/image-180.png)
 
 Don’t they resemble the popular Head & Shoulder pattern in time-based candlestick or bar chart? It turns out to be an interesting finding then that formation can be defined with combination of columns!
 
@@ -64,13 +64,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_4jpbhw.jpg)
+![Meenalochani .](images/img_4jpbhw.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -112,7 +112,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

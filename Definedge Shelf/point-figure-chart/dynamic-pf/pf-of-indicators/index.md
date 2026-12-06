@@ -32,13 +32,13 @@ A 14-day RSI is a popular indicator on bar and candlestick charts. Same indicato
 
 **Figure 11.3.1: Nifty 14 day RSI line chart and 2% x 3 Point & Figure chart**
 
-![](./images/image-1028.png)
+![](images/image-1028.png)
 
 This way, noise of RSI indicator can be removed and plotted for reading P&F patterns. Column reversals and basic formations can be useful indications to trade the underlying. Figure shown below is same RSI chart plotted using 1% box-value.
 
 **Figure 11.3.2: Nifty 14 day RSI 1% x 3 Point & Figure chart**
 
-![](./images/image-1029.png)
+![](images/image-1029.png)
 
 P&F pattern of RSI is a new dimension added to the usual analysis. Traps, Poles, Broadening, rising and falling Tops or Bottoms are patterns that help in trading RSI. Any indicator can be plotted using P&F method in the same manner, provided it doesn't get into the negative territory. Plotting a chart in P&F format results in significant value-addition to the usual analysis done on indicators.
 
@@ -46,13 +46,13 @@ Have a look at the daily candlestick chart of Bharti Airtel shown below.
 
 **Figure 11.3.3: Bhartiartl daily candlestick chart**
 
-![](./images/image-1030.png)
+![](images/image-1030.png)
 
 Twenty-day simple moving average is applied on the chart, which shows very smooth trend. How about applying that moving average as P&F? See below chart.
 
 **Figure 11.3.4: Bhartiartl 20 day SMA 0.25% x 3 Point & Figure chart**
 
-![](./images/image-1031.png)
+![](images/image-1031.png)
 
 Above chart is of 2.5 year duration. This is the moving average plotted as P&F and notice how it captures the trend in a crisp and clear fashion. Column reversal and basic signals are very informative in this case.
 
@@ -70,13 +70,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_5nqxgs.jpg)
+![Meenalochani .](images/img_5nqxgs.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -118,7 +118,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

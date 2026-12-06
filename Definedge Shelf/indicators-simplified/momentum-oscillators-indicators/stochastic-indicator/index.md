@@ -20,7 +20,7 @@ Let's discuss another popular indicator used by many traders and investors.
 
 If we merge last 5 candles and make one. Highest high of last sessions is High of this merged candle, Lowest Low is a Low price of this candle and recent closing price is a close of this merged candle.
 
-![CMO](./images/S1.png)
+![CMO](images/S1.png)
 
 Let’s calculate range of this candle.
 
@@ -30,7 +30,7 @@ For example, High of this merged candle is 120 and Low is 80. So, the range is 4
 
 Range of this candle shows, the price range of last five sessions.
 
-![CMO](./images/S2.png)
+![CMO](images/S2.png)
 
 What if we calculate Close minus Low of this merged candle, what will it show?
 
@@ -42,7 +42,7 @@ If the value of CL is a big number, it is a bullish sign, indicating price is cl
 
 Similarly, if CL is a small number, it is bearish. But how do we know whether it is high or low just from the absolute number? We can get to know that if we divide this by range – Let’s call it **K**.
 
-![CMO](./images/S3.png)
+![CMO](images/S3.png)
 
 So in the earlier Example, CL is 20 and range is 40: K is 50%. (20 / 40 x 100).
 
@@ -72,7 +72,7 @@ Simple average method is used in all calculations. Stochastic indicator oscillat
 
 See this image. It is 5,3,3 Stochastics. When the stochastic indicator is at the upper range, it indicates that the recent price is at the upper range of the last five candles. If the stochastic indicator is below the lower range, it means that recent prices are below the range of the last 5 candles.
 
-![Stochastics](./images/S4.png)
+![Stochastics](images/S4.png)
 
 Stochastics shows momentum of price.
 
@@ -90,7 +90,7 @@ Stochastics reading above 50% and a %K reading above %D indicates a bullish tren
 
 Stochastics reading below 50% and a %K reading below %D indicates a bearish trend.
 
-![Stochastics](./images/S5.png)
+![Stochastics](images/S5.png)
 
 Remember, unlike RSI and many other indicators – Stochastics considers High and Low in the calculation. This is important to note this distinction. We should learn what is the characteristics of the indicator. It will help us in the long run while designing systems or understanding the indicator behaviour in relation to the price action.
 
@@ -104,7 +104,7 @@ If we merge 5 columns and perform the calculations as explained above, we will b
 
 For 5-period Stochastic indicator on P&F charts, Five columns are converted into one and then we calculate Range and CL on them.
 
-![STOCHASTIC](./images/1_STOCHASTICSOPF.png)
+![STOCHASTIC](images/1_STOCHASTICSOPF.png)
 
 When current price is in the upper range of range of last Five columns, Stochastic indicator would be bullish. If current price is at the lower extreme of range of last Five columns, Stochastic indicator would be bearish.
 
@@ -112,11 +112,11 @@ I would like to keep parameter of %K and %D same and simple.
 
 I recommend 10, 10, 10 Stochastics parameters on P&F charts keeping input as closing.
 
-![STOCHASTIC](./images/2_STOCHASTICSOPF.png)
+![STOCHASTIC](images/2_STOCHASTICSOPF.png)
 
 Double top buy when Stochastic indicator %K above %D is bullish. Double bottom sell when Stochastic indicator %K below %D is bearish.
 
-![STOCHASTICS](./images/3_STOCHASTICSOPF.png)
+![STOCHASTICS](images/3_STOCHASTICSOPF.png)
 
 We keep discussing on different indicators, there could be a question in mind which indicator is best and which should be used? There is no such thing as best tool or indicator, this acceptance is very important to gain different perception. I think we should learn what are the characteristics of and tool or the indicator. It will help us in the long run while designing systems or understanding the indicator behavior in relation to the price action.
 
@@ -142,13 +142,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_pxneco.jpg)
+![Meenalochani .](images/img_pxneco.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -164,7 +164,7 @@ Inline Feedbacks
 
 View all comments
 
-![RUPINDER SINGH](./images/img_t6al5g.jpg)
+![RUPINDER SINGH](images/img_t6al5g.jpg)
 
 Member
 
@@ -204,7 +204,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

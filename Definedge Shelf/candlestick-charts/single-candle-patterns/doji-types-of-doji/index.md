@@ -25,7 +25,7 @@ Category: Reversal & Continuation
 
 Doji is a single candlestick pattern which has ‘No body’, only shadows. Having no body in the candle would mean that there is no difference between the Open and the Close price. Hence, only a line is plotted in the candle instead of the body.
 
-![](./images/image-76.png)
+![](images/image-76.png)
 
 The line appears at the Open and Close price level.
 
@@ -41,11 +41,11 @@ In that case, even if close is few ticks above the opening price, the color of t
 
 The place where Doji appears is more important. Doji is a pattern which questions the prevailing trend. It tells us about the confusion and lack of strength of bulls and bears. If the trend us up, the lack of strength of bulls is a matter of concerns for the bulls. It could be a temporary phenomenon, or a warning before the trend reversal. That calls for the analysis and gathering the evidence. The reversal needs confirmation.
 
-![](./images/image-77.png)
+![](images/image-77.png)
 
 Steve Nisson says that Doji at bottoms need more confirmation to signal a bottom, then the Doji at tops because the market can fall due to its own weight.
 
-![](./images/asdf.jpg)
+![](images/asdf.jpg)
 
 The Doji formation is applicable on all timeframes and instruments, but it is more useful and reliable on higher timeframes. It is less reliable on intraday time interval charts of below 15 minutes as you will see many Doji patterns in those kind of time intervals. They are not very reliable, but as we increase the timeframe. The patterns become important.
 
@@ -57,13 +57,13 @@ When price moves above the high of the Doji pattern, it is a bullish breakout. W
 
 Below is a chart with Doji marked on it.
 
-![](./images/image-149-1024x510.png)
+![](images/image-149-1024x510.png)
 
 **Long-legged Doji**
 
 When there are high shadows and the size of the candle is high, it is known as a long-legged Doji pattern.
 
-![](./images/image-82.png)
+![](images/image-82.png)
 
 The Open and Close price are almost same but the length of the shadows in this pattern are high that shows the session was very volatile. It not merely an indecision. It is not merely a lack of strength of bulls or bears. It is a significant hit on the moral of both bulls and bears. Both parties are in a trouble.
 
@@ -71,29 +71,29 @@ Long-legged Doji is a very significant Doji pattern and an impending reversal pa
 
 Below is a chart showing long-legged Doji pattern.
 
-![](./images/Long-legged-doji-1024x490.png)
+![](images/Long-legged-doji-1024x490.png)
 
 The body line on the Doji pattern can appear at different levels which can tell us more about the sentiment of market participants. The Doji candle can be further distinguished based on where the body line appears on the candle.
 
 **Rickshaw-man Doji**
 
-![](./images/image-83.png)
+![](images/image-83.png)
 
 When the body line appears at the middle of the Doji candle, it is known as a Rickshaw man Doji candlestick pattern.
 
 After the volatile session, the price close at the mid-range where it opened earlier. Bulls and bears are at par. The pattern shows us that there is a confusion.
 
-![](./images/image-84.png)
+![](images/image-84.png)
 
 Below is an example of RMD (Rickshaw Man Doji) candlestick pattern.
 
-![](./images/Rickshawman-1024x508.png)
+![](images/Rickshawman-1024x508.png)
 
 **Gravestone Doji**
 
 When the body line is at the lower end of the pattern, it is known as a Gravestone Doji candlestick pattern.
 
-![](./images/image-85.png)
+![](images/image-85.png)
 
 This is an important pattern and more of a bearish. This pattern is a combination of Doji and the Shooting star candlestick pattern.
 
@@ -103,7 +103,7 @@ Whether high appeared first or the low, this candlestick formation is bearish an
 
 Doji is a trend reversal candlestick pattern like Shooting star. In fact, Gravestone Doji is a stronger version of shooting star candlestick pattern.
 
-![](./images/image-86.png)
+![](images/image-86.png)
 
 The Gravestone Doji is very bearish when it appears in downtrend. But it has got the characteristics of Doji formation as well. Hence, it can act as bullish reversal pattern when it appears in the downtrend.
 
@@ -111,7 +111,7 @@ The Gravestone Doji is very bearish when it appears in downtrend. But it has got
 
 Opposite of Gravestone Doji is known as Butterfly Doji. The opening and closing prices are at the upper end of the candle.
 
-![](./images/image-87.png)
+![](images/image-87.png)
 
 Butterfly Doji is also called as Dragonfly Doji or Umbrella Doji.
 
@@ -121,7 +121,7 @@ The long lower shadow shows a strong demand and the strength of the bulls. The p
 
 The internal price action of this pattern is more bullish, so we can treat it as hammer pattern. Rather, it is stronger than the hammer because it has got characteristics of hammer as well as Doji.
 
-![](./images/image-88.png)
+![](images/image-88.png)
 
 Ignore Doji candlestick patterns when you come across many small size and body candle in a particular instrument or the market trend. Usually, these are the phases of consolidation. The Doji and other reversal patterns should be ignored in such cases. Single candle patterns are not very reliable in illiquid instruments.
 
@@ -129,13 +129,13 @@ High volume in reversal patterns improve the chances of the reversal. When the v
 
 Below is a chart showing Butterfly Doji pattern.
 
-![](./images/Butterfly-doji-1024x520.png)
+![](images/Butterfly-doji-1024x520.png)
 
 The characteristics of Doji patterns are also applicable to Rickshaw man, Butterfly, and Gravestone Doji. There are more reliable when the size of the candle is high and less reliable on lower size or lower timeframe candles.
 
 **High-wave line** (Spinning top)
 
-![](./images/image-89.png)
+![](images/image-89.png)
 
 Non-doji candlestick pattern with very long upper and lower shadows.
 
@@ -158,7 +158,7 @@ Similarly, if the spinning top occurs after a prolonged Up trend it would indica
 
 **Narrow Doji candle**
 
-![](./images/image-90.png)
+![](images/image-90.png)
 
 A Doji Candle where Open Price is Equal to the Close and the Shadows are not very long are termed as narrow doji.The Implication of this pattern is that there is a subdued activity in the stock and the Volatility of price movement is quiet low. This Indicate that though there is a tug of war between Bulls and Bear indicated by shadows but the confrontation between them is not so aggressive.
 
@@ -172,13 +172,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_vmaw85.jpg)
+![Meenalochani .](images/img_vmaw85.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -220,7 +220,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

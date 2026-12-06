@@ -24,11 +24,11 @@ Idea of the impulse system is to identify the stocks in strong trends and moment
 
 EMA indicator gives more weightage to recent price bar compared to other format of moving averages. MACD indicator line in moving average calculates difference between two moving averages. Signal line of MACD indicator is average line of MACD line.
 
-![RD](./images/Elder-Impulse-system_0.png)
+![RD](images/Elder-Impulse-system_0.png)
 
 Histogram in MACD indicator measures the difference between MACD line and signal line. Increasing distance (rising Histogram) shows difference between short-term and medium-term moving average is rising rapidly hence there is a strong momentum in short-term.
 
-![BB](./images/Elder-Impulse-system_1.png)
+![BB](images/Elder-Impulse-system_1.png)
 
 [Click here](../macd-disparity/index.md) to know more about MACD indicator.
 
@@ -52,11 +52,11 @@ How it is plotted on charts generally: Color of bar or candle changes as per the
 
 Go to Add study -> Indicators -> Elder Impulse System
 
-![BB](./images/Elder-Impulse-system_3.png)
+![BB](images/Elder-Impulse-system_3.png)
 
 EIS indicator will get plotted below the chart.
 
-![BB](./images/Elder-Impulse-system_4.png)
+![BB](images/Elder-Impulse-system_4.png)
 
 - Indicator reading would be 2 and the color would be green when EIS is bullish.
 - Indicator reading would be -2 and the color would be bearish when EIS turns bearish.
@@ -64,7 +64,7 @@ EIS indicator will get plotted below the chart.
 
 This type of histogram plotting makes it more readable and useful. ou can also create system using this indicator in system builder. All three conditions of bullish zone, bearish zone and neutral zone are clearly defined in the system builder.
 
-![BB](./images/Elder-Impulse-system_5.png)
+![BB](images/Elder-Impulse-system_5.png)
 
 You can also use it in combination with other indicators or price patterns.
 
@@ -74,11 +74,11 @@ Increasing momentum is defined as increasing histogram bars. At times, the dista
 
 You can see the Type in indicator while applying EIS on the chart.
 
-![BB](./images/Elder-Impulse-system_6.png)If you select MACD above zero type, then nature of EIS will change.
+![BB](images/Elder-Impulse-system_6.png)If you select MACD above zero type, then nature of EIS will change.
 
 See below chart with both the options on Nifty candlestick chart.
 
-![BB](./images/Elder-Impulse-system_7.png)
+![BB](images/Elder-Impulse-system_7.png)
 
 The indicator becomes much stable when MACD type above zero is used.
 
@@ -88,7 +88,7 @@ This indicator can also be traded on P&F, Renko, Line-break or Heikin-ashi chart
 
 Below is an example of EIS on a Renko chart.
 
-![](./images/Reliance_EIS_Renko.png)
+![](images/Reliance_EIS_Renko.png)
 
 The bullish price patterns of Noiseless charts when EIS is bullish and bearish patterns when EIS is bearish are tradeable. Ignore breakouts when EIS is in neutral zone.
 
@@ -102,13 +102,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_tx4vlb.jpg)
+![Meenalochani .](images/img_tx4vlb.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -150,7 +150,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

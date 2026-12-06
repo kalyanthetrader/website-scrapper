@@ -21,7 +21,7 @@
 
 by **PRASHANT SHAH** \-
 
-Volatility is a very important and inevitable part of the market for traders and investors. I would say the success of a trader depends on how he handles volatility. Let’s discuss volatility. Volatility A simple explanation of volatility is that it is a fluctuation in the market. See the below image. There is an uptrend, ... [Read more](../../../trading-options/volatility/volatility-iv-hv-definedge-securities-shelf/%20%22Volatility,%20IV%20&%20HV%22.md)
+Volatility is a very important and inevitable part of the market for traders and investors. I would say the success of a trader depends on how he handles volatility. Let’s discuss volatility. Volatility A simple explanation of volatility is that it is a fluctuation in the market. See the below image. There is an uptrend, ... [Read more](../../../trading-options/volatility/volatility-iv-hv-definedge-securities-shelf/%20%22Volatility%2C%20IV%20%26%20HV%22.md)
 
 ## [Volatility Skew](../../../trading-options/volatility/volatility-skew/index.md)
 
@@ -33,7 +33,7 @@ There is an interesting concept called Volatility smile. Volatility Smile We hav
 
 by **PRASHANT SHAH** \-
 
-Volatility is a very important and inevitable part of the market for traders and investors. I would say the success of a trader depends on how he handles volatility. Let’s discuss volatility. Volatility A simple explanation of volatility is that it is a fluctuation in the market. See the below image. There is an uptrend, ... [Read more](../../../trading-options/volatility/volatility-iv-hv-definedge-securities-shelf/%20%22Volatility,%20IV%20&%20HV%22.md)
+Volatility is a very important and inevitable part of the market for traders and investors. I would say the success of a trader depends on how he handles volatility. Let’s discuss volatility. Volatility A simple explanation of volatility is that it is a fluctuation in the market. See the below image. There is an uptrend, ... [Read more](../../../trading-options/volatility/volatility-iv-hv-definedge-securities-shelf/%20%22Volatility%2C%20IV%20%26%20HV%22.md)
 
 ## [Volatility Skew](../../../trading-options/volatility/volatility-skew/index.md)
 
@@ -65,7 +65,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

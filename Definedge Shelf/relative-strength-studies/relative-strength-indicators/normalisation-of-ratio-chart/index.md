@@ -29,7 +29,7 @@ Given below is the ratio chart plotted from January 1, 2020, of Bank, Pharma, Me
 
 Figure 6.14: Ratio chart comparison of Bank, Pharma, Metal, Auto and FMCG sectors versus Nifty 50 index from January 1, 2020, to December 2020.
 
-![](./images/image-663.png)
+![](images/image-663.png)
 
 It is a multi-performance ratio chart. The starting point of all charts is January 1, 2020, and the base price is 100. Looking at the image, we get to know that the Pharma (red line) and FMCG (purple line) started outperforming others at point A because those lines were rising and were positioned above others. Metals (blue line) and banks (yellow line) were falling. Pharma was the top performer at B and banks were underperformers.
 
@@ -41,7 +41,7 @@ Given below is a list of PSE Index stocks with the denominator as the PSE Index 
 
 Table 6.3: Example of list of PSE Index stocks with the denominator as the PSE Index over the last 120-period.
 
-![](./images/image-664.png)
+![](images/image-664.png)
 
 It shows that SAIL, BHEL, NATIONALUM etc are outperformers. RS-Alpha line for BHEL is rising. Stocks such as COAL INDIA, NTPC and RECLTD are the underperformers. There is a bullish crossover in OIL, it has gone above zero-line, the RS line is rising and the ratio rank is also close to 50%.
 
@@ -55,13 +55,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_yisct2.jpg)
+![Meenalochani .](images/img_yisct2.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -103,7 +103,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

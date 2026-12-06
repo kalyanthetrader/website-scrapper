@@ -22,7 +22,7 @@ We explored about the Renko charts in detail in Chapter 7. In this chapter, we w
 
 Renko charts are similar to P&F charts in some ways. Both are noiseless charts and do not factor in time. However, Renko charts have some unique properties. The fixed-size diagonal plotting of bricks makes them especially good for identifying and riding trends.
 
-![](./images/Image-16_1-Line-chart-and-Renko-bricks.png)
+![](images/Image-16_1-Line-chart-and-Renko-bricks.png)
 
 Image 16.1: Line chart and Renko bricks.
 
@@ -30,7 +30,7 @@ In a line chart, when the price moves above a previous high, it corresponds to a
 
 See Image 16.2.
 
-![](./images/Image-16_2-Bullish-swing-correction-bullish-swing-move-pattern.png)
+![](images/Image-16_2-Bullish-swing-correction-bullish-swing-move-pattern.png)
 
 Image 16.2: Bullish swing-correction-bullish swing move pattern in Line and Renko chart.
 
@@ -40,7 +40,7 @@ In Image 16.2, there is a bullish swing followed by a correction, and then anoth
 
 In a Renko chart, a bullish brick marks the start of a swing move, which continues until a bearish brick appears. This swing move can consist of one or multiple bricks and may span one or multiple sessions.
 
-![](./images/Image-16_3-Series-of-bricks.jpg)
+![](images/Image-16_3-Series-of-bricks.jpg)
 
 Image 16.3: Series of bricks.
 
@@ -48,7 +48,7 @@ This series of bullish and bearish bricks represents a swing move. The number of
 
 When a brick transitions from bullish to bearish, it forms a bearish brick reversal. The high of the previous brick marks the high of the bullish swing (swing high). Conversely, when a brick transitions from bearish to bullish, it forms a bullish brick reversal. The low of the previous brick marks the low of the bearish swing (swing low). The swing high and swing low concept is illustrated in Image 16.4.
 
-![](./images/Image-16_4-Swing-high-and-swing-low.jpg)
+![](images/Image-16_4-Swing-high-and-swing-low.jpg)
 
 Image 16.4: Swing high and swing low.
 
@@ -62,7 +62,7 @@ When a brick moves above the previous swing high, it completes a bullish swing b
 
 Image 16.5 illustrates the bullish swing breakout concept.
 
-![](./images/Image-16_5-Bullish-swing-breakout.jpg)
+![](images/Image-16_5-Bullish-swing-breakout.jpg)
 
 Image 16.5: Bullish swing breakout
 
@@ -76,7 +76,7 @@ In Image 16.5:
 
 The bullish swing breakout is confirmed at the brick that crosses the swing high. In Image 16.5, the pattern is completed at brick marked as 3.
 
-![](./images/Image-16_6-Bearish-swing-breakout.jpg)
+![](images/Image-16_6-Bearish-swing-breakout.jpg)
 
 Image 16.6: Bearish swing breakout.
 
@@ -92,7 +92,7 @@ A bullish swing breakout pattern fails if the price drops one brick below the sw
 
 Refer to Image 16.7 for further illustration.
 
-![](./images/Image-16_7-Swing-breakout-patterns-and-their-failure-level.jpg)
+![](images/Image-16_7-Swing-breakout-patterns-and-their-failure-level.jpg)
 
 Image 16.7: Swing breakout patterns and their failure level.
 
@@ -100,7 +100,7 @@ The failure levels for bullish and bearish swing breakouts are illustrated in Im
 
 Refer to Image 16.8 for an example.
 
-![](./images/Image-16_8-Nifty-50-Daily-0_25-brick-Renko-chart.jpg)
+![](images/Image-16_8-Nifty-50-Daily-0_25-brick-Renko-chart.jpg)
 
 Image 16.8: Nifty 50 Daily 0.25% brick Renko chart.
 
@@ -141,7 +141,7 @@ One of the significant advantages of noiseless charts is the ability to increase
 
 Have a look at image 16.9.
 
-![](./images/Image-16_9-Breakout-pattern.png)
+![](images/Image-16_9-Breakout-pattern.png)
 
 Image 16.9: Breakout pattern.
 
@@ -163,7 +163,7 @@ The Super Bricks pattern is a swing breakout formation that combines two momentu
 
 The Bullish Two-Back is a swing breakout pattern characterised by two bricks forming during the correction phase. Refer to Image 16.10 for an example.
 
-![](./images/Image-16_10-Bullish-Two-back-Breakout-pattern.jpg)
+![](images/Image-16_10-Bullish-Two-back-Breakout-pattern.jpg)
 
 Image 16.10: Bullish Two-back Breakout pattern.
 
@@ -175,7 +175,7 @@ Bullish Two-back is also a bullish swing breakout pattern, but the limited two-b
 
 The Bullish One-Back is also a swing breakout pattern, characterised by a single-brick correction before the breakout. Refer to Image 16.11 for an illustration.
 
-![](./images/Image-16_11-Bullish-One-back-Breakout-pattern.jpg)
+![](images/Image-16_11-Bullish-One-back-Breakout-pattern.jpg)
 
 Image 16.11: Bullish One-back Breakout pattern.
 
@@ -189,7 +189,7 @@ The two-brick correction requirement ensures that the pullback or consolidation 
 
 Refer to Image 16.12 for an illustration.
 
-.![](./images/Image-16_12-CEATLTD-1-brick-daily-Renko-chart.jpg)
+.![](images/Image-16_12-CEATLTD-1-brick-daily-Renko-chart.jpg)
 
 Image 16.12: CEATLTD 1% brick daily Renko chart showing super bricks pattern.
 
@@ -197,7 +197,7 @@ In Image 16.12, pattern A is a bullish one-back pattern, followed by another bul
 
 Image 16.13 illustrates the Super Bricks pattern.
 
-![](./images/Image-16_13-CDSL-1-brick-daily-Renko-chart.jpg)
+![](images/Image-16_13-CDSL-1-brick-daily-Renko-chart.jpg)
 
 Image 16.13: CDSL 1% brick daily Renko chart showing super bricks pattern.
 
@@ -213,7 +213,7 @@ For trades based on the Super Bricks pattern, the stop-loss can be set using the
 
 Refer to Image 16.14 for an illustration.
 
-![](./images/Image-16_14-BHEL-1-brick-daily-Renko-chart.jpg)
+![](images/Image-16_14-BHEL-1-brick-daily-Renko-chart.jpg)
 
 Image 16.14: BHEL 1% brick daily Renko chart with D Smart (40) indicator.
 
@@ -231,7 +231,7 @@ Additionally, the D Smart indicator is highly effective for identifying pullback
 
 Refer to Image 16.15 for examples.
 
-![](./images/Image-16_15-AUROPHARMA-1-brick-daily-Renko-chart.jpg)
+![](images/Image-16_15-AUROPHARMA-1-brick-daily-Renko-chart.jpg)
 
 Image 16.15: AUROPHARMA 1% brick daily Renko chart with D Smart (40) indicator.
 
@@ -246,7 +246,7 @@ For short-term trading or more aggressive trend riding strategy, you can reduce 
 
 Refer to Image 16.16.
 
-![](./images/Image-16_16-AUROPHARMA-1-brick-daily-Renko-chart.jpg)
+![](images/Image-16_16-AUROPHARMA-1-brick-daily-Renko-chart.jpg)
 
 Image 16.16: AUROPHARMA 1% brick daily Renko chart with D Smart (20) indicator.
 
@@ -275,7 +275,7 @@ I have focused only on the Super Bricks Renko pattern in this chapter. However, 
 
 If you find comfort in using Renko charts, you can explore more patterns explained in my Renko book. In this chapter, we have explored an effective Renko momentum trading setup. This approach is versatile, applicable to various instruments, and works across different brick values and timeframes.
 
-![](./images/image-22.png)
+![](images/image-22.png)
 
 Me: Which is better, Renko or P&F?
 
@@ -307,13 +307,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_bbkb53.jpg)
+![Meenalochani .](images/img_bbkb53.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -355,7 +355,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -29,19 +29,19 @@ Raindrop is a two-candle bullish trend reversal pattern.
 
 In the downtrend, there is a bearish candlestick pattern having a strong body.
 
-![](./images/image-271.png)
+![](images/image-271.png)
 
 Price gaps down in the next session. It opens below the body of previous bearish candlestick pattern.
 
-![](./images/image-272.png)
+![](images/image-272.png)
 
 It opens below the previous closing price and closes almost near where it opened. So, it is like a Doji pattern. This formation is known as a Raindrop pattern.
 
-![](./images/image-273.png)
+![](images/image-273.png)
 
 This pattern is a hope pattern hence the name. Hope that the downtrend is over.
 
-![](./images/image-274.png)
+![](images/image-274.png)
 
 The gapped down bearish candle in the downtrend was expected to take the price lower but the bears could not carry the momentum. There is a possibility of exhaustion of downtrend. This pattern indicates possibility of the trend reversal but it needs more confirmation.
 
@@ -49,11 +49,11 @@ Higher the lower shadow in the second pattern, strong the Raindrop pattern.
 
 The Rain drop bullish pattern is valid as long as price stays above the bottom of the second candle which is a doji pattern.
 
-![](./images/image-275.png)
+![](images/image-275.png)
 
 Below is a chart example Rain drop pattern.
 
-![](./images/Rain-drop-1024x490.png)![](./images/image-29.png) Rain Drop pattern in the form of Doji resulted in a strong uptrend in the chart of Asian Paints.
+![](images/Rain-drop-1024x490.png)![](images/image-29.png) Rain Drop pattern in the form of Doji resulted in a strong uptrend in the chart of Asian Paints.
 
 [Previous](../bullish-kicker/index.md)
 
@@ -65,13 +65,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_w2mpni.jpg)
+![Meenalochani .](images/img_w2mpni.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -113,7 +113,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

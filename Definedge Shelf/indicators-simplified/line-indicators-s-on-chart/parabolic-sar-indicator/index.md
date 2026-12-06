@@ -24,7 +24,7 @@ Let us think about creating an indicator that shows the trend, Using the indicat
 
 For trailing the stop-loss in uptrend, indicator needs to be placed below the candle. Similarly, it should be placed above the candle for trailing in a downtrend. We will plot it using ‘dots’ above or below the candle. So, the indicator and stop-loss will be rising in uptrend and falling in downtrend.
 
-![RD](./images/PSAR_Images_1_PARSAR.png)
+![RD](images/PSAR_Images_1_PARSAR.png)
 
 Let us define the trend as:
 
@@ -34,11 +34,11 @@ If high of the candle is lower than the stop-loss level in bear market = Trend i
 
 Imagine you are driving a car on highway; you would like to accelerate if the road is clear. You will slow down if the road is bumpy.
 
-![BB](./images/PSAR_Images_2_PARSAR.png)
+![BB](images/PSAR_Images_2_PARSAR.png)
 
 Same concept is applied here. The indicator rises steadily if the trend is steady. If the trend is strong the indicator should accelerate, it should move faster and stop should get trailed aggressively.
 
-![BB](./images/PSAR_Images_3_PARSAR.png)
+![BB](images/PSAR_Images_3_PARSAR.png)
 
 What is strong trend?
 
@@ -52,7 +52,7 @@ Period for new low: since the indicator turned bearish
 
 Below image explains the concept
 
-![BB](./images/PSAR_Images_4_PARSAR.png)
+![BB](images/PSAR_Images_4_PARSAR.png)
 
 Hope concept is clear.
 
@@ -100,11 +100,11 @@ Wilder created a method of calculating Acceleration Factor (AF) for the indicato
 
 A = Different between extreme price and PSAR indicator price
 
-![BB](./images/PSAR_Images_5_PARSAR.png)
+![BB](images/PSAR_Images_5_PARSAR.png)
 
 **PSAR**
 
-![BB](./images/PSAR_Images_6_PARSAR.png)
+![BB](images/PSAR_Images_6_PARSAR.png)
 
 Multiply Acceleration factor by A and add it to the previous stop-loss, you get new PSAR indicator reading.
 
@@ -112,7 +112,7 @@ PSAR = A x AF + Previous PSAR reading
 
 Have a look at below image. Pink stars show PSAR indicator.
 
-![BB](./images/PSAR_Images_7_PARSAR.png)
+![BB](images/PSAR_Images_7_PARSAR.png)
 
 Phase A is when indicator moving at a steady speed. Phase B is when trend is strong (New high in bull market, new low in bear market) hence, PSAR is accelerating with a greater speed (0.02 being added in every candle) during B.
 
@@ -132,17 +132,17 @@ Trend is bullish when price is above the PSAR, it is bearish when price is below
 
 Indicator accelerates during strong trends. Hence, rising PSAR and Falling PSAR are also important observations. It can be used alone or combined with other indicators and price patterns to design the system. The indicator is also used as a Stop and Reverse (SAR) trading system.
 
-![BB](./images/PSAR_Images_8_PARSAR.png)
+![BB](images/PSAR_Images_8_PARSAR.png)
 
 We discussed about AMA and Super trend indicator which uses similar concept. They go flat when trend is not strong. PSAR increases steadily if trend is not strong and moves fast when it is strong.
 
 When trend changes, the length of the stop-loss depends on the previous high or low. Avoid the signal if initial stop-loss is not affordable. Wait for the pullback pattern that provides better risk-reward trade.
 
-![BB](./images/PSAR_Images_9_PARSAR.png)
+![BB](images/PSAR_Images_9_PARSAR.png)
 
 I wouldn’t say PSAR is a good support-resistance level because it’s a mathematical calculation. But it offers pullback trade opportunity with better risk-reward when price comes near the indicator during strong trends.
 
-![BB](./images/PSAR_Images_10_PARSAR.png)
+![BB](images/PSAR_Images_10_PARSAR.png)
 
 Indicator is useful and applicable on different timeframes. 0.02 and 0.20 are recommended settings to being with. I like to explore it on Noiseless charts, objective price patterns are advantage there. Change max acceleration factor to 0.10 if you want to use it in Renko. I will talk more about it.
 
@@ -158,13 +158,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ni1jwn.jpg)
+![Meenalochani .](images/img_ni1jwn.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -206,7 +206,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

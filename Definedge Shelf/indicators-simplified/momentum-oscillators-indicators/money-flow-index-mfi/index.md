@@ -18,13 +18,13 @@ by **PRASHANT SHAH** -
 
 Created by Gene Quong and Avrum Soudack, MFI stands for Money Flow Index.
 
-![MFI](./images/0_MFI.png)
+![MFI](images/0_MFI.png)
 
 Have you played Seesaw? Imagine Bulls and Bears are sitting on either side of the seesaw and playing on your screen
 
 Our formula to understand MFI is “PTV on Seesaw”.
 
-![MFI](./images/2_MFI.png)
+![MFI](images/2_MFI.png)
 
 See this chart. There are 10 prices in this session.
 
@@ -39,7 +39,7 @@ Total of Gains is = 75 (10 + 20 + 15 + 10 + 20)
 
 Total of Losses is = 25 (5 + 10 + 2 + 3 + 5)
 
-![MFI](./images/6_MFI.png)
+![MFI](images/6_MFI.png)
 
 Total of gains shows us what was the rate of change during bullish sessions and total of losses shows of total rate of change of bearish sessions.
 
@@ -71,7 +71,7 @@ We can also calculate PFI on Typical price instead of closing price. We discusse
 
 Typical price = (High + Low + Close) / 3
 
-![MFI](./images/7_MFI.png)
+![MFI](images/7_MFI.png)
 
 If closing price is exactly at mid-range of candle, Typical price would be equal to closing price. While deciding bullish or bearish, Typical price would check average of three prices in a bar instead of one price. T in PTV stands for Typical price.
 
@@ -87,7 +87,7 @@ So, in PFI = Let us multiply price by volume while calculating Gain and Loss of 
 
 Have you seen Laurel and Hardy show? It was a popular comedy American show. Laurel was a lean guy and Hardy was a chubby guy.
 
-![MACD](./images/LH.png)
+![MACD](images/LH.png)
 
 So now in MFI calculation, the price plus volume of each session is considered. If for example,
 
@@ -98,7 +98,7 @@ So now in MFI calculation, the price plus volume of each session is considered. 
 
 So now, we have Laurel and Hardy for bulls and bears on the seesaw. Strong sessions with high volume add Hardy to each side. Laurel if volume is not strong. When Bulls are winning – there is a buying pressure. When bearish are winning – there is a selling pressure.
 
-![MFI](./images/3_MFI.png)
+![MFI](images/3_MFI.png)
 
 It is known as variation of OBV or volume-weighted RSI. Do you now understand why?
 
@@ -106,13 +106,13 @@ MFI is a momentum indicator which is similar to RSI but it considers Volume also
 
 See below chart: 10-period MFI is plotted on the chart. Observe bullish and bearish boxes.
 
-![MFI](./images/1_MFI.png)
+![MFI](images/1_MFI.png)
 
 MFI: If price is above 50, there are more bullish sessions with positive volume. If price is below 50, there are more bearish sessions with negative volume. 14 is a widely followed parameter.
 
 When price has more bearish price volume candles, MFI will be lower. In the next bottom, if price there are some bullish volume candles, MFI reading will be higher – that will cause the positive divergence in price. Remember while reading divergence, MFI is calculated on Typical price.
 
-![MFI](./images/4_MFI.png)
+![MFI](images/4_MFI.png)
 
 So, PTV stands for
 
@@ -138,13 +138,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_butt2q.jpg)
+![Meenalochani .](images/img_butt2q.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -186,7 +186,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

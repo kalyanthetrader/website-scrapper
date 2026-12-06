@@ -49,7 +49,7 @@ Below is a daily candlestick chart of SRF with a 50-period Alpha–AV indicator.
 
 Figure 6.11: Daily candlestick chart of SRF and 50-period relative strength–AV indicator to Nifty 50 index.
 
-![](./images/image-659.png)
+![](images/image-659.png)
 
 The indicator moved above -0.5 line at point A that indicated outperformance. It went above zero line at B that indicated strong momentum and outperformance of the stock. The price did well in the next few days in terms of returns.
 
@@ -59,7 +59,7 @@ Given below is a daily candlestick chart of Dabur plotted with RS Alpha and AV i
 
 Figure 6.12: Daily candlestick chart of DABUR with 50-period relative strength and RS–AV indicator to Nifty 50 index.
 
-![](./images/image-660.png)
+![](images/image-660.png)
 
 RS–AV indicator crossed the zero line at point A indicating strong outperformance by the stock. The RS indicator was also rising but it crossed the zero line later when there was also a breakout in price at B. When both the indicators are in the bullish zone it indicates strong outperformance.
 
@@ -69,7 +69,7 @@ Below is a daily candlestick chart of BAJAJFINSV plotted with 120-period RS–Al
 
 Figure 6.13: Daily candlestick chart of BAJAJFINSV with 120-period relative strength and RS – AV indicator to Nifty 50 index.
 
-![](./images/image-661.png)
+![](images/image-661.png)
 
 The RS AV indicator crossed -0.50 at point A and that gave a hint that the stock is an outperformer. RS-ALPHA indicator moved above the zero line and sustained above it from point B. Both indicators were in sync during period C when the stock outperformed with strong momentum.
 
@@ -81,7 +81,7 @@ Below is an example of the list of stocks from the Auto sector with their RS–A
 
 Table 6.2: Example of list of stocks in Auto sector RS–AV value with denominator as Nifty Auto.
 
-![](./images/image-662.png)
+![](images/image-662.png)
 
 Stocks with a bullish number are considered outperformers in terms of price as well as noise. The trend and the status can also help in stock filtration. We shall discuss the ratio rank later in this chapter.
 
@@ -97,13 +97,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_m683au.jpg)
+![Meenalochani .](images/img_m683au.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -119,7 +119,7 @@ Inline Feedbacks
 
 View all comments
 
-![ARVIND MALHAN](./images/img_396bty.jpg)
+![ARVIND MALHAN](images/img_396bty.jpg)
 
 Member
 
@@ -133,7 +133,7 @@ Sir If We plot RS – Alpha and RS AV ( 120) both moves very identical .
 
 Reply
 
-![SUBHENDU GHOSH](./images/img_n6y9pj.jpg)
+![SUBHENDU GHOSH](images/img_n6y9pj.jpg)
 
 Member
 
@@ -175,7 +175,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

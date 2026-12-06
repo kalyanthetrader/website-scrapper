@@ -35,13 +35,13 @@ Take a look at the image below for more clarity.
 
 Image 11.9: Correction at A, reversal at B
 
-![](./images/image-850.png)
+![](images/image-850.png)
 
 The sector is in a strong bullish uptrend. When it corrects at A or reverses at B, look for stocks outperforming the sector. They often turn out to be the leaders of the next leg.
 
 Image 11.10: Corrections during a strong trend.
 
-![](./images/image-851.png)
+![](images/image-851.png)
 
 Many stocks will outperform in the sector during its favourable period. Stock rotation would often happen during such times. There will be different legs of the rally, and there can be different outperformers in each leg of the rally.  It is fine to find an outperformer and remain invested throughout the rally, but if we can identify the stocks before each leg, it can help us from a short-term trading and investment perspective as well. That could be a highly effective method of stock selection.
 
@@ -51,7 +51,7 @@ Featured below is a daily ratio chart of the Nifty IT Index to Nifty 50 along wi
 
 Figure 11.19: Daily ratio chart of Nifty IT Index to Nifty 50 along with 100- period AMA.
 
-![](./images/image-852.png)
+![](images/image-852.png)
 
 The ratio moved above the moving average in late 2017 and stayed about the moving average, suggesting strong outperformance of the IT index. The rally is segmented into a few parts.
 
@@ -67,7 +67,7 @@ Below is a daily ratio chart of the Nifty Pharma Index to Nifty 50 along with 10
 
 Figure 11.20: Daily ratio chart of Nifty Pharma index to Nifty 50 along with 100- period AMA.
 
-![](./images/image-853.png)
+![](images/image-853.png)
 
 The above chart captures the uptrend in the Pharma index from March to May 2020. During this period, the Nifty index lost close to 20% while the Pharma index appreciated by more than 26%. Most of the stocks of the Pharma index performed well during this period. Stocks such as CIPLA, AUROPHARMA were up by more than 40% and others such as LUPIN, CADILAHC, DRREDDY, SUNPHARMA gained more than 25%.
 
@@ -89,7 +89,7 @@ The BRS principles that we have discussed are also applicable to sectors. When y
 
 Table 11.1: BRS principles
 
-![](./images/image-854.png)
+![](images/image-854.png)
 
 When a sector is bullish, but correcting in the short-term, it is an opportunity to participate in the uptrend. When the breadth chart is oversold in such sectors, it provides an entry opportunity with an attractive risk reward. When a sector is bearish and the breadth is overbought, it offers an affordable trade opportunity to initiate short trades.
 
@@ -113,7 +113,7 @@ Given below is a daily candlestick chart of the Nifty metal index with the high-
 
 Figure 11.21: Daily candlestick chart of Nifty Metal index with High-Low Momentum index.
 
-![](./images/image-855.png)
+![](images/image-855.png)
 
 The Nifty Metal index registered a new 250-day high in November 2020 at point A. It remained within the upper bullish momentum band thereafter indicating a strong momentum in the sector.
 
@@ -121,7 +121,7 @@ Featured below is a daily ratio chart of SAIL to Nifty metal index plotted along
 
 Figure 11.22: SAIL to Nifty 50 index daily ratio chart plotted along with a 50-day average line and a 20-day RSI line.
 
-![](./images/image-856.png)
+![](images/image-856.png)
 
 SAIL moved above the moving average line at point A. The stock price was above the 200-day average already. The RSI in the above chart too moved above 50 at A. After the initial outperformance until point A, the stock corrected even though the metal index was outperforming. The stock was amongst initial leaders but went through a temporary period of underperformance followed by consolidation at B. But stock resumed its outperformance and the ratio chart moved above the moving average and the RSI too moved above 50 at C, in late Match 2021. This was followed by another rally resulting in a strong outperformance.
 
@@ -129,7 +129,7 @@ Below is a daily ratio chart of SAIL to Nifty 50 Index plotted along with a 50-d
 
 Figure 11.23: SAIL to Nifty 50 index daily ratio chart plotted along with a 50-day average line and a 20-day RSI line.
 
-![](./images/image-857.png)
+![](images/image-857.png)
 
 SAIL was outperforming Nifty and Metal index between A to A1 in the above chart. There was a brief period of consolidation at B. The stock resumed its outperformance versus Nifty at C in February 2021 even though it was underperforming the metal index. This means the stock was doing well but other metal stocks were outperforming. Soon the stock regained its momentum and outperformance.
 
@@ -139,7 +139,7 @@ Below is a daily 0.25% x 3 Point & Figure chart of SAIL during this period.
 
 Figure 11.24: Daily 0.25% x 3 Point & Figure chart of SAIL during this period.
 
-![](./images/image-858.png)
+![](images/image-858.png)
 
 Point A is a double-top buy signal with affordable risk above moving average during November 2020 when the sector was outperforming Nifty and SAIL was outperforming the metal sector.
 
@@ -209,7 +209,7 @@ Below is Nifty Alpha 50 / Nifty 50 daily ratio chart.
 
 Figure 11.25: Nifty Alpha 50 / Nifty daily ratio chart with a 100-period AMA.
 
-![](./images/image-859.png)
+![](images/image-859.png)
 
 Alpha 50 index started outperforming at point A. There was a pattern breakout at point B above the average line during January 2020. The alpha index went up by about 50% in the year 2020 while Nifty was up by around 14%.
 
@@ -229,13 +229,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_vbkno8.jpg)
+![Meenalochani .](images/img_vbkno8.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -277,7 +277,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -36,7 +36,7 @@ Testing is conducted on spot price of Nifty, and box-values starting from 0.15% 
 
 **Table 9.4.1: Back-tested numbers of P&F basic strategy on Nifty 50 index price over 20 years of daily closing prices**
 
-![](./images/image-168.png)
+![](images/image-168.png)
 
 Bearish patterns in index are less profitable than the stocks, simply because chances of index falling to zero are far less than a stock falling to zero.
 
@@ -46,29 +46,29 @@ Tables 9.4.2 and 9.4.3 show the performance of patterns on Nifty with exit based
 
 **Table 9.4.2: Back-tested numbers of bullish P&F patterns on Nifty 50 index price over 20 years of daily closing prices with Double Bottom Sell as exit criteria**
 
-![](./images/image-169.png)
+![](images/image-169.png)
 
 **Table 9.4.3: Back-tested numbers of bearish P&F patterns on Nifty 50 index price over 20 years of daily closing prices with Double Bottom Sell as exit criteria**
 
-![](./images/image-170.png)
+![](images/image-170.png)
 
 Triangle failure and multi-column breakout formations seem most successful patterns on daily chart of Nifty index. Four-column Triangle and multi-column Sell have been most successful bearish formations. Notice that bullish pattern reversed have performed better than Bull Trap on these charts. Broadenings are not very profitable when applied to index. A few formations have fewer instances of occurrence. Tables 9.4.4 through 9.4.7 show the performance of patterns when profit exit strategies are applied.
 
 **Table 9.4.4: Back-tested numbers of bullish P&F patterns on Nifty 50 index price over 20 years of daily closing prices with 10-box profit or pattern negation as exit criteria**
 
-![](./images/image-171.png)
+![](images/image-171.png)
 
 **Table 9.4.5: Back-tested numbers of bearish P&F patterns on Nifty 50 index price over 20 years of daily closing prices with 10-box profit or pattern negation as exit criteria**
 
-![](./images/image-172.png)
+![](images/image-172.png)
 
 **Table 9.4.6: Back-tested numbers of bullish P&F patterns on Nifty 50 index price over 20 years of daily closing prices with 1:2 risk–reward or pattern negation as exit criteria**
 
-![](./images/image-173.png)
+![](images/image-173.png)
 
 **Table 9.4.7: Back-tested numbers of bearish P&F patterns on Nifty 50 index price over 20 years of daily closing prices with 1:2 risk–reward or pattern negation as exit criteria**
 
-![](./images/image-174.png)
+![](images/image-174.png)
 
 The above tables are presented for observation from various perspectives. Sequence of pattern mostly has remained the same.
 
@@ -80,11 +80,11 @@ Box-values 0.05%, 0.07%, 0.10%, 0.15%, 0.20%, 0.25%, 0.30% and 0.35% are tested 
 
 **Table 9.4.8: Back-tested numbers of bullish P&F patterns on 1 min time interval charts of Nifty 50 index price over 5 years of closing prices with Double Bottom Sell as exit criteria**
 
-![](./images/image-175.png)
+![](images/image-175.png)
 
 **Table 9.4.9: Back-tested numbers of bearish P&F patterns on 1 min time interval charts of Nifty 50 index price over 5 years of closing prices with Double Bottom Sell as exit criteria**
 
-![](./images/image-176.png)
+![](images/image-176.png)
 
 Multi-column bullish formations and triangular formations have delivered better performance in the 1 min time interval Nifty chart. Few patterns have displayed better performance in Nifty than stocks. Study and testing makes us understand price behavior of different instruments and time frames.
 
@@ -98,13 +98,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_qde5ad.jpg)
+![Meenalochani .](images/img_qde5ad.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -146,7 +146,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

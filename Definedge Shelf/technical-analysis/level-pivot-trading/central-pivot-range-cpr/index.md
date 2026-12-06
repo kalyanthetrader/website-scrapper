@@ -25,17 +25,17 @@ The three lines are: CPR, TC and BC.
 
 Let’s understand the calculation.
 
-![](./images/CPR_0.png)
+![](images/CPR_0.png)
 
 You may recall that I explained the calculation of Pivot levels in an earlier article. CPR stands for Central Pivot Range. It is always a center line of the three lines that gets plotted in the chart.
 
 CPR is a Pivot price. Pivot price is nothing but the average of High, Low and Close as explained in the earlier article.
 
-![](./images/CPR_1.png)
+![](images/CPR_1.png)
 
 We also discussed about Mid-range of the session. Mid-range is average of High and low price of the session. The mid-range of the bar is known as BC in the CPR calculation. BC stands for Bottom central pivot.
 
-![](./images/CPR_2.png)
+![](images/CPR_2.png)
 
 Pivot level captures the relationship of the closing price to the range of the session.
 
@@ -43,7 +43,7 @@ Pivot price above mid-price = bullish pivot
 
 Pivot price below mid-price = bearish pivot
 
-![](./images/CPR_3.png)
+![](images/CPR_3.png)
 
 So, CPR line is Pivot and BC line is Mid-range. What is the difference between both?
 
@@ -55,11 +55,11 @@ What will make the difference between the two?
 
 Close.
 
-![](./images/CPR_4.png)
+![](images/CPR_4.png)
 
 Difference between CPR and BC shows how is closing price placed compared to the mid- range of the session. If close is near to the mid-range, the distance will be low. If close is far, the distance will be wide. This would be irrespective of the length or range of the bar and the trend in that session. We’ll come back to this discussion in a while.
 
-![](./images/CPR_5.png)
+![](images/CPR_5.png)
 
 Let’s discuss the next concept in CPR which is called TC.
 
@@ -73,21 +73,21 @@ Apne ko kya karna hai wo sab soch kar, Kisi ne bola ahca hai to acha hi hoga. So
 
 The idea of TC is to create the equidistance bands.
 
-![](./images/CPR_6.png)
+![](images/CPR_6.png)
 
 If the difference between CPR and BC is 1 point, TC will be placed at -1 point from CPR. If the distance between CPR and BC is -1, TC will be placed at +1 point from CPR.
 
-![](./images/CPR_7.png)
+![](images/CPR_7.png)
 
 Since calculation is CPR – BC and add back to CPR, the distance between CPR and BC will be a positive number if CPR line is placed above BC (Bullish Pivot). If CPR is below BC then difference will be a negative number (Bearish Pivot).
 
-![](./images/CPR_8.png)
+![](images/CPR_8.png)
 
 Meaning, the difference between CPR & BC, and CPR & TC will be equal. CPR will always be at center.
 
 If the difference is positive, TC will be placed above CPR and at same distance. If difference is negative, TC will be placed below CPR at same distance.
 
-![](./images/CPR_9.png)
+![](images/CPR_9.png)
 
 In simple words, CPR are equidistance bands created based on difference between pivot and mid-range of the previous trading session.
 
@@ -97,7 +97,7 @@ When the distance between the bands is narrow, it’s a narrow CPR. When distanc
 
 Have a look at the images below to get an idea about Narrow, too narrow, Wide and too wide CPR bands.
 
-![](./images/CPR_10.png)
+![](images/CPR_10.png)
 
 Ask yourself when will the bands will be narrow?
 
@@ -111,7 +111,7 @@ During strong trends, right?
 
 Narrow bands would mean the close was near the mid-range, trend even if strong during the day turned weak towards the close. Wide bands would mean trend was strong. This irrespective of trend and volatility of the session. Large length bar can also occur during strong trends, or high volatility.
 
-![](./images/CPR_11.png)
+![](images/CPR_11.png)
 
 If you explore these concepts further, you can read the following books:
 
@@ -129,7 +129,7 @@ Study the earlier day trend to understand the shape of bands.
 
 In this case, if the pivot price is bullish, the support level for next session will be nearer. If the pivot price is bearish, the support level will be deep.
 
-![](./images/CPR_12.png)
+![](images/CPR_12.png)
 
 When the price is away and bullish from the CPR bands – it’s a strong up trend.
 
@@ -153,7 +153,7 @@ You can plot them on noiseless chart as well. CPR is calculated based on previou
 
 This level is known as S2 support level in Pivot calculation.
 
-![](./images/CPR_13.png)
+![](images/CPR_13.png)
 
 It is more important that did you understand what it is. I have been able to develop many studies because of detail understanding of various studies. That way, every study can prove useful.
 
@@ -167,13 +167,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_7ezojh.jpg)
+![Meenalochani .](images/img_7ezojh.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -215,7 +215,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

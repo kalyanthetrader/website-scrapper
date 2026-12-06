@@ -37,7 +37,7 @@ Below is a daily candlestick chart of Nifty along with a 0.25% x 3 DT% breadth i
 
 Figure 10.25: Daily candlestick chart of Nifty along with 0.25% x 3 DT% breadth indicator on all sectors of NSE.
 
-![](./images/image-817.png)
+![](images/image-817.png)
 
 Breadth indicator reached the reading of 100 at point A. Price and breadth indicator corrected at B. In those few bearish candlesticks that appeared during the fall, all sectors turned to bearish swing and breadth indicator reading reached zero levels at C. It was followed by a reversal and uptrend in price at D.
 
@@ -45,7 +45,7 @@ Below is a daily candlestick chart of Nifty along with a 0.25% DT% breadth indic
 
 Figure 10.26: Daily candlestick chart of Nifty along with 0.25% DT% breadth indicator on all sectors of NSE.
 
-![](./images/image-818.png)
+![](images/image-818.png)
 
 Breadth indicator reading was at the extreme zone of 100 at point A. This was followed by consolidation (time correction) at A1. During this correction, the breadth indicator reached the lower extreme zone at B. The breadth indicator again reached the lower extreme at C that was followed by a rally in price at C1.
 
@@ -86,7 +86,7 @@ Here is a summary of the P&F based breadth indicator available in TradePoint sof
 
 Image 10.6: Breadth bar chart
 
-![](./images/image-819.png)
+![](images/image-819.png)
 
 Out of the four indicators, the X% breadth indicator would typically be the biggest score. Remember, DT% stocks will be also included in the X% calculation. And bullish anchor column stocks would also be a part of X%. Hence, the X% indicator would be a bigger number.
 
@@ -94,7 +94,7 @@ We can run the scanner on a group of stocks to read all these numbers for a grou
 
 Table 10.4: All P&F breadth indicators of all sectors
 
-![](./images/image-820.png)
+![](images/image-820.png)
 
 The table is sorted based on X-percent breadth. The table shows that all stocks from the realty index are in a column of X, 80% of stocks are in the breakout column and 10% are in bullish momentum. We can study each sector in this manner.
 
@@ -102,7 +102,7 @@ Below is an example of all breadth readings on all major NSE indices.
 
 Table 10.5: All P&F breadth indicators of all major NSE indices.
 
-![](./images/image-821.png)
+![](images/image-821.png)
 
 [Previous](../../breadth-indicators-pf/bullish-percent/index.md)
 
@@ -114,13 +114,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_xtemdy.jpg)
+![Meenalochani .](images/img_xtemdy.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -136,7 +136,7 @@ Inline Feedbacks
 
 View all comments
 
-![KRISHNANKUTTY NALINI](./images/img_9kaxf5.jpg)
+![KRISHNANKUTTY NALINI](images/img_9kaxf5.jpg)
 
 Member
 
@@ -176,7 +176,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

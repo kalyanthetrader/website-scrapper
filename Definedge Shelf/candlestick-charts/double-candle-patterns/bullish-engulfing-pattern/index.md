@@ -29,57 +29,57 @@ Since you know about the Piercing pattern, you will easily understand the Bullis
 
 Imagine that there is a downtrend and a bearish body candle appears.
 
-![](./images/image-188.png)
+![](images/image-188.png)
 
 Price gaps down in the next session. Price trend is bearish and there is a bearish continuation price action.
 
-![](./images/image-189.png)
+![](images/image-189.png)
 
 After opening lower, price rises in the second session and closes above the open of the previous session. That’s a solid bounce. Everything was bearish but bulls suddenly stroke. This pattern is a known as a bullish engulfing pattern.
 
-![](./images/image-190.png)
+![](images/image-190.png)
 
 Bullish Engulfing pattern is a two-candle pattern. The first candle is a bearish pattern that appeared in the downtrend. Second candle is a bullish candle that completely engulfs the body of the previous candle.
 
-![](./images/image-191.png)
+![](images/image-191.png)
 
 The pattern is similar to the Piercing pattern, but the price goes above the 50% of the previous body in case of Piercing pattern. In case of Bullish Engulfing, price goes above the body of the earlier candle and engulfs it. The Bullish Engulfing is a stronger pattern than the Piercing pattern. It is a bullish reversal pattern.
 
-![](./images/image-192.png)
+![](images/image-192.png)
 
 Shadows doesn’t matter much in this formation but the bodies shouldn’t be too narrow.
 
 Bullish Engulfing pattern gets invalidated if price falls below the bottom of the second candle.
 
-![](./images/image-193.png)
+![](images/image-193.png)
 
 Bullish Engulfing pattern is very similar to the Outside day or Key reversal day bar chart patterns. Major difference is that the Engulfing pattern engulfs the body of the earlier pattern. The bodies are more important in this formation.
 
 Below is an example of Bullish Engulfing pattern.
 
-![](./images/Bullish-engulfing-1024x513.png)
+![](images/Bullish-engulfing-1024x513.png)
 
 Bullish Engulfing pattern is a Hammer pattern happening over two candles. There is a ‘V’ shape reversal happened over two sessions.
 
-![](./images/image-194.png)
+![](images/image-194.png)
 
 We have learned about single candle patterns like Hammer and Doji. If any of the two candles in Engulfing pattern is one of those single candlestick patterns, it improves the probability and reliability of the pattern.
 
 For example, the Doji or Hammer are followed by the Engulfing pattern – it indicates the strong reversal and becomes the key reference price level.
 
-![](./images/image-195.png)
+![](images/image-195.png)
 
 See below chart. The first candle of bullish engulfing pattern is a Doji candlestick pattern in this formation.
 
-![](./images/Bullish-harami-cross-1-1024x527.png)
+![](images/Bullish-harami-cross-1-1024x527.png)
 
 **Wide Bodies**
 
-![](./images/image-196.png)
+![](images/image-196.png)
 
 When the body of second candle in the bullish Engulfing pattern is relatively high, it makes the pattern more reliable. It suggests that the bulls are strong and there is a strong demand at lower levels.
 
-![](./images/image-5.png)
+![](images/image-5.png)
 
 **Volume**
 
@@ -87,25 +87,25 @@ Higher volume in second candle makes the pattern more reliable. It indicates tha
 
 Bullish Engulfing is a stronger than the Piercing pattern.
 
-![](./images/image-6.png)
+![](images/image-6.png)
 
 **Mega Bullish Engulfing**
 
 If second body of the Engulfing pattern engulfs more than one body of the candle, it is a strong bullish reversal pattern. Let’s call it as Mega Bullish Engulfing pattern.
 
-![](./images/image-197.png)
+![](images/image-197.png)
 
 It shows that price is engulfing previous multiple sessions, hence there was a pause of consolidation after the downtrend followed by a strong bullish price action. It suggests a strong reversal.
 
 If the single candlestick patterns like Hammer, Doji or Star etc. are part the candles being engulfed, the pattern becomes stronger. If there are more lower shadows in the candles being Engulfed, the chances of strong bottom in place are high.
 
-![](./images/image-198.png)
+![](images/image-198.png)
 
 Mega Bullish Engulfing pattern is a strong and reliable bullish reversal pattern.
 
 Below is an example of Mega Bullish Engulfing pattern.
 
-![](./images/Bullish-Mega-Engulfing-1024x500.png)
+![](images/Bullish-Mega-Engulfing-1024x500.png)
 
 You will find the Bullish Engufing & Mega Bullish Engulfing pattern in the scanner as well as system designer section of Definedge software.
 
@@ -113,7 +113,7 @@ Lower shadow of candles indicated buying pressure from the lower level. Mega Bul
 
 Presence of doji indicate uncertainty, mainly among bears to continue the downtrend. Presence of large green engulfing candle indicate dominance of Bulls. Uncertainty + Dominance indicate high chances of trend reversal from bearish to bullish.
 
-![](./images/image-7.png)_Mega Bullish Engulfing Pattern engulf previous 5 candles Price Action. Previous candles were having lower wicks indicating buying from lower levels._
+![](images/image-7.png)_Mega Bullish Engulfing Pattern engulf previous 5 candles Price Action. Previous candles were having lower wicks indicating buying from lower levels._
 
 **Scanner Guide of Trade point for Bullish Engulfing Pattern:**
 
@@ -149,13 +149,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_g4w5p3.jpg)
+![Meenalochani .](images/img_g4w5p3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -197,7 +197,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Learn from Abhimanyu
@@ -26,7 +26,7 @@ Let’s now consider four charts of the same instrument. Take a pause after ever
 
 1% brick value daily Renko chart of Vakrangee
 
-![](./images/image-556.png)
+![](images/image-556.png)
 
 The above chart shows a strong trend line breakout and the price is moving in a strong uptrend. But it has already moved quite a bit.
 
@@ -38,7 +38,7 @@ Now, let’s see the next move.
 
 1% brick value daily Renko chart of Vakrangee.
 
-![](./images/image-558.png)
+![](images/image-558.png)
 
 In below chart, the price has moved up further even after the phenomenal run up of the previous chart.
 
@@ -48,7 +48,7 @@ Are you serious and comfortable with the stop loss?
 
 Let’s see what happened next.
 
-![](./images/image-557.png)
+![](images/image-557.png)
 
 Neither the sharp rally in the chart in the first chart, nor the kind of fall highlighted in the chart in the above chart could have been imagined. Bullish patterns have been invalidated, and a strong downtrend has emerged. Now it would appear that the price has fallen considerably and might  be trading at an important support or resistance.
 
@@ -56,7 +56,7 @@ So, should we buy now, and start accumulating?
 
 Let’s see what happened next.
 
-![](./images/image-559.png)
+![](images/image-559.png)
 
 As the above chart reveals, the price fall turned out to be a serious correction.
 
@@ -112,13 +112,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_rcx0kk.jpg)
+![Meenalochani .](images/img_rcx0kk.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -160,7 +160,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

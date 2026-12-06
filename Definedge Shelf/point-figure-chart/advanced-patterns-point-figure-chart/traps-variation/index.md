@@ -40,7 +40,7 @@ At times, pattern is strong, but stop-loss is not affordable. Follow-through pat
 
 Double-top buy pattern after Bear Trap is a Bullish Bear Trap Follow through pattern. Double Bottom sell pattern after Bull Trap is a Bearish Bull Trap Follow through pattern.
 
-![](./images/TOBD_1.png)
+![](images/TOBD_1.png)
 
 Follow-through works as a confirmation to the trap pattern and also provides affordable trading opportunity.
 
@@ -52,21 +52,21 @@ At times, pattern doesn’t get failed immediately, it happens after a column ma
 
 Double bottom sell followed by Double top buy after a column is a six-column Bear Trap variation pattern.
 
-![](./images/TOBD_2.png)
+![](images/TOBD_2.png)
 
 Double top buy followed by Double bottom sell after a column is a six-column Bull Trap variation pattern.
 
-![](./images/TOBD_3.png)
+![](images/TOBD_3.png)
 
 A P&F column represents a swing move. Remember, A six-column pattern on daily chart doesn’t mean six- day pattern. It shows a pattern over last six swing moves.
 
 If we draw a line connecting these swing points, it will look like below:
 
-![](./images/TOBD_4.png)
+![](images/TOBD_4.png)
 
 Let me show that removing P&F behind it
 
-![](./images/TOBD_5.png)
+![](images/TOBD_5.png)
 
 They look like Head and Shoulder and Inverted Head and Shoulder pattern. Essence of the bullish pattern is – bearish pattern is followed by a bullish pattern.
 
@@ -84,13 +84,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ip9hys.jpg)
+![Meenalochani .](images/img_ip9hys.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -106,7 +106,7 @@ Inline Feedbacks
 
 View all comments
 
-![NAGESH SHANKAR TIKARE](./images/img_9woa7r.jpg)
+![NAGESH SHANKAR TIKARE](images/img_9woa7r.jpg)
 
 Member
 
@@ -122,7 +122,7 @@ Can this be considered as bear trap variation?
 
 Reply
 
-![PRASHANT SHAH](./images/img_gqgqk2.jpg)
+![PRASHANT SHAH](images/img_gqgqk2.jpg)
 
 Author
 
@@ -169,7 +169,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

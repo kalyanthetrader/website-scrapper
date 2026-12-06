@@ -47,11 +47,11 @@ Let’s explore the concept further. Using Disparity index indicator, we are try
 
 correction.
 
-![](./images/DIP_0.png)
+![](images/DIP_0.png)
 
 It would be a sensible idea to buy stocks on pullback when their higher timeframe trend is bullish and strong.
 
-![](./images/DIP_1.png)
+![](images/DIP_1.png)
 
 Let’s call it DIP (Disparity Index Pullback) pattern.
 
@@ -73,11 +73,11 @@ To run above conditions on one scanner in TradePoint,
 
 Go to -> Matrix ->Multi-timeframe Systems -> P&F Multi-timeframe System Matrix.
 
-![](./images/DIP_2.png)
+![](images/DIP_2.png)
 
 Select conditions for different box-values as per strategy discussed above.
 
-![](./images/DIP_3.png)
+![](images/DIP_3.png)
 
 Scoring method: When a scrip qualifies the condition defined on a box-value, score is 1. Else it is 0. When total score is 4, the scrip is qualified for conditions defined on multiple-box values.
 
@@ -97,13 +97,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_jk10x4.jpg)
+![Meenalochani .](images/img_jk10x4.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -145,7 +145,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

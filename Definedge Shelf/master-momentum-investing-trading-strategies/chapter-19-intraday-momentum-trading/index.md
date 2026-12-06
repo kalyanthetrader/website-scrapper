@@ -77,7 +77,7 @@ I analysed trading sessions by breaking them down into their candlestick chart c
 
 Refer to Image 19.1 for a visual explanation of this concept.
 
-![](./images/Image-19_1-Candle-bifurcation.png)
+![](images/Image-19_1-Candle-bifurcation.png)
 
 Image 19.1: Candle bifurcation.
 
@@ -85,7 +85,7 @@ Breaking down a candlestick provides insights into the nature of the session and
 
 A candlestick represents a combination of trend (the body) and volatility (the shadows). The shadows can further be broken down as the upper shadow (indicating supply) and the lower shadow (indicating demand). The total range of the candlestick encompasses both the body (trend) and the shadows, offering a complete view of the session's dynamics.
 
-![](./images/Image-19_2-Candle-bifurcation.jpg)
+![](images/Image-19_2-Candle-bifurcation.jpg)
 
 Image 19.2: Candle bifurcation.
 
@@ -101,7 +101,7 @@ The PBR Band consists of three blue lines on the chart, representing:
 - B for Body
 - R for Range
 
-![](./images/Image-19_3-PBR.png)
+![](images/Image-19_3-PBR.png)
 
 Image 19.3: PBR.
 
@@ -119,7 +119,7 @@ The sequence of the PBR lines may vary, and they are not equidistant. If the pri
 - Price below the PBR band: Bearish
 - Price within the PBR band: Sideways
 
-![](./images/Image-19_4-Bullish-and-Bearish-PBR.png)
+![](images/Image-19_4-Bullish-and-Bearish-PBR.png)
 
 Image 19.4: Bullish and Bearish PBR.
 
@@ -132,7 +132,7 @@ The distance between the PBR lines is a critical indicator:
 
 The T-Line, represented by a yellow line on the chart, reflects the strength of bullish or bearish sentiment in the market.
 
-![](./images/Image-19_5-T-Line.png)
+![](images/Image-19_5-T-Line.png)
 
 Image 19.5: T-Line.
 
@@ -151,13 +151,13 @@ The T-Line also serves as a significant support or resistance level, making it a
 
 The D Pivot tool features two C lines: the Green Line, representing bullish levels, and the Red Line, representing bearish levels.
 
-![](./images/Image-19_6-C-Line.png)
+![](images/Image-19_6-C-Line.png)
 
 Image 19.6: C Line.
 
 Refer to Candles A and B in Image 19.7 for illustration.
 
-![](./images/Image-19_7-Candle-A-and-B-with-same-range.jpg)
+![](images/Image-19_7-Candle-A-and-B-with-same-range.jpg)
 
 Image 19.7: Candle A and B with same range.
 
@@ -182,7 +182,7 @@ This dynamic placement provides meaningful insights into market conditions, help
 
 The R Line is a resistance pivot line plotted above the previous closing price, while the S Line is a support pivot line plotted below the previous closing price. Both are calculated based on the range of the previous session.
 
-![](./images/Image-19_8-R-S-levels.png)
+![](images/Image-19_8-R-S-levels.png)
 
 Image 19.8: R & S levels.
 
@@ -194,7 +194,7 @@ Price moving above R indicates strength and signals a strong upward trend. Price
 
 Image 19.9 illustrates how D-Pivot lines appear on a chart.
 
-![](./images/Image-19_9-D-Pivot-levels.png)
+![](images/Image-19_9-D-Pivot-levels.png)
 
 Image 19.9: D Pivot levels.
 
@@ -233,7 +233,7 @@ The placement and sequence of D-Pivot lines vary based on the range, trend, and 
 
 Refer to the markings in Image 19.10 for visual clarity.
 
-![](./images/Image-19_10-Nifty-15-min-Candlestick-chart-with-D-Pivot-levels.png)
+![](images/Image-19_10-Nifty-15-min-Candlestick-chart-with-D-Pivot-levels.png)
 
 Image 19.10: Nifty 15-min Candlestick chart with D Pivot levels.
 
@@ -241,7 +241,7 @@ D-Pivot can be plotted on any charting method, offering flexibility and valuable
 
 Image 19.11 displays an intraday Point & Figure chart of Bank Nifty, illustrating D-Pivot levels across five trading sessions.
 
-![](./images/Image-19_11-Bank-Nifty-0_10-x-3-One-min-Point-Figure-chart-with-D-Pivot-levels.png)
+![](images/Image-19_11-Bank-Nifty-0_10-x-3-One-min-Point-Figure-chart-with-D-Pivot-levels.png)
 
 Image 19.11: Bank Nifty 0.10%% x 3 One-min Point & Figure chart with D Pivot levels.
 
@@ -305,7 +305,7 @@ This tool offers a clear and dynamic way to assess the market's directional bias
 
 Refer to Image 19.12 for a visual representation of this concept.
 
-![](./images/Image-19_12-Nifty-50-0_05-x-3-One-min-Renko-chart.jpg)
+![](images/Image-19_12-Nifty-50-0_05-x-3-One-min-Renko-chart.jpg)
 
 Image 19.12: Nifty 50 0.05%% x 3 One-min Renko chart with Intra brick zone indicator.
 
@@ -313,7 +313,7 @@ Image 19.12 illustrates the Intraday Brick Zone Indicator, which stayed bullish 
 
 This indicator can also be combined with the D-Pivot study for enhanced analysis. Refer to Image 19.13.
 
-![](./images/Image-19_13-Nifty-50-0_05-x-3-One-min-Renko-chart.jpg)
+![](images/Image-19_13-Nifty-50-0_05-x-3-One-min-Renko-chart.jpg)
 
 Image 19.13: Nifty 50 0.05%% x 3 One-min Renko chart with Intra brick zone indicator and D Pivot levels.
 
@@ -478,7 +478,7 @@ Since this is an intraday trading system, close all positions by 3:20 PM or near
 
 This structured and disciplined approach ensures effective participation in momentum-driven markets while managing risk efficiently.
 
-![](./images/Image-19_14-OBEROIRLTY-0_15-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-19_14-OBEROIRLTY-0_15-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 19.14: OBEROIRLTY 0.15% x 3 One-min Point & Figure chart.
 
@@ -488,7 +488,7 @@ To highlight the raw price action, Image 19.14 is presented without additional s
 
 Refer to Image 19.15 for further insights.
 
-![](./images/Image-19_15-NATIONALUM-0_15-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-19_15-NATIONALUM-0_15-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 19.15: NATIONALUM 0.15% x 3 One-min Point & Figure chart with D Smart line and D Pivot lines.
 
@@ -498,7 +498,7 @@ This pattern was followed by a Bearish Anchor Column, and the stock stayed below
 
 Refer to Image 19.16 for further analysis.
 
-![](./images/Image-19_16-BSE-0_15-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-19_16-BSE-0_15-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 19.16: BSE 0.15% x 3 One-min Point & Figure chart with D Pivot lines and D Smart indicator.
 
@@ -520,7 +520,7 @@ Avoid bearish trades in stocks with bullish momentum and bullish trades in stock
 
 See Image 19.17.
 
-![](./images/Image-19_17-ATGL-0_15-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-19_17-ATGL-0_15-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 19.17: ATGL 0.15% x 3 One-min Point & Figure chart with D Smart (6) indicator.
 
@@ -530,7 +530,7 @@ Simple patterns, combined with the D Smart line as a filter, can be an effective
 
 Additionally, Renko chart patterns can also be utilised to trade momentum stocks effectively. Refer to Image 19.18.
 
-![](./images/Image-19_18-BIOCON-0_25-brick-value-One-min-Renko-chart.jpg)
+![](images/Image-19_18-BIOCON-0_25-brick-value-One-min-Renko-chart.jpg)
 
 Image 19.18: BIOCON 0.25% brick value One-min Renko chart with D Smart (40) line.
 
@@ -540,7 +540,7 @@ This was followed by Bullish One-Back and Bullish Swing Breakout patterns, with 
 
 Even if you are not trading on Renko charts, keeping track of the Intra Brick Zone indicator can provide valuable insights and enhance your analysis.
 
-![](./images/Image-19_19-BIOCON-0_25-brick-value-One-min-Renko-chart.jpg)
+![](images/Image-19_19-BIOCON-0_25-brick-value-One-min-Renko-chart.jpg)
 
 Image 19.19: BIOCON 0.25% brick value One-min Renko chart with D Smart (6) indicator.
 
@@ -564,7 +564,7 @@ This is where noiseless charts become indispensable. By filtering out noise, the
 
 In fact, noiseless charts make tick timeframes more amenable. Refer to Image 19.20 for an example.
 
-![](./images/Image-19_20-PEL-0_15-x-3-box-value-Tick-PF-chart.jpg)
+![](images/Image-19_20-PEL-0_15-x-3-box-value-Tick-PF-chart.jpg)
 
 Image 19.20: PEL 0.15% x 3 box value Tick P&F chart with PMOX (3,10) indicator.
 
@@ -576,13 +576,13 @@ All strategies and setups discussed for the one-minute timeframe are equally app
 
 Refer to Images 19.21 and 19.22 for additional examples and observations on tick timeframe charts.
 
-![](./images/Image-19_21-BANKNIFTY-0_05-x-3-box-value-Tick-PF-chart.jpg)
+![](images/Image-19_21-BANKNIFTY-0_05-x-3-box-value-Tick-PF-chart.jpg)
 
 Image 19.21: BANKNIFTY 0.05% x 3 box value Tick P&F chart with D Smart (6) indicator.
 
 Image 19.21 displays a Bank Nifty chart on a tick timeframe, featuring a Bearish Turtle Breakout below the D Smart line, followed by a Bearish IFT pattern.
 
-![](./images/Image-19_21A-LUPIN-0_15-x-3-box-value-Tick-PF-chart.jpg)
+![](images/Image-19_21A-LUPIN-0_15-x-3-box-value-Tick-PF-chart.jpg)
 
 Image 19.21A: LUPIN 0.15% x 3 box value Tick P&F chart with PMOX (3,10) indicator.
 
@@ -655,7 +655,7 @@ Recommended Settings for Options Charts
 
 Refer to Image 19.22 for an example.
 
-![](./images/Image-19_22-Nifty-26-Dec-2024-23500-CE-1-x-3-One-min-Point-Figure-chart.png)
+![](images/Image-19_22-Nifty-26-Dec-2024-23500-CE-1-x-3-One-min-Point-Figure-chart.png)
 
 Image 19.22: Nifty 26-Dec-2024 23500 CE 1% x 3 One-min Point & Figure chart with D Smart (6) indicator.
 
@@ -667,7 +667,7 @@ The setups on the call option chart indicate bullish opportunities, aiding in bu
 
 Refer to Image 19.23 for an example of bearish setups.
 
-![](./images/Image-19_23-Nifty-26-Dec-2024-24600-PE-1-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-19_23-Nifty-26-Dec-2024-24600-PE-1-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 19.23: Nifty 26-Dec-2024 24600 PE 1% x 3 One-min Point & Figure chart with D Smart (6) indicator.
 
@@ -775,7 +775,7 @@ You can manage the trade by riding the trend with the D Smart indicator or booki
 
 See Image 19.24.
 
-![](./images/Image-19_24-DRREDDY-26-Dec-2024-1300-CE-3-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-19_24-DRREDDY-26-Dec-2024-1300-CE-3-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 19.24: DRREDDY 26-Dec-2024 1300 CE 3% x 3 One-min Point & Figure chart with D Smart (6) indicator.
 
@@ -794,7 +794,7 @@ When the underlying instrument experiences a sideways trend, even in the short t
 
 Refer to Image 19.25.
 
-![](./images/Image-19_25-NATIONALUM-26-Dec-2024-250-PE-1-x-3-One-min-Point-Figure-chart.jpg)
+![](images/Image-19_25-NATIONALUM-26-Dec-2024-250-PE-1-x-3-One-min-Point-Figure-chart.jpg)
 
 Image 19.25: NATIONALUM 26-Dec-2024 250 PE 1% x 3 One-min Point & Figure chart with D Smart (6) indicator.
 
@@ -834,7 +834,7 @@ I encourage you to observe and study this method of trading anchor instruments. 
 
 Anchor instrument trading method typically offers a moderate success ratio but excels with a favourable risk-to-reward ratio. Develop the discipline to book losses, when necessary, as this is a critical aspect of risk management and successful trading. Manage risk effectively; the market rewards disciplined traders. Diversifying a momentum portfolio across different asset classes can help reduce portfolio drawdowns and achieve stable growth. In the next chapter, we will explore momentum trading in commodities.
 
-![](./images/image-19.png)
+![](images/image-19.png)
 
 Me: Does that mean you only trade on days when there is momentum?
 
@@ -862,13 +862,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_68kmlo.jpg)
+![Meenalochani .](images/img_68kmlo.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -910,7 +910,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

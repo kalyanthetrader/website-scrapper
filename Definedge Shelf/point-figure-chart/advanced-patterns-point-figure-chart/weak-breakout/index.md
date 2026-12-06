@@ -28,13 +28,13 @@ by **PRASHANT SHAH** -
 
 Basic formations display breakout. If a bullish breakout lacks the strength to carry the move further and reverses immediately to form the column of 'O', it indicates the weakness in the pattern and demands further investigation. There is a possibility of false breakout and it can turn out to be the trap going forward. We can define it using a combination of columns.
 
-![](./images/image-181.png)
+![](images/image-181.png)
 
 If there are only one or two boxes of ‘X’ after a Double Top Buy signal and if the price flips to a column of ‘O’ thereafter, such a pattern is defined as a Weak Bullish Breakout. Similarly, if price forms just one or two 'O's after Double Bottom Sell signal and changes the column to 'X', then it is defined as a Weak Bearish Breakout (see above Image). The weak breakout points can be the reference points for further analysis. It is a potential trap formation if price continues in the same column. A consolidation phase can have a series of weak breakouts.
 
 Below is a 3% P&F chart of Reliance Infra.
 
-![](./images/image-182.png)
+![](images/image-182.png)
 
 Weak breakouts are shown by a box around the column. Arrow shows that price could not travel more than 2 boxes after the breakout, indicating the weakness of the breakout.
 
@@ -50,13 +50,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_0gcrsy.jpg)
+![Meenalochani .](images/img_0gcrsy.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -72,7 +72,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Swing Failure: BMR Setup \| Definedge Securities Shelf
 
@@ -110,7 +110,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

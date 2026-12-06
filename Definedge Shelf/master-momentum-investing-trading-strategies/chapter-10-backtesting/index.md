@@ -59,11 +59,11 @@ Have a look at the table 10.1 featured below. It captures the 3-year performance
 
 Table 10.1: 3-year rolling returns of the MIP-12 strategy from 2001 to 2022.
 
-![](./images/Table-10_1-3-year-rolling-returns-of-the-MIP-12-strategy-from-2001-to-2022.jpg)
+![](images/Table-10_1-3-year-rolling-returns-of-the-MIP-12-strategy-from-2001-to-2022.jpg)
 
 The strategy has outperformed more often than not. Chart 10.1 shows the CAGR comparison of the strategy with the benchmark Nifty 500 index.
 
-![](./images/Image-10_1-3-year-CAGR-comparison-of-MIP-12-strategy-with-Nifty-500-index.jpg)
+![](images/Image-10_1-3-year-CAGR-comparison-of-MIP-12-strategy-with-Nifty-500-index.jpg)
 
 Image 10.1: 3-year CAGR comparison of MIP-12 strategy with Nifty 500 index.
 
@@ -81,7 +81,7 @@ However, we must understand that this is a buy-and-hold investment method. The d
 
 Interestingly, if the same strategy had been initiated during the middle of the 2008 downtrend, for example, in July 2008, it would have outperformed the benchmark with a CAGR of over 18%, while the drawdown was significantly reduced to approximately 25%.
 
-![](./images/Image-10_2-Equity-curve-of-MIP-12-strategy-from-1st-July-2008-till-30th-June-2011.jpg)
+![](images/Image-10_2-Equity-curve-of-MIP-12-strategy-from-1st-July-2008-till-30th-June-2011.jpg)
 
 Image 10.2: Equity curve of MIP-12 strategy from 1st July 2008 till 30th June 2011.
 
@@ -109,7 +109,7 @@ Table 10.2 shows the backtesting data of the MIP-12 strategy from 1st January 20
 
 Table 10.2: Month- and Year-wise Total P&L Data for Strategy MIP-12, Backtested on the Nifty 500 Universe from 1st January 2017 to 30th September 2024.
 
-![](./images/Table-10_2-Month-and-Year-wise-Total-PL-Data.png)
+![](images/Table-10_2-Month-and-Year-wise-Total-PL-Data.png)
 
 Below are the statistics:
 
@@ -153,7 +153,7 @@ Featured below is an example of a strategy using the RSI indicator in the above 
 
 Table 10.3: Month- and Year-wise Total P&L Data for Strategy MIP-38, Backtested on the Nifty 500 Universe from 1st January 2017 to 30th September 2024.
 
-![](./images/Table-10_3-Month-and-Year-wise-Total-PL-Data.png)
+![](images/Table-10_3-Month-and-Year-wise-Total-PL-Data.png)
 
 Below are the statistics:
 
@@ -186,7 +186,7 @@ Below are the data of the MIP-12 strategy with the weekly rebalancing method sin
 
 Table 10.4: Month- and Year-wise Total P&L Data for Strategy MIP-12 with weekly rebalancing method, Backtested on the Nifty 500 Universe from 1st January 2017 to 30th September 2024.
 
-![](./images/Table-10_4-Month-and-Year-wise-Total-PL-Data.png)
+![](images/Table-10_4-Month-and-Year-wise-Total-PL-Data.png)
 
 Below are the statistics:
 
@@ -232,7 +232,7 @@ Here are the strategy details:
 
 Table 10.5: Month- and Year-wise Total P&L Data for Strategy MIP-12, Backtested on the Nifty Mid-Small 400 Universe from 1st January 2020 to 30th September 2024.
 
-![](./images/Table-10_5-Month-and-Year-wise-Total-PL-Data.png)
+![](images/Table-10_5-Month-and-Year-wise-Total-PL-Data.png)
 
 Below are the statistics:
 
@@ -284,7 +284,7 @@ Below are the strategy details:
 
 Table 10.6: Month- and Year-wise Total P&L Data for Strategy MIP-38, Backtested on the Nifty 50 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-10_6-Month-and-Year-wise-Total-PL-Data.jpg)
+![](images/Table-10_6-Month-and-Year-wise-Total-PL-Data.jpg)
 
 Here are the statistics:
 
@@ -337,7 +337,7 @@ Below are the strategy details:
 
 Table 10.7: Month- and Year-wise Total P&L Data for Strategy MIP-12, Backtested on the Alpha 50 Universe from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-10_7-Month-and-Year-wise-Total-PL-Data.png)
+![](images/Table-10_7-Month-and-Year-wise-Total-PL-Data.png)
 
 Below are the statistics:
 
@@ -390,7 +390,7 @@ Below are the strategy details:
 - Number of stocks: 10
 - Exit Rank: 20
 
-![](./images/Image-10_3-Performance-chart-of-MIP-12-strategy.jpg)
+![](images/Image-10_3-Performance-chart-of-MIP-12-strategy.jpg)
 
 Image 10.3: Performance chart of MIP-12 strategy on ETFs from 1st January 2021 to 30th September 2024.
 
@@ -507,7 +507,7 @@ I selected data from 2001 for backtesting to encompass a longer time frame and c
 
 Refer to Image 10.4, which displays the Nifty 500 chart annotated with key events over this period.
 
-![](./images/Nifty-10_4-Nifty-500-index-chart.jpg)
+![](images/Nifty-10_4-Nifty-500-index-chart.jpg)
 
 Nifty 10.4: Nifty 500 index chart of the backtesting period annotated with key events.
 
@@ -593,7 +593,7 @@ Through backtesting, many concepts may prove redundant, but studying this behavi
 
 It is essential to backtest your strategies and learn from the process. However, there is no such thing as a perfect strategy, and no one can provide you with one. You can customise and design your momentum investing plan. With your chosen rebalance period and date, you can create a truly unique strategy. The data presented in this book reflects my interpretation and should not be used as a basis for investment decisions. The strategies discussed are meant to serve as a starting point for you to backtest, refine, and analyse your own trading approaches.
 
-![](./images/image-12.png)
+![](images/image-12.png)
 
 Me: The backtesting results will change based on the date selected, right?
 
@@ -631,13 +631,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_6dyjsk.jpg)
+![Meenalochani .](images/img_6dyjsk.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -679,7 +679,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

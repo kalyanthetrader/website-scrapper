@@ -40,11 +40,11 @@ We discussed in the construction part that column switchover happens in P&F char
 
 As explained in below Image, in positive column reversal, column of 'O' turns to column of 'X' and in negative column reversal, column of 'X' turns to column of 'O'.
 
-![](./images/image-31.png)
+![](images/image-31.png)
 
 Column reversal is a key feature of P&F charts. Interestingly, it is a pattern that is formed at every column. We discussed earlier that any column in a three-box reversal chart will have at least three boxes in it; hence, this formation takes place at the occurrence of the third box in every column. So, the third box-price of every column is a price that qualifies the formation (see below Image ).
 
-![](./images/image-32.png)
+![](images/image-32.png)
 
 P&F charts can be plotted using other than three-box reversal values also. In such cases, the first, second or fifth box of every new column in case of 1-box, 2-box and 5-box reversal chart, will be the qualifying price. As discussed in the construction part, at any point in time, we know the reversal price where the column will be changed. Hence, the box-price that will qualify the column reversal pattern is always known in advance.
 
@@ -54,17 +54,17 @@ P&F charts are basically swing charts. Every time a column is turned to 'O' or a
 
 Basic Buy and Sell signals of P&F charts are known as Double Top Buy and Double Bottom Sell patterns. Name is unfortunate because Double Top is a bearish formation and Double Bottom is a bullish formation in traditional technical analysis, which is exactly the opposite in case of P&F. In the usual price–time charts, Double Top is when two peaks are at similar position and price trades below neckline of the pattern, and the pattern is Double Bottom when two bottoms are formed at identical levels and price trades above the neckline of the pattern, as shown in Image below.
 
-![](./images/image-33.png)
+![](images/image-33.png)
 
 P&F Double Top is a bullish pattern and Double Bottom is a bearish pattern, which are also known as basic Buy and basic Sell signals, respectively. P&F Double Top is a Buy signal that indicates that price has tested previous top and broken out. In the same way, P&F Double Bottom is a Sell signal that is formed when previous bottom gets broken.
 
-![](./images/image-36.png)![](blob:https://shelf.definedgesecurities.com/a5b7915a-3cec-4a98-b4fb-42b56df6b885)
+![](images/image-36.png)![](blob%3Ahttps%3A/shelf.definedgesecurities.com/a5b7915a-3cec-4a98-b4fb-42b56df6b885)
 
 Double Top Buy is a three-column pattern which is formed when a column of ‘X’ exceeds immediate previous column of ‘X’. It is basically a breakout above a previous swing high and the signal is generated when the price moves one box above the high of the previous column of ‘X’. In the same way, Double Bottom Sell is a three-column formation that shows downside breakout of previous swing low. It is formed when column of 'O' falls below immediate previous column of 'O'.
 
 It is important to understand that the breakout happens when a new box is plotted above top of previous column of 'X' in case of Buy pattern and below low of previous column of 'O' for Sell pattern.
 
-![](./images/image-37.png)
+![](images/image-37.png)
 
 See patterns in the chart we plotted while discussing the construction. A Double Top Buy signal gets generated when price goes above 100. It is not a Double Top pattern unless price marks a box above previous column of 'X'. In the second figure in the image, Double Bottom Sell signal gets generated when box-price of 60 is marked. So, the formation is objective in nature and there cannot be an argument over its occurrence; whether and how to trade them is a separate discussion.
 
@@ -74,23 +74,23 @@ either it will be above previous column of 'X' or not, hence either it will be a
 
 To begin with, when you are looking at a column of 'X', just compare it with the immediate previous column of 'X' to mark the Double Top Buy signals. Below Figure shows the Double Top formations in the 10 x 3 P&F chart of Bajaj Auto.
 
-![](./images/image-39.png)
+![](images/image-39.png)
 
 There is no Double Top Buy signal in column A because high price of that column is not above high price of its previous column of 'X'. There is no Buy signal in column B as well for the same reason. But high price of column C has gone above high price of column B, hence it qualifies for the Double Top Buy formation at box-price when it crossed higher price of column B. Column D and column E also qualify for Double Top Buy signals. There is no Buy pattern in column F. Column G and H qualify for Buy pattern. Column I and J do not qualify.
 
 To mark the Sell signals, a column of 'O' should be compared with immediate previous column of 'O'. Figure below shows only Double Bottom Sell signals in the 10 x 3 P&F chart of Bajaj Auto.
 
-![](./images/image-40.png)
+![](images/image-40.png)
 
 There is no Double Bottom Sell signal at column A because it is at the same level of the previous bottom of 'O'. There is no sell signal in column B as well, because it is not below the low of its previous column of 'O'. The Double Bottom Sell signal is marked at column C at box-price when it fell below low price of column B. There are Double Bottom Sell signals in columns D, E, F, G and H, because low price of each column is below the low price of its immediate previous column of 'O'. A sell signal is marked as soon as a new box of 'O' gets formed below the low of its previous column of 'O'.
 
 The criteria of breakout are certain; hence, it is possible to know in advance about the box-price that would generate the signal. See the first chart of Image 1.2.6. Current box-price is 90; a Double Top Buy signal will be generated if box-price of 100 is marked. In the second chart of the same image, recent box-price is 70; a Double Bottom Sell signal will be formed if price falls below 60. So the price level at which the Buy or Sell signal will be formed is always known in advance.
 
-![](./images/image-41.png)
+![](images/image-41.png)
 
 Double Top Buy and Double Bottom Sell signals are the most basic P&F formations that display swing breakouts. When a column of 'X' rises above previous column 'X', it is basically a bullish swing breakout and a column of 'O' going below previous column of 'O' is a bearish swing breakout. The first column of these three-column formations represents a trend. The second column represents correction and the third represents breakout or resumption of previous trend.
 
-![](./images/image-42.png)
+![](images/image-42.png)
 
 Hence, a bullish swing breakout is a Buy signal and Bearish swing breakout is a Sell signal. So it is possible to mark a P&F chart with clear Buy-Sell signals. Can one trade these simple patterns? Can a swing trading method using these objective signals be designed? Wait … there is more to discuss before we come to that.
 
@@ -98,7 +98,7 @@ Hence, a bullish swing breakout is a Buy signal and Bearish swing breakout is a 
 
 Figure below shows a three-box reversal P&F chart of Nifty daily price plotted with 20-point box- value. There are 17 columns of 'X' and 16 columns of 'O' in this chart, of which a Double Top buy pattern has been formed in 10 columns of 'X' and Double Bottom Sell pattern has formed in only 7 columns of 'O'. Signals are marked on the chart.
 
-![](./images/image-44.png)
+![](images/image-44.png)
 
 In a P&F chart, column of ‘X’ appears after column of ‘O’ and vice versa. Hence, on a given time period, a P&F chart will have equal number of ‘X’ and ‘O’ column. The P&F method compresses the price data and presents a larger picture of price behavior plotted across several columns. Insignificant data are ignored while plotting, so we say they are noise-free and can result in increased productivity of trades. Now you know that not every column generates even basic Buy or Sell signal!
 
@@ -108,25 +108,25 @@ P&F charts are best swing charts. As explained earlier, 'X' when turned to colum
 
 below. The first figure is a P&F chart and the second is a chart drawn with line connecting the top of every column of 'X' and the bottom of every column of 'O', which are the important swing points. The same lines are shown in the third figure by removing the P&F chart.
 
-![](./images/image-45.png)
+![](images/image-45.png)
 
 So, basically a P&F chart is a curve-less line chart showing the swing points. If lines are drawn instead of columns, then a P&F chart of figure 1 will look like figure 3. Given below are charts that explain
 
 the importance of this. Below is a line chart of Tata Motors drawn by connecting the daily closing prices during late 2015.
 
-![](./images/image-46.png)
+![](images/image-46.png)
 
 Below is a 0.25% x 3 P&F chart of the same line chart of Tata Motors. Basic Buy-Sell signals are marked in the chart. Patterns that are quite difficult to define on the line chart can be easily defined on P&F.
 
-![](./images/image-47.png)
+![](images/image-47.png)
 
 If swing points of the P&F chart shown in above chart are connected, then it will look like chart shown below. Compare it with the line chart shown above and you will observe that a lot of noise is removed, besides availability of simple and objective patterns.
 
-![](./images/image-48.png)
+![](images/image-48.png)
 
 The chart explains the importance of noise-free plotting and simple unmatchable formations that P&F throws. Noise can be removed further if box-value is increased. Below is the same chart plotted with 0.75% x 3 parameters. The entire formation is confined to four columns!! So sensitivity of P&F charts can be defined and altered by the user by changing the box-size.
 
-![](./images/image-49.png)
+![](images/image-49.png)
 
 Using different box-values produces different setups. Box-value with 1% will show lesser columns than box-value 0.25% – the latter will have more noise and more information.
 
@@ -144,13 +144,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_h3w42o.jpg)
+![Meenalochani .](images/img_h3w42o.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -166,7 +166,7 @@ Inline Feedbacks
 
 View all comments
 
-![SAMEER MANOHAR WAKDE](./images/img_5sj9zd.jpg)
+![SAMEER MANOHAR WAKDE](images/img_5sj9zd.jpg)
 
 Member
 
@@ -180,7 +180,7 @@ Well explained
 
 Reply
 
-![PRASHANT SHAH](./images/img_rk5a5w.jpg)
+![PRASHANT SHAH](images/img_rk5a5w.jpg)
 
 Author
 
@@ -201,7 +201,7 @@ Prashant
 
 Reply
 
-![HEMANGI SACHIN KARMARKAR](./images/img_j9ig7b.jpg)
+![HEMANGI SACHIN KARMARKAR](images/img_j9ig7b.jpg)
 
 Member
 
@@ -215,7 +215,7 @@ Nicely explained
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -236,7 +236,7 @@ Prashant
 
 Reply
 
-![DIVY VISHNUBHAI CHAUDHARI](./images/img_fnjhz1.jpg)
+![DIVY VISHNUBHAI CHAUDHARI](images/img_fnjhz1.jpg)
 
 Member
 
@@ -250,7 +250,7 @@ DIVY VISHNUBHAI CHAUDHARI
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -271,7 +271,7 @@ Prashant
 
 Reply
 
-![DINESH KUMAR](./images/img_2q2a4s.jpg)
+![DINESH KUMAR](images/img_2q2a4s.jpg)
 
 Member
 
@@ -289,7 +289,7 @@ DINESH KUMAR
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -312,7 +312,7 @@ Prashant
 
 Reply
 
-![NITIN RAWAT](./images/img_21a079.jpg)
+![NITIN RAWAT](images/img_21a079.jpg)
 
 Member
 
@@ -326,7 +326,7 @@ simple yet effective…actually noiseless..
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -347,7 +347,7 @@ Prashant
 
 Reply
 
-![Rama KrishnaJagarapu](./images/img_odhx01.jpg)
+![Rama KrishnaJagarapu](images/img_odhx01.jpg)
 
 Member
 
@@ -387,7 +387,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

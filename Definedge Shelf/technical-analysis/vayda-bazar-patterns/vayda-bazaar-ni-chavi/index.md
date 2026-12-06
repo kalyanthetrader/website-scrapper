@@ -21,13 +21,13 @@ by **PRASHANT SHAH** -
 
 'Vayda Bazaar ni Chavi' is a Gujarati handwritten book by Mr Kanti Parekh (fondly known as Kanti kaka), during the early nineties. He was a disciple of Mahatma Gandhi as a freedom fighter at the age of 11.
 
-![](./images/image-110.png)
+![](images/image-110.png)
 
 **VAYDA BAJAAR NI CHAVI**
 
 **_Dhruv tare par achal nishani_**
 
-![](./images/image-111.png)
+![](images/image-111.png)
 
 _Vayda Bazaar ni chavi_ is a Gujarati handwritten book by Mr Kanti Parekh (fondly known as Kanti kaka), during early nineties. He was a disciple of Mahatma Gandhi as a freedom fighter at the age of 11. He developed interest in trading markets and started manually maintaining charts.
 
@@ -41,7 +41,7 @@ Name of the patterns and other terminologies which are in Gujarati are kept the 
 
 Most of the patterns explained in the book are similar to popular candlestick patterns but these patterns are identified based on their appearance with regards to swing top and bottom price levels. There are also sone finer points which can help reader to improve on their reading of candlestick price patterns.
 
-![](./images/image-112.png)
+![](images/image-112.png)
 
 **General rules of trading explained in the book:**
 
@@ -75,7 +75,7 @@ Below is a brief explanation of 22 patterns explained in the book. Each pattern 
 - In the current session, price makes new low during the open, but recovers later
 - Price closes above previous session's open or close, whichever is higher
 
-![](./images/image-113.png)
+![](images/image-113.png)
 
 Gangotri is a strong bullish reversal pattern and shows the strength of the bulls. The pattern remains valid as long as bottom price of the current session is protected.
 
@@ -90,7 +90,7 @@ The opposite of Gangotri is a Gangotri A pattern. Below are the rules of the pat
 - Price makes new high during the current session open, but falls again
 - Price closes below the previous session's open or close, whichever is lower
 
-![](./images/image-114.png)
+![](images/image-114.png)
 
 Gangotri A is a strong bearish reversal pattern. There is a possibility of consolidation but price is expected to turn bearish after formation of Gangotri A. The pattern remains valid as long as price remains below the high price of the current session. Sell with stop-loss placed at 3 steps above the high of the pattern.
 
@@ -106,7 +106,7 @@ Below are the rules of the pattern.
 - Price recovers during current week and closes higher
 - Price manages to close above high price of previous week or closing price of earlier week, whichever is higher
 
-![](./images/image-115.png)
+![](images/image-115.png)
 
 It is a strong bullish breakout pattern that indicates mid-term strength in the price. The pattern remains valid unless bottom of the pattern gets broken.
 
@@ -120,7 +120,7 @@ Below are the rules of the pattern.
 - Price closes near the low in the current week
 - It manages to close below low price of previous week or closing price of earlier week, whichever is lower
 
-![](./images/image-116.png)
+![](images/image-116.png)
 
 Aariya is a bearish breakout pattern that remain valid unless price goes above the high price of the week.
 
@@ -135,7 +135,7 @@ Below are the rules of the Uchchalan pattern.
 - In the current session, price falls below the previous session bottom
 - Bulls manages to recover later and price closes above the closing price of the previous session by 3 steps.
 
-![](./images/image-117.png)
+![](images/image-117.png)
 
 The pattern gets formed when it exceeds the previous closing price by 3 steps during the session. The pattern remains valid unless bottom of the current session gets broken.
 
@@ -144,7 +144,7 @@ Below are the rules of the Pachchadat pattern.
 - In the current session, price exceeds the previous session high
 - Price falls due to sudden supply and closes below the closing price of the previous session by 3 steps.
 
-![](./images/image-118.png)
+![](images/image-118.png)
 
 The pattern gets formed when price falls below the previous closing price by 3 steps during the session. The pattern remains valid unless high of the current session gets broken.
 
@@ -170,7 +170,7 @@ Below are the rules of the Bullish Swing Uchchalan pattern.
 - Recovers and manages to close above the previous swing bottom in the current session
 - If the day when priced formed the previous bottom was bearish (closed below the open), then the price of the current session should close above the closing price of that bearish session
 
-![](./images/image-119.png)
+![](images/image-119.png)
 
 If above conditions are met, the Bullish Swing Uchchalan pattern gets formed.
 
@@ -180,7 +180,7 @@ Below are the rules of the Bearish Swing Uchchalan pattern.
 - Due to the sudden supply, price closes below the previous swing high in the current session
 - If the day when priced formed the previous bottom was bullish (closed above the open), then the price of the current session should close below the closing price of that bullish session
 
-![](./images/image-121.png)
+![](images/image-121.png)
 
 If above conditions are met, the Bearish Swing Uchchalan pattern gets formed.
 
@@ -197,7 +197,7 @@ Below are the rules of the Kick bullish trend reversal pattern.
 - In the current session, price opens near the low price of the previous session
 - Price manages to recover in the current session and closes above the closing price of the previous session
 
-![](./images/image-122.png)
+![](images/image-122.png)
 
 It is an indication that new bears are trapped and bulls have gained the strength. The bullish Kick trend reversal pattern gets formed.
 
@@ -210,7 +210,7 @@ Below are the rules of the Dive bearish trend reversal pattern.
 - In the current session, price opens near the high price of the previous session
 - But trend weakens and price closes below the closing price of the previous session
 
-![](./images/image-123.png)
+![](images/image-123.png)
 
 It is an indication that new bears are trapped and bulls have gained the strength. The bullish Kick trend reversal pattern gets formed.
 
@@ -225,7 +225,7 @@ Below are the rules of the Kudko bullish trend reversal pattern.
 - In the current session, price opens above the high price of the previous session
 - Price closes above the high price of the previous session in the current session
 
-![](./images/image-124.png)
+![](images/image-124.png)
 
 **Bhusko (Bearish pattern)**
 
@@ -236,7 +236,7 @@ Below are the rules of the Bhusko bearish trend reversal pattern.
 - In the current session, price opens below the low price of the previous session
 - Price closes below the low price of the previous session in the current session
 
-![](./images/image-125.png)
+![](images/image-125.png)
 
 Kudko and Bhusko are rare but strong trend reversal patterns.
 
@@ -253,7 +253,7 @@ Below are the rules of the bullish Kalash pattern.
 - Price falls below the low of the previous session
 - But closes above the closing price of the previous session
 
-![](./images/image-126.png)
+![](images/image-126.png)
 
 The Bullish Kalash pattern gets formed. It is a bullish continuation pattern that indicates that the bears are trapped and the new fuel as got added to the further uptrend in a strong bullish uptrend.
 
@@ -266,7 +266,7 @@ Below are the rules of the bullish Kalash pattern.
 - Price goes above the high of the previous session
 - But closes below the closing price of the previous session
 
-![](./images/image-127.png)
+![](images/image-127.png)
 
 The Bearish Kalash pattern gets formed. It is a bearish continuation pattern that indicates that the bulls are trapped and the price can fall further.
 
@@ -282,7 +282,7 @@ Below are the rules of the bullish Bharado pattern.
 - Low price of the current session is near or above the closing price of the previous session
 - Price moves 3 steps above the opening price of the day
 
-![](./images/image-128.png)
+![](images/image-128.png)
 
 The bullish Bhardo pattern gets applied.
 
@@ -296,7 +296,7 @@ Below are the rules of the bearish Bharado pattern.
 - High price of the current session is near or below the closing price of the previous session
 - Price moves 3 steps below the opening price of the day
 
-![](./images/image-129.png)
+![](images/image-129.png)
 
 The bearish Bhardo pattern gets applied.
 
@@ -311,7 +311,7 @@ Below are the rules of the bullish Gulant pattern.
 - Price makes new swing bottom
 - Price closes near low price of the session
 
-![](./images/image-130.png)
+![](images/image-130.png)
 
 Bullish Gulant is a bullish trend reversal pattern. Buy with stop-loss placed at 3 steps below the low price of the current session.
 
@@ -324,7 +324,7 @@ Below are the rules of the bullish Gulant pattern.
 - Price makes new swing high
 - Price closes near high price of the session
 
-![](./images/image-131.png)
+![](images/image-131.png)
 
 Bearish Gulant is a bearish trend reversal pattern. Sell with stop-loss placed at 3 steps above the high price of the current session.
 
@@ -386,7 +386,7 @@ The close above the breakout price activated the Teji teer target. The activatio
 
 If the session turns out to be bearish after forming the gap, _Teji teer_ pattern gets invalidated.
 
-![](./images/image-132.png)
+![](images/image-132.png)
 
 **Mandi Teer**
 
@@ -402,7 +402,7 @@ The close below the breakout price activated the Mandi teer target. The activati
 
 If the session turns out to be bullish after forming the gap, _Mandi teer_ pattern gets invalidated.
 
-![](./images/image-133.png)
+![](images/image-133.png)
 
 The activation within 3 days leads to quick price action and improved the probability of targets being achieved.
 
@@ -416,7 +416,7 @@ Current session low price is above the low of the previous session
 
 Basically, a Digmudh session is an inside candle.
 
-![](./images/image-134.png)
+![](images/image-134.png)
 
 Breakout after series of 2-3 Digmudh sessions indicate strong price action.
 
@@ -433,7 +433,7 @@ Below are the rules of the bullish Palanthi pattern.
 
 _Bottom Palanthi_ formation is applied. It is a strong bullish trend reversal formation.
 
-![](./images/image-135.png)
+![](images/image-135.png)
 
 **Top Palanthi**
 
@@ -446,7 +446,7 @@ Below are the rules of the bullish Palanthi pattern.
 
 Top _Palanthi_ formation is applied. It is a strong bearish trend reversal formation.
 
-![](./images/image-136.png)
+![](images/image-136.png)
 
 **15) VISAMO**
 
@@ -468,7 +468,7 @@ Below are the criteria
 - Current session turns out to be bullish (Close is higher than the open)
 - But closing price happens to be below the closing price of the previous session
 
-![](./images/image-137.png)
+![](images/image-137.png)
 
 It is a weak bullish trend reversal pattern.
 
@@ -482,7 +482,7 @@ Below are the criteria
 - Current session turns out to be bearish (Close is higher than the open)
 - But closing price happens to be above the closing price of the previous session
 
-![](./images/image-138.png)
+![](images/image-138.png)
 
 It is a weak bearish trend reversal pattern.
 
@@ -494,13 +494,13 @@ Ganoni is a follow-through pattern to Bullish Uchchalan and Gofan is a follow-th
 
 After forming the bullish uchchalan pattern, if price doesn’t breach its bottom in the next session, the bullish Ganoni pattern gets applied.
 
-![](./images/image-139.png)
+![](images/image-139.png)
 
 It provides confirmation to the bullish uchchalan pattern and becomes a strong bullish setup to trade.
 
 Similarly, after forming the bearish pachhadat pattern, if price doesn’t breach its top in the next session, the bearish Gofan pattern gets applied.
 
-![](./images/image-140.png)
+![](images/image-140.png)
 
 It provides confirmation to the bearish pachhadat pattern.
 
@@ -512,13 +512,13 @@ After marking new swing bottom, price forms _Mandi teer_ that immediately gets
 
 Price can lead to test the previous swing high provided _Teji teer_ doesn't get failed within next 4 sessions.
 
-![](./images/image-141.png)
+![](images/image-141.png)
 
 Similarly, if after marking new swing top, price witnesses _Teji teer_ that immediately gets followed by _Mandi teer_, it is known as Bearish _Vijali_ pattern.
 
 Price can test the previous swing bottom provided _Mandi teer_ doesn't get failed within next 4 sessions.
 
-![](./images/image-142.png)
+![](images/image-142.png)
 
 **19) AAGE BADHO & PACHHA FARO**
 
@@ -528,11 +528,11 @@ After forming the Mandi gap, if price fills the gap on the same or next day, the
 
 It is called as bullish Aage badho pattern.
 
-![](./images/image-143.png)
+![](images/image-143.png)
 
 Same way, if _Teji gap_ is filled on same or next day and session turns out to be bearish, it becomes bearish continuation pattern _Pachha faro_. It would be ‘very’ bearish if price closes below 70% of the entire session range.
 
-![](./images/image-144.png)
+![](images/image-144.png)
 
 **20) TOOFAN AND AANDHI**
 
@@ -546,13 +546,13 @@ In simple words, they are multi—top and multi-bottom breakout patterns. The au
 
 In downtrend, when price opens below recent bottom but recovers eventually and session turns out to be bullish, the _Bullish Vavo_ pattern is applied.
 
-![](./images/image-145.png)
+![](images/image-145.png)
 
 He writes, " _Vavo e ketlu motu kanasalu thay chhe e avata divaso ma khabar padse_".
 
 Same way when price open above recent high in the uptrend, but sessions turn out to be bearish, the _Bearish Lano_ pattern gets applied.
 
-![](./images/image-146.png)
+![](images/image-146.png)
 
 **22) CHOTALI AND POTALI**
 
@@ -590,7 +590,7 @@ If one knows Gujarati, and if you happen to get the copy of the original work, i
 
 In TradePoint, scanners and back-testing of all these formations are available. We have also developed different filters on these formations and tested them on various time frames.
 
-![](./images/image-147.png)![](./images/image-148.png)
+![](images/image-147.png)![](images/image-148.png)
 
 [Previous](../../elliott-wave-theory-technical-analysis/me-learning/index.md)
 
@@ -602,13 +602,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_2py6c2.jpg)
+![Meenalochani .](images/img_2py6c2.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -624,7 +624,7 @@ Inline Feedbacks
 
 View all comments
 
-![SUBODH CHATURVEDI](./images/img_bxrzyr.jpg)
+![SUBODH CHATURVEDI](images/img_bxrzyr.jpg)
 
 Member
 
@@ -638,7 +638,7 @@ I always wondered what all those words meant in the candlestick scanners. Today 
 
 Reply
 
-![PRASHANT SHAH](./images/img_o4v1tp.jpg)
+![PRASHANT SHAH](images/img_o4v1tp.jpg)
 
 Author
 
@@ -659,7 +659,7 @@ Prashant
 
 Reply
 
-![RUPAL SAMIR TIMBADIA](./images/img_z9v5eh.jpg)
+![RUPAL SAMIR TIMBADIA](images/img_z9v5eh.jpg)
 
 Member
 
@@ -673,7 +673,7 @@ Very important work done by you to salute kanti kaka.i have this book with me. (
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -720,7 +720,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

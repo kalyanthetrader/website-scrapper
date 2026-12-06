@@ -22,7 +22,7 @@
 
 by **PRASHANT SHAH** \-
 
-Level trading Level trading is to trade the or invest in an instrument when it reaches a particular level. This is type of trading is most commonly followed practice. The level is decided based on the analysis or observation. Analysts decide it based on their observation of demand and supply in the instrument at a ... [Read more](../../../../technical-analysis/level-pivot-trading/introduction-3/%20%22Introduction:%20Level%20trading%22.md)
+Level trading Level trading is to trade the or invest in an instrument when it reaches a particular level. This is type of trading is most commonly followed practice. The level is decided based on the analysis or observation. Analysts decide it based on their observation of demand and supply in the instrument at a ... [Read more](../../../../technical-analysis/level-pivot-trading/introduction-3/%20%22Introduction%3A%20Level%20trading%22.md)
 
 ## [Pivot Levels](../../../../technical-analysis/level-pivot-trading/pivot-levels/index.md)
 
@@ -34,7 +34,7 @@ Trading based on Pivot levels is one of the popular approaches. Both short-term 
 
 by **PRASHANT SHAH** \-
 
-CPR is another popular tool. Three lines are plotted on the chart when we plot CPR. The three lines are: CPR, TC and BC. Let’s understand the calculation. You may recall that I explained the calculation of Pivot levels in an earlier article. CPR stands for Central Pivot Range. It is always a center line ... [Read more](../../../../technical-analysis/level-pivot-trading/central-pivot-range-cpr/%20%22Central%20Pivot%20Range%20(CPR.md)")
+CPR is another popular tool. Three lines are plotted on the chart when we plot CPR. The three lines are: CPR, TC and BC. Let’s understand the calculation. You may recall that I explained the calculation of Pivot levels in an earlier article. CPR stands for Central Pivot Range. It is always a center line ... [Read more](../../../../technical-analysis/level-pivot-trading/central-pivot-range-cpr/%20%22Central%20Pivot%20Range%20%28CPR.md)")
 
 ## [Camarilla Levels](../../../../technical-analysis/level-pivot-trading/camarilla-levels/index.md)
 
@@ -72,7 +72,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

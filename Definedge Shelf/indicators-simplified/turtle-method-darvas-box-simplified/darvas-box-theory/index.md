@@ -30,25 +30,25 @@ Darvas was tracking stocks only making new high. I do not think he talked about 
 
 But since we are tracking it on daily chart, I converted 52-week to daily (Roughly, we would have 250 candles in a year). So, first step is a stock making 250-day high. Stock should report higher volumes.
 
-![darvas](./images/1_Darvas.png)
+![darvas](images/1_Darvas.png)
 
 Once the new high is marked, wait for three candles followed by that high that does not cross the high. If that happens, let Us mark the unbroken high as C. Check the image below for details.
 
-![darvas](./images/2_Darvas.png)
+![darvas](images/2_Darvas.png)
 
 Once the C is in place, look for F. F is Low of the candle which does not get broken for next 3 sessions. If that happens, F gets marked at unbroken low.
 
-![darvas](./images/3_Darvas.png)
+![darvas](images/3_Darvas.png)
 
 Now we have a box. C is Ceiling of the box and F is floor of the box. If price closes above C – it is a Darvas Box breakout and a buy point. Stop should be placed below F.
 
-![darvas](./images/4_Darvas.png)
+![darvas](images/4_Darvas.png)
 
-![darvas](./images/5_Darvas.png)
+![darvas](images/5_Darvas.png)
 
 Darvas believed in pyramiding or adding more on subsequent breakouts. After the breakout of the box, if price moves higher and forms another box, then trail stop-loss to the Floor price of the newly formed box and keep trailing on each subsequent floor. Exit the trade when price goes below the floor price of the recent box.
 
-![darvas](./images/6_Darvas.png)
+![darvas](images/6_Darvas.png)
 
 Darvas followed a Pilot buying method. He would generally make a small pilot buy. He would then add more when he gets a “feel” of the stock movement. He would add to winners.
 
@@ -56,11 +56,11 @@ I used 250-day on daily chart instead of 52-week on weekly chart because Darvas 
 
 Nonetheless, one can use it on weekly or any other timeframe. There are no rules for height and width of the box. Meaning, stock can remain for any number of days within the box after forming the C or ceiling. And The stop can be far if there is a huge distance between C (ceiling) and F (floor).
 
-![darvas](./images/7_Darvas.png)
+![darvas](images/7_Darvas.png)
 
 So, it is a trend following strategy. Buy on a breakout, ride the winners, trail the stop-loss. Strategy is expected to perform well during strong trends.
 
-![darvas](./images/8_Darvas.png)
+![darvas](images/8_Darvas.png)
 
 If I summarise his learning:
 
@@ -71,7 +71,7 @@ If I summarise his learning:
 
 I would call it GERUV (Growth, Earning, Relative Strength, Uptrend, Volume)
 
-![darvas](./images/9_Darvas.png)
+![darvas](images/9_Darvas.png)
 
 He had his own share of a bad phase in trading career. At one point of time, he lost $100000 in a matter of month. But he was a quick learner and an intelligent guy. He said, “I have no ego in the stock market. If I make a mistake, I admit it immediately and get out fast.” He explains in the book the lessons that he learned after that huge loss. He said he realised that “his ears were his enemy”.
 
@@ -93,21 +93,21 @@ Ask yourself – why 3-day retracement? Darvas observed and came to a rule that 
 
 So, column of O after the top confirms the C.
 
-![darvas](./images/10_Darvas.png)
+![darvas](images/10_Darvas.png)
 
 Same for the bottom?
 
 Column reversal after the column reversal confirms the F.
 
-![darvas](./images/11_Darvas.png)
+![darvas](images/11_Darvas.png)
 
 Breakout about C makes it a Darvas box breakout.
 
-![darvas](./images/12_Darvas.png)
+![darvas](images/12_Darvas.png)
 
 We can also look for such patterns at stocks crossing 52-week high? But as discussed, Darvas was not stressing on that period. He was looking for significant high or all-time high. So, we can define it as 20-column breakout followed by Darvas box.
 
-![darvas](./images/13_Darvas.png)
+![darvas](images/13_Darvas.png)
 
 It can also be a 10-column breakout!
 
@@ -123,13 +123,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_7njg58.jpg)
+![Meenalochani .](images/img_7njg58.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -145,7 +145,7 @@ Inline Feedbacks
 
 View all comments
 
-![HARI BALLABH AGRAWAL](./images/img_akafgp.jpg)
+![HARI BALLABH AGRAWAL](images/img_akafgp.jpg)
 
 Member
 
@@ -185,7 +185,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

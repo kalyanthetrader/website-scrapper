@@ -17,7 +17,7 @@
 
 by **PRASHANT SHAH** -
 
-![](./images/Things-to-know-before-opening-a-demat-account.png)
+![](images/Things-to-know-before-opening-a-demat-account.png)
 
 In today’s day and age, for any industry to thrive, a digital presence is necessary. This is no different for trading. Trading has vastly changed and today, you can manage your portfolio from anywhere on any device.
 
@@ -87,13 +87,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_gb45eu.jpg)
+![Meenalochani .](images/img_gb45eu.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -135,7 +135,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

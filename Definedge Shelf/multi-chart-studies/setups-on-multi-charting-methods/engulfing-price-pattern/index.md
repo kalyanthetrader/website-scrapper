@@ -24,7 +24,7 @@ by **PRASHANT SHAH** -
 
 Below is a picture of Bullish and Bearish Engulfing Candlestick patterns.
 
-![](./images/EPP_0.png)
+![](images/EPP_0.png)
 
 Abullish candle that engulfs the body of previous bearish candle is known as a Bullish Engulfing candlestick pattern and a bearish candle that engulfs the body of previous bullish candle is known as a Bearish Engulfing pattern.
 
@@ -38,7 +38,7 @@ This is a 2-candle pattern. We can scan for it and find the stocks qualifying fo
 
 You can know more about Engulfing and other candlestick patterns [here](https://insight.definedge.com/course/index.php?categoryid=33) on INSIGHT
 
-![](./images/EPP_1.png)
+![](images/EPP_1.png)
 
 Bearish swing is engulfed by Bullish swing move. There can be more than one session in bearish swing move but it should be a strong bearish trend without a meaningful price correction in between. The bullish swing move that engulfs previous bearish swing should be a strong impulsive price action without a significant correction inbetween.
 
@@ -50,7 +50,7 @@ How can we make this objective?
 
 We can do that using P&F. See below image.
 
-![](./images/EPP_2.png)
+![](images/EPP_2.png)
 
 In above image,Bull is h column of X (Bullish swing) has engulfed previous column of O (Bearish swing). There is not even a 3-box reversal in between so correction is not meaningful.This will ensure that price is in same swing and momentum.
 
@@ -62,15 +62,15 @@ Another thing-this pattern should not be apart of higher degree volatile phase,e
 
 There should be a bearish price breakout in bearish swing. In simple words, there should be a double- bottom sell pattern in the bearish column.
 
-![](./images/EPP_3.png)
+![](images/EPP_3.png)
 
 To ensure that the length of column should not be small, I found the rules of P&F Pole patterns useful. There should beat least 5-boxes after the double-bottom sell pattern.
 
-![](./images/EPP_4.png)
+![](images/EPP_4.png)
 
 The next column of X should completely retrace the previous bearish column of O and it should be a breakout column. To summarise both–Next column of X should be a double-top buy pattern.
 
-![](./images/EPP_5.png)
+![](images/EPP_5.png)
 
 Understood?
 
@@ -81,7 +81,7 @@ Final rules are as follows:
 
 I call it Bullish 100%-Pole pattern.
 
-![](./images/EPP_6.png)
+![](images/EPP_6.png)
 
 Below are the rules for Bearish 100%-Pole pattern.
 
@@ -89,7 +89,7 @@ Below are the rules for Bearish 100%-Pole pattern.
 
 2–Followed by more than 5 boxes in the same column of X 3–Double-bottom sell in next column of O
 
-![](./images/EPP_7.png)
+![](images/EPP_7.png)
 
 I have introduced this pattern in mybook Trading the markets the Point & Figure way. There is a ready scanner available for these patterns in TradePoint.
 
@@ -103,11 +103,11 @@ For trading on same time frame, the double-bottom sell or double-top buy stop-lo
 
 Double-topbuyfollowedbybullish100%poleandDouble-bottomsellfollowedbybearish100%poleare trade-able pricepattern.
 
-![](./images/EPP_8.png)
+![](images/EPP_8.png)
 
 Below is one of the stocks that appeared in 100% pole follow through scanner.
 
-![](./images/EPP_9.png)
+![](images/EPP_9.png)
 
 Notice the number of sessions in bearish price swing.
 
@@ -127,13 +127,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_oorp2g.jpg)
+![Meenalochani .](images/img_oorp2g.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -175,7 +175,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

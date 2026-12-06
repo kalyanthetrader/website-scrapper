@@ -31,7 +31,7 @@ You can remember it as an RS switch for your trading and investment portfolio.
 
 Image 11.1: RS switch
 
-![](./images/image-837.png)
+![](images/image-837.png)
 
 Many people keep searching for the best strategy or tools, but the fact is that there is none. Every tool or strategy would have its favourable and non-favourable phases. This is inevitable in all timeframes. People who follow a certain strategy tend to present it like it is the best, but that is not the case.
 
@@ -55,7 +55,7 @@ If we analyse these indices, it will help identify which segment of the equity m
 
 Figure 11.14: Nifty 500 to Nifty 50 0.15% x 3 daily P&F RS chart.
 
-![](./images/image-838.png)
+![](images/image-838.png)
 
 The above chart shows that the Nifty 500 to Nifty ratio chart was trading above the average line from point A in December 2013 to Point B during April 2018. This means Nifty 500 stocks outperformed Nifty 50 during the period. Remember the Nifty 500 stocks also includes the Nifty 50 stocks. That means the performance of Nifty 450 stocks was better. It also shows that there was action in mid caps and small caps stocks. Any breakout strategy in these stocks would have yielded attractive returns.  The Nifty 50 index appreciated by about 68% during that period while the Nifty 500 index generated returns of about 92%.
 
@@ -67,7 +67,7 @@ Have a look at the below chart of Nifty mid and small cap 400 indexes to Nifty 5
 
 Figure 11.15: Nifty mid and small cp 400 index to Nifty 50 index 0.15% x 3 daily P&F RS chart.
 
-![](./images/image-839.png)
+![](images/image-839.png)
 
 The mid and small cap index outperformed Nifty from August 2020 till May 2021 in the chart above. The ratio was consistently trading above its moving average. There were interesting price patterns during the period. A fresh double top buys and a turtle breakout was completed at A in August 2020. Pattern B and C were anchor column follow-through patterns. The anchor column at C was followed by a six-column triangle breakout at D. This was followed by an anchor column follow-through pattern at E.  Pattern at F was also a four-column triangle pattern along with an anchor column follow-through breakout.
 
@@ -101,7 +101,7 @@ I tweeted about increasing the allocation to mid-cap and small-cap stocks in Feb
 
 Image 11.2: Screenshot of the tweet
 
-![](./images/image-840.png)
+![](images/image-840.png)
 
 The breakout strategies in the Nifty 50 index was performing well until then. In the next few months, the Nifty 50 index went into a consolidation, while the small and mid-cap stocks outperformed. The Nifty Index was confined to a broad range while the mid and small-cap index appreciated by about 20% in the next few months. Your performance would have been better had you increased your allocation to the small mid-cap stocks instead of index strategies during this period.
 
@@ -121,13 +121,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_jvqfxx.jpg)
+![Meenalochani .](images/img_jvqfxx.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -169,7 +169,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

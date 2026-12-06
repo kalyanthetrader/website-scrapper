@@ -125,7 +125,7 @@ Moreover, observe your thoughts. The fear of drawdown is a result of outcome-dri
 
 You must realise that money will grow on trees—when your focus is not on making the money!
 
-![](./images/image-38.png)
+![](images/image-38.png)
 
 If the focus is on the process, money can be made in the markets. On the other hand, if the focus is on money (outcome), you might end up losing what you have.
 
@@ -274,7 +274,7 @@ Arjuna said: Bird’s eye. Guru smiled.
 
 Asked again after some time: What do you see? Arjuna said: Bird's eye.
 
-![](./images/image-37.png)
+![](images/image-37.png)
 
 That’s the unwavering focus!
 
@@ -306,13 +306,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_o2lvf1.jpg)
+![Meenalochani .](images/img_o2lvf1.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -354,7 +354,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

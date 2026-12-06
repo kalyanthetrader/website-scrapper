@@ -49,7 +49,7 @@ Below is a daily ratio chart of ADANIENT to Nifty plotted with a 50-period RS–
 
 Figure 6.15: Daily ratio chart of ADANIENT to Nifty plotted with 50-period RS–Alpha and ratio rank indicator.
 
-![](./images/image-665.png)
+![](images/image-665.png)
 
 RS indicator is above the zero line throughout the chart, suggesting that the stock was outperforming. It went through a period of correction and went above the zero line at A indicating that it is gaining momentum and outperforming sessions are increasing. This was followed by a steady price run at B, with a rising ratio rank indicator that shows strong momentum.
 
@@ -65,13 +65,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_yr4y5d.jpg)
+![Meenalochani .](images/img_yr4y5d.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -113,7 +113,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

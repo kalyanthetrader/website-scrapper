@@ -34,7 +34,7 @@ Let's begin with basic Point & Figure strategy. Table 9.1.1 shows back-testing n
 
 **Table 9.1.1: Back-tested numbers of P&F bullish basic strategy on Nifty 500 stocks over 20 years of daily closing prices**
 
-![](./images/image-184.png)
+![](images/image-184.png)
 
 Average occurrence is the average number of times the pattern has occurred over 500 stocks. Average return per occurrence increases with an increase in the box-value. This highlights the importance of simple breakouts on higher box-value charts. Expectancy is positive across the box- values, indicating the significance of consistently following the breakout strategy.
 
@@ -42,7 +42,7 @@ Table 9.1.2 shows the testing result of Bearish basic P&F strategy, meaning Doub
 
 **Table 9.1.2: Back-tested numbers of P&F bullish basic strategy on Nifty 500 stocks over 20 years of daily closing prices**
 
-![](./images/image-185.png)
+![](images/image-185.png)
 
 Though most of the box-values display positive expectancy, short setups are not as effective especially in higher box-value charts. This is because the inherent nature of the market is bullish and India has not seen a long-term structural bear market during the testing period of 20 years. It highlights that using exactly the opposite of what works for longs may not necessarily work for shorts. The numbers also suggest that bearish patterns on higher box-values are quite lagging; trader should prefer lower box-values while considering bearish setups. There is another reason for lackluster performance of bearish trades on higher box-values which is that the stock’s downside is capped at zero which is the maximum possible outcome in a short trade. So, return-wise performance may not be as impressive compared to bullish trades.
 
@@ -50,7 +50,7 @@ Poles are reversal formations and can be utilized as an exit pattern. Table 9.1.
 
 **Table 9.1.3: Back-tested numbers of P&F basic strategies when Pole is applied as alternate exit on Nifty 500 stocks over 20 years of daily closing prices**
 
-![](./images/image-186.png)
+![](images/image-186.png)
 
 Hit ratio improves when Poles are used as exit criteria. It increases the number of trades but also improves the average return per occurrence; therefore, it is effective especially for bearish setups. Thus, Low Pole as an exit tool for short trades should prove an effective method.
 
@@ -62,7 +62,7 @@ Table 9.1.4 shows the test conducted for column reversal trading strategy. Box-v
 
 **Table 9.1.4: Back-tested numbers of P&F column reversal strategy on Nifty 500 stocks over 20 years of daily closing prices**
 
-![](./images/image-187.png)
+![](images/image-187.png)
 
 Tests of bearish setups would improve if trend filtration is applied along with column reversal.
 
@@ -70,17 +70,17 @@ Tests of bearish setups would improve if trend filtration is applied along with 
 
 Below is the pie chart showing the occurrences of all P&F patterns except basic signals during the period of 20 years.
 
-![](./images/image-188.png)
+![](images/image-188.png)
 
 **Image 9.1.1: Bullish and Bearish pattern occurrence pie chart**
 
 The chart shows that Traps and Poles are patterns that have a higher frequency of occurrence. I have considered all the major patterns that we have discussed in the pattern segment. Failure of Triangle and Pole is also considered simply because, as mentioned in the pattern segment, failure is a pattern and immediate failure of one pattern becomes another pattern. The pattern chart shown below can be referred to refresh your understanding of each pattern.
 
-![](./images/image-189.png)
+![](images/image-189.png)
 
 **Image 9.1.2: Picture of bullish patterns shown in back-testing table**
 
-![](./images/image-190.png)
+![](images/image-190.png)
 
 **Image 9.1.3: Picture of bearish patterns shown in back-testing table**
 
@@ -94,7 +94,7 @@ For testing, the entry points are patterns shown in the above images. But testin
 
 **Table 9.1.5: Back-tested numbers of bullish P&F patterns on Nifty 500 stocks over 20 years of daily closing prices with Double Bottom Sell as exit criteria**
 
-![](./images/image-191.png)
+![](images/image-191.png)
 
 Patterns are shown in order of efficiency. What is important to observe in the above table is the positive expectancy in all the patterns. Bullish Broadening, Double Broadening and 100% Pole have produced maximum average return boxes.
 
@@ -102,7 +102,7 @@ Table 9.1.6 shows test results of bearish P&F formations.
 
 **Table 9.1.6: Back-tested numbers of bearish P&F patterns on Nifty 500 stocks over 20 years of daily closing prices with Double Bottom Sell as exit criteria**
 
-![](./images/image-192.png)
+![](images/image-192.png)
 
 Bearish breakout formations generate positive expectancy as well when they are exited based on Double Top Buy pattern. Numbers would improve further if Low Pole is included as an alternate exit method. Low Pole failure, Catapult Sell and Bearish Broadening have produced maximum average returns.
 
@@ -114,13 +114,13 @@ Table 9.1.7 shows the pattern performance numbers when 10-box profit stop or pat
 
 **Table 9.1.7: Back-tested numbers of bullish P&F patterns on Nifty 500 stocks over 20 years of daily closing prices with 10-box profit or pattern negation as exit criteria**
 
-![](./images/image-193.png)
+![](images/image-193.png)
 
 Success ratio column shows percentage of times patterns hit the profit stop without getting negated. Expectancy is positive across the formations. You can see impact on risk–reward because of limiting the profits, thought win ratio is reasonable . Triple, Quadruple Top and Triangle breakouts scored high on the expectancy parameter. Table below shows results of bearish P&F formations applied with 10-box criterion as profit stop.
 
 **Table 9.1.8: Back-tested numbers of bearish P&F patterns on Nifty 500 stocks over 20 years of daily closing prices with 10-box profit or pattern negation as exit criteria**
 
-![](./images/image-194.png)
+![](images/image-194.png)
 
 Triangles have performed well in this category too. Broadening pattern and 100% Pole have the maximum success ratio. Due to the limited downside, lower expectancy is expected on bearish setups when profit exit strategy is applied.
 
@@ -132,7 +132,7 @@ Table 9.1.9 shows the performance of bullish patterns with risk–reward as 2.
 
 **Table 9.1.9: Back-tested numbers of bullish P&F patterns on Nifty 500 stocks over 20 years of daily closing prices with 1:2 risk–reward or pattern negation as exit criteria**
 
-![](./images/image-195.png)
+![](images/image-195.png)
 
 It is apparent from the above table that exit based on risk–reward parameters (also known as R- Multiple by Van Tharp) should be preferred over arbitrary rules of booking profits.
 
@@ -140,7 +140,7 @@ Table 9.1.10 shows the performance of bearish patterns with risk–reward as 2.
 
 **Table 9.1.10: Back-tested numbers of bearish P&F patterns on Nifty 500 stocks over 20 years of daily closing prices with 1:2 risk–reward or pattern negation as exit criteria**
 
-![](./images/image-196.png)
+![](images/image-196.png)
 
 Many bearish patterns have posted negative returns. The major reason is the restriction on moving the stop-loss lower, especially when charts are plotted with higher box-values. Hence, it suggests that profit exit for bearish setups needs to be more aggressive.
 
@@ -152,7 +152,7 @@ Traps, Poles and Patterns reversed formation have higher occurrence; hence, filt
 
 **Table 9.1.11: Back-tested numbers of P&F follow-through patterns on Nifty 500 stocks over 20 years of daily closing prices with Double Bottom Sell as exit criteria**
 
-![](./images/image-197.png)
+![](images/image-197.png)
 
 Basic signals as exit criteria are shown in the table above. Risk–reward, hence efficiency, improves a lot when Follow-through signals are traded, especially for bearish setups.
 
@@ -176,13 +176,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_6tnu17.jpg)
+![Meenalochani .](images/img_6tnu17.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -198,7 +198,7 @@ Inline Feedbacks
 
 View all comments
 
-![Sonu Acharya](./images/img_ikuejx.jpg)
+![Sonu Acharya](images/img_ikuejx.jpg)
 
 Member
 
@@ -238,7 +238,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

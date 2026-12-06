@@ -36,7 +36,7 @@ D-Sectors considers all above points and score the sector. Score moves between 0
 
 Score above 50 are strong performing sectors and shown in dark green color. Score below 20 are strong underperforming sectors shown in dark red color. Shade of Green and Red color depends on the score.
 
-![RD](./images/D_20sector_0.png)Hance, a strong performing sector would mean:
+![RD](images/D_20sector_0.png)Hance, a strong performing sector would mean:
 
 - Price chart of sector is bullish
 - It is outperforming against Nifty
@@ -58,7 +58,7 @@ It helps us in analysing how stocks are behaving in the sector. The outperforman
 
 Above reading is applicable on short-term, medium-term, and long-term. These options are given in D-Sectors.
 
-![BB](./images/D_20sector_1.png)
+![BB](images/D_20sector_1.png)
 
 If a sector is bullish in medium-term, underperformance in short-term could be an opportunity to trade pullback price patterns.
 
@@ -72,7 +72,7 @@ Chart of D Sectors
 
 score of last five sessions is shown in the sector box. You can put the cursor on the chart and check the past score.
 
-![BB](./images/D_20sector_2.png)
+![BB](images/D_20sector_2.png)
 
 The trend of D Sectors can help us analyse which sectors are continuously outperforming / underperforming or stable, and which sectors are improving or weakening.
 
@@ -84,19 +84,19 @@ Let us take example of current trend of couple of sectors:
 
 **Long-term**
 
-![BB](./images/D_20sector_3.png)
+![BB](images/D_20sector_3.png)
 
 Outperforming in long-term. All stocks in the sector are in strong bullish trend.
 
 **Medium-term**
 
-![BB](./images/D_20sector_4.png)
+![BB](images/D_20sector_4.png)
 
 Outperforming in medium term as well. Some stocks are correcting.
 
 **Short-term**
 
-![BB](./images/D_20sector_5.png)
+![BB](images/D_20sector_5.png)
 
 Moving down in short-term. Most of the stocks are in bearish trend in short-term and momentum of many stocks is bearish.
 
@@ -119,13 +119,13 @@ Let us have a look at one more sector: PSU Bank
 
 **Long-term**
 
-![BB](./images/D_20sector_6.png)
+![BB](images/D_20sector_6.png)
 
 Score improved in long-term during last month. Many stocks turned to bullish trend from long-term bearish mode.
 
 **Medium-term**
 
-![](./images/D_20sector_7.png)
+![](images/D_20sector_7.png)
 
 Top performing sector in medium-term. Breadth moved in overbought zone because most of the stocks turned in bullish trend. It was followed by a consolidation seen during last few sessions. Number of stocks in bullish breakout and momentum have improved.
 
@@ -135,7 +135,7 @@ All stocks corrected in short-term and some stocks witnessed strong selling, but
 
 Below is a short-term D Sectors chart. Have a look at patterns in circled areas.
 
-![](./images/D_20sector_9.png)
+![](images/D_20sector_9.png)
 
 **D Sectors in a New Avatar**
 
@@ -147,7 +147,7 @@ The components of scoring were finalized after extensive research and study.
 
 As a result of the scores, the sectors are divided into four categories and presented as bubble charts.
 
-![](./images/image-3.png)
+![](images/image-3.png)
 
 Bullish sectors are represented by green bubbles, while bearish sectors are represented by red bubbles.
 
@@ -155,7 +155,7 @@ Sectors with blue bubbles are semi-bullish. Sectors with orange bubbles are semi
 
 If you click on the name of the sector, you will be able to view the score and other details.
 
-![](./images/image-4.png)
+![](images/image-4.png)
 
 Sectors continue to rotate within these bubbles. Sectors in the Green bubbles are outperforming and have a strong momentum.
 
@@ -163,13 +163,13 @@ The market is bullish when more sectors are in green bubbles. When more sectors 
 
 If you click on the D Sectors score table, you will be able to view the score for the past 10 days for each sector.
 
-![](./images/image-5.png)
+![](images/image-5.png)
 
 This table provides an analysis of the shift in sectors.
 
 You can also view this score as a graph by clicking on the D Sector Score chart.
 
-![](./images/image-6.png)
+![](images/image-6.png)
 
 The green bars show a bullish trend, while the red bars show a bearish trend. A blue bar signifies a semi-bullish trend and an orange bar signifies a semi-bearish trend. Sectors with a significant number of green and blue bars indicate a positive rotation. The presence of more orange and red bars indicates that a sector is weak and underperforming.
 
@@ -181,7 +181,7 @@ The size of the bubble indicates that many stocks in that sector have triggered 
 
 The fourth part of this chart shows that bullish sectors have a strong level of participation. On the other hand, the first part of the chart shows weak participation from bullish sectors.
 
-![](./images/image-9-1024x450.png)
+![](images/image-9-1024x450.png)
 
 There is another interesting study in this chart.
 
@@ -189,7 +189,7 @@ If the bubbles in the third part are smaller or positioned to the left, there is
 
 Similarly, the sectors at right in the second part indicate a possible bearish pullback.
 
-![](./images/image-10-1024x398.png)
+![](images/image-10-1024x398.png)
 
 These charts can be analyzed in a variety of ways. D Sectors can be run from a short-term, medium-term, or long-term perspective.
 
@@ -207,13 +207,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_j0wmd9.jpg)
+![Meenalochani .](images/img_j0wmd9.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -229,7 +229,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 D – Sectors - Definedge Shelf
 
@@ -241,7 +241,7 @@ D – Sectors - Definedge Shelf
 
 Reply
 
-![MOHIT KAMRA](./images/img_0mm8gi.jpg)
+![MOHIT KAMRA](images/img_0mm8gi.jpg)
 
 Member
 
@@ -255,7 +255,7 @@ IMAGES ARE NOT AVAILABLE ON FEW PAGES, CAN YOU PLEASE CORRECT. Thanks
 
 Reply
 
-![PRASHANT SHAH](./images/img_9xl5g7.jpg)
+![PRASHANT SHAH](images/img_9xl5g7.jpg)
 
 Author
 
@@ -302,7 +302,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

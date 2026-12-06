@@ -14,7 +14,7 @@ Happy Reading.
 
 **Definedge Shelf Team**
 
-![](./images/Asset-2-1-1024x586.png)
+![](images/Asset-2-1-1024x586.png)
 
 - Free for Demat Account holders
 - Easy Accessibility
@@ -45,7 +45,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

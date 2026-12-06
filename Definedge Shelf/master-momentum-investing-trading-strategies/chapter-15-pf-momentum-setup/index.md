@@ -30,13 +30,13 @@ Let’s begin with P&F patterns. A fundamental and traditional P&F setup include
 
 When the price moves above the high price of the immediately preceding column of ‘X’, it completes a double-top buy pattern. It is basically a bullish swing breakout.
 
-![](./images/Image-15_1-Double-Top-Buy-Pattern.png)
+![](images/Image-15_1-Double-Top-Buy-Pattern.png)
 
 Image 15.1: Double Top Buy Pattern.
 
 When the price falls below the low of the immediately preceding column of ‘O’, it forms a double bottom sell pattern. It is basically a bearish swing breakout pattern.
 
-![](./images/Image-15_2-Double-Bottom-Sell-Pattern.png)
+![](images/Image-15_2-Double-Bottom-Sell-Pattern.png)
 
 Image 15.2: Double Bottom Sell Pattern.
 
@@ -59,13 +59,13 @@ These patterns are objective and universally visible. A Double-Top Buy or Double
 
 Have a look at the Image 15.3 featured below and count the number of Double-Top Buy (DTB) and Double-Bottom Sell (DBS) patterns visible in the chart.
 
-![](./images/Image-15_3-AAVAS-3-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-15_3-AAVAS-3-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 15.3: AAVAS 3% x 3 Daily Point & Figure chart to calculate number of DTB and DBS patterns.
 
 Take a moment to count the patterns yourself before reviewing Image 15.4.
 
-![A](./images/Image-15_4-AAVAS-3-x-3-Daily-Point-Figure-chart.jpg)
+![A](images/Image-15_4-AAVAS-3-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 15.4: AAVAS 3% x 3 Daily Point & Figure chart showing number of DTB and DBS patterns.
 
@@ -75,7 +75,7 @@ If you encounter any confusion, revisit the pattern explanation. Remember, it’
 
 Checkout the Image 15.5.
 
-![](./images/Image-15_5-AAVAS-3-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-15_5-AAVAS-3-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 15.5: AAVAS 3% x 3 Daily Point & Figure chart showing ‘O’ at same level and ‘X’ at same level patterns.
 
@@ -85,7 +85,7 @@ A Double-Top Buy is triggered when the price moves one box above the high box of
 
 Refer to Image 15.6 for a detailed illustration.
 
-![](./images/Image-15_6-Nifty-50-Daily-Candlestick-and-PF-chart.jpg)
+![](images/Image-15_6-Nifty-50-Daily-Candlestick-and-PF-chart.jpg)
 
 Image 15.6: Nifty 50 Daily Candlestick and P&F chart for the same period.
 
@@ -95,7 +95,7 @@ P&F charts effectively filter out market noise, and the price remains in the sam
 
 Refer to Image 15.7 for additional insights.
 
-![](./images/Image-15_7-LT-Daily-Candlestick-and-PF-chart.jpg)
+![](images/Image-15_7-LT-Daily-Candlestick-and-PF-chart.jpg)
 
 Image 15.7: LT Daily Candlestick and P&F chart for the same period.
 
@@ -144,7 +144,7 @@ This is why pattern-based trading on P&F charts is an excellent strategy for add
 
 Refer to Image 15.8.
 
-![](./images/Image-15_8-CGPOWER-3-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-15_8-CGPOWER-3-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 15.8: CGPOWER 3% x 3 Daily Point & Figure chart with D Smart (6) indicator.
 
@@ -158,13 +158,13 @@ Interestingly, in the chart 15.8, no Double-Bottom Sell pattern was triggered si
 
 A double-top-buy pattern is completed when price moves above its previous column high irrespective of the time.
 
-![Chart, line chart](./images/Image-15_9-Bullish-Breakout-0.jpg)![](./images/Image-15_9-Bullish-Breakout-1.jpg)
+![Chart, line chart](images/Image-15_9-Bullish-Breakout-0.jpg)![](images/Image-15_9-Bullish-Breakout-1.jpg)
 
 Image 15.9: Bullish Breakout.
 
 If the price surpasses multiple previous highs, the current column of ‘X’s will exceed the highs of several preceding columns.
 
-![](./images/Image-15_9A-Multi-top-Breakout.png)
+![](images/Image-15_9A-Multi-top-Breakout.png)
 
 Image 15.9A: Multi-top Breakout.
 
@@ -172,7 +172,7 @@ Can you visualise how the price action captured in Image 15.9 would appear in a 
 
 See image 15.10.
 
-![](./images/Image-15_10-Multi-top-Breakout-on-PF-chart.png)
+![](images/Image-15_10-Multi-top-Breakout-on-PF-chart.png)
 
 Image 15.10: Multi-top Breakout on P&F chart.
 
@@ -192,7 +192,7 @@ In contrast, P&F charts are not plotted during sideways price movement, which he
 
 For bullish trades, I recommend using a 5-X Turtle breakout on P&F charts. Refer to the image 15.11 for a clearer understanding of this concept.
 
-![](./images/Image-15_11-PF-Turtle-Breakout-pattern.jpg)
+![](images/Image-15_11-PF-Turtle-Breakout-pattern.jpg)
 
 Image 15.11: P&F Turtle Breakout pattern.
 
@@ -208,7 +208,7 @@ P&F turtle breakout captures a consolidation breakout or a range breakout patter
 
 Refer to Image 15.12 for an illustration of this concept.
 
-![](./images/Image-15_12-Bullish-Base-Accumulation-Patterns.jpg)
+![](images/Image-15_12-Bullish-Base-Accumulation-Patterns.jpg)
 
 Image 15.12: Bullish Base & Accumulation Patterns (Turtle Breakout patterns).
 
@@ -222,7 +222,7 @@ If the price subsequently falls below the lowest ‘O’ of the pattern, the bre
 
 Refer to Image 15.13 for further clarity.
 
-![](./images/Image-15_13-Turtle-Breakout-pattern-failure-level.jpg)
+![](images/Image-15_13-Turtle-Breakout-pattern-failure-level.jpg)
 
 Image 15.13: Turtle Breakout pattern failure level.
 
@@ -230,7 +230,7 @@ You can tweak the parameters from the default 5-Xs to 10 or any other number or 
 
 See image 15.14.
 
-![](./images/Image-15_14-BAJAJHLDNG-3-x-3-Point-Figure-chart.jpg)
+![](images/Image-15_14-BAJAJHLDNG-3-x-3-Point-Figure-chart.jpg)
 
 Image 15.14: BAJAJHLDNG 3% x 3 Point & Figure chart showing Turtle breakout pattern.
 
@@ -238,7 +238,7 @@ In Image 15.14, the price moved above the highest box of the previous 5 bullish 
 
 This is highlighted in image 15.15 featured below.
 
-![https://shelf.definedgesecurities.com/wp-content/uploads/2025/10/Image-15.15-BAJAJHLDNG-3-x-3-Point-Figure-chart.jpg](./images/Image-15_15-BAJAJHLDNG-3-x-3-Point-Figure-chart.jpg)
+![https://shelf.definedgesecurities.com/wp-content/uploads/2025/10/Image-15.15-BAJAJHLDNG-3-x-3-Point-Figure-chart.jpg](images/Image-15_15-BAJAJHLDNG-3-x-3-Point-Figure-chart.jpg)
 
 Image 15.15: BAJAJHLDNG 3% x 3 Point & Figure chart showing Turtle breakout pattern.
 
@@ -248,7 +248,7 @@ Turtle breakouts capture a variety of accumulation price patterns. In a strong u
 
 Have a look at the Image 15.16.
 
-![https://shelf.definedgesecurities.com/wp-content/uploads/2025/10/Image-15.16-DEEPAKNTR-1-x-3-Point-Figure-chart.jpg](./images/Image-15_16-DEEPAKNTR-1-x-3-Point-Figure-chart.jpg)
+![https://shelf.definedgesecurities.com/wp-content/uploads/2025/10/Image-15.16-DEEPAKNTR-1-x-3-Point-Figure-chart.jpg](images/Image-15_16-DEEPAKNTR-1-x-3-Point-Figure-chart.jpg)
 
 Image 15.16: DEEPAKNTR 1% x 3 Point & Figure chart showing continuation Turtle breakout patterns.
 
@@ -262,7 +262,7 @@ Since the pattern is objective, it can be backtested across different box values
 
 Table 15.1: Summary of Turtle Breakout Backtesting Data on Nifty 500 Index Stocks from 1st January 2001 to 30th September 2024.
 
-![](./images/Table-15_1-Summary-of-Turtle-Breakout-Backtesting-Data.png)
+![](images/Table-15_1-Summary-of-Turtle-Breakout-Backtesting-Data.png)
 
 Naturally, the number of occurrences is higher with lower box values. The results show a positive expectancy. The data represents the average numbers of the strategy on historical groups of the Nifty 500. The average has been meticulously calculated to ensure accuracy and reliability.
 
@@ -278,7 +278,7 @@ We previously discussed that the MCF pattern captures the essence of the Darvas 
 
 **Image 15.17: MCF Pattern.**
 
-![](./images/Image-15_17-MCF-Pattern.jpg)
+![](images/Image-15_17-MCF-Pattern.jpg)
 
 **Momentum** **à** **Consolidation or Correction** **à** **Follow-through Breakout**
 
@@ -292,7 +292,7 @@ When the price transitions to a column of ‘O’s after the long column of ‘X
 
 Refer to Image 15.18 for a visual representation of this concept.
 
-![darvas](./images/Image-15_18-Ceiling.jpg)
+![darvas](images/Image-15_18-Ceiling.jpg)
 
 **Image 15.18: Ceiling.**
 
@@ -300,7 +300,7 @@ This single column of ‘O’ represents correction as well as consolidation. Th
 
 In Image 15.18, if the price reverses and breaks above the C (Ceiling) level, the bottom of the column of 'O' will be marked as F (Floor). Refer to Image 15.19 for further clarification.
 
-![](./images/Image-15_19-Floor-and-D-Box-Breakout-Pattern.jpg)
+![](images/Image-15_19-Floor-and-D-Box-Breakout-Pattern.jpg)
 
 **Image 15.19: Floor and D Box Breakout Pattern.**
 
@@ -310,7 +310,7 @@ After forming the C (Ceiling), there is a possibility that the price may consoli
 
 Refer to Image 15.20 for an illustration of this concept.
 
-![darvas](./images/Image-15_20-C-F.jpg)
+![darvas](images/Image-15_20-C-F.jpg)
 
 **Image 15.20: C & F.**
 
@@ -318,7 +318,7 @@ If the last column of X in Image 15.20 continues to rise and breaks above the hi
 
 The bottom of the lowest ‘O’ in the pattern will be marked as F. The F should be above the bottom of the large column of X. See image 15.21.
 
-![](./images/Image-15_21-PF-D-Box-Breakout-Pattern.jpg)
+![](images/Image-15_21-PF-D-Box-Breakout-Pattern.jpg)
 
 **Image 15.21: P&F D Box Breakout Pattern.**
 
@@ -334,7 +334,7 @@ Although the concept is simple, it took years of practice and observation to def
 
 An Anchor Column is defined as a long column of 'X' or 'O.' Refer to Image 15.22 for a visual representation.
 
-![](./images/Image-15_22-Anchor-Column.jpg)
+![](images/Image-15_22-Anchor-Column.jpg)
 
 **Image 15.22: Anchor Column.**
 
@@ -368,7 +368,7 @@ A Double Top Buy pattern formed immediately after a bullish Anchor Column is ref
 
 Refer to Image 15.23, where a bullish Anchor Column of 'X' is immediately followed by a Double Top Buy pattern in the next column of 'X'.
 
-![](./images/Image-15_23-Bullish-anchor-column-follow-through-in-next-column-of-_E2_80_98X.jpg)
+![](images/Image-15_23-Bullish-anchor-column-follow-through-in-next-column-of-_E2_80_98X.jpg)
 
 **Image 15.23:** Bullish anchor column follow-through in next column of ‘X’.
 
@@ -382,13 +382,13 @@ For the pattern to remain valid, the price must not fall below the bottom of the
 
 The IFT pattern is activated at the breakout when the price exceeds the high of the Anchor Column. If, after the breakout, the price drops below the bottom of the Anchor Column, the pattern is considered invalid.
 
-![](./images/Image-15_24-IFT-pattern-activation-and-failure-level.jpg)
+![](images/Image-15_24-IFT-pattern-activation-and-failure-level.jpg)
 
 **Image 15.24:** IFT pattern activation and failure level.
 
 The activation (entry) and failure levels for this pattern are clearly defined and objective in nature. Additionally, a Double Bottom Sell pattern or any indicator may be used as a stop-loss strategy while trading this pattern.
 
-![](./images/Image-15_25-TEXRAIL-1-x-3-Daily-Point-Figure-chart-showing-IFT-patterns.jpg)**Image 15.25:** TEXRAIL 1% x 3 Daily Point & Figure chart showing IFT patterns.
+![](images/Image-15_25-TEXRAIL-1-x-3-Daily-Point-Figure-chart-showing-IFT-patterns.jpg)**Image 15.25:** TEXRAIL 1% x 3 Daily Point & Figure chart showing IFT patterns.
 
 In Image 15.25, the arrow at pattern A marks the Anchor Column. The IFT pattern is completed at B, indicating that the price was in strong momentum. After the breakout at B, the price moved up rapidly, resulting in another Anchor Column, highlighted at C. A follow-through pattern at D triggered a bullish IFT continuation pattern. Following the breakout at D, the column morphed into another Anchor Column, marked as E. The continuation IFT pattern at F followed thereafter.
 
@@ -396,7 +396,7 @@ The IFT pattern is a highly objective setup that can serve as a reliable momentu
 
 Refer to Image 15.26 for further clarification.
 
-![](./images/Image-15_26-BHARTIARTL-1-x-3-Daily-Point-Figure-chart-with-D-Smart-6-indicator.jpg)**Image 15.26:** BHARTIARTL 1% x 3 Daily Point & Figure chart with D Smart (6) indicator.
+![](images/Image-15_26-BHARTIARTL-1-x-3-Daily-Point-Figure-chart-with-D-Smart-6-indicator.jpg)**Image 15.26:** BHARTIARTL 1% x 3 Daily Point & Figure chart with D Smart (6) indicator.
 
 In Image 15.26, the price completed a 252-day breakout with an Anchor Column. This 252-day breakout was identified using a candlestick chart. Following the breakout, IFT continuation patterns emerged, allowing the trend to be effectively captured using the D Smart indicator.
 
@@ -408,7 +408,7 @@ This pattern can form within 3–5 columns or after several columns. While there
 
 In Image 15.27, the Double Top Buy signal is triggered after several columns were printed following the Anchor Column.
 
-![](./images/Image-15_27-Bullish-AFT-pattern.jpg)
+![](images/Image-15_27-Bullish-AFT-pattern.jpg)
 
 **Image 15.27:** Bullish AFT pattern.
 
@@ -416,7 +416,7 @@ This pattern reflects a phase of correction and consolidation following the Anch
 
 The subsequent Double Top Buy pattern after the correction indicates a potential continuation of the momentum. However, the pattern is considered invalid if the price drops below the low of the Anchor Column after the breakout. Refer Image 15.28.
 
-![](./images/Image-15_28-Bullish-AFT-pattern-activation-and-failure-levels.jpg)
+![](images/Image-15_28-Bullish-AFT-pattern-activation-and-failure-levels.jpg)
 
 **Image 15.28:** Bullish AFT pattern activation and failure levels.
 
@@ -424,13 +424,13 @@ The AFT pattern is also objective in nature. The Double Top Buy pattern can occu
 
 Image 15.29 illustrates an example of the bullish AFT pattern.
 
-![](./images/Image-15_29-TEXRAIL-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.29:** TEXRAIL 1% x 3 Daily Point & Figure chart showing AFT pattern.
+![](images/Image-15_29-TEXRAIL-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.29:** TEXRAIL 1% x 3 Daily Point & Figure chart showing AFT pattern.
 
 In March 2023, the price reached a low and formed an Anchor Column, as shown on the chart. This Anchor Column highlighted significant strength and momentum. A bullish Double Top Buy follow-through emerged a few columns later, creating the bullish AFT pattern.
 
 If you notice, this is the same chart depicted in Image 15.25. Image 15.30 further illustrates a series of AFT and IFT patterns throughout the stock's entire movement.
 
-![](./images/Image-15_30-TEXRAIL-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.30:** TEXRAIL 1% x 3 Daily Point & Figure chart showing AFT and IFT patterns.
+![](images/Image-15_30-TEXRAIL-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.30:** TEXRAIL 1% x 3 Daily Point & Figure chart showing AFT and IFT patterns.
 
 Image 15.30 highlights AFT and IFT continuation patterns, demonstrating a series of Anchor Column follow-through formations that reflect a strong trend and sustained momentum. These objective price patterns provide a clear framework for participating in strong trends.
 
@@ -440,7 +440,7 @@ The combination of IFT and AFT forms the **Anchor Column Follow-Through Pattern*
 
 Refer to Image 15.31 for further illustration.
 
-![](./images/Image-15_31-WOCKPHARMA-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.31:** WOCKPHARMA 1% x 3 Daily Point & Figure chart showing AFT and IFT continuation patterns.
+![](images/Image-15_31-WOCKPHARMA-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.31:** WOCKPHARMA 1% x 3 Daily Point & Figure chart showing AFT and IFT continuation patterns.
 
 In Image 15.30, the price completed a 252-day breakout with an Anchor Column. Notice the IFT and AFT continuation patterns that emerged after the price reached the 252-day high. These continuation patterns offer bullish trading opportunities.
 
@@ -448,7 +448,7 @@ The Double Bottom Sell pattern, or the D Smart indicator may be used as the exit
 
 Image 15.31A shows the same chart along with the D Smart indicator.
 
-![](./images/Image-15_31A-WOCKPHARMA-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.31A:** WOCKPHARMA 1% x 3 Daily Point & Figure chart with D smart (6) indicator. Arrows on the chart show AFT and IFT continuation patterns.
+![](images/Image-15_31A-WOCKPHARMA-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.31A:** WOCKPHARMA 1% x 3 Daily Point & Figure chart with D smart (6) indicator. Arrows on the chart show AFT and IFT continuation patterns.
 
 The chart illustrates the same continuation patterns. The stop-loss can be placed at the D Smart line, helping traders ride the trend effectively. Even if profits have been booked or a trade exited, these continuation patterns present opportunities to re-enter the trade.
 
@@ -464,13 +464,13 @@ These patterns can be seamlessly integrated into a momentum trading plan, which 
 
 Both patterns are classified as MCF patterns. Refer to Image 15.32 for further illustration.
 
-![](./images/Image-15_32-IFT-AFT-and-Turtle-breakout-as-MCF-patterns.jpg)
+![](images/Image-15_32-IFT-AFT-and-Turtle-breakout-as-MCF-patterns.jpg)
 
 **Image 15.32:** IFT, AFT and Turtle breakout as MCF patterns.
 
 The combination of patterns shown in Image 15.32 represents a powerful momentum trading setup. This MCF setup provides continuation trading opportunities. Its objective nature makes it easy to scan and aligns seamlessly with the other rules discussed in the momentum trading plan.
 
-![](./images/Image-15_33-Continuation-patterns.jpg)
+![](images/Image-15_33-Continuation-patterns.jpg)
 
 **Image 15.33:** Continuation patterns.
 
@@ -480,13 +480,13 @@ This momentum trading technique consolidates several established momentum tradin
 
 Refer to the examples illustrated in Images 15.34 and 15.35.
 
-![](./images/Image-15_34-CENTURYPLY-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.34:** CENTURYPLY 1% x 3 Daily Point & Figure chart showing P&F momentum patterns.
+![](images/Image-15_34-CENTURYPLY-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.34:** CENTURYPLY 1% x 3 Daily Point & Figure chart showing P&F momentum patterns.
 
 In Image 15.34, multiple continuation patterns emerged after the price marked a 252-day high. Some of these patterns offered very affordable stop-loss levels when using the Double Bottom Sell pattern as the stop-loss point.
 
 These setups provide a favourable risk-reward ratio.
 
-![](./images/Image-15_35-BSE-3-x-3-Daily-Point-Figure-chart.jpg)**Image 15.35:** BSE 3% x 3 Daily Point & Figure chart showing P&F momentum patterns.
+![](images/Image-15_35-BSE-3-x-3-Daily-Point-Figure-chart.jpg)**Image 15.35:** BSE 3% x 3 Daily Point & Figure chart showing P&F momentum patterns.
 
 The chart in Image 15.35 is plotted using a 3% box size. After a major breakout, an IFT pattern was formed pushing prices higher. While the subsequent Turtle Breakout pattern was invalidated. The price recovered subsequently, leading to a series of Master AFT and Turtle Breakout continuation patterns.
 
@@ -529,7 +529,7 @@ The PMOX indicator integrates momentum and oscillator concepts, making it a vers
 
 The default settings for the PMOX indicator are 3 and 10, which analyse the strength of the last 3 swings and 10 column box prints. For medium- to long-term trends, you can adjust the settings to 3 and 20.
 
-![](./images/Image-15_36-CEATLTD-Daily-1-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-15_36-CEATLTD-Daily-1-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 15.36: CEATLTD Daily 1% x 3 Daily Point & Figure chart with PMOX (3,10) indicator.
 
@@ -547,7 +547,7 @@ The PMOX indicator is a versatile tool applicable to all instruments and box val
 
 See image 15.37.
 
-![](./images/Image-15_37-BAJAJ-AUTO-0_25-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-15_37-BAJAJ-AUTO-0_25-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 15.37: BAJAJ-AUTO 0.25% x 3 Daily Point & Figure chart with D Smart (6) and PMOX (3,10) indicator.
 
@@ -577,7 +577,7 @@ To draw a trendline on a P&F chart, simply select the relevant column:
 
 Refer to Image 15.38 for an illustration of this concept.
 
-![](./images/Image-15_38-BPCL-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.38:** BPCL 1% x 3 Daily Point & Figure chart showing 45-degree trend lines.
+![](images/Image-15_38-BPCL-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.38:** BPCL 1% x 3 Daily Point & Figure chart showing 45-degree trend lines.
 
 The tops and bottoms on the chart are easy to identify as they are already formed.
 
@@ -588,7 +588,7 @@ When the bearish trendline is breached, a bullish trendline is drawn. Similarly,
 
 Additionally, 45-degree trendlines can be plotted from significant higher bottoms and lower tops, offering further insights into trend changes.
 
-![](./images/Image-15_39-BPCL-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.39:** BPCL 1% x 3 Daily Point & Figure chart showing 45-degree trend lines.
+![](images/Image-15_39-BPCL-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.39:** BPCL 1% x 3 Daily Point & Figure chart showing 45-degree trend lines.
 
 Major tops and bottoms are clearly visible on the chart. However, there is also a method to identify mini-tops and mini-bottoms on a P&F chart, from which 45-degree trendlines can be plotted. I have explained this technique in greater detail in my P&F book, but I wouldn’t elaborate on it here.
 
@@ -599,19 +599,19 @@ Interestingly, a stock often enters this new 45 territory well before it achieve
 
 Refer to Image 15.40 for an illustration of this concept.
 
-![](./images/Image-15_40-BLUEDART-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.40:** BLUEDART 1% x 3 Daily Point & Figure chart showing new 45-degree trend line territory.
+![](images/Image-15_40-BLUEDART-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.40:** BLUEDART 1% x 3 Daily Point & Figure chart showing new 45-degree trend line territory.
 
 When a stock breaches all 45-degree bearish trendlines plotted from prior highs, it indicates strong momentum and entry into a new territory. In such cases, continuation follow-through patterns become an excellent strategy for trading momentum.
 
 Refer to Image 15.41 for another such example.
 
-![](./images/Image-15_41-BLUEDART-1-x-3-Daily-Point-Figure-chart.png)**Image 15.41:** BLUEDART 1% x 3 Daily Point & Figure chart showing new 45-degree trend line territory and P&F momentum patterns.
+![](images/Image-15_41-BLUEDART-1-x-3-Daily-Point-Figure-chart.png)**Image 15.41:** BLUEDART 1% x 3 Daily Point & Figure chart showing new 45-degree trend line territory and P&F momentum patterns.
 
 Image 15.41 illustrates Master AFT and Turtle Breakout continuation patterns triggered after the stock entered a new 45-territory.
 
 IFT, AFT, and Turtle Breakout patterns are highly effective when applied to stocks in a new 45-territory. These setups can be traded with a pattern-based stop-loss or by riding the trend using the D Smart indicator.
 
-![](./images/Image-15_42-BLUEDART-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.42:** BLUEDART 1% x 3 Daily Point & Figure chart showing new 45-degree trend line territory and D Smart indicator.
+![](images/Image-15_42-BLUEDART-1-x-3-Daily-Point-Figure-chart.jpg)**Image 15.42:** BLUEDART 1% x 3 Daily Point & Figure chart showing new 45-degree trend line territory and D Smart indicator.
 
 Image 15.42 represents the same chart, now displayed with the D Smart indicator, which can be used as a trend-riding tool.
 
@@ -627,7 +627,7 @@ Point & Figure patterns, including the Anchor Column, are equally relevant in re
 
 The Turtle Breakout pattern is also an effective setup on relative strength charts. It indicates that the relative strength pattern has crossed multiple swing highs, indicating that the numerator is poised to outperform, potentially leading to a strong uptrend.
 
-![](./images/Image-15_43-BSE-Nifty-500-1-x-3-Daily-Point-Figure-Relative-Strength.jpg)**Image 15.43:** BSE / Nifty 500 1% x 3 Daily Point & Figure Relative Strength chart showing P&F patterns.
+![](images/Image-15_43-BSE-Nifty-500-1-x-3-Daily-Point-Figure-Relative-Strength.jpg)**Image 15.43:** BSE / Nifty 500 1% x 3 Daily Point & Figure Relative Strength chart showing P&F patterns.
 
 In Image 15.41, observe the RS Turtle Breakout and Anchor Column patterns: The Turtle Breakout represents a breakout in the relative strength pattern, indicating that the price has reached a new outperformance high. The bullish Anchor Column reflects strong outperformance and momentum. A follow-through of this pattern suggests the potential for momentum to continue.
 
@@ -635,7 +635,7 @@ A correction or consolidation following the Anchor Column on the relative streng
 
 Refer to Image 15.44 for further illustration.
 
-![](./images/Image-15_44-BSE-Nifty-500-1-x-3-Daily-Point-Figure-Relative-Strength-chart-showing-PF-patterns.jpg)**Image 15.44:** BSE / Nifty 500 1% x 3 Daily Point & Figure Relative Strength chart showing P&F patterns.
+![](images/Image-15_44-BSE-Nifty-500-1-x-3-Daily-Point-Figure-Relative-Strength-chart-showing-PF-patterns.jpg)**Image 15.44:** BSE / Nifty 500 1% x 3 Daily Point & Figure Relative Strength chart showing P&F patterns.
 
 In Image 15.44, the arrow at A indicates a bullish Turtle Breakout. The arrows at B and C highlight bullish IFT patterns. The arrow at D marks a bullish AFT pattern.
 
@@ -668,7 +668,7 @@ Significance of Breadth Readings:
 - When the breadth indicator is bullish, it suggests that the market trend is robust, with significant participation of the stocks from chosen universe.
 - Bullish breadth in midcap and small-cap indices indicates widespread participation in the bullish trend, reflecting positive market sentiment. This also implies that most investors' portfolios are performing well, further reinforcing optimistic market conditions.
 
-![](./images/Image-15_45-Nifty-50-daily-candlestick-chart-with-X-breadth-indicator.jpg)
+![](images/Image-15_45-Nifty-50-daily-candlestick-chart-with-X-breadth-indicator.jpg)
 
 **Image 15.45:** Nifty 50 daily candlestick chart with X% breadth indicator.
 
@@ -676,7 +676,7 @@ When the market breadth indicator exceeds 75%, it signals a strong bullish trend
 
 When the breadth is above 75, momentum is strong, but temporary exhaustion is possible. During such times, if you take fresh trades, it is advisable to adopt an aggressive profit-booking strategy.
 
-![](./images/Image-15_46-Nifty-50-daily-candlestick-chart.jpg)**Image 15.46:** Nifty 50 daily candlestick chart with X% breadth indicator.
+![](images/Image-15_46-Nifty-50-daily-candlestick-chart.jpg)**Image 15.46:** Nifty 50 daily candlestick chart with X% breadth indicator.
 
 The arrows in Image 15.46 highlight the breadth extreme zones. Price often experiences correction or consolidation when the breadth indicator reaches these extremes.
 
@@ -691,7 +691,7 @@ It’s important to note that breadth extreme zones are not necessarily reversal
 
 Additionally, when the X% Breadth Indicator is above its moving average, it signals a bullish trend. Conversely, a fall below the moving average indicate a bearish trend. See image 15.47.
 
-![](./images/Image-15_47-Nifty-50-daily-candlestick-chart.jpg)
+![](images/Image-15_47-Nifty-50-daily-candlestick-chart.jpg)
 
 **Image 15.47:** Nifty 50 daily candlestick chart with X% breadth indicator.
 
@@ -711,7 +711,7 @@ To maintain objectivity, the entry point can be triggered when the breadth indic
 
 Refer to Image 15.48 for an example.
 
-![](./images/Image-15_48-Nifty-Auto-index-daily-candlestick-chart.jpg)**Image 15.48:** Nifty Auto index daily candlestick chart with X% breadth indicator.
+![](images/Image-15_48-Nifty-Auto-index-daily-candlestick-chart.jpg)**Image 15.48:** Nifty Auto index daily candlestick chart with X% breadth indicator.
 
 In Image 15.48, the Auto Index breadth indicator reached 100%, indicating that all the stocks in the Auto sector were bullish, making it a Buzzing Sector. A subsequent correction in the Auto sector stocks caused the breadth indicator to decline. This is a common occurrence when a sector experiences a pullback after reaching an extreme zone. However, corrections in Buzzing Sectors are often temporary.
 
@@ -719,13 +719,13 @@ The breadth indicator for a Buzzing Sector can fall below 50, with better risk-r
 
 When the breadth indicator moves above its average line after a correction, it signals the potential for the sector momentum to resume. Similarly, if the breadth indicator falls below 10 and then moves back into the neutral zone, it can also present an opportunity to participate in the next bullish leg of the sector.
 
-![](./images/Image-15_49-Nifty-PSUBANK-index-daily-candlestick-chart.png)**Image 15.49:** Nifty PSUBANK index daily candlestick chart with X% breadth indicator.
+![](images/Image-15_49-Nifty-PSUBANK-index-daily-candlestick-chart.png)**Image 15.49:** Nifty PSUBANK index daily candlestick chart with X% breadth indicator.
 
 The same breadth follow-through pattern for a Buzzing Sector is illustrated in Image 15.49 for the PSU Bank sector. The PSU Bank sector became a Buzzing Sector when it reached the extreme zone, followed by a follow-through pattern.
 
 This bullish pullback setup provides an effective opportunity to participate in momentum sectors, provided the sector’s overall trend remains bullish. To qualify for this setup, the sector should exhibit bullish trends on both the price chart and the relative strength chart.
 
-![](./images/Image-15_50-Nifty-PSUBANK-index-daily-candlestick-chart.jpg)**Image 15.50:** Nifty PSUBANK index daily candlestick chart with X% breadth indicator.
+![](images/Image-15_50-Nifty-PSUBANK-index-daily-candlestick-chart.jpg)**Image 15.50:** Nifty PSUBANK index daily candlestick chart with X% breadth indicator.
 
 Image 15.50 displays the same PSU Bank sector chart as shown in Image 15.49. The sector is above the D Smart line when the breadth indicator moves above its average line. The bullish D Smart indicator confirms that the sector’s price chart is in an uptrend.
 
@@ -751,7 +751,7 @@ Relative strength and breadth indicators are key tools for executing a top-down 
 
 Here is an outline of my top-down approach for identifying stocks:
 
-![](./images/Image-15_51-Top-down-approach.jpg)
+![](images/Image-15_51-Top-down-approach.jpg)
 
 **Image 15.51:** Top-down approach.
 
@@ -763,7 +763,7 @@ Analyse major asset classes, such as Nifty, Gold, Government Securities, and Cur
 
 Refer image 15.52
 
-![](./images/Image-15_52-Multi-asset-relative-strength-analysis.jpg)
+![](images/Image-15_52-Multi-asset-relative-strength-analysis.jpg)
 
 Image 15.52: Multi-asset relative strength analysis.
 
@@ -784,7 +784,7 @@ Equities are categorised into five segments: Large-cap, Mid-cap, Small-cap, Micr
 
 Use relative strength charts to compare Nifty Midcap-Small cap 400, Nifty Small Cap 250, Nifty Midcap 150, and Nifty 500 against Nifty 50.
 
-![](./images/Image-15_53-Segment-relative-strength-analysis.jpg)
+![](images/Image-15_53-Segment-relative-strength-analysis.jpg)
 
 Image 15.53: Segment relative strength analysis.
 
@@ -958,7 +958,7 @@ The momentum trading plan discussed is a powerful and efficient approach. Once y
 
 You can rank stocks using metrics like Volar or follow the FIFO (First In, First Out) method. Manage trends effectively by using trailing indicators like D Smart, setting profit targets, or applying money-stop rules. Further insights into risk management will be covered in Chapter 21. Refine your tweaks, finalise your plan, and adhere to it with discipline to achieve consistent results.
 
-![](./images/image-23.png)
+![](images/image-23.png)
 
 Me: A combination of price, relative strength, and breadth forms a solid approach. You have only talked about two patterns on price and RS. Why not include other P&F patterns? Are these the best ones?
 
@@ -982,13 +982,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_e0w6c3.jpg)
+![Meenalochani .](images/img_e0w6c3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -1030,7 +1030,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

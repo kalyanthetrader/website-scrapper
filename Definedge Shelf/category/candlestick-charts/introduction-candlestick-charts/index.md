@@ -22,13 +22,13 @@
 
 by **PRASHANT SHAH** \-
 
-Candlestick charts are probably one of the most popular and widely followed charting method. It is considered to be among the oldest Japanese charting method. The early form of candlestick chart patterns was explained by Homma Munehisa in his in book titled The Fountain of Gold – The Three Monkey Record of Money. This book ... [Read more](../../../candlestick-charts/introduction-candlestick-charts/candlestick-charts-introduction/%20%22Candlestick%20charts:%20Introduction%22.md)
+Candlestick charts are probably one of the most popular and widely followed charting method. It is considered to be among the oldest Japanese charting method. The early form of candlestick chart patterns was explained by Homma Munehisa in his in book titled The Fountain of Gold – The Three Monkey Record of Money. This book ... [Read more](../../../candlestick-charts/introduction-candlestick-charts/candlestick-charts-introduction/%20%22Candlestick%20charts%3A%20Introduction%22.md)
 
 ## [Candlestick charts: Introduction](../../../candlestick-charts/introduction-candlestick-charts/candlestick-charts-introduction/index.md)
 
 by **PRASHANT SHAH** \-
 
-Candlestick charts are probably one of the most popular and widely followed charting method. It is considered to be among the oldest Japanese charting method. The early form of candlestick chart patterns was explained by Homma Munehisa in his in book titled The Fountain of Gold – The Three Monkey Record of Money. This book ... [Read more](../../../candlestick-charts/introduction-candlestick-charts/candlestick-charts-introduction/%20%22Candlestick%20charts:%20Introduction%22.md)
+Candlestick charts are probably one of the most popular and widely followed charting method. It is considered to be among the oldest Japanese charting method. The early form of candlestick chart patterns was explained by Homma Munehisa in his in book titled The Fountain of Gold – The Three Monkey Record of Money. This book ... [Read more](../../../candlestick-charts/introduction-candlestick-charts/candlestick-charts-introduction/%20%22Candlestick%20charts%3A%20Introduction%22.md)
 
 [Facebook](../../../index.md) [LinkedIn](../../../index.md) [WhatsApp](../../../index.md) [Twitter](../../../index.md)
 
@@ -54,7 +54,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

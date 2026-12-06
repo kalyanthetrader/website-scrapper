@@ -48,13 +48,13 @@ Figure 5.2.1 is 6% x 3 P&F chart of BHEL plotted using High–Low method. The la
 
 **Figure 5.2.1: Bhel daily 6% x 3 H-L Point & Figure chart**
 
-![](./images/image-927.png)
+![](images/image-927.png)
 
 Below is the same chart plotted with 3% box-value.
 
 **Figure 5.2.2: Bhel daily 3% x 3 H-L Point & Figure chart**
 
-![](./images/image-928.png)
+![](images/image-928.png)
 
 Pattern combinations are shown in the chart. A Triple Bottom Sell and its Follow-through is highlighted by the box drawn around them. Pattern Retest with Triple Bottom Sell occurred during Aug 2015, followed by significant fall in prices.
 
@@ -62,13 +62,13 @@ The formations shown in the chart above are useful but realize that the box-valu
 
 **Figure 5.2.3: BHEL daily 1.5% x 3 H-L Point & Figure chart**
 
-![](./images/image-929.png)
+![](images/image-929.png)
 
 The prominent setups are highlighted in the charts. It can be observed that columns are relatively longer when charts are plotted using this method. Below is same chart plotted with 0.50% box- value, multi-column formations are highlighted in the chart.
 
 **Figure 5.2.4: Bhel daily 0.50% x 3 H-L Point & Figure chart**
 
-![](./images/image-930.png)
+![](images/image-930.png)
 
 Box-values of each slot will be changed for index. It should typically be twice the box-value used in the closing price methods. Pattern cluster occurring in multiple box-values can be traded effectively using this method as well. Behavior of an instrument and overall context are better understood by multi-time-frame analysis.
 
@@ -78,7 +78,7 @@ Figure 5.2.5 is a 3% x 3 P&F chart of Kajariacer plotted on daily price data, us
 
 **Figure 5.2.5: Kajariacer daily 3% x 3 H-L Point & Figure chart**
 
-![](./images/image-931.png)
+![](images/image-931.png)
 
 The above chart features 10, 15 & 20 SMA along with 20-period XO zone. Point A shows the breakout from a 3-year price consolidation. It is a rounding bottom breakout after long period of triple moving average convergence. Point B is when all three moving averages start trending up with short-term average above the medium term and the medium term above the long term along with a positive XO zone. This is a very bullish configuration.
 
@@ -86,7 +86,7 @@ Figure 5.2.6 is 1% x 3 H-L chart of LT plotted with 10, 15, 20 SMA, 20 XO zone a
 
 **Figure 5.2.6: LT daily 1% x 3 H-L Point & Figure chart**
 
-![](./images/image-932.png)
+![](images/image-932.png)
 
 Notice behavior of ADX. I call it a _khichadi_ ADX, where three ADX lines are close to each other. Point A and C represent market phase when moving averages, XO zone and ADX point toward the presence of a clear trend and it makes a lot of sense to trade such phases.
 
@@ -110,13 +110,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_6ylzud.jpg)
+![Meenalochani .](images/img_6ylzud.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -158,7 +158,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

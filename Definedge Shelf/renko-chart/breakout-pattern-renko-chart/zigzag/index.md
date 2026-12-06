@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Zigzag
@@ -30,7 +30,7 @@ A series of four bricks with alternating colours is known as a zigzag pattern. A
 
 Below image explains a bullish zigzag pattern.
 
-![](./images/image-374.png)
+![](images/image-374.png)
 
 **Bullish zigzag pattern is:**
 
@@ -38,7 +38,7 @@ Below image explains a bullish zigzag pattern.
 
 Below is a chart of Pidilite Industries illustrating a bullish zigzag formation.
 
-![](./images/image-375.png)
+![](images/image-375.png)
 
 Bullish zigzag formation in the 0.50% brick value daily Renko chart of Pidilte Industries. The arrow shows that a bullish zigzag pattern formed at the bottom of the chart, which was
 
@@ -46,7 +46,7 @@ eventually followed by a strong up trend
 
 Below chart explains the bearish zigzag pattern.
 
-![](./images/image-377.png)
+![](images/image-377.png)
 
 **Bearish zigzag pattern is:**
 
@@ -54,7 +54,7 @@ Below chart explains the bearish zigzag pattern.
 
 _See_ Bearish zigzag formation in the 0.50% brick value daily Renko chart of HDFC.
 
-![](./images/image-378.png)
+![](images/image-378.png)
 
 Unlike one-back and two-back patterns, the zigzag pattern indicates confusion and typically occurs towards the end of a trend. Hence, a zigzag pattern that occurs after a significant trend is far more important because it indicates indecision and hesitancy among market participants after a strong trending phase. It could also indicate the possibility that a trend reversal may occur soon and provide a nice trading opportunity.
 
@@ -62,19 +62,19 @@ Unlike one-back and two-back patterns, the zigzag pattern indicates confusion an
 
 Below chart explains the rules of trading a zigzag patterns.
 
-![](./images/image-379.png)
+![](images/image-379.png)
 
 Rules of trading a bullish zigzag (left) and a bearish zigzag price pattern (right). The bullish zigzag breakout can be traded at Point 1, with the stop placed one brick below the bearish brick, i.e. at Point 2. The bearish zigzag pattern can be traded at Point 1, with the stop placed one brick above the bullish brick at Point 2.
 
 Bullish zigzag pattern levels in the 0.50% brick value daily Renko chart of ITC.
 
-![](./images/image-380.png)
+![](images/image-380.png)
 
 The price formed a bearish swing breakout at the bottom but failed to progress any lower. It then formed a zigzag pattern indicating confusion or indecision. The bulls subsequently struck back and triggered a breakout from the zigzag formation giving an opportunity to traders to take long positions with an affordable stop.
 
 Bearish zigzag pattern in the daily 0.50% brick value Renko chart of KPIT
 
-![](./images/image-381.png)
+![](images/image-381.png)
 
 The zigzag pattern in above chart comprises of a series of six alternating bricks, which indicated indecisiveness among market participants. There was relatively prolonged confusion that eventually leading to a bearish zigzag breakout.
 
@@ -94,7 +94,7 @@ All the patterns discussed thus far are simple to identify and understand. They 
 
 Rounding bottom as well as Renko patterns in the 5% brick value daily Renko chart of DCM Shriram.
 
-![](./images/image-401.png)
+![](images/image-401.png)
 
 There is a rounding bottom / cup-handle breakout at Point A, which is also a bullish one-back Renko pattern. There is bullish continuation swing breakout at Point B, and a bullish one-back at Point C. One can ride the trade with trailing stop losses at the swing bottom of every brick, or keep booking profits and trading the continuation breakouts so long as the chart is bullish. A bearish swing breakout was triggered at Point D, which is also a bearish zigzag.
 
@@ -114,13 +114,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_rvksuz.jpg)
+![Meenalochani .](images/img_rvksuz.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -162,7 +162,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -2,7 +2,7 @@
 
 [Back to Home](../../../index.md)
 
-![](./images/Relative-Strenght.png)
+![](images/Relative-Strenght.png)
 
 - Categories :    (12)
 - Language :    English
@@ -140,7 +140,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

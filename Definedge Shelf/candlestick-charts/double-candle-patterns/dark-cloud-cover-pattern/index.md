@@ -29,25 +29,25 @@ Dark cloud cover is a bearish reversal pattern that appears in the uptrend.
 
 Let’s assume that a strong bullish candle appears in the uptrend. The trend is bullish, the candle pattern is strong hence the scenario is bullish.
 
-![](./images/image-167.png)
+![](images/image-167.png)
 
 Imagine that price gaps up in the next session. Strong trend and price action is bullish. The sentiments are bullish because of the gap up session. What if price falls and closes below the mid-point of the body of the earlier session?
 
 Mid-point of the candle is a mid-range of body of the candle.
 
-![](./images/image-168.png)
+![](images/image-168.png)
 
 Let’s call this point as A.
 
-![](./images/image-169.png)
+![](images/image-169.png)
 
 If price closes below the mid-point (point A in the above image) of the earlier session, it shows that there was a strong supply from the higher level after the bullish opening. The close is below the open price, hence the candle is red. This formation is known as a Dark Cloud cover.
 
-![](./images/image-170.png)
+![](images/image-170.png)
 
 Dark Cloud cover is a two-candle pattern that appears in uptrend. The first candle is a strong body bullish candlestick pattern. The next candle opens higher but closes below the mid-point of the earlier candle body and becomes the bearish candlestick body.
 
-![](./images/image-171.png)
+![](images/image-171.png)
 
 It is a bearish pattern that warns us about the possibility of the reversal. It indicates that the uptrend is in danger and it is weakening.
 
@@ -55,11 +55,11 @@ This pattern needs more confirmation, it tells us that the bulls needs to be mor
 
 The scenario would be bearish if price sustains below the low of the second candle of the Dark cloud cover pattern. If price goes above the high of the first candle of the Dark cloud cover, it negates the pattern and becomes a bullish event.
 
-![](./images/image-172.png)
+![](images/image-172.png)
 
 For the meaningful pattern, the body of the first candle should not be too narrow. Ignore the pattern if the candle bodies in this pattern are narrow.
 
-![](./images/image.png)
+![](images/image.png)
 
 **Volume**
 
@@ -67,7 +67,7 @@ Higher volume in second candle makes the pattern more reliable. It indicates tha
 
 Below is an example of Dark cloud cover pattern.
 
-![](./images/Darkcloud-cover-1024x516.png)
+![](images/Darkcloud-cover-1024x516.png)
 
 **Indicator**
 
@@ -77,7 +77,7 @@ Because this pattern needs more confirmation, it can be used along with the indi
 
 For the Dark cloud cover pattern, the price needs to open above the previous session high. In the second candle session, even if it opens above the previous close, and closes below the midpoint of the previous session - It is also a bearish pattern and a provides us the useful information. We can call it a variation of Dark cloud cover. You will find bearish Dark Cloud Cover pattern variation in the Definedge software.
 
-![](./images/image-1.png)
+![](images/image-1.png)
 
 **Scanner Guide of Trade point for Dark Cloud Cover Pattern:**
 
@@ -113,13 +113,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_h8oumt.jpg)
+![Meenalochani .](images/img_h8oumt.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -135,7 +135,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Top Bullish & Bearish Patterns - Definedge Shelf
 
@@ -173,7 +173,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

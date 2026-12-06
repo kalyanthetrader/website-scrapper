@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Index Trading
@@ -30,25 +30,25 @@ Below is a 1% brick value chart of Nifty with 40-EMA applied on it.
 
 40-brick exponential moving average on a 1% brick value daily Renko chart of Nifty.
 
-![](./images/image-541.png)
+![](images/image-541.png)
 
 In this chart, you can observe Renko patterns such as one-back, two-back, zigzag, etc. This chart is for a medium term analysis of Nifty. You can notice support, or resistance, at previous swing lows and highs shown on the chart. Point A is where the price tested the moving average line and formed a Renko support pattern. It then formed a bullish weak breakout near the moving average at Point B, followed by bullish two-back and strike-back.
 
 40-brick exponential moving average and extension analysis on a 1% brick value daily Renko chart of Nifty.
 
-![](./images/image-542.png)
+![](images/image-542.png)
 
 Figure 9.36 is a 0.25% brick value chart of Nifty with 40-EMA and extensions. Bullish extensions above the moving average, and bearish extensions below the moving average, are marked in ethis chart. Continuation patterns, such as one-backs, two-backs, and reversal formations such as a weak breakout in the direction of the trend (moving average) are interesting observations on this brick value.
 
 40-brick exponential moving average and extension analysis on the 0.25% brick value daily Renko chart of Bank Nifty.
 
-![](./images/image-543.png)
+![](images/image-543.png)
 
 Above chart of Bank Nifty with 0.25% brick value plotted with 40EMA and extensions. Extensions in the direction of the moving average are plotted on the chart in above chart. 0.25% is my preferred brick value for analysing Nifty and Bank Nifty on end of the day daily charts.
 
 40-brick exponential moving average and extension analysis on the 0.10% brick value daily Renko chart of Nifty.
 
-![](./images/image-544.png)
+![](images/image-544.png)
 
 Bullish extensions above the moving average and bearish extensions below the moving average are marked. Follow through to strike-backs and swing engulfing formations are some of the interesting observations on lower brick value charts such as this.
 
@@ -56,7 +56,7 @@ If one wants to analyse an extreme short-term time frame, then 0.10% brick value
 
 40-brick exponential moving average and extension analysis on a 1-minute time interval 10 absolute brick value Renko chart of Nifty.
 
-![](./images/image-545.png)
+![](images/image-545.png)
 
 Below is a one-minute 10 absolute brick value chart of Nifty on one-minute time interval shown with shadows, 40EMA and extensions applied on it.
 
@@ -72,7 +72,7 @@ This approach will be helpful both for remembering important levels and for trac
 
 40-brick zone on a 1-minute time interval 5 absolute brick value Renko chart of Nifty.
 
-![](./images/image-546.png)
+![](images/image-546.png)
 
 Brick zones show bullish and bearish environments in the short term.
 
@@ -80,7 +80,7 @@ Simple Renko patterns can be very helpful for intraday trading. Have a look at t
 
 Pattern analysis on a 1-minute time interval 5 absolute brick value Renko chart of Nifty. The vertical lines are day-separating lines.
 
-![](./images/image-547.png)
+![](images/image-547.png)
 
 _**31 July:**_ It was a 61% bull day. Patterns A and B are bearish one-backs. Pattern C is a bullish strike-back follow through, which is also a bullish two-back. Pattern D is a bullish zigzag breakout. All these are swing breakouts during the day. Patterns A and C, the only patterns that would have been traded, were swing breakouts to be traded with stop loss at swing high or swing low.
 
@@ -104,7 +104,7 @@ If it happens to be an anchor day in an index, meaning that it’s either more t
 
 Figure 9.42 is a 10 brick value intraday chart of Bank Nifty. 40-brick exponential moving average on a 1-minute time interval 10 absolute brick value Renko chart of Bank Nifty.
 
-![](./images/image-548.png)
+![](images/image-548.png)
 
 13 July was a neutral day. As you would notice from the series of bearish bricks and bearish breakouts on the chart, 16 July was a bearish anchor day, 17 July was a strong bull day; the series of bullish bricks and bullish breakouts can be seen on the chart. Even simple continuation breakouts traded with a stop loss of swing high or swing low can prove a very effective trading strategy.
 
@@ -124,13 +124,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_86blv2.jpg)
+![Meenalochani .](images/img_86blv2.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -172,7 +172,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -21,13 +21,13 @@
 
 by **PRASHANT SHAH** \-
 
-In India, options trading is becoming increasingly popular. According to the data from National Stock Exchange (NSE), the trading volume of Options contracts has been steadily increasing. Since the introduction of the margin rule for derivative contracts in 2019, option strategies have become increasingly popular. Opstra of Definedge is a very popular platform among Indian ... [Read more](../../../trading-options/introduction-trading-options/about-the-book/%20%22About%20the%20book:%20Everything%20About%20Trading%20Options%22.md)
+In India, options trading is becoming increasingly popular. According to the data from National Stock Exchange (NSE), the trading volume of Options contracts has been steadily increasing. Since the introduction of the margin rule for derivative contracts in 2019, option strategies have become increasingly popular. Opstra of Definedge is a very popular platform among Indian ... [Read more](../../../trading-options/introduction-trading-options/about-the-book/%20%22About%20the%20book%3A%20Everything%20About%20Trading%20Options%22.md)
 
 ## [Derivatives & Futures](../../../trading-options/introduction-trading-options/derivatives-futures/index.md)
 
 by **PRASHANT SHAH** \-
 
-Derivatives Derivative is a market segment of trading.  In India, there are two major stock exchanges – National Stock Exchange or NSE and Bombay Stock Exchange or BSE where people can buy and sell shares. That segment is known as cash or the spot segment. There is separate segment called the derivative segment at NSE ... [Read more](../../../trading-options/introduction-trading-options/derivatives-futures/%20%22Derivatives%20&%20Futures%22.md)
+Derivatives Derivative is a market segment of trading.  In India, there are two major stock exchanges – National Stock Exchange or NSE and Bombay Stock Exchange or BSE where people can buy and sell shares. That segment is known as cash or the spot segment. There is separate segment called the derivative segment at NSE ... [Read more](../../../trading-options/introduction-trading-options/derivatives-futures/%20%22Derivatives%20%26%20Futures%22.md)
 
 ## [Basics of Options](../../../trading-options/introduction-trading-options/options/index.md)
 
@@ -39,13 +39,13 @@ Options is a very popular derivative instrument. Most of the turnover at the Nat
 
 by **PRASHANT SHAH** \-
 
-In India, options trading is becoming increasingly popular. According to the data from National Stock Exchange (NSE), the trading volume of Options contracts has been steadily increasing. Since the introduction of the margin rule for derivative contracts in 2019, option strategies have become increasingly popular. Opstra of Definedge is a very popular platform among Indian ... [Read more](../../../trading-options/introduction-trading-options/about-the-book/%20%22About%20the%20book:%20Everything%20About%20Trading%20Options%22.md)
+In India, options trading is becoming increasingly popular. According to the data from National Stock Exchange (NSE), the trading volume of Options contracts has been steadily increasing. Since the introduction of the margin rule for derivative contracts in 2019, option strategies have become increasingly popular. Opstra of Definedge is a very popular platform among Indian ... [Read more](../../../trading-options/introduction-trading-options/about-the-book/%20%22About%20the%20book%3A%20Everything%20About%20Trading%20Options%22.md)
 
 ## [Derivatives & Futures](../../../trading-options/introduction-trading-options/derivatives-futures/index.md)
 
 by **PRASHANT SHAH** \-
 
-Derivatives Derivative is a market segment of trading.  In India, there are two major stock exchanges – National Stock Exchange or NSE and Bombay Stock Exchange or BSE where people can buy and sell shares. That segment is known as cash or the spot segment. There is separate segment called the derivative segment at NSE ... [Read more](../../../trading-options/introduction-trading-options/derivatives-futures/%20%22Derivatives%20&%20Futures%22.md)
+Derivatives Derivative is a market segment of trading.  In India, there are two major stock exchanges – National Stock Exchange or NSE and Bombay Stock Exchange or BSE where people can buy and sell shares. That segment is known as cash or the spot segment. There is separate segment called the derivative segment at NSE ... [Read more](../../../trading-options/introduction-trading-options/derivatives-futures/%20%22Derivatives%20%26%20Futures%22.md)
 
 ## [Basics of Options](../../../trading-options/introduction-trading-options/options/index.md)
 
@@ -77,7 +77,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

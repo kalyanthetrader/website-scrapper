@@ -100,7 +100,7 @@ Investors often compare a company’s P/E ratio with its industry peers to asses
 
 See image 8.1 for an example of TCS PE Ratio.
 
-![](./images/Image-81-Valuation-Ratios-of-TCS.jpg)
+![](images/Image-81-Valuation-Ratios-of-TCS.jpg)
 
 Image 8:1: Valuation Ratios of TCS.
 
@@ -156,7 +156,7 @@ ROE = (Net profit ÷ Average Shareholders’ equity) x 100
 
 ROE measures how effectively a company utilises shareholder funds to generate profits. A higher ROE reflects better efficiency and profitability in creating returns for shareholders. Generally, an ROE above 15% is considered strong.
 
-![](./images/Image-82-Profitability-Ratios-of-TCS.jpg)
+![](images/Image-82-Profitability-Ratios-of-TCS.jpg)
 
 Image 8:2: Profitability Ratios of TCS.
 
@@ -178,7 +178,7 @@ A higher ROCE indicates greater efficiency in utilizing capital to generate prof
 
 See image 8.3. It is the same financial statement as 8.2.
 
-![](./images/Image-83-Profitability-Ratios-of-TCS.jpg)
+![](images/Image-83-Profitability-Ratios-of-TCS.jpg)
 
 Image 8:3: Profitability Ratios of TCS.
 
@@ -264,7 +264,7 @@ For example, if a company has ₹50 crore in total debt and ₹25 crore in share
 
 See Image 8.3 for an example.
 
-![](./images/Image-84-Solvency-Ratios-of-Vedanta.jpg)
+![](images/Image-84-Solvency-Ratios-of-Vedanta.jpg)
 
 Image 8:4: Solvency Ratios of Vedanta.
 
@@ -431,7 +431,7 @@ In most cases, the momentum in price action serves as an early signal of these t
 
 In summary, while fundamental filters can add value to a momentum investing strategy, flexibility and an understanding of the broader context can help uncover high-potential stocks that may not yet display strong financial metrics.
 
-![](./images/image-10.png)
+![](images/image-10.png)
 
 Me: It’s possible that stocks with moderate PE ratios are in momentum. What if I add a criterion for stocks with a PE of less than 25? I know I will get fewer stocks, but I am okay with that.
 
@@ -451,13 +451,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_mgo6my.jpg)
+![Meenalochani .](images/img_mgo6my.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -499,7 +499,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

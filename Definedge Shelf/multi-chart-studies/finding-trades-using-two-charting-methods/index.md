@@ -22,29 +22,29 @@ by **PRASHANT SHAH** -
 
 **A method of identifying trades using properties of two charting techniques.**
 
-![](./images/image-387.png)
+![](images/image-387.png)
 
 1) Look for Anchor column in Point & Figure. I call Long column of 'X's or 'O's as Anchor column. They represent strong trend / momentum.
 
-**![22122019](./images/22122019_1.png)**
+**![22122019](images/22122019_1.png)**
 
 2) Look for breakout in that column. Better if there is a major pattern like bear trap, follow-through etc. At times, price continues to move in the same column and don’t give opportunity to participate in the trend.
 
-**![22122019](./images/22122019_2.png)**
+**![22122019](images/22122019_2.png)**
 
 3) Look for bearish reversal pattern on candlestick chart. Narrow range candles, indecision etc that doesn’t result in column reversal on P&F chart.
 
-**![22122019](./images/22122019_3.png)**
+**![22122019](images/22122019_3.png)**
 
 4) Trade when bearish pattern gets failed. Put a stop-loss below the low of the candle. By this, you are trading a failure pattern in instrument in strong momentum and established trend.
 
-**![22122019](./images/22122019_4.png)**
+**![22122019](images/22122019_4.png)**
 
 Below are examples:
 
-**![22122019](./images/22122019_5.png)**
+**![22122019](images/22122019_5.png)**
 
-**![22122019](./images/22122019_6.png)**
+**![22122019](images/22122019_6.png)**
 
 Vice versa for bearish trades. Method is objective in nature and can be scanned. More types of analysis can be added for confirmation. Eg Volume, OI etc. There are many ways of designing a process by taking advantage of important properties of different charting methods. We will kep upgrading this section and share more such types of processes that explains methods of bringing the knowledge to simple steps to ensure better execution.
 
@@ -58,13 +58,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_mrthcf.jpg)
+![Meenalochani .](images/img_mrthcf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -106,7 +106,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

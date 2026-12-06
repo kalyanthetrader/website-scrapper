@@ -32,7 +32,7 @@ The RSI indicator on a Point & Figure chart was discussed. Let's revisit the dis
 
 RSI is a very popular strength and momentum indicator.
 
-![](./images/image-124.png)
+![](images/image-124.png)
 
 14 is a widely followed period for RSI. If you plot 14-period RSI, it calculates a ratio of bullish prices in the last 14 candles. As a result, a higher RSI indicates a higher ratio of average bullish prices.
 
@@ -42,13 +42,13 @@ How about reducing the noise of the RSI indicator that we plot on a candlestick 
 
 See the chart. Move A is an uptrend. It’s a bullish swing.
 
-![](./images/image-125.png)
+![](images/image-125.png)
 
 Instead of calculating RSI in every candle, how if we calculate it just once for the entire swing? Since the price is up only.
 
 See move B in the below chart. It’s a bearish swing.
 
-![](./images/image-126.png)
+![](images/image-126.png)
 
 We can calculate one RSI for this swing.
 
@@ -60,7 +60,7 @@ We can easily achieve that using P&F charts.
 
 P&F chart plots the entire swing as a column. Price will remain in column X as long as the trend is bullish. Price remains in column O if the trend is bearish.
 
-![](./images/image-127.png)![](./images/image-128.png)
+![](images/image-127.png)![](images/image-128.png)
 
 Therefore, a single column can have multiple sessions in it.
 
@@ -68,13 +68,13 @@ A column in the P&F chart represents one swing or one trend.
 
 When we plot 14-period RSI on the P&F chart, it calculates RSI on the last 14 columns. That is, the last 14 swings, the last 14 trends. How many sessions? Price trends will decide that.
 
-![](./images/image-129.png)
+![](images/image-129.png)
 
 There will be a single RSI reading for the entire column – that means a single RSI for the entire trend.
 
 Have a look at the chart below for the same instrument (Nifty) and timeframe.
 
-![](./images/image-130.png)
+![](images/image-130.png)
 
 Observe the RSI on both charts.
 
@@ -82,7 +82,7 @@ RSI calculated on swings (P&F) eliminates the noise of the RSI indicator. Makes 
 
 We can call it Noiseless RSI :-)
 
-![](./images/image-131.png)
+![](images/image-131.png)
 
 All methods of RSI indicator analysis can be applied to RSI on P&F charts as well.
 
@@ -108,13 +108,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_pebijh.jpg)
+![Meenalochani .](images/img_pebijh.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -130,7 +130,7 @@ Inline Feedbacks
 
 View all comments
 
-![PRASHANT BHIMTE](./images/img_xvqdo5.jpg)
+![PRASHANT BHIMTE](images/img_xvqdo5.jpg)
 
 Member
 
@@ -144,7 +144,7 @@ sir noiseless rsi is mprsi
 
 Reply
 
-![PRASHANT SHAH](./images/img_y0ugqf.jpg)
+![PRASHANT SHAH](images/img_y0ugqf.jpg)
 
 Author
 
@@ -191,7 +191,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

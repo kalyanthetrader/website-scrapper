@@ -30,15 +30,15 @@ by **PRASHANT SHAH** -
 
 Double-top and Double-bottom are conventional support and resistance patterns.
 
-![](./images/AMTL_0.png)
+![](images/AMTL_0.png)
 
 These price patterns can be made objective in Point & Figure chart by defining a condition ‘O’ at same level or ‘X’ at same level as shown below.
 
-![](./images/AMTL_1.png)
+![](images/AMTL_1.png)
 
 In fact, it is the reason why these patterns are called as Double-top buy and Double-bottom sell.
 
-![](./images/AMTL_2.png)
+![](images/AMTL_2.png)
 
 ‘X’ at same level pattern indicate that there is a resistance. One box above the previous high will trigger a breakout. Same way, ‘O’ at same level shows that there is a demand pattern but one box below prior low triggers a bearish breakout pattern.
 
@@ -53,14 +53,14 @@ _There are two possibilities to define the confirmation on a P&F chart:_
 1. A. Positive Column reversal after ‘O’ at same level
 2. B. Negative Column reversal after ‘X’ at same level
 
-![](./images/AMTL_3.png)
+![](images/AMTL_3.png)
 
 **2\. Breakout pattern after support-resistance pattern**
 
 1. Double-top buy after ‘O’ at same level
 2. Double-bottom sell after ‘X’ at same level
 
-![](./images/AMTL_4.png)
+![](images/AMTL_4.png)
 
 First possibility needs more confirmation and chart analysis. Second, is also known as ‘Double-top buy after support’ and ‘Double-bottom sell after resistance’ patterns.
 
@@ -68,13 +68,13 @@ Scanners for these patterns are readily available in TradePoint in pre-defined s
 
 Below are some current chart examples showing breakout after pattern of support or resistance.
 
-![](./images/AMTL_5.jpg)![](./images/AMTL_6.jpg)![](./images/AMTL_17.jpg)
+![](images/AMTL_5.jpg)![](images/AMTL_6.jpg)![](images/AMTL_17.jpg)
 
 These patterns are applicable on all instruments, timeframes and box-values. We can scan for these patterns, apply indicators and perform chart analysis to improve the probability of success.
 
 These patterns can prove very useful on higher box-value charts because they show price is at long-term support or resistance level. Have a look at below chart of HAVELLS.
 
-![](./images/AMTL_7.jpg)
+![](images/AMTL_7.jpg)
 
 Box-value of above chart is 5%. The price has been in strong uptrend, but there were support formations during the trend that gave pullback trading opportunities. It showed that price is retesting previous important demand level.
 
@@ -82,7 +82,7 @@ These patterns on higher box-value charts can prove very useful for all types of
 
 Below is a chart if LICHSGFIN showing these patterns on 5% box-value.
 
-![](./images/AMTL_8.jpg)
+![](images/AMTL_8.jpg)
 
 Support or resistance on higher box-value indicates that important price point is being tested. If price turns and produces another bullish column after support or bearish column after resistance on these box-values, it can be a very significant impulsive move even for short-term or medium-term traders. It offers an opportunity to participate in the trend after the pattern of reversal.
 
@@ -93,13 +93,13 @@ But it is difficult to trade or invest on the higher box-values such as 5% becau
 
 We can go to lower box-value chart and seek confirmation there. Below is a chart of COLPAL on 5% box-value.
 
-![](./images/AMTL_9.jpg)
+![](images/AMTL_9.jpg)
 
 The support pattern turned to a column of ‘X’. The support was around 1125 levels.
 
 Below is 0.25% box-value chart of COLPAL.
 
-![](./images/AMTL_10.jpg)
+![](images/AMTL_10.jpg)
 
 A double-top buy on this chart got formed at 1175 levels, it was also a Low-pole follow-through pattern.
 
@@ -109,15 +109,15 @@ Below is another example:
 
 Support pattern in MRF on 5% box-value showing support pattern.
 
-![](./images/AMTL_11.jpg)
+![](images/AMTL_11.jpg)
 
 MRF on 0.25% box-value showing pattern retest follow-through.
 
-![](./images/AMTL_12.jpg)
+![](images/AMTL_12.jpg)
 
 We saw example of PNB earlier. Below is a chart showing the pattern on 0.25% box-value when resistance pattern got formed on 5% box-value chart.
 
-![](./images/AMTL_13.jpg)
+![](images/AMTL_13.jpg)
 
 This simple pattern can prove very useful and scan-able on Point & Figure chart.
 
@@ -155,7 +155,7 @@ Then go to Matrix -> P&F System Matrix and select that condition on different bo
 
 Below chart shows ‘O’ at same level pattern selected for 0.25%, 1%, 3%, 5% box-values. When result shows 1, pattern exists on that box-value. When result is 0, there is no pattern.
 
-![](./images/AMTL_14.jpg)
+![](images/AMTL_14.jpg)
 
 You can experiment with different box-values on this tool and also look for candidates at important support or resistance levels on multiple box-values.
 
@@ -163,7 +163,7 @@ You can experiment with different box-values on this tool and also look for cand
 
 Below is an example of a mid-cap chart on 10% box-value. We can look for breakout in their 1% box-value when they are at important support levels on long-term chart.
 
-![](./images/AMTL_15.jpg)
+![](images/AMTL_15.jpg)
 
 Steps for running a scanner on Mid-cap stock groups:
 
@@ -181,7 +181,7 @@ With this, we are trading very important reversals derived from higher box-value
 
 Same thing is possible on Renko chart as well. By looking for setups bricks at same level. In the next release, we will make scanner for ‘brick at same level’ available.
 
-![](./images/AMTL_16_jpg.png)
+![](images/AMTL_16_jpg.png)
 
 The setups discussed above are also applicable to Currency, Commodity and Mutual Fund schemes.
 
@@ -195,13 +195,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_skryul.jpg)
+![Meenalochani .](images/img_skryul.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -217,7 +217,7 @@ Inline Feedbacks
 
 View all comments
 
-![KRISHNANKUTTY NALINI](./images/img_vihu1r.jpg)
+![KRISHNANKUTTY NALINI](images/img_vihu1r.jpg)
 
 Member
 
@@ -231,7 +231,7 @@ Images not showing up
 
 Reply
 
-![KRISHNANKUTTY NALINI](./images/6328ff9ada6b84eb8ef02aec00679c8f38953b5b4daaaf2a54ed66f9f0838415)
+![KRISHNANKUTTY NALINI](images/6328ff9ada6b84eb8ef02aec00679c8f38953b5b4daaaf2a54ed66f9f0838415)
 
 Member
 
@@ -245,7 +245,7 @@ Images not seen
 
 Reply
 
-![PRASHANT SHAH](./images/img_mewi7p.jpg)
+![PRASHANT SHAH](images/img_mewi7p.jpg)
 
 Author
 
@@ -294,7 +294,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

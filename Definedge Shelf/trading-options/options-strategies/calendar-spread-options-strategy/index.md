@@ -20,7 +20,7 @@ by **PRASHANT SHAH** -
 
 A calendar spread is also known as a horizontal spread or a time spread. Unlike vertical spreads, we trade options of different expiries in case of a Calendar spread.
 
-![Calendar Spread Strategy](./images/image-33.png)Calendar spreads involve selling the current month's option and buying the next month's option at the same strike price. In this case, the near month is called the front-month, and the next expiration month is called the back-month. Hence, we sell front-month option and buy back-month option for calendar spread.
+![Calendar Spread Strategy](images/image-33.png)Calendar spreads involve selling the current month's option and buying the next month's option at the same strike price. In this case, the near month is called the front-month, and the next expiration month is called the back-month. Hence, we sell front-month option and buy back-month option for calendar spread.
 
 You can trade it for weekly expiry options as well.
 
@@ -53,7 +53,7 @@ Maximum profit and breakeven in case of calendar spreads are difficult to define
 
 Below is a payoff graph for the above strategy.
 
-![Call Calendar Spread](./images/image-34.png)
+![Call Calendar Spread](images/image-34.png)
 
 Below is an example of a Put spread.
 
@@ -63,13 +63,13 @@ We sell 15750 strike price put option for July expiry (front-month) trading at 3
 
 Below is a payoff graph.
 
-![Put Calendar Spread](./images/image-35.png)
+![Put Calendar Spread](images/image-35.png)
 
 As the margin requirement is low, the return on investment in calendar spreads is decent. Of course, the risk would also be high in that case.
 
 So basically, the payoff graph of the Calendar spread would look like below.
 
-![Tent Image - Payoff Graph](./images/image-36.png)
+![Tent Image - Payoff Graph](images/image-36.png)
 
 The width of the tent depends on the volatility of the options.
 
@@ -99,13 +99,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_j076r5.jpg)
+![Meenalochani .](images/img_j076r5.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -121,7 +121,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Vertical Spreads - Debit \| Options Strategy \| Definedge Securities Shelf
 
@@ -133,7 +133,7 @@ Vertical Spreads - Debit \| Options Strategy \| Definedge Securities Shelf
 
 Reply
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Butterfly Options Strategy \| Definedge Securities Shelf
 
@@ -171,7 +171,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

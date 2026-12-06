@@ -179,7 +179,7 @@ After entering a trade, if the stock moves in your favour and triggers another m
 
 Refer to Image 21.1 for an example.
 
-![](./images/Image-21_1-TEXRAIL-1-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-21_1-TEXRAIL-1-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 21.1: TEXRAIL 1% x 3 Daily Point & Figure chart.
 
@@ -191,7 +191,7 @@ This approach results in adding positions in four parts, with an equal quantity 
 
 Refer to Image 21.2.
 
-![](./images/Image-21_2-WOCKPHARMA-1-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-21_2-WOCKPHARMA-1-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 21.2: WOCKPHARMA 1% x 3 Daily Point & Figure chart.
 
@@ -289,7 +289,7 @@ In Point & Figure (P&F) strategies, the stop-loss can often be determined at the
 
 Refer to the Image 21.3 for an example.
 
-![](./images/Image-21_3-Risk-defined-patterns.jpg)
+![](images/Image-21_3-Risk-defined-patterns.jpg)
 
 Image 21.3: Risk-defined patterns.
 
@@ -328,7 +328,7 @@ Exiting a trade is the most crucial aspect of trading—far more important than 
 
 See Image 21.4.
 
-![](./images/Image-21_4-DMART-0_25-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-21_4-DMART-0_25-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 21.4: DMART 0.25% x 3 Daily Point & Figure chart.
 
@@ -336,7 +336,7 @@ The chart in Image 21.4 appears bullish, with the price moving up steadily along
 
 Refer to Image 21.5 to see what happened next.
 
-![](./images/Image-21_5-DMART-0_25-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-21_5-DMART-0_25-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 21.5: DMART 0.25% x 3 Daily Point & Figure chart.
 
@@ -457,7 +457,7 @@ This ratio is sometimes referred to as the profit-loss ratio.
 
 There is always an inverse relationship between the success ratio and the risk-reward ratio. A higher success ratio typically comes with a lower risk-reward ratio, and vice versa. The art of trading lies in finding the right balance between the two that suits your strategy and mindset.
 
-![](./images/image-4.jpg)
+![](images/image-4.jpg)
 
 Let me explain with an example.
 
@@ -474,7 +474,7 @@ Table 21.1 presents the backtesting results of IFT patterns from 1st January 202
 
 Table 21.1: Backtesting of IFT pattern from 1st January 2020 to 30th September 2024.
 
-![](./images/image-16.png)
+![](images/image-16.png)
 
 Method A involves exiting below the D Smart indicator, following a trend-riding approach. Method B focuses on booking profits after a 30% price move. The 30% target with a 20% stop-loss aligns with a risk-reward ratio of 1:5.
 
@@ -541,7 +541,7 @@ As I frequently emphasise to the Definedge community, try not to remember the na
 
 Consistency is not about making profits every day; it’s about following the same strategies, position sizing, risk rules, and processes daily—whether you win or lose. A trader who remains consistent with the process is bound to outperform over time. The combination of disciplined momentum trading and effective risk management can help you outperform the markets. Have no doubt about it.
 
-![](./images/image-17.png)
+![](images/image-17.png)
 
 Me: Stop-loss is my biggest issue. I know it is important, but it is really hard to stick to it.
 
@@ -567,13 +567,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ocsdxf.jpg)
+![Meenalochani .](images/img_ocsdxf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -615,7 +615,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

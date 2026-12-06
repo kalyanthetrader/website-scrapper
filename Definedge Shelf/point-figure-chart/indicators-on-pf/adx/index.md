@@ -38,7 +38,7 @@ Difference between high and low is the range of a bar or candle. True range comp
 
 **Image 4.4.1: Range calculation in P&F**
 
-![](./images/image-900.png)
+![](images/image-900.png)
 
 Hence it is possible to calculate ATR using same formula. The closing price of the column is used for calculating ADX. It can also be calculated using the mid-price method instead of closing price. But plotting it with closing price method is more reliable approach though not much difference is seen between values when larger parameters are used.
 
@@ -54,7 +54,7 @@ Figure shown below is 0.25% x 3 P&F chart of Reliance infra with ADX indicator p
 
 **Figure 4.4.1: Reliance infra daily 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-901.png)
+![](images/image-901.png)
 
 Green line is DMI+ line, Red is DMI-line and the blue one is ADX line. Box drawn on the chart shows the price formation when DMIs are in the congestion zone and ADX is below 20. ADX went above 20 with bearish price formation and negative DMI zone that display strength in the downtrend. Price fell with bearish continuation patterns. Indicator went above 50 that indicated exhaustion where bearish signals should be avoided even though trend is down.
 
@@ -64,7 +64,7 @@ Figure shown below is the 30 min chart of Nifty futures plotted with 5x3 paramet
 
 **Figure 4.4.2: Nifty-I futures 30 min interval 5 x 3 cl Point & Figure chart**
 
-![](./images/image-902.png)
+![](images/image-902.png)
 
 Horizontal line in ADX indicator is drawn at the level 20. Arrow shows breakout of ADX indicator with clear DMI signals indicating established downtrend. Negative setups like Bull traps, bearish pullback and Follow-through look effective during such phase. Another arrow shows exhausted ADX line where continuation patterns are to be avoided.
 
@@ -76,7 +76,7 @@ Figure shown below is 0.15% x3 P&F chart of Yes bank plotted using closing price
 
 **Figure 4.4.3: Yes bank 1 min interval 0.15% x 3 cl Point & Figure chart**
 
-![](./images/image-903.png)
+![](images/image-903.png)
 
 Arrows on the chart shows the setups & days that can be avoided for trading due to non- confirmation by the ADX. It is most important for a trader to know when not to trade.
 
@@ -103,13 +103,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_pavq78.jpg)
+![Meenalochani .](images/img_pavq78.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -151,7 +151,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

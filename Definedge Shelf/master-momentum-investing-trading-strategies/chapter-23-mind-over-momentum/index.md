@@ -30,7 +30,7 @@ Momentum trading revolves around two key aspects: identifying instruments that e
 
 In essence, price trends can be broadly categorised into three types: uptrend, downtrend, and sideways movement. Understanding these trends is essential for the effective implementation of momentum strategies.
 
-![](./images/Image-23_1-Market-trends.jpg)
+![](images/Image-23_1-Market-trends.jpg)
 
 Image 23.1: Market trends.
 
@@ -81,7 +81,7 @@ Most traders feel more comfortable with reversal setups than with continuation t
 
 I explained 3M Matrix in my book _You, Me, and Trading_. Take a look at Image 23.2.
 
-![](./images/Image-23_2.jpg)
+![](images/Image-23_2.jpg)
 
 Image 23.2: 3M Matrix.
 
@@ -105,7 +105,7 @@ However, the most critical element is continually working on your mindset to ach
 
 Have a look at Image 23.3.
 
-![](./images/Image-23_3-MAZDOCK-3-x-3-Daily-Point-Figure-chart.jpg)
+![](images/Image-23_3-MAZDOCK-3-x-3-Daily-Point-Figure-chart.jpg)
 
 Image 23.3: MAZDOCK 3% x 3 Daily Point & Figure chart.
 
@@ -117,7 +117,7 @@ That said, identifying these patterns on a chart is one thing, but trading them 
 
 Refer to Image 23.4, which displays the same chart with some comments.
 
-![](./images/Image-23_4-MAZDOCK-3-x-3-Daily-Point-Figure-chart.png)
+![](images/Image-23_4-MAZDOCK-3-x-3-Daily-Point-Figure-chart.png)
 
 Image 23.4: MAZDOCK 3% x 3 Daily Point & Figure chart.
 
@@ -248,7 +248,7 @@ A disciplined approach, built on a strong foundation of knowledge and a well-def
 
 When you combine a deep understanding of strategies with seamless execution, trading and investing become significantly more effective. This is how you define your edge in trading and investing.
 
-![](./images/image-14.png)
+![](images/image-14.png)
 
 Me: You are saying we shouldn't track news, avoid stories, ignore others' opinions, and only focus on the method—but wouldn’t that make trading boring?
 
@@ -272,13 +272,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_i5c0u0.jpg)
+![Meenalochani .](images/img_i5c0u0.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -320,7 +320,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

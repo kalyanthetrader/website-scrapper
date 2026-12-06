@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../../strategies-setups/index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Construction
@@ -26,13 +26,13 @@ Let us begin by understanding how Renko charts are constructed. This is a most i
 
 The method of plotting Renko charts is slightly different as compared to the traditional candle or bar charts. Renko charts are constructed, or plotted, by connecting two prices. The method is explained step-wise below.
 
-![](./images/image-299.png)
+![](images/image-299.png)
 
 Above is the image of a simple line chart that is drawn by connecting successive closing prices. In the above Figure, the closing prices at 100 and 105 are connected by a line.
 
 Instead of connecting the closing prices with a line, a Renko chart connects the two prices by drawing a box as shown below.
 
-![](./images/image-300.png)
+![](images/image-300.png)
 
 A Renko chart is drawn by connecting closing prices of a minimum stipulated price difference as a box, called a brick.
 
@@ -42,11 +42,11 @@ The brick shown below is bullish because the price is rising. Typically, bullish
 
 Continuing the example, if the price goes up to, say, 110, another brick would be drawn diagonal to the existing brick, starting from the existing brick’s top right corner.
 
-![](./images/image-302.png)
+![](images/image-302.png)
 
 The second brick plotted is also a bullish brick as the new price has closed above the previous brick’s price level. The low price of the new brick is 105 and the high price is 110. Note that 105 is also the high price of the previous brick, and we drew the current brick starting from that price.
 
-![](./images/image-303.png)
+![](images/image-303.png)
 
 Another bullish brick will get drawn in the same manner if the price advances further.
 
@@ -54,7 +54,7 @@ The low price of the latest brick (Brick 3 in above image) is 110 and its high p
 
 In the example in the above image, the current high price is 115 and the low price is 110. For a reversal, the price has to move down to 105, or below that, which is the low price of the previous brick.
 
-![](./images/image-304.png)
+![](images/image-304.png)
 
 Above image shows the bearish brick that would be formed were the price to fall to 105.
 
@@ -72,13 +72,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_n2t5e6.jpg)
+![Meenalochani .](images/img_n2t5e6.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -120,7 +120,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -29,27 +29,27 @@ Bullish Kicker is a strong bullish trend reversal pattern.
 
 Imagine a strong bearish candlestick pattern appears in the downtrend.
 
-![](./images/image-265.png)
+![](images/image-265.png)
 
 Price gaps up in the next session. The price opens above the body of the previous bearish candlestick pattern, it is a shock to the bears.
 
-![](./images/image-266.png)
+![](images/image-266.png)
 
 The price closes higher in the next session and turns out to be a strong bullish pattern. This formation is known as a bullish kicker.
 
-![](./images/image-267.png)
+![](images/image-267.png)
 
 A strong bearish candle in the downtrend is followed by a strong bullish candle that opened above the body of the previous candlestick pattern is a bullish kicker pattern.
 
-![](./images/image-268.png)
+![](images/image-268.png)
 
 It is a strong reversal formation.
 
-![](./images/image-269.png)
+![](images/image-269.png)
 
 Bullish kicker pattern remains valid as long as it is trading above the low of the first candlestick pattern. It can be treated as the stop-loss for the long positions.
 
-![](./images/image-270.png)
+![](images/image-270.png)
 
 Higher the size of the second candle, stronger the pattern. If second candle is a strong belt-hold line or a Marabuzo pattern, it indicates the downtrend is over. The bulls should look for the trade opportunity.
 
@@ -59,7 +59,7 @@ After the bullish kicker pattern, the price retracement when the bottom of the f
 
 Below is an example of Bullish Kicker pattern.
 
-![](./images/Bullish-kicker-1024x495.png)![](./images/image-28.png)A bullish Kicker pattern that was followed by a strong uptrend in the chart of BRIANNIA.
+![](images/Bullish-kicker-1024x495.png)![](images/image-28.png)A bullish Kicker pattern that was followed by a strong uptrend in the chart of BRIANNIA.
 
 [Previous](../bullish-star/index.md)
 
@@ -71,13 +71,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ryy9j8.jpg)
+![Meenalochani .](images/img_ryy9j8.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -93,7 +93,7 @@ Inline Feedbacks
 
 View all comments
 
-![trackback](./images/trackback.png)
+![trackback](images/trackback.png)
 
 Top Bullish & Bearish Patterns - Definedge Shelf
 
@@ -131,7 +131,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

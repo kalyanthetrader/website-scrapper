@@ -27,7 +27,7 @@ I tried several ways and considered multiple session range but settled with calc
 
 I bifurcated a session using properties of a candlestick chart in all possible ways. The shadows, body and range of the session provides some important information regarding the trading session. We can therefore use it to plot the reference levels.
 
-![](./images/image-1147.png)
+![](images/image-1147.png)
 
 There are 5 support and resistance lines in the D-Pivot and the band.
 
@@ -35,7 +35,7 @@ There are 5 support and resistance lines in the D-Pivot and the band.
 
 Three blue lines on the chart is called PBR band. P stands for Pivot, B for Body and R for Range. These three levels make a band.
 
-![](./images/image-1148.png)
+![](images/image-1148.png)
 
 The sequence of PBR lines can vary. They can be in any sequence, but the trend is not strong if price is hovering around PBR band. These are not the equidistant bands.
 
@@ -45,7 +45,7 @@ Price below the PBR band = Bearish
 
 Price withing the PBR band = Sideways
 
-![](./images/image-1149.png)
+![](images/image-1149.png)
 
 Distance between PBR lines is a very significant information to observe.
 
@@ -53,13 +53,13 @@ If the distance is too narrow, it is sign of a balanced market with a strong tre
 
 If the distance is wide, it is sign that the trend is weak, and the market is more volatile. The focus in such an environment should be on profit booking and not riding the trend.
 
-![](./images/image-1150.png)
+![](images/image-1150.png)
 
 **T Line**
 
 A yellow line placed on the chart is the T line. It captures the strength of bulls or bears.
 
-![](./images/image-1151.png)
+![](images/image-1151.png)
 
 The placement of T line is very important. If price is up and away from the T-Line, it shows the strength of the bulls. If the price is down and away from the T-Line, it indicates the strength of the bears.
 
@@ -69,7 +69,7 @@ If the price is within the T-line range, it shows the consolidation or range bou
 
 There are two C lines in the chart: The Green line is a bullish line and the Red line is a bearish line.
 
-![](./images/image-1152.png)
+![](images/image-1152.png)
 
 Interestingly, the placement of C lines is different. They are not support and resistance lines. Meaning - unlike other pivot tools, it is not necessary that green C line will be below the last closing price and Red C line is above the last closing rice.
 
@@ -81,7 +81,7 @@ If C levels are placed very far, it means it is a very volatile market.
 
 R is a resistance pivot line plotted above previous closing price and S is a support pivot line plotted below previous closing price, calculated based on the previous session range.
 
-![](./images/image-1153.png)
+![](images/image-1153.png)
 
 These are most important Resistance and Support lines on the chart. They are last line of reference for the D-Pivot.
 
@@ -91,7 +91,7 @@ Price moving R is a sign of strength and indicates a strong trend. Price sustain
 
 Below is an image displaying how a D-Pivot lines would appear in the chart.
 
-![](./images/image-1154.png)
+![](images/image-1154.png)
 
 Blue lines are BPR bands. Yellow line is a T-line. Green and Red C lines are bullish and bearish lines. As stated earlier, their appearance depends on the nature of market. They can be bunched up together above or below the price. R line is a resistance line and S line is a support line. These lines are important reference levels for the next session.
 
@@ -105,13 +105,13 @@ Trade bearish patterns if the price sustains below the PBR band. T, C and S line
 
 Observe the markings shown in the chart below.
 
-![](./images/image-1155.png)
+![](images/image-1155.png)
 
 You can plot D-Pivot on any charting method.
 
 Below is an intraday P&F chart of Bank Nifty showing D-Pivot over 5 sessions.
 
-![](./images/image-1156.png)
+![](images/image-1156.png)
 
 Session 1:
 
@@ -165,13 +165,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_6m2p3k.jpg)
+![Meenalochani .](images/img_6m2p3k.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -187,7 +187,7 @@ Inline Feedbacks
 
 View all comments
 
-![Ravi Shinde](./images/img_1nqjz0.jpg)
+![Ravi Shinde](images/img_1nqjz0.jpg)
 
 Member
 
@@ -227,7 +227,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

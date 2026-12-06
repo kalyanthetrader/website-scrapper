@@ -29,7 +29,7 @@ Below is a chart showing the percentage of stocks trading above their 200-day mo
 
 Figure 10.1: Percentage of stocks trading above their 200-day moving average in the Nifty 50 index.
 
-![](./images/image-785.png)
+![](images/image-785.png)
 
 When this chart is rising, that means more numbers of stocks are fulfilling the bullish criteria. This is a bullish sign as there is the increased participation of the stocks from the chosen universe. Similarly, when the breadth indicator is falling, it means more numbers of stocks are turning bearish.
 
@@ -41,7 +41,7 @@ Below is a daily candlestick chart of Nifty along with a 50-day moving average b
 
 Figure 10.2: Daily candlestick chart of Nifty along with 50-day moving average breadth indicator.
 
-![](./images/image-786.png)
+![](images/image-786.png)
 
 The price went up, but the breadth chart was falling during the stretch-marked A in the above chart. It shows that the participation is reducing and provided a heads-up of the underlying weakness. Point B is where both the price and breadth were falling which suggests a strong downtrend. Point C is when price and breadth both were increasing indicating a strong uptrend.
 
@@ -69,7 +69,7 @@ Featured below is a chart of the 200-day moving average breadth indicator on the
 
 Figure 10.3: 200-day moving average breadth indicator on the Nifty 500 group.
 
-![](./images/image-787.png)
+![](images/image-787.png)
 
 The indicator dropped sharply towards the end of the market meltdown in March 2020. The breadth indicator reading at lows suggested that only 4% of stocks from the Nifty 500 universe were trading above their 200-day moving average. This is extremely bearish because most of the stocks are in a downtrend and trading below their 200-day moving average. But this also suggests an extreme oversold or panic condition.
 
@@ -77,7 +77,7 @@ We can plot the breadth indicator below the price chart to get a better idea. Be
 
 Figure 10.4: A 200-day moving average breadth indicator of Nifty 500 index average plotted below Nifty 50 index daily candlestick chart.
 
-![](./images/image-788.png)
+![](images/image-788.png)
 
 The 200-day moving average breadth indicator in the above chart shows the percentage of stocks trading above the 200-day moving average. Price made a new low at A and the breadth indicator indicated that more stocks were turning bearish by falling below their long-term 200-day moving average. The indicator reading was around 23%, meaning 77% of stocks were trading below the moving average. Price made a double bottom support pattern at B and tested the previous low; the breadth indicator however was rising. This means participation improved and more numbers of stocks were in an uptrend and trading above their 200-day moving average. It was followed by a bullish price trend at C and the participation improved consistently.
 
@@ -93,7 +93,7 @@ Below is a daily candlestick chart of Nifty plotted along with a 20-period movin
 
 Figure 10.5: Daily candlestick chart of Nifty plotted along with 20-period moving average breadth indicator.
 
-![](./images/image-789.png)
+![](images/image-789.png)
 
 Moving average breadth indicator of the Nifty’s group of 50 stock that calculates the percentage of stocks trading above their 20-day moving average. The breadth was falling indicating that the rally was fuelled by only a handful of stocks. The other logical inference is that stocks were falling below their averages while Nifty was going up. It means heavyweight stocks were taking the index higher. Thereafter, Nifty witnessed a significant fall in February 2018.
 
@@ -125,13 +125,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_nuiqnn.jpg)
+![Meenalochani .](images/img_nuiqnn.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -147,7 +147,7 @@ Inline Feedbacks
 
 View all comments
 
-![PRASHANT BHIMTE](./images/img_sywbl5.jpg)
+![PRASHANT BHIMTE](images/img_sywbl5.jpg)
 
 Member
 
@@ -161,7 +161,7 @@ how to get 50,200 day sma breadth indicator search everywhere but didn’t find
 
 Reply
 
-![ANUJ UPENDRA PATEL](./images/img_e23idp.png)
+![ANUJ UPENDRA PATEL](images/img_e23idp.png)
 
 Member
 
@@ -178,7 +178,7 @@ Yeahh..same question..did you find it?
 
 Reply
 
-![PRASHANT SHAH](./images/img_qwky0n.jpg)
+![PRASHANT SHAH](images/img_qwky0n.jpg)
 
 Author
 
@@ -203,7 +203,7 @@ Prashant
 
 Reply
 
-![PRASHANT SHAH](./images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
+![PRASHANT SHAH](images/62b7ea429b2359309d44c82adcba90dfbf7b46f5829b8a72a89f93ced179a7be)
 
 Author
 
@@ -254,7 +254,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

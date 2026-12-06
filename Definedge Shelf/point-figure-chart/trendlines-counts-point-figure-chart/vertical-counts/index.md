@@ -40,7 +40,7 @@ Bullish count is always taken from the column of 'X' and Bearish count is always
 
 Below Image explains the formula discussed above.
 
-![](./images/image-246.png)
+![](images/image-246.png)
 
 Length of both the columns from which count is taken is 5, that is, the number of boxes in the column. The Bottom of the first pattern is 920, which is the Bottom price of its previous column of 'O'. The Top of the second pattern is 1080, being the top box-price of its previous column of 'X'. The charts are plotted with 10 x 3 parameters. The calculation of both the counts is given below.
 
@@ -56,7 +56,7 @@ Length of both the columns from which count is taken is 5, that is, the number o
 
 This is how we can project the column of 'X' higher and column of 'O' lower. But the projection cannot be taken from every column. There are rules to define the column that qualifies for calculating vertical counts. It is basically applied to the column occurring after a significant Top or Bottom. A column of 'X' coming after Bottom should be projected higher and a column of 'O' coming after Top should be projected lower (see below Image).
 
-![](./images/image-247.png)
+![](images/image-247.png)
 
 Bottom of the bullish formation shown in the first figure is 1000, being the Bottom box-price of column 2. Bullish vertical count is applied from the column of 'X' at 3 coming after forming the Bottom. Top of the bearish pattern in the second figure is 1070, being the Top box-price of column 2. The bearish vertical count is calculated using the column of ‘O’ at 3, and is deducted from the top of the previous column high at 1070.
 
@@ -74,21 +74,21 @@ Counts should be applied from Major Tops and Bottoms. They can be calculated fro
 
 Below is a 10 x 3 P&F chart of Nifty plotted on daily closing prices.
 
-![](./images/image-248.png)
+![](images/image-248.png)
 
 All bullish counts shown in the chart are plotted from the column of 'X' formed after Bottoms / Mini Bottom that got activated subsequently. Below is a daily 0.25% x 3 P&F chart of Andhra bank. All vertical counts shown in the chart are active counts.
 
-![](./images/image-249.png)
+![](images/image-249.png)
 
 Apart from plotting trend lines Mini Top and Mini Bottom may be used to calculate vertical counts too. Vertical counts extend the first leg after forming important peak or trough; hence, the count is derived based on strength of the first leg and activation stage ensures that there is Follow-through. The counts in the direction of the trend are stronger counts and have higher probability of being achieved. Counts against the trend are less relevant unless there is a trend reversal.
 
 Below is the same Bajaj Auto chart that we used during the discussion on Mini Top and Bottoms and 45-degree trend lines. The same chart with trend line and vertical counts is featured below.
 
-![](./images/image-250.png)
+![](images/image-250.png)
 
 Below is a P&F chart of BHEL plotted using 0.25% box-value on closing prices of every minute.
 
-![](./images/image-251.png)
+![](images/image-251.png)
 
 Downside vertical counts are applied from all Mini Tops in the chart. Bearish horizontal count is also plotted from horizontal ranging price action seen at the Top, which suggests distribution. The horizontal count projected a downside target of 134.75. Subsequent counts taken from Mini Tops resulted in fresh successive downside targets, while the price was gradually headed toward the horizontal count target price of 134.75. The trend lines from Mini Tops confirm the Downtrend and help in riding the trend, using these targets as a guidepost. Patterns A and B are downside breakouts after Triangle. Patterns C and D are Bull traps in the Downtrend.
 
@@ -120,13 +120,13 @@ Hence, I prefer taking vertical count – conservative from such columns. The co
 
 Below is a 1% x 3 P&F chart of daily closing prices of HDIL showing vertical count – conservative applied from the column of 'X'.
 
-![](./images/image-252.png)
+![](images/image-252.png)
 
 To decide if a column is long or not, is quite subjective in nature and depends on the box-value. Conservative vertical counts are basically equal extension of the column. It is a sensible approach to apply this conservative method for counter-trend counts. It is not that counts derived from the usual method are non-achievable. The best method is to plot both the counts and treat them as Target 1 and Target 2.
 
 Below is a 0.50% x 3 P&F chart of Auro Pharma.
 
-![](./images/image-253.png)
+![](images/image-253.png)
 
 Downside count shown by arrow in the chart is against the trend; hence, vertical count – long is applied. Both the counts are applied from the bullish column that appeared after Mini Bottom. They are treated as first and second target derived from the column.
 
@@ -134,11 +134,11 @@ Vertical count – conservative and count-clusters are more reliable and high-pr
 
 Below is chart of Bharat Finance showing count cluster where there is sort of confluence between the first count and second count plotted from two different columns.
 
-![](./images/image-254.png)
+![](images/image-254.png)
 
 Andhra bank chart discussed earlier is featured again in below chart with both the counts applied.
 
-![](./images/image-255.png)
+![](images/image-255.png)
 
 The benefit of conservative count can be observed in the chart shown above. Price achieved bearish conservative count at 102.69, turned positive, generating bullish counts which were achieved. Eventually, second bearish counts were also achieved. Notice the count cluster near 100 that was achieved.
 
@@ -165,13 +165,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_pahxma.jpg)
+![Meenalochani .](images/img_pahxma.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -213,7 +213,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

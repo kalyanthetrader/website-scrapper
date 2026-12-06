@@ -22,7 +22,7 @@ by **PRASHANT SHAH** -
 
 The Ulcer Index indicator was developed by Peter Marin and Byron McCann. The indicator was first introduced in their 1989 book, _The Investor's Guide to Fidelity Funds_.
 
-![](./images/image-158.png)
+![](images/image-158.png)
 
 This indicator was designed to analyse Mutual Funds. Ulcer index is known as a volatility indicator but I would not call it that. It is more of a drawdown indicator. Ulcer index measures the amount of drawdown that occurred over a period. It is an entry indicator for bears and exit indicator for bulls.
 
@@ -70,7 +70,7 @@ For example, the average squared up drawdown of last 50 period is 100. Ulcer ind
 
 Basically, the Ulcer index calculates that how far the stock price has fallen from its recent highs on an average basis. Hence, it measures the downside risk of the instrument.
 
-![](./images/image-222-1024x441.png)
+![](images/image-222-1024x441.png)
 
 Other volatility indicators such as standard deviation measure the volatility irrespective of the trend. It treats up and down trend equally. Ulcer index looks at drawdown, not at the overall volatility.
 
@@ -78,7 +78,7 @@ Let’s assume you are an investor and bought a security. If you calculate the v
 
 Ulcer index measure the drawdown from the recent high. Hence, when price is at high, the indicator would be at zero. When price is trading near its high, the indicator will hover around zero line. Ulcer index increases in value when the price moves farther away from the recent high price. It falls when price reaches new highs. In simple words, falling indicator is bullish. Rising indicator is bearish.
 
-![](./images/image-159.png)
+![](images/image-159.png)
 
 Higher the value of Ulcer index, the longer it takes to go back to the previous high.
 
@@ -110,11 +110,11 @@ Applying the moving average to Ulcer index can be a useful strategy. Ulcer index
 
 When the 10-period UI goes above the last 10 period high, it is a warning sign. When a 50-period UI goes above last 50 period high, it’s a strong bearish signal.
 
-![](./images/image-160.png)
+![](images/image-160.png)
 
 If 50-period UI is above 50-day moving average, it is bearish. Else, it is bullish.
 
-![](./images/image-161.png)
+![](images/image-161.png)
 
 In nutshell,
 
@@ -128,17 +128,17 @@ In nutshell,
 
 You can get all these information at a glance for any stock or instrument in Indicator Digger section of TradePoint and RZone.
 
-![](./images/image-162.png)
+![](images/image-162.png)
 
 Ulcer index is equally effective on other charting methods.
 
 20, 50 UI gives smooth and decent signals on P&F charts
 
-![](./images/image-163.png)
+![](images/image-163.png)
 
 . Use the settings of 40, 20 for UI in Renko chart.
 
-![](./images/image-164.png)
+![](images/image-164.png)
 
 [Previous](../../line-indicators-s-on-chart/mast-indicator/index.md)
 
@@ -150,13 +150,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_drxu2b.jpg)
+![Meenalochani .](images/img_drxu2b.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -198,7 +198,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

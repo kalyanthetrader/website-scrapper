@@ -16,7 +16,7 @@
 
 by **PRASHANT SHAH** -
 
-![](./images/image-2.png)
+![](images/image-2.png)
 
 A momentum indicator developed by William Blau, the True Strength Index (TSI) measures a stock's strength. It is a combination of momentum (leading) and smoothing (lagging) qualities.
 
@@ -28,7 +28,7 @@ Let me explain.
 
 Have a look at the below image. It shows the daily fluctuation in the price of 4 sessions.
 
-![](./images/image-3.png)
+![](images/image-3.png)
 
 Session 1: Price was up by 10 points (10)
 
@@ -52,7 +52,7 @@ B = 13-period (Half of 25) EMA of A
 
 This is a double smoothing of daily returns.
 
-![](./images/image-4.png)
+![](images/image-4.png)
 
 Let’s move to the next component.
 
@@ -60,7 +60,7 @@ Daily fluctuation also shows the volatility of the stock.
 
 See the below image.
 
-![](./images/image-5.png)
+![](images/image-5.png)
 
 Price moved by 10 points in the first session, 5 points in the second, 10 points in the third and again by 10 points in the fourth session.
 
@@ -82,11 +82,11 @@ So,
 
 TSI indicator = (B / B1) x 100
 
-![](./images/image-6.png)
+![](images/image-6.png)
 
 Thus, the rising TSI line indicates that the trend is bullish and is stronger than volatility. A falling TSI line is bearish.
 
-![](./images/image-7.png)
+![](images/image-7.png)
 
 There are three key readings of this indicator:
 
@@ -98,13 +98,13 @@ There are three key readings of this indicator:
 
 The indicator fluctuates between +100 & -100. As Blau recommended, +25 is an overbought level, while -25 is an oversold level, since most indicator readings will fall within these levels. However, OB - OS levels are dependent on the market trend and the instrument as well.
 
-![](./images/image-8.png)
+![](images/image-8.png)
 
 **Zero line**
 
 TSI above zero indicates that the trend is greater than the volatility, so it is bullish when TSI is above zero, and bearish when TSI is below zero.
 
-![](./images/image-9.png)
+![](images/image-9.png)
 
 **Signal line**
 
@@ -114,13 +114,13 @@ Based on the TSI line, a 7-period (half of 13) EMA is calculated. It is known as
 
 If the TSI line crosses the signal line from below (bullish crossover), it indicates that the trend is turning bullish. When there is a bearish crossover, it indicates that the trend is turning bearish.
 
-![](./images/image-10.png)
+![](images/image-10.png)
 
 A rising gap between the TSI and the signal line is more bullish when the TSI is above the signal line. In addition, an increasing gap below the signal line is more bearish.
 
 The bullish crossover from oversold levels and the bearish crossover from overbought levels can be effective, especially in rangebound markets.
 
-![](./images/image-11.png)
+![](images/image-11.png)
 
 Bullish and bearish crossovers of this indicator are useful. When the TSI is above the average line, look for bullish breakouts, pullbacks, and patterns. When the TSI is below its average line, look for bearish patterns, breakouts, and pullbacks.
 
@@ -136,7 +136,7 @@ In addition to taking into account the short-term swing, it remains aligned with
 
 I have found this indicator to be effective on P&F charts as well because they remove noise from the data. If P&F charts are used, the daily returns will be the returns of each column, i.e. the return for each swing move. Smoothing the returns and volatility of swing moves is a fascinating concept. The P&F price patterns are among my favorite studies, and I believe they are the most reliable.
 
-![](./images/image-12.png)
+![](images/image-12.png)
 
 It is the purpose of this post to discuss the logic behind the indicator. You may gain additional insight by reflecting on my explanation of the indicator.
 
@@ -150,13 +150,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ifowxl.jpg)
+![Meenalochani .](images/img_ifowxl.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -198,7 +198,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

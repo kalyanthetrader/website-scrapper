@@ -36,7 +36,7 @@ Figure shown below is 3% box-value P&F chart of 7200 strike price Put of Nifty o
 
 **Figure 12.4.1: Nifty-I Feb 2016 7200 PE one min interval 3% x 3 cl Point & Figure chart**
 
-![](./images/image-1077.png)
+![](images/image-1077.png)
 
 Trend lines and counts in the direction of trend are shown in the chart. Pattern in the direction of both provide a trading setup; they come with entry, exit and trailing mechanism.
 
@@ -44,7 +44,7 @@ Option is a tool that can be utilized for hedging by writing it against portfoli
 
 **Figure 12.4.2: Nifty-I Feb 2016 7000 CE 1 min interval 2.5% x 3 cl Point & Figure chart**
 
-![](./images/image-1078.png)
+![](images/image-1078.png)
 
 Pattern retest formation shown at the higher level is followed by a downtrend. Sell strategy may be logical upon pattern confirmation at the upper band. It can turn out to be an effective pullback strategy.
 
@@ -54,17 +54,17 @@ For example, one setup trading is possible on option instruments as well. Have a
 
 **Figure 12.4.3: Nifty-I Apr 2017 9300 CE one min interval 3% x 3 cl Point & Figure chart**
 
-![](./images/image-1079.png)
+![](images/image-1079.png)
 
 **Figure 12.4.4: LT-I Apr 2017 1700 CE one min interval 3% x 3 cl Point & Figure chart**
 
-![](./images/image-1080.png)
+![](images/image-1080.png)
 
 Systems can be designed for trading option instruments using P&F patterns and also by applying indicators on them, but you need to reduce box-value. Below is a chart showing triple MA, XO zone and volume on Option straddle chart of Nifty.
 
 **Figure 12.4.5: Nifty-I Sep 2017 9900 straddle one min interval 0.25% x 3 cl Point & Figure chart**
 
-![](./images/image-1081.png)
+![](images/image-1081.png)
 
 Option straddle or strangle is a sum of two strike price premiums. They provide clues about the strength in the trend of the underlying. Recently, exchanges have introduced weekly expiry Bank Nifty option contracts. There are three possible outcomes after a breakout, either it will perform, won't perform or move Sideways. Imagine, Bank Nifty is in uptrend and sell signal is generated in weekly put option charts. Two from three possible outcomes are in our favor if we sell put option in such cases; vice versa for Downtrend. Selling option needs a lot of experience, hence caution is warranted while doing it. This is my attempt to talk about infinite possibilities of designing trading methods on P&F charts.
 
@@ -78,13 +78,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_xoar5n.jpg)
+![Meenalochani .](images/img_xoar5n.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -126,7 +126,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

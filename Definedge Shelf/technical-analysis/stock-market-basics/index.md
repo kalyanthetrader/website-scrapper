@@ -25,7 +25,7 @@ Before we discuss about Options and derivatives, it is important for the one to 
 
 Meet Dora.
 
-![](./images/image-20.png)
+![](images/image-20.png)
 
 His story can help us learn about how stock market functions.
 
@@ -35,7 +35,7 @@ So, now, Dora has Rs.4 lakh of his own funds and Rs.1 lakh of loan or borrowed f
 
 The business starts doing well and Dora returns the debt of Rs.1 lakh to his friend. Now the business is debt-free. He then decides to expand and open more shops. To do this, Dora needs more funds. He wants to be aggressive and needed Rs.15 lakhs more. He approached Nobu again. But this time, he did not want to borrow the funds as a loan as it would be a huge burden.
 
-![](./images/image-21.png)**Nobu**
+![](images/image-21.png)**Nobu**
 
 Dora instead offered Nobu a partnership against the money borrowed. Nobu agreed for a 25% share in profit and invested the money in the business.
 
@@ -59,7 +59,7 @@ Technically speaking, Dora is a promoter and Nobu an investor. The money given b
 
 Dora’s business does well. They developed a loyal customer base and contacts. They now decide to start a factory and manufacture the garments. Now, the money required is much more. They had some money but wanted Rs.1 crore more for the business. They decided to approach their common friend Sunyo and offered him 25% stake in the business if he was willing to invest the money.
 
-![](./images/image-22.png)**Sunyo**
+![](images/image-22.png)**Sunyo**
 
 Sunyo agreed. Nobu refused to sell his stake in the company. Dora agreed to give 25% from his stake to Sunyo.
 
@@ -101,7 +101,7 @@ Their manufacturing unit also does well. Now the company plans a much bigger exp
 
 At this juncture, Jian meets the company management.
 
-![](./images/image-23.png)**Jian**
+![](images/image-23.png)**Jian**
 
 Jian tells them that they can approach Venture Capitalist (VC) or Private equity (PE) investors for this. But he suggested them to go public. Dora and other investors were perplexed.
 
@@ -263,13 +263,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_htm9j1.jpg)
+![Meenalochani .](images/img_htm9j1.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -311,7 +311,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

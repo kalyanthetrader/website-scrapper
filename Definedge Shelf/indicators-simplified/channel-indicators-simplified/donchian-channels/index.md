@@ -38,7 +38,7 @@ So, if today’s high is new 20-day high, you will see upper band rising.
 
 If today’s low is new 20-day low, you will see lower band is falling.
 
-![RD](./images/1_RD.png)
+![RD](images/1_RD.png)
 
 Simple? You know the indicator well now, right?
 
@@ -50,7 +50,7 @@ That means the lowest low was first bar in last 20 and that bar is dropped from 
 
 So, on a given bar - there are below mentioned possibilities for both the bands:
 
-![MACD](./images/2_RD.png)
+![MACD](images/2_RD.png)
 
 So this way, state of the market can be decided based on the positioning of Donchian bands. How if we define and score the shape of bands:
 
@@ -72,7 +72,7 @@ Makes sense?
 
 Now see the same diagram:
 
-![rd](./images/23052021_Donchian.png)
+![rd](images/23052021_Donchian.png)
 
 When a greater number of stocks in the group are in score 0 – it is a range bound market. When a greater number of stocks have a bullish score – it is a bullish market, trust breakouts. This can be calculated on multiple periods to gauge the strength of trend on multiple timeframes.
 
@@ -80,13 +80,13 @@ Let us discuss the indicator further.
 
 Remember, after going below lower band if price goes abvoe upper band - it is a fresh bullish breakout. Otherwise, it is continuation bullish breakout. Vice versa for bearish breakout.
 
-![RD](./images/6_nRD.png)
+![RD](images/6_nRD.png)
 
 What is middle band?
 
 If I combine all 20 candles and make one: High of that candle is highest high of 20-bars (upper band) and low is lowest low of 20-bars (lower band). Average price of this candle (High + low) /2) is a middle band. When middle band rises, that means average price of last 20-days is rising and vice versa.
 
-![RD](./images/4_RD.png)
+![RD](images/4_RD.png)
 
 Middle band is logical indicator as well. Roughly, 20-day momentum indicators would be above mid-value when price is above Donchian middle band and vice versa.
 
@@ -95,13 +95,13 @@ To keep it simple,
 - Price > Middle band = Bullish zone
 - Price < Middle band = Bearish zone
 
-![RD](./images/7_nRD.png)
+![RD](images/7_nRD.png)
 
 Distance between upper and lower Donchian bands tell us about volatility as well. When distance is higher, market is volatile. When distance is not much – market is in narrow range. We can calculate Donchian bandwith indicator – more about that later.
 
-![RD](./images/5A_nRD.png)
+![RD](images/5A_nRD.png)
 
-![RD](./images/5B_nRD.png)
+![RD](images/5B_nRD.png)
 
 So, you can plot Donchian band whenever you need high or low of last certain period in your system. There are many types of rules possible using Donchian bands.
 
@@ -119,7 +119,7 @@ You can combine it with other indicators as well – but I want to talk more on 
 
 20-day is a default parameter and used in this writeup. Do experiment around it. Plot Donchian channel on Noiseless charts – it’s a very useful concept they show range breakout minus time bars.
 
-![RD](./images/8_nRD.png)
+![RD](images/8_nRD.png)
 
 There are some trading guidelines by Donchian. Some important points from his trading guidelines were said to have been published in one of his newsletters:
 
@@ -142,13 +142,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_2key2n.jpg)
+![Meenalochani .](images/img_2key2n.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -190,7 +190,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

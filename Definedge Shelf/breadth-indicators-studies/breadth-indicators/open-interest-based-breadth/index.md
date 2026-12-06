@@ -31,7 +31,7 @@ Below is a table that broadly captures how open interest is interpreted.
 
 Table 10.3: Price and open interest analysis
 
-![](./images/image-802.png)
+![](images/image-802.png)
 
 When price and open interest are increasing, it shows new bullish contracts are being opened as the price rises. It is a long build-up.
 
@@ -69,13 +69,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_bvf10h.jpg)
+![Meenalochani .](images/img_bvf10h.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -117,7 +117,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

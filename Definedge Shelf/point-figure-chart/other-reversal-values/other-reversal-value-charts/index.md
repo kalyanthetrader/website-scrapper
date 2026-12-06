@@ -40,25 +40,25 @@ One-box chart flips to a new column even if there is a reversal of one box. Mean
 
 **Image 6.2.1: One-box Point & Figure**
 
-![](./images/image-950.png)
+![](images/image-950.png)
 
 Column of 'X' turned to column of 'O' in the image shown above because price dropped from 150 to 140. It has not gone below 130, so another box is not marked. If the price resumes the uptrend and moves past 150, then the column needs to be changed to 'X' marked at 150.
 
 **Image 6.2.2: One-box Point & Figure**
 
-![](./images/image-951.png)
+![](images/image-951.png)
 
 Price went above 150 again without falling below 130; hence, column needs to be changed to 'X'. When column reversal happens after marking just one box in a column, then both the columns are merged together, which looks like the image shown below.
 
 **Image 6.2.3: One-box Point & Figure**
 
-![](./images/image-952.png)
+![](images/image-952.png)
 
 Whenever a reversal happens after marking just one box of 'O', the column will be merged to subsequent column of 'X'. So the column of 'X' can have single 'O' in the bottom. Similarly, whenever reversal happens after marking just one box of 'X', it is merged with subsequent column of 'O'. So a column of 'O' may have single 'X' at the top of it. Refer image shown below.
 
 **Image 6.2.4: One-box Point & Figure**
 
-![](./images/image-953.png)
+![](images/image-953.png)
 
 Columns are merged in case of reversal after single marking only. If two boxes are formed in a column before they get reversed, then they are not to be merged. So, any column of one-box P&F chart will have minimum two boxes in it. And a merged column of 'X' cannot have more than one box of 'O' at the bottom of it or merged column of 'O' cannot have more than one box of 'X' at the top of it.
 
@@ -66,7 +66,7 @@ So, unlike other reversal charts, one-box P&F column can have 'X' and 'O' in the
 
 **Image 6.2.5: One Step Back**
 
-![](./images/image-954.png)
+![](images/image-954.png)
 
 Bullish One Step Back (OSB) happens when the second box appears as 'X' and bearish OSB gets is identified when the second box appears as 'O'.
 
@@ -74,7 +74,7 @@ Three-box reversal charts will not change the column before it is reversed by th
 
 **Image 6.2.6: One-box Point & Figure**
 
-![](./images/image-955.png)
+![](images/image-955.png)
 
 First chart in Image 6.2.6 is bullish OSB, second chart is two-box chart Double Top Buy signal and third chart is two bullish OSBs in a row. Vice versa is for bearish patterns, which cannot be seen on three-box reversal charts.
 
@@ -84,13 +84,13 @@ Figure shown below displays the three-box and one-box reversal charts of Bank In
 
 **Figure 6.2.1: Bank India one-box reversal Point & Figure charts**
 
-![](./images/image-956.png)
+![](images/image-956.png)
 
 OSBs can be traded during strong trends and when there is an anchor column formed in the direction of the trend. OSB is a useful formation for short-term traders when a strong trend is in place. It can be traded with a stop of just two boxes. Figure below is one-box reversal daily chart of Auro Pharma plotted with 1% box-value. Arrow shows the columns, which are One Step Back patterns in the column of 'X'.
 
 **Figure 6.2.2: Auro Pharma daily 1% x 1 cl Point & Figure chart**
 
-![](./images/image-957.png)
+![](images/image-957.png)
 
 The box that formed OSB pattern is important because it shows the price that was rejected. Hence, OSBs are important reference levels. Price violating or going below bullish OSB is bearish signal and a breakout above a bearish OSB is a bullish formation.
 
@@ -98,7 +98,7 @@ At times, price immediately changes the direction after forming OSB. So there wi
 
 **Image 6.2.7: XO column**
 
-![](./images/image-958.png)
+![](images/image-958.png)
 
 I call them XO columns. They display price congestion and indecision. Series of XO column display serious congestion and breakout in either direction can turn out to be a profitable trade.
 
@@ -106,7 +106,7 @@ Below is one-box reversal 1 min P&F chart of Nifty plotted using 0.25% box-value
 
 **Figure 6.2.3: Nifty-I futures 1 min interval 0.25% x 1 cl Point & Figure chart**
 
-![](./images/image-959.png)
+![](images/image-959.png)
 
 Pattern A is consecutive XO columns. Pattern B is bearish breakout of congestion pattern that includes series of XO columns. Pattern C is a breakout from XO columns as well. Pattern D violates bearish OSB of its previous column but price reversed immediately and produced bearish OSB at pattern E which is followed by a series of bearish OSBs. Pattern F is bullish OSB. Pattern G violates bullish OSB of congestion formation prior to it.
 
@@ -122,7 +122,7 @@ You may recall the discussion on Anchor Point in an earlier chapter. Anchor poin
 
 **Image 6.2.8: One-box horizontal count**
 
-![](./images/image-960.png)
+![](images/image-960.png)
 
 Horizontal counts are taken from consolidating formations. There will more instances of horizontal patterns in one-box charts than any other reversal value charts. One-box P&F charts are an effective tool for congestion pattern analysis or fulcrum analysis. Fulcrum is basically a horizontal or congestion formation.
 
@@ -130,25 +130,25 @@ Figure shown below is 1% x 1 P&F chart of SKS micro-plotted on daily closing pri
 
 **Figure 6.2.4: SKS micro daily 1% x 1 cl Point & Figure chart**
 
-![](./images/image-961.png)
+![](images/image-961.png)
 
 Figure below shows same chart after few days. The bearish count is removed from the chart because of the upside breakout.
 
 **Figure 6.2.5: SKS micro daily 1% x 1 cl Point & Figure chart**
 
-![](./images/image-962.png)
+![](images/image-962.png)
 
 Width of the pattern is subjective, but it is a useful method during the periods of congestion. A breakout happens when the high or low price of the horizontal pattern is breached. Have a look at the horizontal counts from the congestion formations in the Rcom chart below.
 
 **Figure 6.2.6: Rcom daily 3% x 1 cl Point & Figure chart**
 
-![](./images/image-963.png)
+![](images/image-963.png)
 
 As the direction of the breakout in last formation is not known, the counts on both sides are displayed. Figure shown below is 100 x 1 P&F chart of Bank Nifty showing the bearish count from the congestion formation.
 
 **Figure 6.2.7: Bank Nifty daily 100 x 1 cl Point & Figure chart**
 
-![](./images/image-964.png)
+![](images/image-964.png)
 
 ###### **3)  Anchor Point**
 
@@ -158,7 +158,7 @@ We discussed the usefulness of Anchor points on three-box reversal charts and th
 
 **Figure 6.2.8: Nifty-I futures 1 min interval 5 x 1 cl Point & Figure chart**
 
-![](./images/image-965.png)
+![](images/image-965.png)
 
 Anchor point is drawn across the entire price move of first session and extended to its right. It becomes reference level for the next session to monitor price formation when price reaches that level. It can act as a significant support or resistance level for the coming sessions. Logically, anchor points display the price area where most of the action has taken place. It displays the most active price level in a day, which has a strong potential to act as support or resistance when revisited.
 
@@ -170,7 +170,7 @@ Below is 10 x 1 Bank Nifty chart plotted on closing prices of every minute. Vert
 
 **Figure 6.2.9: Bank Nifty-I futures 1 min interval 10 x 1 cl Point & Figure chart**
 
-![](./images/image-966.png)
+![](images/image-966.png)
 
 Anchor points of three trading sessions are plotted in the above chart. Anchor point plotted on 11th Feb worked as resistance when price revisited that level on 15th Feb. The Anchor point of 12th Feb worked as support on a revisit on 17th Feb. Anchor point of 16th Feb worked as resistance on 18th and 19th Feb.
 
@@ -178,23 +178,23 @@ Charts shown below are Nifty 5x 1 chart plotted on 1 min time frame that shows A
 
 **Figure 6.2.10: Nifty-I futures 1 min interval 5 x 1 cl Point & Figure chart**
 
-![](./images/image-967.png)
+![](images/image-967.png)
 
 **Figure 6.2.11: Nifty-I futures 1 min interval 5 x 1 cl Point & Figure chart**
 
-![](./images/image-968.png)
+![](images/image-968.png)
 
 It can be very useful when tracked on indices. But the method is equally relevant when applied to stocks or any other instrument. Below is 0.25% x 1 chart of Reliance Capital plotted on 1 min interval prices.
 
 **Figure 6.2.12: Reliance Capital-I futures 1 min interval 0.25% x 1 cl Point & Figure chart**
 
-![](./images/image-969.png)
+![](images/image-969.png)
 
 There are numerous examples to shows its usefulness. When there is a congestion day, a horizontal count can be applied from Anchor point of the day that shows counts of both the side. One of the counts gets activated upon breakout and the count should be removed when the breakout happens. Below is the 5 x 1 Nifty chart plotted using prices of every minute.
 
 **Figure 6.2.13: Nifty-I futures 1 min interval 5 x 1 cl Point & Figure chart**
 
-![](./images/image-970.png)
+![](images/image-970.png)
 
 Intraday horizontal counts are the levels to refer in coming sessions in case of breakout. Sequence of Sideways sessions may be followed by a trending phase. The projections from the trendless sessions can be used to calculate targets are reference levels when the breakout and trending phase get underway.
 
@@ -202,7 +202,7 @@ Have a look at the 5 x 1 intraday chart of Nifty shown below.
 
 **Figure 6.2.14: Nifty-I futures 1 min interval 5 x 1 cl Point & Figure chart**
 
-![](./images/image-971.png)
+![](images/image-971.png)
 
 Anchor points of every session are plotted; I call them running Anchor points. There are two important interpretations based on it:
 
@@ -211,7 +211,7 @@ Anchor points of every session are plotted; I call them running Anchor points. T
 
 **Figure 6.2.15: Nifty-I futures 1 min interval 5 x 1 cl Point & Figure chart**
 
-![](./images/image-972.png)
+![](images/image-972.png)
 
 These are running horizontal counts that show important counts that are open on both sides. A target cluster can be easily identified while using running Anchor point analysis explained above. With this method, it indicates exhaustion of Downtrend when down side counts are not being achieved. Similarly, when upside counts are not achieved in an uptrend, it is a sign that the bulls are exhausted. Usually, during strong trends accompanied by open counts have a higher probability of getting achieved.
 
@@ -219,7 +219,7 @@ See Bank Nifty chart shown below.
 
 **Figure 6.2.16: Bank Nifty-I futures 1 min interval 10 x 1 cl Point & Figure chart**
 
-![](./images/image-973.png)
+![](images/image-973.png)
 
 It was non-achievement of downside counts and non-achievement of upside counts that indicated that there is exhaustion and other direction count can be referred.
 
@@ -231,7 +231,7 @@ Indicators and their interpretation in one-box charts remain the same but the pa
 
 **Figure 6.2.17: CEAT-I futures 1 min interval 0.50% x 1 cl Point & Figure chart**
 
-![](./images/image-974.png)
+![](images/image-974.png)
 
 Pattern A is bearish OSB along with RSI that turned down after not so positive confirmation to the new high made by the price. There is also a series of XO columns in the congestion formation. Pattern B is where price rallied after XO column at multiple support area and positive divergence in RSI. Pattern C is bearish OSB after RSI turned down from overbought zone and XO columns are visible too.
 
@@ -255,13 +255,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_5z2bce.jpg)
+![Meenalochani .](images/img_5z2bce.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -303,7 +303,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

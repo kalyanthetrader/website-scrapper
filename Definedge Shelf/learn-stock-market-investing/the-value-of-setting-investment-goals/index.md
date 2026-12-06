@@ -17,7 +17,7 @@
 
 by **PRASHANT SHAH** -
 
-![](./images/Things-to-know-before-opening-a-demat-account.png)
+![](images/Things-to-know-before-opening-a-demat-account.png)
 
 Goals are proven to have an energizing role in life, and the higher the goal, the greater the effort you’re likely to put in. By having investment goals, you’re more likely to hold onto your better-performing investments for longer because your focus is on achieving your objectives rather than the gains or losses of individual investments2.
 
@@ -267,13 +267,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_9sny1o.jpg)
+![Meenalochani .](images/img_9sny1o.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -315,7 +315,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

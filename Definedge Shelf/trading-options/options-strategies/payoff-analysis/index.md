@@ -26,33 +26,33 @@ Let’s understand it in more detail.
 
 Let’s quickly revisit the pay-off graphs that we discussed for options buying and writing call and put. Have a look at the below image.
 
-![Option Payoff Analysis](./images/image.png)
+![Option Payoff Analysis](images/image.png)
 
 This is the essence of all payoff graphs. A combination of the above graphs would result in a pay-off graph for multi-leg and complex strategies.
 
 See the below chart for the Long Future.
 
-![Long Future Chart](./images/image-1.png)
+![Long Future Chart](images/image-1.png)
 
 Futures trading has the potential to generate unlimited profit and unlimited loss.
 
 The middle line is known as the waterline.
 
-![The Waterline Image](./images/image-2.png)
+![The Waterline Image](images/image-2.png)
 
 The futures position will be in a loss below the waterline and in profit above the water line.
 
 The vertical line shows current level and position.
 
-![Vertical line Chart](./images/image-3.png)
+![Vertical line Chart](images/image-3.png)
 
 Pay-off graph has two parts. The left portion shows the payoff of the strategy if underlying price moves down after initiating the strategy. The right-side portion shows the payoff of the strategy if underlying price moves up after initiating the strategy.
 
-![Bearish and Bullish Chart](./images/image-5.png)
+![Bearish and Bullish Chart](images/image-5.png)
 
 So, there are four parts of the Payoff graph. See the below image.
 
-![Bearish and Bullish Profit and Loss](./images/image-7.png)
+![Bearish and Bullish Profit and Loss](images/image-7.png)
 
 Above the waterline, there is a profit portion and below the waterline is the loss portion.
 
@@ -65,7 +65,7 @@ If this part is clear, you can read any payoff chart effectively.
 
 See the below image.
 
-![Long future or Long Call Image](./images/image-8.png)
+![Long future or Long Call Image](images/image-8.png)
 
 The rising line above the water level indicates that profits are unlimited if the underlying price increases.
 
@@ -73,7 +73,7 @@ Long Future or Long Call causes this.
 
 See the below image.
 
-![Short Future or Writing Put Image](./images/image-9.png)
+![Short Future or Writing Put Image](images/image-9.png)
 
 If the underlying price falls down, the falling line towards the left below the waterline indicates the risk is unlimited.
 
@@ -81,13 +81,13 @@ This occurs because of Short Future or writing Put.
 
 Have a look at the below chart for Short Future.
 
-![Short Future Chart](./images/image-10.png)
+![Short Future Chart](images/image-10.png)
 
 It has undefined risk as well as unlimited profit potential.
 
 See below image.
 
-![Short Future or Long Put Position](./images/image-11.png)
+![Short Future or Long Put Position](images/image-11.png)
 
 Profit is unlimited if the underlying price falls, as shown by the rising line to the left above the waterline.
 
@@ -95,7 +95,7 @@ It occurs because of the Short Future or Long Put position.
 
 See the below image.
 
-![Short Future or Writing Call Options](./images/image-12.png)
+![Short Future or Writing Call Options](images/image-12.png)
 
 Falling below the water line indicates the risk is unlimited or undefined if the underlying price moves up.
 
@@ -105,7 +105,7 @@ Now, let’s look at Buying and writing call and put profiles.
 
 Buying call has two parts. Have a look at the below image.
 
-![Buying all Profile Image](./images/image-13.png)
+![Buying all Profile Image](images/image-13.png)
 
 A captures unlimited upside if the underlying price moves up. Same as buying a Future.
 
@@ -113,7 +113,7 @@ B is a flat line below the waterline on the left side of the chart. It is a bear
 
 Below is a payoff chart for buying puts.
 
-![Buying Put Pay Off Chart](./images/image-14.png)
+![Buying Put Pay Off Chart](images/image-14.png)
 
 A captures unlimited upside if the underlying price moves down. Same as shorting Future.
 
@@ -121,7 +121,7 @@ B is a flat line below the waterline on the right side of the chart. There is a 
 
 Below is the payoff chart for the writing call.
 
-![Writing Put Chart](./images/image-15.png)
+![Writing Put Chart](images/image-15.png)
 
 A is the flat line above the waterline on the left side of the chart. It is a bearish price (if the underlying moves down), but it contains a bullish portion. The flat line shows that profit is limited if the price moves down.
 
@@ -129,7 +129,7 @@ B shows unlimited loss if the underlying price moves up (bullish price and profi
 
 Below is a chart for writing put.
 
-![Unlimited Profit and Loss Chart](./images/image-16.png)
+![Unlimited Profit and Loss Chart](images/image-16.png)
 
 A shows unlimited loss if the underlying price falls (bearish price and loss portion below waterline). Same as buying a future.
 
@@ -146,7 +146,7 @@ Here are the key takeaways from the discussion:
 - The flat line below the waterline on the right side indicates that the loss is limited if the price rises
 - The flat line below the waterline on the left side shows that the loss is limited if the price falls
 
-![Unlimited Profit and Loss Chart](./images/image-17.png)
+![Unlimited Profit and Loss Chart](images/image-17.png)
 
 A is relevant in a short future or long put scenario.
 
@@ -156,7 +156,7 @@ C is relevant in a long future or long call scenario.
 
 D is relevant in a Short Future or writing call scenario.
 
-![Limited Profit and Loss Chart](./images/image-18.png)
+![Limited Profit and Loss Chart](images/image-18.png)
 
 A is caused by shorting call.
 
@@ -172,13 +172,13 @@ Practice the above rules and study a few payoff charts in the Opstra platform. O
 
 Check the below image.
 
-![A Cost Basis Chart](./images/image-19.png)
+![A Cost Basis Chart](images/image-19.png)
 
 The flat line shows limited profit if price goes up. Check the distance of the flat line from the water line.
 
 Now see the below image.
 
-![A High Distance Image](./images/image-20.png)
+![A High Distance Image](images/image-20.png)
 
 The distance is comparatively high.
 
@@ -194,17 +194,17 @@ When we use multi-leg strategies, the payoff graph takes on different shapes. Yo
 
 When you write call and put, you basically create a tent.
 
-![Write Put and Write Call Image](./images/image-21.png)
+![Write Put and Write Call Image](images/image-21.png)
 
 The merger of both the charts will resemble a tent like structure. See the image below.
 
-![A Tent Image](./images/image-22.png)
+![A Tent Image](images/image-22.png)
 
 It basically captures the profit portion of the strategy.
 
 The entry and exit level of tents are the breakeven levels.
 
-![Breakeven Level Image](./images/image-23.png)
+![Breakeven Level Image](images/image-23.png)
 
 Breakeven A is a level below which strategy will have a negative pay out if price falls.
 
@@ -212,7 +212,7 @@ Break even B is a level above which the strategy will have a negative pay out if
 
 Check the below image which has an inverted tent below the waterline.
 
-![Inverted Tent Image](./images/image-24.png)
+![Inverted Tent Image](images/image-24.png)
 
 It captures the loss potential of the strategy.
 
@@ -222,11 +222,11 @@ Break even B is a level above which the strategy will have a positive pay out if
 
 You can increase the width of the tent by changing the positions of your strategy.
 
-![Increased Width of Tent Image](./images/image-25.png)![Increased Width of Inverted Tent Image](./images/image-26.png)
+![Increased Width of Tent Image](images/image-25.png)![Increased Width of Inverted Tent Image](images/image-26.png)
 
 There are some strategies like spreads which creates box like payoff structure.
 
-![Box Like Pay Off Structure](./images/image-27.png)
+![Box Like Pay Off Structure](images/image-27.png)
 
 Observe the above graph and imagine what kind of strategy would capture this. The right-side flat line above waterline is because of writing call. The left side flat line below the water line is because of buying call.
 
@@ -234,15 +234,15 @@ Hope you get an idea about the strategies by observing the shape of the payoff a
 
 When you combine tent and box something like the below images would be the result.
 
-![Combination of Box and Tent](./images/image-28.png)
+![Combination of Box and Tent](images/image-28.png)
 
 Above chart is known as Risk free projection level since rising and flat lines are above waterline.
 
-![Death Valley](./images/image-29.png)
+![Death Valley](images/image-29.png)
 
 The dip between the peaks is known as Death Valley.
 
-![A Death Valley Image](./images/image-30.png)
+![A Death Valley Image](images/image-30.png)
 
 The initial risk that we take (flat lines) while initiating the strategy is known as cost basis. Names are not very significant. Your understanding of the payoff graph will help you trade your options strategies effectively.
 
@@ -264,13 +264,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_q4kvr7.jpg)
+![Meenalochani .](images/img_q4kvr7.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -312,7 +312,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

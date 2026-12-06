@@ -18,7 +18,7 @@ by **PRASHANT SHAH** -
 
 Invented by Donald Lambert, CCI stands for Commodity Channel Index.
 
-![CCI](./images/CCI_0.png)
+![CCI](images/CCI_0.png)
 
 There are three parts of CCI Indicator: You can remember it as TMC.
 
@@ -26,11 +26,11 @@ While analysing the trend of the price, we can consider closing price, high pric
 
 Typical price = (High + Low + Close) / 3
 
-![CCI](./images/1_CCI.png)
+![CCI](images/1_CCI.png)
 
 If closing price is exactly at mid-range of candle, Typical price would be equal to closing price.
 
-![MAST](./images/2_CCI.png)
+![MAST](images/2_CCI.png)
 
 Understood Typical price? T in TMC stands for Typical Price.
 
@@ -38,7 +38,7 @@ If there are 5 members in a family. We can calculate the average weight of the f
 
 See below image for example, average weight of family members in this family is 80 kg.
 
-![CCI](./images/3_CCI.png)
+![CCI](images/3_CCI.png)
 
 If we want to see how far each family member is from the average weight?
 
@@ -54,7 +54,7 @@ Motu: 20 (100 – 80)
 
 Kittu is relatively weak because his weight is far away from the average while Motu is relatively strong. Right?
 
-![CCI](./images/4_CCI.png)
+![CCI](images/4_CCI.png)
 
 So by observing the difference between price and average, we can come to know which number is strong (Positive and far from the average) and weak (Negative and far from the average).
 
@@ -74,7 +74,7 @@ Now pay attention to this:
 
 For example, Average of last 20-day price of Nifty is 10200. Mean deviation is 100 points. Meaning, on an average price has remained within 100 points from the moving average over last 20 bars. What if current price is 10400? Difference would be 200 points (10400 – 10200). It is double than the average difference. Isn’t it bullish?
 
-![CCI](./images/5_CCI.png)
+![CCI](images/5_CCI.png)
 
 So, if we compare recent data with average difference, we can get to know how strong or weak recent data is. So, we can divide the difference by mean deviation to arrive at this. This is what CCI does.
 
@@ -96,7 +96,7 @@ So, if I say CCI remains most of the time between +100 and -100 , it means that 
 
 Now, if I say CCI moving above +100 is bullish and moving below -100 is bearish – does it make sense to you?
 
-![CCI](./images/6_CCI.png)
+![CCI](images/6_CCI.png)
 
 Remember,
 
@@ -122,13 +122,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ie6hsf.jpg)
+![Meenalochani .](images/img_ie6hsf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -170,7 +170,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

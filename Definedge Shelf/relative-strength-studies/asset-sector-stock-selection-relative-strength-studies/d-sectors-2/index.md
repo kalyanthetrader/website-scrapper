@@ -39,7 +39,7 @@ Here is a screenshot of the D-sectors feature available in the TradePoint web ve
 
 Image 11.11: D-Sectors calculation.
 
-![](./images/image-860.png)
+![](images/image-860.png)
 
 The information relating to the breadth is captured under A in the above image. It indicates the number of stocks that are in a bullish swing, the number of stocks where a bullish breakout is triggered, the number of stocks in a bullish momentum and the number of stocks in bearish momentum.
 
@@ -55,7 +55,7 @@ The sectors are ranked, sorted, and displayed in a heatmap format. This helps to
 
 Image 11.12: D-Sectors report
 
-![](./images/image-861.png)
+![](images/image-861.png)
 
 [Click here](../../matrix-and-reports/d-sectors/index.md) to read more about D Sectors.
 
@@ -79,13 +79,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_ftnxfd.jpg)
+![Meenalochani .](images/img_ftnxfd.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -127,7 +127,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

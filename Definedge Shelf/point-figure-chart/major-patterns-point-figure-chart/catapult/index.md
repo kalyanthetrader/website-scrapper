@@ -44,17 +44,17 @@ Similarly, the criteria for bearish Catapult formation are:
 
 Both the setups are shown below Image.
 
-![](./images/image-144.png)
+![](images/image-144.png)
 
 Below is a 1% x 3 P&F chart of IOB.
 
-![](./images/image-145.png)
+![](images/image-145.png)
 
 Bearish Catapult that occurred during July 2013 witnessed immediate fall in prices. Bullish Catapult that occurred during February 2014 resulted in smooth upswing.
 
 Bullish Catapult fails when price falls below bottom of the pattern; lowest 'O' of all seven columns is the low of the pattern. Similarly, bearish Catapult fails when price goes above the highest 'X' of the entire pattern (see below Image).
 
-![](./images/image-146.png)
+![](images/image-146.png)
 
 Catapult is rare but a significant formation. It usually produces an affordable trade opportunity and its strength lies in the follow-through to the strong breakout. Refer below Image again. In case of bullish Catapult, can the sixth column, not going below previous column low, provide some early opportunity to trade? We will discuss this further, subsequently.
 
@@ -68,13 +68,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_3y0yib.jpg)
+![Meenalochani .](images/img_3y0yib.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -116,7 +116,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -31,7 +31,7 @@ Given below is a daily candlestick chart of Nifty 50 and Bank Nifty. The time fr
 
 Figure 3.1: Daily candlestick chart of Nifty (upper panel) and Bank Nifty (lower panel)
 
-![](./images/image-579.png)
+![](images/image-579.png)
 
 We can analyse the charts and plot the divergences. On the left of the chart, Nifty and Bank Nifty are falling. At point A during October 2018, Nifty made a new low, but Bank Nifty did not. Nifty and Bank Nifty both went up at B, but the performance of Bank Nifty was better.
 
@@ -39,7 +39,7 @@ This is one of the ways to study the relative performance of two instruments. It
 
 Figure 3.2: Nifty and Bank Nifty chart comparison
 
-![](./images/image-580.png)
+![](images/image-580.png)
 
 The above chart is another method to capture and compare the performance of two instruments.
 
@@ -47,17 +47,17 @@ Let us look at another example. Displayed below are the hypothetical price of tw
 
 Table 3.1: Stock A and B price
 
-![](./images/image-581.png)
+![](images/image-581.png)
 
 Both stocks moved up from 100 to 106. We can plot both these charts and observe the trend.
 
 Figure 3.3: Price charts of stock A and B
 
-![](./images/image-582.png)
+![](images/image-582.png)
 
 What did you observe?
 
-![](./images/image-583.png)
+![](images/image-583.png)
 
 Figure 3.4: Price charts of stock A and B
 
@@ -81,7 +81,7 @@ Take a look at the table below.
 
 Table 3.2: Ratio of Stock A and Stock B prices shown in Table 3.1.1
 
-![](./images/image-584.png)
+![](images/image-584.png)
 
 The major advantage of calculating ratio is that the ratio of two instruments can also be derived regularly and plotted on a chart, which will look like the usual line chart plotted by connecting any price series.
 
@@ -89,19 +89,19 @@ A regular line chart is plotted by connecting the closing prices.
 
 Image 3.1: Line chart
 
-![](./images/image-585.png)
+![](images/image-585.png)
 
 Similarly, we can also draw a ratio chart in a line chart format, by connecting two ratios.
 
 Image 3.2: Ratio chart
 
-![](./images/image-586.png)
+![](images/image-586.png)
 
 Here is the ratio chart of stock A and B as per the ratio calculated earlier.
 
 Figure 3.5: Ratio charts of Stock A and B
 
-![](./images/image-587.png)
+![](images/image-587.png)
 
 Observe the chart given above. It looks like a usual line chart. If the line is rising it indicates that the price is bullish while a falling line chart shows that trend is bearish. Line chart moving in a range indicates that the price is in a range and consolidating.
 
@@ -113,7 +113,7 @@ Below is a daily ratio chart of Bank Nifty to Nifty for the same time period cap
 
 Figure 3.6: Nifty and Bank Nifty daily ratio chart
 
-![](./images/image-588.png)
+![](images/image-588.png)
 
 Since the numerator is Bank Nifty, Point A shows underperformance and B shows the outperformance of the Bank Nifty. The trend at A1 and B1 are relatively steep, hence A1 shows strong outperformance and B1 shows a strong trend of underperformance. The higher low at C indicates the strength of the Nifty bank when Nifty made a new low during October 2018.
 
@@ -253,7 +253,7 @@ Below is an FMCG index weekly price chart.
 
 Figure 3.7: Nifty FMCG Index weekly line chart
 
-![](./images/image-590.png)
+![](images/image-590.png)
 
 FMCG index was in a strong uptrend between 2013 - 2020. The FMCG sector index was up by about 97% during this period.
 
@@ -261,7 +261,7 @@ Below is a ratio chart of the FMCG index versus Nifty 50 during this period.
 
 Figure 3.8: Nifty FMCG to Nifty Index weekly ratio chart
 
-![](./images/image-591.png)
+![](images/image-591.png)
 
 The ratio chart was range-bound even though the FMCG sector was in an uptrend because its performance was at par with the Nifty index. While there was a 97% rise in the FMCG index, the Nifty appreciated by 103% which is why the ratio chart was rangebound.
 
@@ -269,7 +269,7 @@ Take a look at the weekly chart of the financial services index between 2014 and
 
 Figure 3.9: Nifty financial services index weekly line chart
 
-![](./images/image-592.png)
+![](images/image-592.png)
 
 The above price chart was bullish, and the index recorded a 200% gain during 2014-2019.
 
@@ -277,7 +277,7 @@ Featured below is the weekly ratio chart of the financial services index versus 
 
 Figure 3.10: Nifty financial services index to Nifty Index weekly ratio chart
 
-![](./images/image-593.png)
+![](images/image-593.png)
 
 The ratio chart was also bullish during the period. This indicates that the financial services sector outperformed the Nifty 50 index. Nifty returns were about 93% during the period while the financial services index appreciated by 200%. Investing in such sectors can help us outperform the benchmark.
 
@@ -285,7 +285,7 @@ Below is a weekly price chart of the Auto index from January 2017 to March 2020.
 
 Figure 3.11: Nifty Auto index weekly line chart
 
-![](./images/image-594.png)
+![](images/image-594.png)
 
 Price went up during period A, followed by a sharp correction during period B.
 
@@ -293,7 +293,7 @@ Below is a weekly ratio chart of the Nifty Auto sector versus Nifty 50 during th
 
 Figure 3.12: Nifty Auto index to Nifty Index weekly ratio chart
 
-![](./images/image-595.png)
+![](images/image-595.png)
 
 The Auto sector underperformed during period A even though the price chart was bullish. It turned out to be a significant underperformer in period B when the price and ratio chart both turned bearish.
 
@@ -303,7 +303,7 @@ If you recall, we discussed the table featured below in the first chapter.
 
 Table 3.7: Nifty Trend and Leaders
 
-![](./images/image-596.png)
+![](images/image-596.png)
 
 Some interesting observations about the table. IT and Banks fell in 2008 but the fall was relatively lower than the Nifty index. Even the Nifty mid-cap and Nifty 500 index fell by around 55% and 50% respectively in the 2008 fall whereas Nifty fell by around 65%. The leading sectors or outperformers during the fall managed to deliver better returns when the Nifty 50 turned bullish after the 2008 crash. The outperformers during the fall–Nifty Banks went up by about 164% and IT by about 150% in the 2008–2010 rally. The underperformers during the Nifty fall namely the Nifty mid-cap and Nifty 500 index recorded a lower return of 133% and 115% respectively.
 
@@ -339,13 +339,13 @@ If you have been in markets for a few years, try to remember a stock that kept g
 
 Newton’s first law of motion states: If a body is at rest or moving at a constant speed in a straight line, it will remain at rest or keep moving in a straight line at constant speed unless it is acted upon by a force.
 
-![](./images/image-597.png)
+![](images/image-597.png)
 
 In the same way, we can define the law of relative strength analysis.
 
 An instrument that is outperforming the denominator will continue to outperform on that timeframe until there is a reversal. Similarly, an instrument that is underperforming the denominator will continue to do so on that timeframe until there is a reversal.
 
-![](./images/image-598.png)
+![](images/image-598.png)
 
 We need to believe in this concept to be able to continue to trade winning stocks in an uptrend and losing stocks in a downtrend. It will continue to outperform in that timeframe unless there is a reversal and that is important in the above statement.
 
@@ -386,13 +386,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_zr1nas.jpg)
+![Meenalochani .](images/img_zr1nas.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -434,7 +434,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

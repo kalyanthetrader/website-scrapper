@@ -128,7 +128,7 @@ Our **Momentify** platform takes it a step further, enabling you to build your o
 
 At Definedge, we are committed to empowering traders and investors to become independent and successful. We hope these platforms and tools contribute to your journey. [www.definedgesecurities.com](http://www.definedgesecurities.com/)
 
-![](./images/image-24_1.jpg)
+![](images/image-24_1.jpg)
 
 [Previous](../chapter-23-mind-over-momentum/index.md)
 
@@ -140,13 +140,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_y32wo0.jpg)
+![Meenalochani .](images/img_y32wo0.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -188,7 +188,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

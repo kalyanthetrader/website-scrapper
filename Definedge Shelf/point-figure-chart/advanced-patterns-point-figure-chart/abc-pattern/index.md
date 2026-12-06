@@ -40,7 +40,7 @@ I like keeping the terminology simple. It helps in remembering the setup easily.
 
 Below is a 0.25% x 3 P&F chart of Siemens showing ABC formation.
 
-![](./images/image-280.png)
+![](images/image-280.png)
 
 Point A is a long column of 'X', also known as an anchor column. It is followed by consolidation that did not go below Bottom of the anchor column. Point B is where the price breached the bearish 45- degree trend line drawn from the high of the anchor column. Point C is vertical count plotted from the anchor column, which is the target for the setup.
 
@@ -48,7 +48,7 @@ The setup remains valid, unless the bottom of point A is breached. As long as th
 
 Below is another example of bullish ABC setup in the 0.50% x 3 P&F chart of IRB .
 
-![](./images/image-281.png)
+![](images/image-281.png)
 
 Notice in the chart above that it was a four-column Triangle when first ABC was formed and Bear Trap when second ABC breakout happened.
 
@@ -60,13 +60,13 @@ Let’s now look at the Bearish ABC setup, wherein the rules are just the revers
 
 Below is a 0.25% x 3 P&F chart of TCS showing Bearish ABC setup.
 
-![](./images/image-282.png)
+![](images/image-282.png)
 
 ABC setups don't occur very frequently because price usually does not correct for more than two to three P&F columns after anchor column. Both vertical counts can also be used as target 1 and 2 for such setups. It is advisable to use the conservative vertical count to ensure higher win ratio, especially for bearish trades.
 
 ABC setup is applicable on all time frames. Below is a 0.15% x 3 P&F chart of Hindalco futures plotted using the closing prices of every minute that has a Bearish ABC setup.
 
-![](./images/image-283.png)
+![](images/image-283.png)
 
 It is similar to the flag patterns we analyse on usual price–time charts; the essence is same but the introduction of the 45-degree line to judge the consolidation helps in timing the trade better. Vertical counts and patterns are other P&F tools that come in handy while executing the trade and calculating targets & exit criteria.
 
@@ -82,13 +82,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_hfrz4g.jpg)
+![Meenalochani .](images/img_hfrz4g.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -130,7 +130,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

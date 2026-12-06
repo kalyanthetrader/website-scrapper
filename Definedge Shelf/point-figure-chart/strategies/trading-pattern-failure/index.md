@@ -32,7 +32,7 @@ It may be recalled that the conditions that trigger a pattern failure were discu
 
 Below is a daily 0.25% x 3 P&F chart of Tata Motors.
 
-![](./images/image-193.png)
+![](images/image-193.png)
 
 Three Low Poles can be seen around same levels. The first two witnessed the Follow-through and the third did not, which eventually resulted in failure. This is a strong sign of the underlying weakness.
 
@@ -42,11 +42,11 @@ We discussed that traps in the direction of trend are good setups. Traps against
 
 Observe the Bata India P&F chart shown below.
 
-![](./images/image-194.png)
+![](images/image-194.png)
 
 Price going above top price of previous Bull Trap shows failure of bearish pattern in Uptrend, which is a bullish event. Look at the Grasim P&F charts shown in below charts
 
-![](./images/image-195.png)![](./images/image-196.png)
+![](images/image-195.png)![](images/image-196.png)
 
 Arrow in both the charts shows the strength of setup when there is a price breakout pattern along with failure of another side. A setup that has failure as an ingredient, improves chances of success.
 
@@ -54,7 +54,7 @@ If a pattern fails in the immediate column, then another pattern emerges. Failur
 
 Often a first breakout from converging pattern like triangle proves to be a false breakout; trade in reverse direction is a breakout pattern that has failure as an ingredient. In simple words, failure of Triangle is an equally profitable pattern. Below Image shows Triangle failure.
 
-![](./images/image-197.png)
+![](images/image-197.png)
 
 If you notice, bullish Triangle failure is nothing but a triangle pattern, followed by a Bear Trap and bearish triangle failure is a triangle pattern followed by a bull trap.
 
@@ -76,13 +76,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_7m0h5s.jpg)
+![Meenalochani .](images/img_7m0h5s.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -124,7 +124,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

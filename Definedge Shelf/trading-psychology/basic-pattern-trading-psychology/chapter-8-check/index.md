@@ -101,7 +101,7 @@ Yes. The ‘position glasses’ are always on for a trader or investor.
 
 **You:** Every trader tends to think everything is based on their positions. Any news that they come across, any conversation, anything that they read, they relate to their trade positions and portfolio. The market closes in the afternoon, but the trade is active 24x7 in the mind of the trader.
 
-![](./images/image-48.png)
+![](images/image-48.png)
 
 **Me:** Yes, but I guess that’s natural.
 
@@ -109,7 +109,7 @@ Yes. The ‘position glasses’ are always on for a trader or investor.
 
 There was even a popular funny image shared over social media that talks about it.
 
-![](./images/image-47.png)
+![](images/image-47.png)
 
 Anyway, coming back to what you said earlier, its great if they enjoy the discussion about markets by removing their position glasses. They can even make it part of the process and have rules to trade it. It is great that they are passionate about the markets; the next step is to make money from the passion of tracking the markets. That’s what we are discussing in this book.
 
@@ -229,13 +229,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_fxus94.jpg)
+![Meenalochani .](images/img_fxus94.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -277,7 +277,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

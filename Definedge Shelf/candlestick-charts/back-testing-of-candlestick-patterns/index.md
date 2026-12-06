@@ -63,7 +63,7 @@ The occurrence of patterns is also a very interesting study. We can learn from t
 
 Below are the bullish single candlestick patterns in terms of occurrences.
 
-![](./images/image-1024x591.png)
+![](images/image-1024x591.png)
 
 Below is a table showing the number of occurrences of each pattern during the period of backtesting.
 
@@ -89,7 +89,7 @@ A lack of volume or a number of stocks that went through sideways periods may co
 
 Below are the bullish double candlestick patterns in terms of occurrences.
 
-![](./images/image-1-1024x580.png)
+![](images/image-1-1024x580.png)
 
 Below is a table showing the number of occurrences of each pattern during the period of backtesting.
 
@@ -111,7 +111,7 @@ Below is a table showing the number of occurrences of each pattern during the pe
 
 Below are the bullish Multi-candlestick patterns in terms of occurrences.
 
-![](./images/image-2-1024x542.png)
+![](images/image-2-1024x542.png)
 
 Below is a table showing the number of occurrences of each pattern during the period of backtesting.
 
@@ -201,7 +201,7 @@ Below is a data for Multi-candle bearish pattern occurrences.
 
 We discussed Doji and types of Doji patterns. Below is their bifurcation in terms of occurrences.
 
-![](./images/image-9.png)
+![](images/image-9.png)
 
 **Performance**
 
@@ -318,7 +318,7 @@ If we combine them, below are the top 15 bullish patterns based on expectancy.
 | 14 | Three river bottom | 39008 | 1.22 | 43.04 | 0.29 |
 | 15 | Three Inside Up | 17885 | 1.60 | 41.9 | 0.28 |
 
-![](./images/image-58-1024x379.png)First three patterns from the list of bullish patterns based on expectancy
+![](images/image-58-1024x379.png)First three patterns from the list of bullish patterns based on expectancy
 
 Below are the top 15 patterns in terms of average return per occurrence
 
@@ -341,7 +341,7 @@ Below are the top 15 patterns in terms of average return per occurrence
 | 14 | Separating Bullish | 2376 | 1.41 | 44.7 | 0.33 |
 | 15 | Narrow body 4 | 123856 | 1.32 | 43.78 | 0.25 |
 
-![](./images/image-59-1024x354.png)First three patterns from the list of bullish patterns based on average return
+![](images/image-59-1024x354.png)First three patterns from the list of bullish patterns based on average return
 
 Above data is for bullish patterns.
 
@@ -424,7 +424,7 @@ Below are the 5 patterns shown positive expectancy or positive average returns f
 | Butterfly Doji | 20281 | 0.04 | 95.51 | 0.24 |
 | Rickshaw Man Doji | 27348 | 0.01 | 68.52 | 0.01 |
 
-![](./images/image-60-1024x316.png)Bearish Patterns
+![](images/image-60-1024x316.png)Bearish Patterns
 
 **Stop-loss & Target method for bullish patterns**
 
@@ -474,13 +474,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_9o5bx0.jpg)
+![Meenalochani .](images/img_9o5bx0.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -522,7 +522,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

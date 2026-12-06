@@ -55,7 +55,7 @@ Given below is a chart of Nifty 500 to Nifty 50 along with a 50-period relative 
 
 Figure 6.1: Daily candlestick chart of Nifty 500 with 50-period relative strength indicator to Nifty 50 index.
 
-![](./images/image-648.png)
+![](images/image-648.png)
 
 The indicator displayed in the lower pane is divided between the above zero and below zero zones. The zone marked A captures the scenario where the indicator was below the zero line and falling. It shows that though the Nifty 500 index price was rising, the Nifty was outperforming the Nifty 500 during that period. This indicates that we would do better by investing in large caps than the ones from the Nifty 500 universe.
 
@@ -67,7 +67,7 @@ Below is a chart of JUBLFOOD from July 2020 to May 2021 plotted with a 20-period
 
 Figure 6.2: Daily Candlestick chart of JUBLFOOD with 20-period moving average and 50-period relative strength indicator to Nifty 50 index.
 
-![](./images/image-649.png)
+![](images/image-649.png)
 
 In Period A the RS indicator was above the zero line and rising. This is the time to buy the sock either on continuation price breakouts or on pullbacks.
 
@@ -83,7 +83,7 @@ Featured below is the chart of HINDUNLVR from June to November 2019 plotted with
 
 Figure 6.3: Daily candlestick chart of HINDUNILVR with a 20-period moving average and a 50-period relative strength indicator to Nifty 50 index.
 
-![](./images/image-650.png)
+![](images/image-650.png)
 
 Point A is when the RS indicator crossed the zero line indicating the bullish performance of the numerator. The zone covered by Circle B is where the price crossed above the moving average. Zone C is where the RS indicator is rising and positioned above the zero line and the area circled as D is where the price is crossing above the moving average line. Point E captures the pullback in price to the moving average.
 
@@ -93,7 +93,7 @@ Below is a chart of MARUTI from December 2020 to May 2021 plotted with a 20-peri
 
 Figure 6.4: Daily candlestick chart of MARUTI with 50-period moving average and 50-period relative strength indicator to Nifty 50 index.
 
-![](./images/image-651.png)
+![](images/image-651.png)
 
 The price crossed above the zero line for a brief while in January 2021. It went below zero-line post that and the price points marked A, B and C in the above chart captures the instances where the price was rejected at the moving average line. During this period, the RS indicator was falling and placed below the zero line.
 
@@ -103,7 +103,7 @@ Below is a chart of AMBUJACEM capturing the price action from March 2021 to May 
 
 Figure 6.5: Daily candlestick chart of AMBUJACEM with 50-period moving average and 50-period relative strength indicator to Nifty 50 index.
 
-![](./images/image-652.png)
+![](images/image-652.png)
 
 Notice the price action highlighted by the arrow mark where the RS indicator stayed above the zero line and was rising. The price however drifted below the moving average but managed to close above it, indicating strength.
 
@@ -117,7 +117,7 @@ Below is a chart of ADANI PORTS from October 2019 to March 2020 plotted with a 2
 
 Figure 6.6: Daily candlestick chart of ADANI PORTS with 20-period moving average and 120-period relative strength indicator to Nifty 50 index.
 
-![](./images/image-653.png)
+![](images/image-653.png)
 
 RS indicator turned bullish at point A indicating outperformance against the Nifty 500 index. Price drifted lower to the near moving average and completed a bullish crossover at point B that offered a buying opportunity on a price pullback.
 
@@ -129,7 +129,7 @@ Given below is a chart of Nifty during early 2020.
 
 Figure 6.7: Daily candlestick chart of Nifty 50 with 20-period moving average.
 
-![](./images/image-654.png)
+![](images/image-654.png)
 
 There was an important top recorded on February 14, 2020, that was followed by a bearish moving average crossover and a strong downtrend. Nifty made an important low on March 24, 2020.
 
@@ -139,7 +139,7 @@ Below is a chart of JUBLFOOD from February 2020 to October 2020 plotted with a 2
 
 Figure 6.8: Daily candlestick chart of MARUTI with 20-period moving average and relative strength indicator to Nifty 50 index from February 14, 2020.
 
-![](./images/image-655.png)
+![](images/image-655.png)
 
 The arrows marked in the above chart, in the RS indicator pane, indicates that the price dipped to the zero line but managed to stay above it. This suggests that sustained outperformance in terms of returns from the reference date of February 2020. The rising price indicates a bullish trend throughout this period. At point A, it started rising above the zero line and the distance between price and moving average also started widening indicating strong price momentum. At that period, the price action was bullish and the rising RS indicator line suggested outperformance of the price.
 
@@ -153,7 +153,7 @@ Below is a daily candlestick chart of BAJAJFINSV with a 200-day average, 14-peri
 
 Figure 6.9: Daily candlestick chart of BAJAJFINSV with 200-period moving average, 14-period RSI and 240-period relative strength indicator to Nifty 50 index.
 
-![](./images/image-656.png)
+![](images/image-656.png)
 
 The price was above its 200-day moving average and the RS indicator was above zero during period A. This indicates that the trend was bullish, and the stock was an outperformer. The RSI staying above 50 indicates strong momentum. Price corrected and tested its 200-day moving average at point B. The RS indicator however was still above zero. The RSI went into an oversold zone providing affordable bullish trade opportunities. This was followed by the price, RS and RSI turning bullish in zone C.
 
@@ -165,7 +165,7 @@ Below is the daily candlestick chart of LT with a 50-day moving average, 50-peri
 
 Figure 6.10: Daily candlestick chart of LT with 50-period moving average and 50-period relative strength indicator and ratio chart to Nifty 50 index.
 
-![](./images/image-657.png)
+![](images/image-657.png)
 
 The relative strength indicator went above the zero line at A. The price went above the moving average at B and recorded a 25-day high at C. The price and ratio chart were rising and bullish at D. Price, RS indicator and ratio indicator were in sync until point E.  The price moved to a new high but the ratio chart did not, at E, suggesting a bearish divergence. Price dropped below its moving average line at F.
 
@@ -195,7 +195,7 @@ Below is a table of top stocks in the Nifty 500 universe. The denominator is Nif
 
 Table 6.1: Example of list of top-performing stocks based on relative strength indicator of stocks compared to 50-period Nifty 500 index.
 
-![](./images/image-658.png)
+![](images/image-658.png)
 
 The table shown above captures the RS indicator value. Higher the value, the better the performance. The table also captures the status and trend of the RS indicator which can help us in quick analysis of any universe of stocks.
 
@@ -209,13 +209,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_mxzml3.jpg)
+![Meenalochani .](images/img_mxzml3.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -257,7 +257,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

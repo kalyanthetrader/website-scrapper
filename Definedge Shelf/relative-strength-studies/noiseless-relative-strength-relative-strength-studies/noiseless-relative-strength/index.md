@@ -37,31 +37,31 @@ Given below is the image of a price move shown in a line chart.
 
 Image 7.3: Line chart
 
-![](./images/image-676.png)
+![](images/image-676.png)
 
 The price moved up from 1000 to 1105. We can connect the closing prices of each day and draw a line chart. Let us divide this price move into a fixed number of boxes of say 10-points each. Have a look at the chart below.
 
 Image 7.4: Line chart divided in fixed-size 10-point box.
 
-![](./images/image-677.png)
+![](images/image-677.png)
 
 The price is divided into fixed box sizes starting from 1000. The last box is drawn from 1090 to 1100. Box for the price move from 1100 to 1110 is not drawn because the price is still trading below 1110. Let me remove the line from the above chart and number the boxes.
 
 Image 7.5: 10 boxes of 10 points each.
 
-![](./images/image-678.png)
+![](images/image-678.png)
 
 There are 10 boxes on the move. Let us merge these columns and make them a single column for better visibility.
 
 Image 7.6: Boxes brought to a single column.
 
-![](./images/image-679.png)
+![](images/image-679.png)
 
 This vertical stacking of columns is known as vertical plotting. Let us now remove the number and plot each box as ‘X’. For the price reference, we can draw the index at the left so we can come to know about the price levels at each box.
 
 Image 7.7: ‘X’ replaced boxes and price index at the left.
 
-![](./images/image-680.png)
+![](images/image-680.png)
 
 We can see in Image 7.7 that the price fulfilled the first box requirement at 1010 and went to 1100.
 
@@ -71,19 +71,19 @@ As the price is rising, we can plot this price action in a P&F chart in a column
 
 Image 7.8: Vertical plotting.
 
-![](./images/image-681.png)
+![](images/image-681.png)
 
 As the time is ignored and only significant price action is captured in P&F charts, they are in essence swing charts. Prices are plotted in a column. There are two types of columns in P&F charts–X and O.
 
 Image 7.9: Column of ‘X’ and ‘O’.
 
-![](./images/image-682.png)
+![](images/image-682.png)
 
 A column of X captures rising prices while a column of O captures falling prices.
 
 Image 7.10: Column of ‘X’ represents a bullish trend and column of ‘O’ represents a bearish trend.
 
-![](./images/image-683.png)
+![](images/image-683.png)
 
 This fixed-size box is known as the box-value in P&F lingo. We can define the box value for any chart beforehand. For example, the above chart can also be plotted using a 5-point box-value, or 1-point box-value as well. There will be 20 boxes in the column if the chosen box value is 5.  If the chosen box value is 10 points, then any move less than 10 points will not be recorded on the chart. This is an important feature of this charting method. Because of this feature, the noise or insignificant price movements are removed from the data and we get to see a clearer picture.
 
@@ -97,7 +97,7 @@ Take a look at the image below.
 
 Image 7.11: 3-box reversal column turning to ‘O’.
 
-![](./images/image-684.png)
+![](images/image-684.png)
 
 The price moved up from 100 to 120 which was captured in the first column of ‘X’. The chosen box value is five points and hence, there are five boxes in the column of ‘X’. A fall of three boxes, that is 15-points (five points per box multiplied by three box reversals) from the high of 120 is required to trigger a column reversal from ‘X’ to ‘O’. So, if the price falls 15-points from 120 to 105, the reversal will then be captured in the chart via a column of ‘O’.
 
@@ -109,7 +109,7 @@ See the image given below.
 
 Image 7.12: 3-box reversal column turning to ‘X’.
 
-![](./images/image-685.png)
+![](images/image-685.png)
 
 If the box value is absolute five and reversal is three, it is called a 5 x 3 P&F chart. If the chosen box value is 10 and reversal is three, it then is called a 10 x 3 P&F chart.
 
@@ -157,7 +157,7 @@ Price flipping to a column of ‘O’ from ‘X’ is known as bearish column re
 
 Image 7.13: Column reversal
 
-![](./images/image-686.png)
+![](images/image-686.png)
 
 When we plot a ratio chart in the Point & Figure format, a column of ‘X’ indicates a bullish ratio line and a column of ‘O’ a bearish ratio line.
 
@@ -165,7 +165,7 @@ Below is a chart of Bank Nifty divided by Nifty ratio chart plotted in the P&F f
 
 Figure 7.1: Bank Nifty divided by Nifty daily ratio chart plotted in the P&F format
 
-![](./images/image-687.png)
+![](images/image-687.png)
 
 More number of ‘O’s and bearish columns during period M in the above chart indicates underperformance of the numerator or Nifty bank in this case. More number of ‘X’s and bullish columns in period N represents an outperformance of the Nifty bank index to Nifty.
 
@@ -177,13 +177,13 @@ When the price moves above the high price of the previous column of ‘X’, it 
 
 Image 7.14: Double-top buy.
 
-![](./images/image-688.png)
+![](images/image-688.png)
 
 When the price falls below the low of the previous column of ‘O’, it is known as a double-bottom sell pattern. It is basically, a bearish swing breakout pattern.
 
 Image 7.15: Double-bottom sell.
 
-![](./images/image-689.png)
+![](images/image-689.png)
 
 The most important aspect is that swing breakout patterns are now objectively defined in the P&F charting method. The important characteristics of the basic swing breakout patterns are:
 
@@ -201,7 +201,7 @@ Featured below is the same ratio chart of Nifty Bank & Nifty 50 plotted in P&F f
 
 Figure 7.2: Daily 0.25% x 3 Nifty Bank to Nifty P&F RS chart
 
-![](./images/image-690.png)
+![](images/image-690.png)
 
 A bearish double-bottom sell pattern was triggered at point A. There were series of double-bottom sell patterns thereafter. A double top buy pattern was completed at Point B but there was no follow-through action. This double top buy was immediately followed by a double-bottom sell pattern at C. There were double-bottom sell signals at E and G but without any follow-through. A double-top buy pattern at H was followed by series of continuation double-top buy patterns, indicating sustained outperformance of Nifty Bank.
 
@@ -211,7 +211,7 @@ Take a look at the image featured below. A column of ‘O’ after double-top bu
 
 Image 7.16: Bullish breakout and retracement.
 
-![](./images/image-691.png)
+![](images/image-691.png)
 
 The last column of ‘O’ is just a retracement after a bullish breakout because the low of the last column is still higher than the low of the previous column. There are two possibilities here. There could be a positive column reversal and a fresh double top buy may be triggered, or the current column of ‘O’ can extend lower and breach the low of the previous column of ‘O’. In this scenario, a double-bottom sell signal would be completed.
 
@@ -219,13 +219,13 @@ If a double-bottom sell signal scenario plays out, then it becomes a bearish bre
 
 Image 7.17: Bearish breakout.
 
-![](./images/image-692.png)
+![](images/image-692.png)
 
 Similarly, we have a column of ‘X’ after a double-bottom sell signal, but the buying pattern is not triggered in the current column. So, it is just a bullish retracement column.
 
 Image 7.18: Bearish breakout & retracement.
 
-![](./images/image-693.png)
+![](images/image-693.png)
 
 We may get another double-bottom sell pattern from here in the next column, or the current column can rise further to generate a double-top buy pattern.
 
@@ -233,7 +233,7 @@ If a double-top buy pattern gets triggered in the current column, it becomes a b
 
 Image 7.19: Bullish breakout.
 
-![](./images/image-694.png)
+![](images/image-694.png)
 
 It must be apparent by now that every column in a P&F chart can be defined either as a breakout column or retracement column. This clarity and the possibility of defining breakout and retracement objectively is a useful feature from a trading perspective.
 
@@ -259,7 +259,7 @@ Before we discuss the relative strength of P&F charts, it is essential to unders
 
 Image 7.20: Anchor column.
 
-![](./images/image-695.png)
+![](images/image-695.png)
 
 In a P&F chart, the price would remain in a column of ‘X’ until it qualifies for the three-box reversal criteria. If there is a long column of ‘X’, it indicates that the price is moving up over multiple sessions and did not qualify for the reversal criteria, it shows that a strong trend is in place. The bullish camp is dominating. Similarly, a long column of ‘O’ captures the strength of bears.
 
@@ -279,13 +279,13 @@ Take a look at the below image. The bullish anchor column of ‘X’ is followed
 
 Image 7.21: Bullish anchor column follow-through in next column of ‘X’
 
-![](./images/image-696.png)
+![](images/image-696.png)
 
 In the below image, the double buy signal is triggered after several columns were printed from the anchor column.
 
 Image 7.22: Bullish anchor column follow-through.
 
-![](./images/image-697.png)
+![](images/image-697.png)
 
 Both are valid anchor column follow-through patterns. The double-top buy pattern can occur after any number of columns, and it will still qualify as a valid follow-through pattern. What is essential is that the low of the bullish anchor column should not be breached.
 
@@ -297,7 +297,7 @@ Below is a 1% x 3 P&F relative strength chart of Ashok Leyland to Nifty 50.
 
 Figure 7.3: ASHOKLEY to Nifty 50 Daily 1% x 3 P&F RS chart
 
-![](./images/image-698.png)
+![](images/image-698.png)
 
 Pattern A is a fresh double-top buy pattern because it was triggered after a double-bottom sell pattern. Similarly, Pattern C was another fresh double-top buy pattern because it was completed after a prior double-bottom sell pattern at B. The breakout column at C turned out to be a strong anchor column of ‘X’ at D.
 
@@ -311,13 +311,13 @@ In the image given below there is a bearish anchor column immediately followed b
 
 Image 7.23: Bearish anchor column follow-through in next column of ‘O’.
 
-![](./images/image-699.png)
+![](images/image-699.png)
 
 In the image below, the double bottom sell is triggered several columns after the anchor column is printed.
 
 Image 7.24: Bearish anchor column follow-through.
 
-![](./images/image-700.png)
+![](images/image-700.png)
 
 Both the charts qualify as a valid bearish anchor column follow-through pattern.
 
@@ -325,7 +325,7 @@ Below is a daily 1% x 3 P&F relative strength chart of PEL to Nifty 50.
 
 Figure 7.4: PEL to Nifty 50 Daily P&F RS chart
 
-![](./images/image-701.png)
+![](images/image-701.png)
 
 Pattern A is a bearish anchor column that indicates a strong pattern of underperformance. Pattern B is a bearish anchor column follow-through pattern followed by another strong anchor column. Pattern C is also a bearish anchor column follow-through. This was followed by a double top buy signal which also qualifies as a fresh double top buy. This double top buy was immediately followed by a double bottom sell.
 
@@ -339,7 +339,7 @@ The triangle pattern is popular in technical analysis. It is a pattern of conver
 
 Image 7.25: Three-column triangle.
 
-![](./images/image-702.png)
+![](images/image-702.png)
 
 The speciality of the P&F charting method is that even this pattern of convergence can be objectively defined and identified. The triangle pattern indicates congestion or a drop in volatility.
 
@@ -347,19 +347,19 @@ There can be any number of columns in a triangle pattern but a minimum of three 
 
 Image 7.26: Four-column triangle.
 
-![](./images/image-703.png)
+![](images/image-703.png)
 
 Double-top buys after the triangle would be called a bullish triangle breakout. A double-bottom sell pattern triggered after the triangle pattern is called a bearish triangle breakout.
 
 Image 7.27: Three-column triangle breakout.
 
-![](./images/image-704.png)
+![](images/image-704.png)
 
 Below is a four-column triangle breakout pattern.
 
 Image 7.28: Four-column triangle breakout.
 
-![](./images/image-705.png)
+![](images/image-705.png)
 
 On the price chart, the triangle pattern is a pattern of convergence. It happens over multiple sessions, and at times cannot be identified or visible as a triangle pattern in the bar or candlestick chart. In a relative strength chart, this pattern indicates that the numerator and the denominator are trading at par.
 
@@ -367,7 +367,7 @@ Below is a Daily 0.25% x 3 P&F relative strength chart of the Nifty Bank Index t
 
 Figure 7.5: Nifty Bank to Nifty 50 Daily 0.25% x 3 P&F RS chart.
 
-![](./images/image-706.png)
+![](images/image-706.png)
 
 Pattern A is a bearish three-column triangle breakout. Pattern B is a bullish triangle breakout followed by a strong anchor column at C. There was no follow-through to the bullish anchor column at C. But, the bullish anchor column was followed by a bearish three-column triangle breakout at D. E is a strong bearish Anchor column that indicates strong underperformance.
 
@@ -377,7 +377,7 @@ Below is the Daily 0.25% x 3 P&F relative strength chart of GAIL to Nifty 50.
 
 Figure 7.6: GAIL to Nifty 50 Daily P&F RS chart.
 
-![](./images/image-707.png)
+![](images/image-707.png)
 
 Pattern A, B, C and D are bearish triangle breakouts. Pattern E is a fresh double-bottom sell. Column F is the anchor column, and G is the bearish anchor column follow-through pattern which is followed by strong underperformance. Pattern H is a bullish anchor column follow-through pattern.
 
@@ -387,7 +387,7 @@ Take a look at the image below.
 
 Image 7.29: Breakout
 
-![](./images/image-708.png)
+![](images/image-708.png)
 
 The image captures a resistance breakout pattern. Price has managed to break out above multiple highs.
 
@@ -412,7 +412,7 @@ System 1:
 
 Image 7.30: Bullish 20-day breakout & 10-day breakout.
 
-![](./images/image-709.png)
+![](images/image-709.png)
 
 The entry is taken immediately after the price qualifies for the above criteria. There is no need to wait for the closing.
 
@@ -431,7 +431,7 @@ For system 2, all breakouts should be taken irrespective of whether the previous
 
 Image 7.31: 55-day bullish breakout and 20-day bearish breakout.
 
-![](./images/image-710.png)
+![](images/image-710.png)
 
 Besides these exit rules, there was a rule for stop-loss for both systems. They used ATR Indicator for stop-loss.
 
@@ -445,7 +445,7 @@ The average price of the true range over the past several candles is known as th
 
 Image 7.32: True range.
 
-![](./images/image-711.png)
+![](images/image-711.png)
 
 The stop-loss for the turtle traders was twice the 20-day ATR value. So, stop-loss would be 2-ATR below the price for long trades and 2-ATR above the price for short trades.
 
@@ -473,7 +473,7 @@ I recommend a 5-X turtle breakout for bullish trades. Look at the image given be
 
 Image 7.33: 5-X turtle breakout.
 
-![](./images/image-712.png)
+![](images/image-712.png)
 
 If the current column of X moves above the highest ‘X’ in the last five columns (including the current column), then it is a 5-X turtle breakout.
 
@@ -487,7 +487,7 @@ Below is a daily 1% x 3 P&F RS chart of ASTRAL to Nifty 500.
 
 Figure 7.7: Daily ASTRAL to Nifty 500 1% x 3 P&F RS chart.
 
-![](./images/image-713.png)
+![](images/image-713.png)
 
 In the above RS chart, there were five ‘X’ turtle breakouts at point A in September 2018. There were continuation moves post that and the price kept marching higher. A bearish turtle breakout was triggered at point B in January 2020. The ratio again triggered a bullish turtle breakout at C in August 2020 that was followed by continuation moves.
 
@@ -497,7 +497,7 @@ Given below is a Daily 0.25% x 3 P&F relative strength Nifty Realty Index to Nif
 
 Figure 7.8: Daily 0.25% x 3 Nifty Realty index to Nifty 50 P&F RS chart.
 
-![](./images/image-714.png)
+![](images/image-714.png)
 
 A bullish turtle breakout was triggered at A in the above chart in October 2019. The realty index outperformed the Nifty 50 till January 2020. A bearish turtle breakout was triggered in March 2020 at B. The realty index underperformed significantly till May 2020. This was followed by a consolidation phase where the performance of both indices was at par.
 
@@ -513,13 +513,13 @@ Given below is an image that shows the price at the previous important base:
 
 Image 7.34: Support at the previous base. [\[WJ1\]](https://shelf.definedgesecurities.com/relative-strength-studies/noiseless-relative-strength-relative-strength-studies/point-figure-relative-strength/#_msocom_1)
 
-![](./images/image-715.png)
+![](images/image-715.png)
 
 This pattern can also be defined in the P&F pattern. Look at the image below.
 
 Image 7.35: Bottom of ‘O’ at the same level.
 
-![](./images/image-716.png)
+![](images/image-716.png)
 
 When two columns of ‘O’ are at the same level, it can be defined as a pattern of support. This is a simple and objective way to identify supports.
 
@@ -527,7 +527,7 @@ But practically, price does not always reverse from the previous bottom or suppo
 
 Image 7.36: Bullish support patterns.
 
-![](./images/image-717.png)
+![](images/image-717.png)
 
 In the first pattern in the above image, the price breached the previous bottom. In the second pattern, the price makes a higher bottom and in the third image, the price is right at the previous low. The price can typically reverse after any of these patterns.
 
@@ -535,7 +535,7 @@ Given below is a picture that helps us define the above patterns in the P&F char
 
 Image 7.37: Bullish P&F support patterns.
 
-![](./images/image-718.png)
+![](images/image-718.png)
 
 In pattern 1, the price is right at the support at the previous low. In pattern 2, the price drops below the prior low but the maximum tolerance is two boxes. If the price drops by more than two boxes then the support possibility is invalidated. If the price reverses within two boxes of the breakout below the prior low, it indicates the weakness of the bears. Pattern 3 indicates a scenario where the price is forming a higher bottom if there is a turnaround.
 
@@ -545,13 +545,13 @@ In the price chart, such patterns can offer precise entry locations with an affo
 
 Image 7.38: Column reversal after support pattern.
 
-![](./images/image-719.png)
+![](images/image-719.png)
 
 In the image below, a column of ‘X’ is printed, which confirms the support pattern.
 
 Image 7.39: Bullish column reversal after support patterns.
 
-![](./images/image-720.png)
+![](images/image-720.png)
 
 I call them the OOPs patterns.
 
@@ -559,7 +559,7 @@ Below is a pattern of OOPs resistance.
 
 Image 7.40: Bearish column reversal after resistance patterns.
 
-![](./images/image-721.png)
+![](images/image-721.png)
 
 The above pattern on the relative strength chart shows that the ratio has taken support and reversed.
 
@@ -569,7 +569,7 @@ Below is a daily 1% x 3 P&F RS chart of the Nifty FMCG index to Nifty 50.
 
 Figure 7.9: Daily 1% x 3 P&F RS chart of Nifty FMCG index to Nifty 50.
 
-![](./images/image-722.png)
+![](images/image-722.png)
 
 Pattern A is a bullish OOPs support pattern completed in October 2018. Pattern B is a bearish OOPs pattern formed that was triggered in January 2019. FMCG underperformed until the multiple bullish OPPs pattern triggered at C and D in February 2020. The index outperformed significantly till there was a bearish OOPs pattern at E in April 2020. Bullish OOPs pattern during June 2020 was short-lived and followed by bearish OOPs pattern at G in July 2020. It was followed by a strong anchor column of underperformance. Pattern H was a bullish OOPs pattern but turned out to be a double bottom sell pattern at I in February 2021.
 
@@ -579,7 +579,7 @@ Below is a daily 0.25% x 3 P&F RS chart of the Nifty Financial Services index to
 
 Figure 7.10: Daily 0.25% x 3 P&F RS chart of Nifty Financial Services index to Nifty 50.
 
-![](./images/image-723.png)
+![](images/image-723.png)
 
 Pattern A is a strong bullish anchor column follow through. Pattern B is a bearish OOPs pattern followed by bearish triangle breakout at C. Pattern D is a bearish OOPs pattern followed by a triangle pattern. Pattern E is a bullish OOPs support pattern followed by a triangle breakout at F which turns out to be a strong anchor column. Pattern G is a bullish OOPs support pattern and H is a bullish triangle breakout as well as a bullish follow-through pattern of anchor column at F. Pattern I is a bullish four-column triangle breakout.
 
@@ -629,7 +629,7 @@ Below is a 0.25% x 3 Daily P&F chart of the Nifty Metal index to Nifty 50.
 
 Figure 7.11: 0.25% x 3 Daily P&F chart of Nifty Metal index to Nifty 50.
 
-![](./images/image-724.png)
+![](images/image-724.png)
 
 Pattern A is a fresh breakout and strong anchor column marked during July-Aug 2020. It indicated the possibility of strong outperformance. The metal index went through a period of consolidation but remained above the low of the bullish anchor column. At B, an anchor column follow-through pattern was completed but the ratio chart was hovering near the moving average line. At C, there was a double-top buy pattern above the moving average which was also a follow-through buy to the anchor column. The metal index got into a strong outperformance phase and there was a strong bullish anchor column above moving average. Pattern D is a bullish OOPs support pattern above the moving average.
 
@@ -641,7 +641,7 @@ Below is 0.25% x 3 daily P&F RS chart of LT to Nifty 50.
 
 Figure 7.12: Daily 0.25% x 3 daily P&F RS chart of LT to Nifty 50.
 
-![](./images/image-725.png)
+![](images/image-725.png)
 
 At A, a four-column triangle was triggered. This was followed by a bearish double bottom sell pattern below the moving average at B. At C, there was a bearish anchor column follow-through pattern below the moving average. Pattern D is bullish anchor column follow-through above moving average. Pattern E is a four-column triangle breakout pattern. At F, there was a bullish anchor column follow-through pattern above the average line. Pattern G is a fresh double bottom sell pattern below the moving average. Pattern H is a bearish anchor column follow-through pattern below the moving average.
 
@@ -649,7 +649,7 @@ Take a look at the daily chart given below of Nifty Media index to Nifty 50 in t
 
 Figure 7.13: Nifty Media index to Nifty 50 daily 2% x 3 P&F chart.
 
-![](./images/image-726.png)
+![](images/image-726.png)
 
 The above chart is plotted using a higher box-value chart that captures the bigger picture. This chart captures the data of more than seven years in a few columns of ‘X’ & ‘O’. This indicates that the price was in a persistent downtrend. At A, a double bottom sell pattern below moving average was completed. At B, a fresh double-bottom sell below-average line was triggered. A bearish turtle breakout and fresh double-bottom sell below the average line was triggered at C.
 
@@ -675,7 +675,7 @@ Below is the 0.25% x 3 daily P&F RS chart of the Nifty IT Index to Nifty 50.
 
 Figure 7.14: 0.25% x 3 daily P&F RS chart of Nifty IT Index to Nifty 50.
 
-![](./images/image-727.png)
+![](images/image-727.png)
 
 A 10-column XO zone and fresh double-top and double-bottom patterns are marked on the above chart. The indicator above the zero line or green zone is a bullish outperformance zone. The indicator below the zero line or in the red zone is a bearish underperformance zone.
 
@@ -714,7 +714,7 @@ Given below is a Nifty Auto to Nifty 50 with a PMOX indicator chart.
 
 Figure 7.15: Daily 0.25% x 3 Nifty Auto to Nifty 50 P&F RS chart with PMOX indicator.
 
-![](./images/image-728.png)
+![](images/image-728.png)
 
 At A, a green dot is printed that shows the oversold zone and the possibility of outperformance by the Auto sector. The green dot at B indicates strong momentum. The green dot at C again indicates the oversold zone and the possibility of outperformance. This was followed by a strong anchor column at D, suggesting strong outperformance by the Auto sector. At E, there was a green dot below 25, indicating an oversold zone and the green dot at F indicated strong momentum.
 
@@ -726,7 +726,7 @@ Below is the Nifty FMCG sector chart versus Nifty 50 along with the PMOX indicat
 
 Figure 7.16: Daily 0.25% x 3 Nifty FMCG sector chart versus Nifty 50 P&F RS chart along with PMOX indicator.
 
-![](./images/image-729.png)
+![](images/image-729.png)
 
 At A, there was a series of green dots that indicated that the FMCG was in strong momentum and outperforming the Nifty. The green dots at B in the oversold zone indicated the possibility of a continuation of bullish trend or outperformance. This was followed by a rally at C which resulted in a red dot getting printed in an overbought zone. This indicated weakness as the number of ‘O’s increased compared to ‘X’s. Circles and red dots at C showed an overbought zone and indicated the trend of outperformance is a short-term phenomenon.  Circles and red dots drawn at ‘E’ showed strong bearish momentum and expectation of continuation in the trend of underperformance by FMCG.
 
@@ -766,13 +766,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_aagkkf.jpg)
+![Meenalochani .](images/img_aagkkf.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -814,7 +814,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

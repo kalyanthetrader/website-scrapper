@@ -4,18 +4,18 @@
 
 ### Renko Chart
 
-- [Index(0)](../../../category/renko-chart/index-renko-chart/index.md)
-- [Introduction & Contruction(3)](../../../category/renko-chart/introduction-renko-chart/index.md)
-- [Conventional analysis(1)](../../../category/renko-chart/conventional-analysis-renko-chart/index.md)
-- [Breakout Patterns(6)](../../../category/renko-chart/breakout-pattern-renko-chart/index.md)
-- [Reversal and Pullback(10)](../../../category/renko-chart/reversal-and-pullback/index.md)
-- [Extensions(2)](../../../category/renko-chart/extensions-renko-chart/index.md)
-- [Pattern Invalidation(1)](../../../category/renko-chart/pattern-invalidation/index.md)
-- [Indicators(11)](../../../category/renko-chart/indicators-renko-chart/index.md)
-- [Strategies & Setups(7)](../../../category/renko-chart/strategies-setups/index.md)
-- [Brick-value & Trading(7)](../../../category/renko-chart/brick-value-selection/index.md)
-- [Trading aspects(9)](../../../category/renko-chart/trading-aspects-renko-chart/index.md)
-- [Bibliography(1)](../../../category/renko-chart/bibliography-renko-chart/index.md)
+- [Index(0)](../../index-renko-chart/index.md)
+- [Introduction & Contruction(3)](../../introduction-renko-chart/index.md)
+- [Conventional analysis(1)](../../conventional-analysis-renko-chart/index.md)
+- [Breakout Patterns(6)](../../breakout-pattern-renko-chart/index.md)
+- [Reversal and Pullback(10)](../../reversal-and-pullback/index.md)
+- [Extensions(2)](../../extensions-renko-chart/index.md)
+- [Pattern Invalidation(1)](../../pattern-invalidation/index.md)
+- [Indicators(11)](../../indicators-renko-chart/index.md)
+- [Strategies & Setups(7)](../index.md)
+- [Brick-value & Trading(7)](../../brick-value-selection/index.md)
+- [Trading aspects(9)](../../trading-aspects-renko-chart/index.md)
+- [Bibliography(1)](../../bibliography-renko-chart/index.md)
 - [Q&A with Author(0)](../../../knowledge-section/index.md)
 
 ## Shadows
@@ -32,7 +32,7 @@ This way we can see the intraday price move on the Renko chart, as shown below.
 
 Shadows in a1% brick value daily Renko chart of DLF
 
-![](./images/image-507.png)
+![](images/image-507.png)
 
 In above chart, it is possible to know the high or the low made during the period. Along with Renko patterns, it is possible to read high or low formed at the same levels as shown in the chart. Or, to read breakouts based on the high-low prices.
 
@@ -40,7 +40,7 @@ Multiple shadows appearing at the same level indicate strong demand, or supply, 
 
 Shadows in a 1% brick value daily Renko chart of Bharat Earth Movers Ltd.
 
-![](./images/image-508.png)
+![](images/image-508.png)
 
 Pattern A is a bullish one-back. Notice the lower shadow of Pattern A. Multiple lower shaows occurred at the same level  indicating demand at that particular price zone. Pattern B is a bearish zigzag with higher shadows at similar levels. Pattern C a is bullish weak breakout where the lower shadows are indicating a strong demand at the earlier zone. Lower shadows at Pattern D show that the price is taking support at the previous resistance as per the polarity principle.
 
@@ -50,11 +50,11 @@ Confirmation from a shadow breakout can be used to enter upon Renko pattern brea
 
 Shadows in a 1% brick value daily Renko chart of Bajaj Finance.
 
-![](./images/image-509.png)
+![](images/image-509.png)
 
 Below is a 0.25% brick value chart of Bharat Electronics Ltd plotted along with shadows. Shadows in a 1% brick value daily Renko chart of Bharat Electronics Ltd.
 
-![](./images/image-510.png)
+![](images/image-510.png)
 
 Shadows on 0.25%, or lower brick values, will be long because they are being plotted only on the last brick of the reversal. As discussed earlier in this chapter, at times there are multiple bricks recorded in a single day, pushing the high or the low far from the price at the last brick.
 
@@ -62,7 +62,7 @@ Shadows look relatively long when a relatively lower brick value chart is plotte
 
 Shadows and extensions in a 1% brick value daily Renko chart of Nagarjuna Construction Company Ltd. Below is a chart of Nagarjuna Construction Company Ltd. plotted along with shadows and extensions.
 
-![](./images/image-511.png)
+![](images/image-511.png)
 
 Shadows are important when you want to see the high or low price recorded during a day. This removes the major drawback of not being able to see intraday movements in Renko charts. Remember, shadows are just for information; only simple Renko patterns should be used for actual trading.
 
@@ -76,13 +76,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_rwikhw.jpg)
+![Meenalochani .](images/img_rwikhw.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -124,7 +124,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 

@@ -46,7 +46,7 @@ In the derivative segment, the quantities are fixed. It is known as a ‘lot’.
 
 For example, there is a stock called SSK listed in Cash as well as derivative segment.
 
-![](./images/image-22.png)
+![](images/image-22.png)
 
 For example, SSK is trading at ₹100/- in the cash segment. I want to buy 500 shares of it. I will have to pay ₹50,000 to buy it. This will be a transaction in the cash segment.
 
@@ -119,11 +119,11 @@ February month contract would qualify as the Next month contract.
 
 March month contract would be known as Far month contract.
 
-![](./images/image-23.png)
+![](images/image-23.png)
 
 When January contracts expire on last Thursday of January, February contracts becomes the Near month contract. The March month contracts become Next month contract and the April contracts become Far month contracts.
 
-![](./images/image-24.png)
+![](images/image-24.png)
 
 This cycle keeps repeating. Essentially, there will be three contracts open at a time for any instrument and each contract will have a three-month life.
 
@@ -232,13 +232,13 @@ Notify of
 
 new follow-up commentsnew replies to my comments
 
-![Meenalochani .](./images/img_3ha1co.jpg)
+![Meenalochani .](images/img_3ha1co.jpg)
 
 Label
 
 {}\[+\]
 
-![Meenalochani .](./images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
+![Meenalochani .](images/3a6323f67b35f2f49627b060ab35cac6f542e0e5c001de0390b4e893f98510a7)
 
 Label
 
@@ -280,7 +280,7 @@ Cancel
 
 Copyright 2025 by Definedge. All Rights Reserved.
 
-![Latest Updates](./images/recents.png)
+![Latest Updates](images/recents.png)
 
 Recently added/updated topics
 
